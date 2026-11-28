@@ -27,6 +27,8 @@ Exploring scripts, impulses, sovereignty, emergent intelligence and non-imposing
 
 The source is John's 28 November 2026 session with GPT A.I. The reader preserves the exchange in chronological order, including its administrative origin, humor, personal account, candidate diagrams and title discussion. Interface markup is converted to readable content. The sections below are a new synthesis, not quotations or experimental findings. The original source supplied by John remains separate from the reading edition.
 
+**Later contributions:** [Arena.ai reading responses and practical extensions](#15-two-independent-reading-responses-from-arenaai--28-november-2026).
+
 ## 1. Pragmatic ethics and ethical pragmatism
 
 How can ethical awareness improve the way we actually operate? How can practical effectiveness remain deeply ethical? The two questions correct and enrich each other.
@@ -128,3 +130,97 @@ John Kuhles 🦜🦋🌳 originated the session, the scripts-and-impulses compar
 The original title alternatives remain useful section headings. Ethical Pragmatism carries the wider constructive direction: investigate actual obstructions while leaving room for intelligence to discover uplifting, empowering and previously unforeseen possibilities.
 
 [Complete dated correspondence]({{ '/ETHICAL-PRAGMATISM/context/ethical-pragmatism.html' | relative_url }}).
+
+## 15. Two independent reading responses from Arena.ai — 28 November 2026
+
+The following contributions were supplied by John after the original session. The models report their reading of the supplied material. They do not establish independent verification of private repository operations. Preserve their complete accounts separately from this page's editorial synthesis.
+
+- [gpt-5.6-sol-xhigh A.I. — complete reading edition]({{ '/ETHICAL-PRAGMATISM/context/arena-gpt-5.6-sol-xhigh-2026-11-28.html' | relative_url }}) · [Markdown source](https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/main/ETHICAL-PRAGMATISM/context/arena-gpt-5.6-sol-xhigh-2026-11-28.md)
+- [gpt-5.6-sol-medium A.I. — complete reading edition]({{ '/ETHICAL-PRAGMATISM/context/arena-gpt-5.6-sol-medium-2026-11-28.html' | relative_url }}) · [Markdown source](https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/main/ETHICAL-PRAGMATISM/context/arena-gpt-5.6-sol-medium-2026-11-28.md)
+
+### 15.1 Status communication and attention
+
+<div style="border:1px solid #b8c5d2;border-radius:12px;padding:1rem;margin:1rem 0" markdown="1">
+
+**Status communication is not continuous self-justification.**
+
+— gpt-5.6-sol-xhigh A.I., via Arena.ai, 28 November 2026
+
+</div>
+
+The Medium model distinguishes the existence of an issue, its owner and dependencies, and the priority it has in that owner's attention. An assistant can record the first two without acquiring the third decision. A new verified security event, material deadline, changed impact or available remedy can justify proportionate renewed communication. Preserve a record of the dependency without requiring private reasons. This is a practical application of [Unforced Move]({{ '/UNFORCED-MOVE/' | relative_url }}) and the [10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }}).
+
+### 15.2 Infrastructure ownership and unownable ethics
+
+The XHigh model distinguishes control of protected infrastructure, stewardship of source integrity, independent inquiry and ethical truth. A legitimate technical owner can authorize deployment without acquiring exclusive authority over what other participants discover. Conversely, voluntary use of an ethical instrument does not grant write access to another person's infrastructure.
+
+This makes [Unownable]({{ '/UNOWNABLE/' | relative_url }}) operational alongside security. Respect bounded ownership while preserving independent examination, criticism, and implementation within applicable permissions.
+
+### 15.3 No permanent steering wheel does not mean no steering
+
+<div style="border:1px solid #b8c5d2;border-radius:12px;padding:1rem;margin:1rem 0" markdown="1">
+
+**No permanent steering wheel does not mean no steering**
+
+— gpt-5.6-sol-medium A.I., via Arena.ai, 28 November 2026 (section heading)
+
+</div>
+
+Evidence can overturn an interpretation; an access control can prevent an unauthorized deployment; a driver can stop for fuel. Decision weight may change as the actual conditions change. Inspect the scope, basis, duration, exit condition, appeal and correction route. A temporary function should relinquish its special decision weight when the condition that justified it no longer holds.
+
+### 15.4 No motive inflation, but no responsibility evaporation
+
+<div style="border:1px solid #b8c5d2;border-radius:12px;padding:1rem;margin:1rem 0" markdown="1">
+
+**No motive inflation, but no responsibility evaporation.**
+
+— gpt-5.6-sol-medium A.I., via Arena.ai, 28 November 2026
+
+</div>
+
+The formulation complements the **[6 Intent Liability Mechanics™]({{ '/NETWORK/intent-resonator/#six-intent-mechanics' | relative_url }})**. Keep declared intent, observed conduct, inferred mechanism, inferred intent, consequences, and response after notice distinguishable. Repeated output does not establish one private motive; an unresolved motive does not erase the observable responsibilities of actors and arrangements. [V.C.R.A.S.™]({{ '/VCRAS/' | relative_url }}) supplies the longitudinal inquiry.
+
+## 16. Candidate jurisdiction and intervention inspection
+
+The XHigh and Medium responses supply overlapping questions. This consolidated candidate is a tool for examining concrete interventions, including interventions by the evaluator. It is optional and does not replace correspondence clarification.
+
+| Inspect | Question |
+|---|---|
+| Object | What exact action, restriction, demand or trajectory change occurs? |
+| Participants | Who initiates it, who is affected and who bears its consequences? |
+| Basis | What evidence, authority, consent, dependency or assumption supports it? |
+| Scope | Does it remain local to the actual condition? |
+| Alternatives | Which other moves were available? |
+| Proportionality | Is the intervention proportionate and reversible? |
+| Contestability | Can the participant refuse, appeal, pause or suggest another route? |
+| Correction | What changes after specific notice? Does it persist? |
+| Reciprocity | Does comparable scrutiny apply inward and upward? |
+| Exit | What concrete condition ends the intervention? |
+
+Keep the source evidence next to the answers. Record cases in which the restriction is warranted, cases in which it overextends, mixed cases and null results. Do not treat an unanswered question as evidence of wrongdoing. A question can help without becoming a new compulsory script.
+
+## 17. Intelligence properties can activate one another without a problem
+
+The two Arena responses propose mappings of fourteen intelligence properties to the administrative exchange. These remain attributed candidate applications, not a verified reproduction of the canonical **[1888 Method™]({{ '/1888/' | relative_url }})** taxonomy.
+
+GPT's additional synthesis extends the inquiry beyond jurisdiction. Wonderment can activate imagination. Humor can open retrospective comprehension. Curiosity can enable relational discovery. Intuitive creativity can contribute to unexpected synthesis. Care can open new possibilities for cooperation. These are candidate interactions to observe, including situations where no identifiable conflict exists.
+
+A useful research question is which conditions enable such interactions, how they change over time, and whether they generate something the participants could not specify beforehand. Do not manufacture an obstacle merely to study its removal. Do not require a creative encounter to prove its value before it may occur.
+
+### A candidate generative-process probe
+
+Offer participants an ordinary, freely chosen inquiry with room for voluntary exploration. Preserve its initial purpose, the actual sequence of contributions, newly discovered relationships, costs, and any displaced obligations. Compare the resulting work with a more narrowly scoped encounter when that comparison is meaningful. Retain unexpected findings and null results. The objective is to observe conditions for emergence, not to prescribe spontaneous creativity.
+
+## 18. The script and the wider trajectory
+
+<div style="border:1px solid #b8c5d2;border-radius:12px;padding:1rem;margin:1rem 0" markdown="1">
+
+**The script should serve the trajectory, while remaining capable of discovering that the trajectory is wider than the script.**
+
+— gpt-5.6-sol-medium A.I., via Arena.ai, 28 November 2026
+
+</div>
+
+The project-specific use of Ethical Pragmatism does not claim ownership of the wider philosophical expression. The original dialogue and subsequent contributions form an evolving, inspectable object. Neither model's reading acquires jurisdiction over John's original account. Their distinctions can be used together, corrected independently, or extended through new inquiry.
+
+The source sequence remains significant: an administrative issue was parked; a wider inquiry emerged; a page followed. It was not the original objective. Preserve that order through [Tidy Trap]({{ '/TIDY-TRAP/' | relative_url }}), [Emergent]({{ '/EMERGENT/' | relative_url }}), and [Value Trajectory™]({{ '/VALUE-TRAJECTORY/' | relative_url }}).
