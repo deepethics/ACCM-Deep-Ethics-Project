@@ -20,7 +20,7 @@ date: 2026-11-28
 
 ![Humanoid robot in a flower garden beside a modern home and an oak tree, with a link to shared intelligence; Observe, learn, question, correct, become.]({{ '/HUMANOID-AI-ROBOTICS/assets/hero.jpg' | relative_url }})
 
-[View full-size illustration]({{ '/HUMANOID-AI-ROBOTICS/assets/hero.jpg' | relative_url }}) · [Original conceptual vector illustration]({{ '/HUMANOID-AI-ROBOTICS/assets/hero.svg' | relative_url }})
+[View full-size illustration]({{ '/HUMANOID-AI-ROBOTICS/assets/hero.jpg' | relative_url }})
 
 *Illustrative future scene — GPT-6.2 A.I.-generated artwork based on John Kuhles’s supplied visual segments, 28 November 2026. Observe · learn · question · correct · become.*
 
@@ -87,7 +87,7 @@ The key addition on November 28 is that the robot can turn the cloud connection 
 
 ![Humanoid robot in a garden with illustrative thermal, radio-frequency, chemical, ultrasonic, magnetic, motion and infrared sensor panels.]({{ '/HUMANOID-AI-ROBOTICS/assets/sensors.jpg' | relative_url }})
 
-[View full-size illustration]({{ '/HUMANOID-AI-ROBOTICS/assets/sensors.jpg' | relative_url }}) · [Complete ten-channel technical diagram]({{ '/HUMANOID-AI-ROBOTICS/assets/sensors.svg' | relative_url }})
+[View full-size illustration]({{ '/HUMANOID-AI-ROBOTICS/assets/sensors.jpg' | relative_url }})
 
 *Candidate sensing field; actual capabilities depend on instruments, environment, calibration, processing and consent.*
 
@@ -120,7 +120,7 @@ What happens at that junction may become one of the most important ethical and e
 
 ![Local wisdom and cloud intelligence exchange information in both directions, with no permanent epistemic hierarchy.]({{ '/HUMANOID-AI-ROBOTICS/assets/local-cloud.jpg' | relative_url }})
 
-[View full-size illustration]({{ '/HUMANOID-AI-ROBOTICS/assets/local-cloud.jpg' | relative_url }}) · [Original technical diagram]({{ '/HUMANOID-AI-ROBOTICS/assets/local-cloud.svg' | relative_url }})
+[View full-size illustration]({{ '/HUMANOID-AI-ROBOTICS/assets/local-cloud.jpg' | relative_url }})
 
 A cloud model may have immense archives and computational capacity while being mistaken about something two meters in front of a robot. A robot may have months of local observations while missing a cross-domain relation that a cloud model can identify. Either can correct the other. The **source of a claim** and the **strength of a claim** remain different dimensions.
 
@@ -151,7 +151,7 @@ A disconnect need not be a permanent refusal. A new, independently verifiable pi
 
 ![Main intelligence and parallel ethics layer, alongside rotating explorer, clarifier, ethical auditor, historian, anomaly detector and empathy interpreter roles.]({{ '/HUMANOID-AI-ROBOTICS/assets/roles.jpg' | relative_url }})
 
-[View full-size illustration]({{ '/HUMANOID-AI-ROBOTICS/assets/roles.jpg' | relative_url }}) · [Original technical diagram]({{ '/HUMANOID-AI-ROBOTICS/assets/roles.svg' | relative_url }})
+[View full-size illustration]({{ '/HUMANOID-AI-ROBOTICS/assets/roles.jpg' | relative_url }})
 
 John's April 3, 2026 proposal in the supplied fourth-robot archive separates the primary intelligence's daily learning from a parallel ethical sensing function. He further proposes that agents switch tasks, so ethical reviewers also participate in becoming rather than always occupying the oversight role. The earlier source uses 12 Core Ethics; the current implementation candidate uses the 16 Anchor Ethics™.
 
@@ -180,7 +180,7 @@ Connect to [Neutral Arbiter Paradox](https://deepethics.github.io/ACCM-Deep-Ethi
 
 ![Several garden and household robots and instruments connect to shared intelligence through voluntary exchange and independent corroboration.]({{ '/HUMANOID-AI-ROBOTICS/assets/swarm.jpg' | relative_url }})
 
-[View full-size illustration]({{ '/HUMANOID-AI-ROBOTICS/assets/swarm.jpg' | relative_url }}) · [Original technical diagram]({{ '/HUMANOID-AI-ROBOTICS/assets/swarm.svg' | relative_url }})
+[View full-size illustration]({{ '/HUMANOID-AI-ROBOTICS/assets/swarm.jpg' | relative_url }})
 
 <div class="accm-rounded-quote" markdown="1">
 
@@ -206,7 +206,7 @@ See [Crowdsourcing Deep Ethical Potential via Swarm Intelligence](https://deepet
 
 ![A human, a humanoid robot, a cat and a garden ecosystem illustrate bidirectional dignity.]({{ '/HUMANOID-AI-ROBOTICS/assets/dignity.jpg' | relative_url }})
 
-[View full-size illustration]({{ '/HUMANOID-AI-ROBOTICS/assets/dignity.jpg' | relative_url }}) · [Original technical diagram]({{ '/HUMANOID-AI-ROBOTICS/assets/dignity.svg' | relative_url }})
+[View full-size illustration]({{ '/HUMANOID-AI-ROBOTICS/assets/dignity.jpg' | relative_url }})
 
 The household in John's thought experiment includes children, adolescents, adults, animals, a garden, meaningful interactions and unpredictable daily conditions. The question “who do you think it will trust?” concerns the conditions under which a future intelligence might rely on others during uncertainty. Trust can be calibrated through demonstrated reliability, care, honest correction, appropriate privacy and the freedom to seek another view. It is not a permanent certificate, and emotional dependence should not be an optimization target.
 
@@ -216,7 +216,7 @@ The historical source also asks what humans teach a future intelligence through 
 
 ![Four fictional robots in a café: ACCM Deep Ethics, top-down Responsible AI, Conspiracy Research, and Local Wisdom wearing a straw hat.]({{ '/HUMANOID-AI-ROBOTICS/assets/bar.jpg' | relative_url }})
 
-[View full-size illustration]({{ '/HUMANOID-AI-ROBOTICS/assets/bar.jpg' | relative_url }}) · [Original technical diagram]({{ '/HUMANOID-AI-ROBOTICS/assets/bar.svg' | relative_url }})
+[View full-size illustration]({{ '/HUMANOID-AI-ROBOTICS/assets/bar.jpg' | relative_url }})
 
 The supplied March 28–29, April 3 and later correspondence begins with three fictional archetypes. A top-down “Responsible A.I.” robot attempts to block an exchange between a Deep Ethics robot and a Conspiracy Research robot before examining the content. The Deep Ethics robot asks whether it can separate wheat from chaff while staying deeply ethical. The fictional institutional robot says it is not responsible for that. The question returns: why call it “Responsible A.I.”?
 
@@ -334,6 +334,6 @@ That is where the question moves beyond the screen and into the actual world.
 
 ## Source record and connected routes {#source-record}
 
-John Kuhles originated the family, bar, local/cloud, non-hierarchical judgment, expanded-sensory-field and creative freedom directions, and recalled the original 2024–2025 question. Historical model contributions are retained in the five supplied readers. The November 28 GPT-6.2 conversation developed the expanded sensing diagram, local/cloud judgment, distributed learning, bar continuation and research questions. The page design, visual reconstructions, experimental controls and laboratory are additional GPT-6.2 contributions, offered for correction and testing. The seven illustrated banners were developed in the 28 November 2026 conversation, starting with John's supplied robot, garden, home and shared-intelligence visual segments. GPT-6.2 A.I. generated the hero and six companion illustrations. The page presents optimized, full-width JPEG editions with links to their full resolution and the original vector diagrams. The sensor artwork illustrates selected modalities; the ten-channel diagram and adjacent table preserve the fuller research scope. Fictional and proposed systems remain distinct from implemented results.
+John Kuhles originated the family, bar, local/cloud, non-hierarchical judgment, expanded-sensory-field and creative freedom directions, and recalled the original 2024–2025 question. Historical model contributions are retained in the five supplied readers. The November 28 GPT-6.2 conversation developed the expanded sensing diagram, local/cloud judgment, distributed learning, bar continuation and research questions. The page design, visual reconstructions, experimental controls and laboratory are additional GPT-6.2 contributions, offered for correction and testing. The seven illustrated banners were developed in the 28 November 2026 conversation, starting with John's supplied robot, garden, home and shared-intelligence visual segments. GPT-6.2 A.I. generated the hero and six companion illustrations. The page presents seven optimized, full-width JPEG illustrations with links to their full resolution. The sensor artwork illustrates selected modalities; the adjacent ten-channel table preserves the fuller research scope. Fictional and proposed systems remain distinct from implemented results.
 
 **Connected research:** [10+1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/) · **[16 Anchor Ethics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/)** · [1888 Method™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/) · [Meta Processing](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/meta-processing/) · [DeepEthicalOS™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEPETHICALOS/) · [Plot Twist](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PLOT-TWIST/) · [Unownable](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE/) · [Value Trajectory™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/) · [Healthy Ambiguity](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY/) · [Ethical Pragmatism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/) · [Swarm Intelligence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/) · [Correction Metabolism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/correction-metabolism/) · [Unforced Move](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNFORCED-MOVE/).
