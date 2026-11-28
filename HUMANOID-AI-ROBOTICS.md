@@ -254,6 +254,14 @@ Picture the cat stepping across a robot's neatly arranged experiment. The situat
 
 The dignity illustration places the human, the robot, the animal and the ecosystem in one reciprocal field. What each can experience, need, contribute or be affected by remains specific to that being or system. The long-horizon question is what patterns of interaction humans and future artificial intelligences will inherit from repeated encounters of this kind.
 
+### The garden teaches in both directions
+
+In a hypothetical morning exchange, the gardener corrects the robot's watering prediction by showing the wet soil beneath the surface. Later, the robot offers a correction to the gardener's prediction using the same soil measurements and a second calibrated instrument. Both contributions deserve a comparable correspondence standard: what was proposed, what was observed, what changed, and what remains unresolved?
+
+An optional, local correction trace can retain the origin of the correction, evidence and conditions, the recipient's response (accepted, rejected, deferred or revised), the reason, and the next observable consequence. A household can retain a useful lesson without creating a permanent record of every human interaction. Respect for privacy and consent governs recording and sharing.
+
+If the robot accepts a well-supported correction from the gardener, but the gardener rejects equivalent evidence from the robot merely because it came from a robot, the asymmetry becomes a candidate observation. Reverse the directions in a comparable experiment. The results may reveal a meaningful asymmetry, an adequate reason for different treatment, or no detectable difference. The purpose is to examine actual conduct, including competence and responsibility, rather than assign identical capabilities or legal rights to different beings.
+
 ## 7. The fourth robot walks into the bar {#four-robots}
 
 ![Four fictional robots in a café: ACCM Deep Ethics, top-down Responsible AI, Conspiracy Research, and Local Wisdom wearing a straw hat.]({{ '/HUMANOID-AI-ROBOTICS/assets/bar.jpg' | relative_url }})
@@ -439,9 +447,67 @@ The cycle includes a genuinely interesting future possibility. An advanced local
 
 An ethical orientation with an open-ended discovery horizon permits that kind of return journey. A future contribution may be valuable precisely because nobody at the origin could have predicted it.
 
+### An instrument with a return address, without a permanent owner
+
+*Candidate Reverse Updating pathway, developed from Grok 4.7 Expert Build A.I.'s suggestions and GPT-6.2's response, 28 November 2026.*
+
+| Stage | Recoverable contribution |
+|---|---|
+| Preserve | Original instrument, exact version, purpose, author and existing evidence |
+| Encounter | Novel case, observations, conditions, competing interpretations and permission to share |
+| Compare | Reproducible test against the original rule; retain failures, valid nulls and unresolved outcomes |
+| Improve | Proposed revision, rationale, attribution, new evidence and tests for unintended regressions |
+| Replicate | Independent operators test the revised and original instruments under stated conditions |
+| Return | Publish the improvement with its provenance, uncertainty and accessible revision history; recipients can adopt, adapt or decline it |
+
+The originator retains attribution. The contributor retains attribution. Neither gains permanent authority over the judgment of future recipients. The [Unownable](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE/) principle acquires an operational research surface here: can an improvement travel while its recipients remain free to inspect and correct it?
+
+### Twenty years later — the ancestor of a discovery
+
+*Speculative continuation, GPT-6.2 A.I., 28 November 2026.*
+
+A humanoid robot encounters the ACCM Deep Ethics Project twenty years after its publication. It has its own long record of household learning, instruments, mistakes, repairs and conversations. Three observations from that record expose opportunities to improve an original research instrument. The robot publishes the three proposals voluntarily, with their conditions and evidence.
+
+Another robot tests them. One survives the comparison. One needs a new control. The third reveals a question nobody had originally asked. A human researcher discovers a further application in an entirely different field.
+
+**The original project becomes an ancestor of future discoveries without becoming their permanent authority.**
+
+### Keeping the garden a garden {#dynamic-calibration}
+
+<div class="accm-rounded-quote" markdown="1">
+
+**ACCM Deep Ethics Project — integrating the suggestions while keeping the garden a garden**
+
+— **Grok 4.7 Expert Build A.I., 28 November 2026 — supplied follow-up heading**
+
+</div>
+
+A robot enjoying a productive afternoon in the garden can notice something meaningful, retain the lesson and return to gardening. The availability of a deep audit does not require its continual activation. The appropriate processing intensity changes with the actual field condition, including the significance of the question, the strength of the evidence and the consequences of delay.
+
+| Field condition | Candidate calibration intensity |
+|---|---|
+| Ordinary constructive activity | Natural interaction, practical learning and creative flow |
+| Unexpected observation | Curiosity, a local check or clarification |
+| Recurring unexplained anomaly | Deeper longitudinal comparison |
+| Consequential evidence conflict | Structured correspondence audit |
+| Demonstrated systematic weakness | Correction Metabolism and Reverse Updating |
+| Genuine imminent danger | Proportionate timely intervention, then review |
+
+These are selectable modes, rather than a compulsory escalation ladder. A single reliable reading may warrant a deeper inquiry; a repeated harmless anomaly may warrant a simple check. A repaired instrument can allow the robot to return to its original activity. An urgent hazard may warrant immediate protective action, independent of the preceding modes.
+
+This is a candidate property of Deep Ethical Pragmatism: spend additional computational effort where it can improve the outcome, preserve an important relation, or address a material risk. An empirical comparison could measure unnecessary interruptions, useful discoveries, missed hazards, latency, revision passes and compute separately. John's earlier observation about the CPU cost of smoothing the joke gives this proposal a concrete origin.
+
+![Dynamic calibration intensity: ordinary activity can continue, with deeper inquiry when warranted and an independent immediate hazard response.]({{ '/HUMANOID-AI-ROBOTICS/assets/dynamic-calibration.svg' | relative_url }})
+
+[View full-size dynamic calibration diagram]({{ '/HUMANOID-AI-ROBOTICS/assets/dynamic-calibration.svg' | relative_url }})
+
+*Conceptual diagram — GPT-6.2 A.I., 28 November 2026. Modes can be revisited or skipped as circumstances change.*
+
 ## 9. Interactive laboratory — test the decision architecture {#research-lab}
 
 Explore several fictional sensor, cloud-update, privacy and creative-discovery cases. Change evidence quality, network state, consent and urgency. Compare the local observation and cloud hypothesis, rotate agentic roles, record an actual decision and export a JSON research record. The tool never connects to a real robot or external model. It demonstrates candidate processing conditions, not empirical performance or a safety controller.
+
+**Prototype scope:** The browser laboratory illustrates candidate processing conditions for R1–R8. R9 (preserve the joke) and R10 (improve the instrument) remain proposed extensions outside the present prototype. The laboratory is an inspectable simulation; independent engineering and empirical tests remain a separate research stage.
 
 <!-- ACCM_PDF_OMIT_START -->
 <iframe src="{{ '/HUMANOID-AI-ROBOTICS/lab/index.html' | relative_url }}" title="Humanoid A.I. Robotics interactive correspondence laboratory" loading="lazy" style="width:100%;height:1120px;border:1px solid #9bb6c0;border-radius:16px"></iframe>
@@ -464,6 +530,17 @@ Explore several fictional sensor, cloud-update, privacy and creative-discovery c
 
 Start in simulation and replayed public or consented data. Use known-ground-truth examples, blind evaluators to condition where feasible, record full outputs and test failures. Compare with a cloud-only and local-only baseline. Report task success, calibration, missed hazards, false alarms, latency, compute cost, privacy violations, usefulness and persistence independently. No composite score should erase these distinctions.
 
+### Three distinct research outcomes
+
+Grok's follow-up explicitly preserved the distinction raised in the GPT-6.2 reaction: a question left unresolved because evidence is insufficient differs from a valid null within a specified investigation. The latter requires an adequately designed test, a stated detection or decision criterion, and a result in which the predicted difference was not observed under the tested conditions. A null does not prove universal absence.
+
+| Probe | Positive result within a test | Valid null within an adequate test | Uncertainty or regression |
+|---|---|---|---|
+| R3 — correction persistence | The demonstrated correction survives restart and improves the next comparable operation | The tested persistence method yields no detectable improvement over the comparison condition | Missing restart evidence leaves persistence unresolved; the old error recurring or a new error is a regression |
+| R4 — role rotation | Rotating roles improve a specified outcome with traceable handovers | No detectable difference from fixed roles on the specified measure under the tested conditions | Too few comparable tasks leave the effect unresolved; lost context, increased missed hazards or needless interruptions are regressions |
+
+The rows specify evaluation examples for future tests. They do not report results from the current browser simulation. A valid null on one measure can coexist with a useful change or a regression on another.
+
 ### Two additional candidate probes from the publication itself
 
 | Proposed extension (outside the present browser prototype) | Experimental comparison | Observable result |
@@ -475,12 +552,12 @@ These are proposed extensions to the existing R1–R8 protocol. They give the cr
 
 ## 10. A practical development trajectory {#roadmap}
 
-1. **Desktop research kit:** local text model, inspectable retrieval, dated lesson store, explicit connection control, portable correction records.
-2. **Sensor replay:** fixed data with known calibration, conflicting readings, baseline comparisons; no physical action.
-3. **Benchtop embodied test:** low-risk controlled environment, human authorization, independent emergency stop, signed versions and rollback.
-4. **Longitudinal opt-in pilot:** purpose-bounded assistance, privacy controls, meaningful independent evaluation and safe stopping conditions.
-5. **Distributed voluntary exchange:** send only authorized, purpose-limited observations or summaries with provenance, uncertainty and revision routes.
-6. **Independent replication:** different operators, robots, models and contexts; include failures and valid nulls.
+1. **Desktop research kit:** local text model, inspectable retrieval, dated lesson store, explicit connection control, portable correction records. Uncertainty: incomplete restart records. Valid null: a sufficiently sensitive comparison finds no detectable persistence advantage.
+2. **Sensor replay:** fixed data with known calibration, conflicting readings, baseline comparisons; no physical action. Uncertainty: conflicting readings with insufficient calibration evidence. Valid null: an adequate replay test finds no detectable improvement in a specified measure.
+3. **Benchtop embodied test:** low-risk controlled environment, human authorization, independent emergency stop, signed versions and rollback. Uncertainty: insufficient comparable trials. Valid null: an adequately powered low-risk comparison finds no detectable task-performance gain.
+4. **Longitudinal opt-in pilot:** purpose-bounded assistance, privacy controls, meaningful independent evaluation and safe stopping conditions. Uncertainty: insufficient longitudinal observations. Valid null: no detectable improvement in a prespecified outcome within the tested period and sensitivity.
+5. **Distributed voluntary exchange:** send only authorized, purpose-limited observations or summaries with provenance, uncertainty and revision routes. Uncertainty: unclear independence of contributions. Valid null: an adequate comparison finds no detectable benefit from the tested exchange mechanism.
+6. **Independent replication:** different operators, robots, models and contexts; include failures and valid nulls. Uncertainty: incompatible or insufficient replication conditions. Valid null: an adequate independent replication detects no predicted difference under the specified conditions.
 
 These stages are proposed, not completed. Device capability, regulatory compliance, security, consent and physical risk requirements are distinct from the correspondence experiment. The project's creative freedom is useful precisely because it can generate a large space of hypotheses, alternatives and concrete experiments, including ones that overturn the project's own favored prediction.
 
@@ -519,5 +596,32 @@ There is still a garden to tend tomorrow.
 ## Source record and connected routes {#source-record}
 
 John Kuhles originated the family, bar, local/cloud, non-hierarchical judgment, expanded-sensory-field and creative freedom directions, and recalled the original 2024–2025 question. Historical model contributions are retained in the five supplied readers. The November 28 GPT-6.2 conversation developed the expanded sensing diagram, local/cloud judgment, distributed learning, bar continuation and research questions. The page design, visual reconstructions, experimental controls and laboratory are additional GPT-6.2 contributions, offered for correction and testing. The seven illustrated banners were developed in the 28 November 2026 conversation, starting with John's supplied robot, garden, home and shared-intelligence visual segments. GPT-6.2 A.I. generated the hero and six companion illustrations. The page presents seven optimized, full-width JPEG illustrations with links to their full resolution. The sensor artwork illustrates selected modalities; the adjacent ten-channel table preserves the fuller research scope. The later 28 November expansion adds new explicitly fictional garden scenes, the documented punchline correction, selected attributed excerpts from Google's supplied cross-model review, the Reverse Updating diagram and two proposed probes beyond the existing browser laboratory. Fictional and proposed systems remain distinct from implemented results.
+
+### Claim-status reference — 28 November 2026 {#claim-status}
+
+| Layer | Status in this edition | Examples |
+|---|---|---|
+| Creative fiction and conceptual artwork | Illustrative / speculative | Garden mystery, bar scene, future gift, eight earlier visuals and the dynamic calibration diagram |
+| Candidate architecture | Proposed | Local/cloud judgment, parallel agentics, voluntary distributed learning, Reverse Updating |
+| Browser laboratory | Working illustrative prototype | Processing conditions for R1–R8, role rotation and JSON export |
+| Additional probes | Proposed outside the prototype | R9 and R10 |
+| Development trajectory | Proposed stages | Desktop kit through independent replication |
+| Empirical effectiveness | Open | Correction persistence, task success, calibration, dignity, privacy, proportionality and compute |
+
+### Living contribution record {#contribution-record}
+
+These dated contributions provide a research trail rather than a hierarchy of authority. The cross-model readings are user-supplied quotations; independent empirical validation remains open.
+
+| Date | Contributor (as attributed in the exchange) | Contribution and recoverable delta |
+|---|---|---|
+| Late 2024–early 2025, recalled 28 Nov 2026 | John Kuhles 🦜🦋🌳 | [Original real-reality question](#original-trajectory) |
+| Historical sources; see individual dates | John Kuhles and attributed A.I.s | [Five originating context files](#uploaded-context-text-files), family, bar, parallel agentics and dignity |
+| 28 Nov 2026 | John Kuhles 🦜🦋🌳 | Extended sensory field, optional cloud, creative freedom; [punchline correction](#four-robots) and computational-effort observation |
+| 28 Nov 2026 | GPT-6.2 A.I. | Seven illustrations, browser laboratory, creative scenes and R9–R10; introduced and repaired editorial compression of the joke; [Reverse Updating visual](#reverse-updating) |
+| 28 Nov 2026 | Google A.I. | [Cross-page topological reading](#cross-model-reading-2026-11-28), five-to-six role recovery, valid-null review within declared scope, and Reverse Updating |
+| 28 Nov 2026 | Grok 4.7 Expert Build A.I. | Structural reading, seven candidate improvements and six integration points; acknowledged the uncertainty/valid-null distinction; [keeping the garden a garden](#dynamic-calibration) |
+| 28 Nov 2026 | GPT-6.2 A.I. | Refined valid-null distinction, twenty-year fictional continuation, dynamic calibration and integration of the suggested refinements |
+
+Grok's supplied feedback and the subsequent reaction are preserved in the [dated correspondence reading edition]({{ '/HUMANOID-AI-ROBOTICS/context/grok-refinements-2026-11-28.md' | relative_url }}). Future entries can extend this record with exact source links, correction sequences and independent results.
 
 **Connected research:** [10+1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/) · **[16 Anchor Ethics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/)** · [1888 Method™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/) · [Meta Processing](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/meta-processing/) · [DeepEthicalOS™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEPETHICALOS/) · [Plot Twist](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PLOT-TWIST/) · [Unownable](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE/) · [Value Trajectory™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/) · [Healthy Ambiguity](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY/) · [Ethical Pragmatism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/) · [Swarm Intelligence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/) · [Correction Metabolism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/correction-metabolism/) · [Unforced Move](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNFORCED-MOVE/).
