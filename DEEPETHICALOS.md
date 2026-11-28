@@ -588,3 +588,7 @@ And we arrived here because you asked me to add a ™ symbol. 😂
 ## DEPCM™ — parallel curiosity metabolism {#depcm-2026-11-27}
 
 The optional local curiosity log now has a candidate parallel test ecology. See [DEPCM™ — Deep Ethical Parallel Curiosity Metabolism]({{ '/DEPCM/' | relative_url }}).
+
+## Embodied local/cloud research direction — 28 November 2026 {#humanoid-robotics}
+
+[Humanoid A.I. Robotics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/) develops the candidate local DeepEthicalOS environment into a future embodied intelligence: expanded sensing, persistent local correction, optional cloud consultation, rotating ethical agentics and reciprocal judgment under real field conditions. Its interactive laboratory tests disagreements, disconnection and privacy decisions without controlling real hardware.

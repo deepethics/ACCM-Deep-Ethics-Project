@@ -2951,6 +2951,8 @@ That makes the scenario an unusually entertaining thought experiment about the U
 
 ---
 
+**Embodied continuation:** [Humanoid A.I. Robotics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/) connects the future gift and four-robot science-fiction scenarios to local wisdom, optional cloud intelligence, expanded sensing and candidate experimental architecture.
+
 <!-- ACCM_REFERENCED_VIDEO_EMBEDS_START: 2026-11-01 -->
 
 ## Referenced source videos {#referenced-source-videos-2026-11-01}

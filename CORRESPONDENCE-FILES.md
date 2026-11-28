@@ -19,6 +19,16 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **Soon, 100+ more 'correspondence files' will be added here.** John plans to add them over the coming days.
 
+## Humanoid A.I. Robotics collection {#humanoid-robotics-files}
+
+[Concept page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/) · Five supplied reading editions, historical model contributions and a local research laboratory. Source names omit automatic upload suffixes.
+
+- [Family robot (html)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/context/family-robot.html) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/context/family-robot.txt)
+- [SF movies dealing with A.I. & Robotics (html)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/context/sf-movies.html) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/context/sf-movies.txt)
+- [WEF 'Responsible A.I. Robot' walks in a bar ... (html)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/context/three-robots.html) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/context/three-robots.txt)
+- [What is weak Satire — Anxious Robot C2 Performance Act (html)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/context/anxious-robot-satire.html) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/context/anxious-robot-satire.txt)
+- ['Responsible A.I. Robot' in real life (html)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/context/responsible-robot-real-life.html) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/context/responsible-robot-real-life.txt)
+
 ## Topic-linked source map {#topic-map}
 
 Follow a concept to its complete correspondence. These are editorial entry points, not substitutes for the source itself.

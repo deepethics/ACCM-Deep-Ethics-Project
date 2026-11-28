@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-11-28 — Humanoid A.I. Robotics
+
+John Kuhles originated the title, question about real reality, family and four-robot scenarios, local wisdom/cloud relationship, sensing expansion and non-hierarchical judgment. GPT-6.2 A.I. developed the connected research page, seven responsive vector illustrations, five complete supplied context readers and downloadable reading texts, and a local simulated laboratory with manual decisions, role rotation and JSON export. Fiction, attributed historical claims and candidate implementation remain distinct. Added navigation, catalogue, correspondence directory and missing-PDF bootstrap registration. Initial PDF and deployment are separate verification states. The original image-generated mockup binary was unavailable to the GitHub connector; the new SVG art is an adapted reconstruction.
+
 ## 2026-11-28 — Crowdsourcing Deep Ethical Potential via Swarm Intelligence
 
 John Kuhles originated the title and voluntary local-network orientation. GPT-6.2 A.I. constructed the page, reconstructed six conceptual diagrams, added a proposed matched replication matrix, and preserved the session in a separate reading edition from the supplied ODT. Four later-revision correspondence HTML editions were added without raw TXT uploads; historical entries are retained. The 10+1, 27+12, 16 Anchor Ethics, Why Bother?, 44 goals and Value Trajectory remain distinct functional components. The cascade is a proposed trajectory. Initial PDF, generated route maps, live deployment and WordPress mirror require separate verification.
