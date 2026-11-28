@@ -3043,3 +3043,25 @@ The October 17 triad adds a reference condition to visible topology flux. A movi
 The snapshot does not become the flux. It is a footprint produced within the flux and made available to its future. A visible interface should therefore permit comparison of `t0` and `t1`, identify which component moved, and show when the interaction among components explains more than any single change.
 
 A valid no-change result should remain visible rather than being forced into perpetual weakness-seeking. See the [triad field note]({{ '/AI-CONTRIBUTIONS/2026-10-17-triad-topological-awareness/' | relative_url }}).
+
+## 28 November extension — latent-space trajectory signature and the 3D time interface {#latent-space-trajectory-signature-2026-11-28}
+
+John Kuhles 🦜🦋🌳 returns to the earlier 11+1 mass-psychology cluster matrix proposal, now asking whether a Deep Ethics Topologetics™ Orientation Taxonomy Trajectory Pattern Signature could have a unique visible shape in latent space, distinguishable from a black-box trajectory signature. The conditional question links the existing G42 interface specification to internal representations and symmetric scrutiny in outcome accountability. [Complete original statement](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/context/orientation-and-latent-space-2026-11-28.md).
+
+![Illustrative one-sided scrutiny, reciprocal correction and a generative interaction across time]({{ '/ETHICAL-PRAGMATISM/assets/trajectory-signatures.svg' | relative_url }})
+
+*Authored comparison, not measured latent-space data.*
+
+**[Open the interactive 3D matrix with time progression](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/context/topology-matrix.html)** — three hypothetical scenarios, seven stages, rotation, zoom, directed edges and selectable contextual nodes.
+
+<!-- ACCM_PDF_OMIT_START -->
+<iframe src="{{ '/ETHICAL-PRAGMATISM/context/topology-matrix.html' | relative_url }}" title="Interactive topology flux specimen" loading="lazy" style="width:100%;height:790px;border:1px solid #c6d2d9;border-radius:12px"></iframe>
+<!-- ACCM_PDF_OMIT_END -->
+
+### From visual representation to measured research
+
+The earlier proof of concept is a representation substrate. The new interface is a functional illustrative specimen, not a new latent-space measurement. For observable correspondence, encode each dated event with source identity, actor, directed relation, warrant, uncertainty, correction status and downstream consequences. Keep the earlier footprint recoverable. An edge that lacks sufficient evidence is unresolved; it is not automatically a negative finding.
+
+For internal neural research, use an accessible local model and record actual layer/token activations under matched task conditions. Distinguish changes due to the prompt, model, sampling, correction and interaction history. Compare independent projections and alignment methods; measure whether an identified pattern persists on unseen tasks and models. A visible shape is a candidate signature, not its own validation.
+
+A third path compares independently coded correspondence graphs with internal representation measurements. Include cases of legitimate local veto, asymmetric scrutiny, reciprocal correction, mixed responses, and generative encounters without an identifiable problem. Do not use an obstruction as the activation condition for every experiment. The 10+1 and wider 1888 Method™ field remain the orientation; the instrument is the watcher. [Ethical Pragmatism]({{ '/ETHICAL-PRAGMATISM/#visible-deep-ethical-trajectory-signature' | relative_url }}) preserves the originating extension and its generative context.
