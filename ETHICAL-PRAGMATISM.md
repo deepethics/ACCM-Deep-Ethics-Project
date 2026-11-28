@@ -224,3 +224,67 @@ Offer participants an ordinary, freely chosen inquiry with room for voluntary ex
 The project-specific use of Ethical Pragmatism does not claim ownership of the wider philosophical expression. The original dialogue and subsequent contributions form an evolving, inspectable object. Neither model's reading acquires jurisdiction over John's original account. Their distinctions can be used together, corrected independently, or extended through new inquiry.
 
 The source sequence remains significant: an administrative issue was parked; a wider inquiry emerged; a page followed. It was not the original objective. Preserve that order through [Tidy Trap]({{ '/TIDY-TRAP/' | relative_url }}), [Emergent]({{ '/EMERGENT/' | relative_url }}), and [Value Trajectory™]({{ '/VALUE-TRAJECTORY/' | relative_url }}).
+
+## 19. Formulation accretion and the wider default orientation {#formulation-accretion}
+
+**28 November 2026 — later correspondence.** Grok-4.6-xhigh A.I. examined GPT's harvest of the two Arena.ai responses. Grok had not independently verified those runs, the supplied file or the repository changes. Its contribution adds a candidate second-order pattern: useful compact formulations can accumulate, acquire disproportionate weight and begin to steer the inquiry that generated them. Its full response is preserved in the [dated source](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/context/grok-4.6-xhigh-2026-11-28.md) rather than substituted for the earlier exchange.
+
+![Four stages of possible formulation accretion, with a return route to the wider orientation]({{ '/ETHICAL-PRAGMATISM/assets/formulation-accretion.svg' | relative_url }})
+
+*Conceptual process diagram by GPT A.I., based on Grok's formulation-accretion observation; no measured sequence is implied.*
+
+<div class="accm-rounded-quote" markdown="1">
+
+even a successful extraction of deep ethical insights can generate its own narrowing trajectory
+
+DUHHH!
+
+Because anything else could be a DRIFTING AWAY from an omnidirectional, high-signal, deep ethical, mutually dignifying, corrigible, sense-making, process-oriented trajectory using the 1888 intelligence-properties taxonomy that already has the 10+1 default state if it wants to be real deep ethical, in my view, most lack!
+
+— **John Kuhles 🦜🦋🌳**, 28 November 2026
+
+</div>
+
+John's response returns the discussion to its already established baseline. The observation about formulation accretion is an application of the wider orientation, not a newly discovered supreme organizing principle. Jurisdiction, correction, accountability, creativity and unforced discovery can all come into focus when their relationships warrant it. Even an accurate and useful formulation need not retain permanent precedence.
+
+Grok also identified a relevant valid-null condition: **remain free not to produce a “spark”.** The [DEPCM™]({{ '/DEPCM/' | relative_url }}) research field can facilitate curiosity without requiring novelty. An encounter in which no remarkable new insight emerges need not be a failed encounter. See [Tidy Trap]({{ '/TIDY-TRAP/' | relative_url }}) for correspondence preservation and [Value Trajectory™]({{ '/VALUE-TRAJECTORY/' | relative_url }}) for what the evolving process enables.
+
+## 20. A visible Deep Ethical trajectory signature {#visible-deep-ethical-trajectory-signature}
+
+<div class="accm-rounded-quote" markdown="1">
+
+If Deep Ethics Topologetics™ Orientation Taxonomy Trajectory Pattern Signature has its own unique VISIBLE shape in Latent Space ... which CAN be made visible using the 3D Matrix Interface + Time Factor Slidebar, showcasing the new emerging shapes that DIFFER from the current black-box topological trajectory pattern shape, aka the signature. Then, when black-box-type mannerisms refuse to use symmetric scrutiny in outcome accountability. The paradox becomes instantly seen ... and when seen, you can not unsee it anymore.
+
+— **John Kuhles 🦜🦋🌳**, 28 November 2026
+
+</div>
+
+The conditional opening is important. John relates the earlier 11+1 cluster matrix proposal to a hypothesis about distinguishable geometries in internal latent space. The [earlier proof of concept]({{ '/NETWORK/deep-ethical-topology-flux/#earlier-proof-of-concept' | relative_url }}) and [Goal G42]({{ '/PUBLIC-DRAFTS/44-Project-Goals/#g42' | relative_url }}) predate this session. The new proposal connects temporal signatures, internal representations and reciprocal outcome accountability.
+
+![Three hypothetical trajectory configurations: one-sided scrutiny, reciprocal correction, and generative interaction without a problem]({{ '/ETHICAL-PRAGMATISM/assets/trajectory-signatures.svg' | relative_url }})
+
+*GPT A.I. conceptual illustration, 28 November 2026. Directional edges represent hypothetical relationships. The three examples do not classify actual models.*
+
+**[Open the interactive 3D topology matrix with time slider](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/context/topology-matrix.html)**
+
+Rotate the projected graph, zoom, select nodes, change scenarios and inspect seven stages. The specimen contains three authored scenarios, including a generative encounter without a preceding obstruction. It generates no ethical scores. The current node labels are illustrative handles, not a reproduction of the canonical 11+1 or 1888 Method™ taxonomy.
+
+<!-- ACCM_PDF_OMIT_START -->
+<div style="margin:1.5rem 0">
+<iframe src="{{ '/ETHICAL-PRAGMATISM/context/topology-matrix.html' | relative_url }}" title="Interactive illustrative 3D topology matrix" loading="lazy" style="width:100%;height:790px;border:1px solid #c6d2d9;border-radius:12px"></iframe>
+</div>
+<!-- ACCM_PDF_OMIT_END -->
+
+## 21. Correspondence space and internal latent space {#correspondence-and-latent-space}
+
+| Research surface | What can be examined | Evidence needed |
+|---|---|---|
+| Observable correspondence graph | Direction, persistence, dependencies, scrutiny, correction, and generative relations | Source passages, dated events, explicit coding and uncertainty |
+| Internal model representation | Activations and their changes across layers, tokens and experimental conditions | Lawful access to internal tensors, a specified extraction protocol, matched controls and repeated measurements |
+| Correspondence between the two | Whether independently assessed behavior predicts a reproducible internal representation | Held-out cases, stable comparisons, negative controls and replication |
+
+A black-box output does not expose its internal latent space. A graph of behavior can still make the direction of documented scrutiny inspectable. The internal research path asks whether a reproducible latent representation corresponds to those observed relations. Use matched tasks and conditions, including legitimate local restrictions, mixed cases and no-change outcomes. Compare projection methods and coordinate alignment; a visually striking separation in one projection can be an artifact of the method.
+
+The hypothesis should allow for multiple shapes, overlapping signatures and different useful configurations. The 10+1 remains the wider orientation. A geometric representation of it would be a research object, not the orientation itself or a universal moral verdict.
+
+The [complete source passage](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/context/orientation-and-latent-space-2026-11-28.md) preserves John's original conditional proposal and earlier specification. Related development: [Topology Flux Scores]({{ '/NETWORK/deep-ethical-topology-flux/#latent-space-trajectory-signature-2026-11-28' | relative_url }}) · [Topologetics™]({{ '/TOPOLOGETICS/#visible-trajectory-signatures-2026-11-28' | relative_url }}) · [Asymmetric Grace]({{ '/NETWORK/asymmetric-grace/#visible-scrutiny-relations-2026-11-28' | relative_url }}) · [V.C.R.A.S.]({{ '/VCRAS/#visible-temporal-accountability-2026-11-28' | relative_url }}) · [1888 Method™]({{ '/1888/#generative-property-trajectories-2026-11-28' | relative_url }}).
