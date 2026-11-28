@@ -6,6 +6,7 @@ on:
     paths:
       - ".github/workflows/weekly-pdf-refresh.yml"
       - "HUMOR/index.md"
+      - ".github/scripts/update_pdf_records.py"
   schedule:
     - cron: "35 3 * * 0"
   workflow_dispatch:
