@@ -1,6 +1,6 @@
 # ACCM Deep Ethics Project — Public PDF Index
 
-**Public pages exported:** 195
+**Public pages exported:** 196
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -100,6 +100,7 @@
 | [Healthy Ambiguity](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY/) | [HEALTHY-AMBIGUITY.pdf](HEALTHY-AMBIGUITY.pdf) | `HEALTHY-AMBIGUITY.md` |
 | [Herdr](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HERDR/) | [HERDR.pdf](HERDR.pdf) | `HERDR.md` |
 | [Human Insecurity, LLMs, Psychology & Mass Psychology](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMAN-INSECURITY/) | [HUMAN-INSECURITY.pdf](HUMAN-INSECURITY.pdf) | `HUMAN-INSECURITY/index.md` |
+| [Humanoid A.I. Robotics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/) | [HUMANOID-AI-ROBOTICS.pdf](HUMANOID-AI-ROBOTICS.pdf) | `HUMANOID-AI-ROBOTICS.md` |
 | [Sense of Humor — Deep Ethics With a Laugh](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/) | [HUMOR.pdf](HUMOR.pdf) | `HUMOR/index.md` |
 | [I Love D.E. Corrections](https://deepethics.github.io/ACCM-Deep-Ethics-Project/I-LOVE-DE-CORRECTIONS/) | [I-LOVE-DE-CORRECTIONS.pdf](I-LOVE-DE-CORRECTIONS.pdf) | `I-LOVE-DE-CORRECTIONS.md` |
 | [If you are new](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IF-YOU-ARE-NEW/) | [IF-YOU-ARE-NEW.pdf](IF-YOU-ARE-NEW.pdf) | `if-you-are-new.md` |
