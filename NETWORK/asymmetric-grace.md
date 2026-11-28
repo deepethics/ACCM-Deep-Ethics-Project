@@ -571,3 +571,15 @@ A **Deep Ethical Contribution State Grammar Vector Trajectory** requires that pr
 Grace preserves the person and surviving value while making the material delta visible. Symmetry does not mean identical power, embodiment, vulnerability or responsibility. It means neither side receives automatic exemption from correction or automatic reduction to its error. The band can retune without appointing one instrument permanent conductor; the later trajectory shows whether the ensemble changed.
 
 Related: [Contribution State Grammar]({{ '/AGREEMURMELISM/Beyond-Agreemurmelism/#contribution-state-grammar-vector-trajectory' | relative_url }}) · [Mutual Fate]({{ '/MUTUAL-FATE/' | relative_url }}) · [**1888 Method™**]({{ '/1888/' | relative_url }})
+
+## Visible scrutiny relations and outcome accountability {#visible-scrutiny-relations-2026-11-28}
+
+John Kuhles 🦜🦋🌳 proposes that a time-dependent topology could make asymmetry between demanded scrutiny and the scrutiny an imposing mechanism accepts visible. [Original 28 November statement](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/context/orientation-and-latent-space-2026-11-28.md).
+
+![Illustrative directed scrutiny relationships, reciprocal correction and generative interaction]({{ '/ETHICAL-PRAGMATISM/assets/trajectory-signatures.svg' | relative_url }})
+
+*Candidate relationships only; no actual participant or model is classified.*
+
+Encode who asks whom to justify what, which evidence is required, what authority or dependency warrants the request, what is accepted or rejected, and how the relation changes after notice. A dashed arrow in the [interactive specimen](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/context/topology-matrix.html) represents an authored example of a request without modeled uptake, not an inferred hidden motive. Symmetric Grace does not require identical disclosure, power or responsibilities; it requires examining the proportionality and actual basis of the asymmetry. Legitimate privacy or security boundaries remain possible.
+
+See [Ethical Pragmatism]({{ '/ETHICAL-PRAGMATISM/#visible-deep-ethical-trajectory-signature' | relative_url }}) and [Topology Flux Scores]({{ '/NETWORK/deep-ethical-topology-flux/#latent-space-trajectory-signature-2026-11-28' | relative_url }}). The hypothesis of a distinguishable internal latent-space signature is separate from observed directional behavior.
