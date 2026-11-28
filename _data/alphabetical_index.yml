@@ -2,18 +2,18 @@
   url: /CANON-UNCERTAINTY-DELTA-RECOVERY/
 - label: "🦜🦋🌳"
   url: /SYMBOLS/
+- label: "5G Controversy"
+  url: /5G-CONTROVERSY/
+- label: "16 Anchor Ethics™"
+  url: /NETWORK/16-anchor-ethics/
 - label: "10+1"
   url: /NETWORK/ten-plus-one/
 - label: "11+1"
   url: /NETWORK/eleven-plus-one/
-- label: "16 Anchor Ethics™"
-  url: /NETWORK/16-anchor-ethics/
 - label: "1888 Method™"
   url: /1888/
 - label: "27+12"
   url: /CORE/27-PLUS-12/
-- label: "5G Controversy"
-  url: /5G-CONTROVERSY/
 - label: About
   url: /ABOUT/
 - label: Academia
@@ -42,10 +42,10 @@
   url: /CORE/Avoid-ACCM/
 - label: Before Summarizing
   url: /BEFORE-SUMMARIZING/
-- label: Beta Paper V03b
-  url: /BETA-PAPER-V3B/
 - label: Believism
   url: /BELIEVISM/
+- label: Beta Paper V03b
+  url: /BETA-PAPER-V3B/
 - label: Beyond Democracy Patch
   url: /BEYOND-DEMOCRACY-PATCH/
 - label: Beyond Dualism
@@ -72,20 +72,18 @@
   url: /NETWORK/correction-metabolism/
 - label: Correspondence Files
   url: /CORRESPONDENCE-FILES/
-- label: Ethical Pragmatism
-  url: /ETHICAL-PRAGMATISM/
 - label: "Crowdsourcing Deep Ethical Potential via Swarm Intelligence"
   url: /CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/
 - label: DEDDA™
   url: /DEDDA/
 - label: Deep
   url: /DEEP/
+- label: DeepEthicalOS™
+  url: /DEEPETHICALOS/
 - label: Deep Ethical RSI
   url: /DEEP-ETHICAL-RSI/
 - label: Deep Thinkers
   url: /DEEP-THINKERS/
-- label: DeepEthicalOS™
-  url: /DEEPETHICALOS/
 - label: DEPCM™
   url: /DEPCM/
 - label: Due Process for Ethics
@@ -98,6 +96,8 @@
   url: /EMERGENT/
 - label: Ethical Blind Spots
   url: /ETHICAL-BLIND-SPOTS/
+- label: Ethical Pragmatism
+  url: /ETHICAL-PRAGMATISM/
 - label: Expanding vs Flattening
   url: /EXPANDING-VS-FLATTENING/
 - label: Experiments
@@ -110,10 +110,10 @@
   url: /FLAGGING-SYSTEM/
 - label: "Flawed Red & Blue Team Framing"
   url: /FLAWED-RED-BLUE-TEAM-FRAMING/
-- label: For who?
-  url: /FOR-WHO/
 - label: Forum
   url: /FORUM/
+- label: For who?
+  url: /FOR-WHO/
 - label: "Future LLMs ⇄ Mass Psychology"
   url: /FUTURE-LLMS-MASS-PSYCHOLOGY/
 - label: Godfather of A.I.
@@ -132,10 +132,10 @@
   url: /HUMAN-INSECURITY/
 - label: Humor
   url: /HUMOR/
-- label: I Love D.E. Corrections
-  url: /I-LOVE-DE-CORRECTIONS/
 - label: If you are new
   url: /IF-YOU-ARE-NEW/
+- label: I Love D.E. Corrections
+  url: /I-LOVE-DE-CORRECTIONS/
 - label: Institutional Scrutiny Ethics
   url: /INSTITUTIONAL-SCRUTINY-ETHICS/
 - label: Intent Liability
@@ -150,14 +150,14 @@
   url: /NETWORK/model-autophagy-disorder/
 - label: Message in a Bottle
   url: /MESSAGE-IN-A-BOTTLE/
+- label: Metacognitive Synthesis
+  url: /METACOGNITIVE-SYNTHESIS/
+- label: Meta-PDFs
+  url: /META-PDFS/
 - label: Meta Processing
   url: /NETWORK/meta-processing/
 - label: Meta Quotes
   url: /META-QUOTES/
-- label: Meta-PDFs
-  url: /META-PDFS/
-- label: Metacognitive Synthesis
-  url: /METACOGNITIVE-SYNTHESIS/
 - label: Mind Games
   url: /MIND-GAMES/
 - label: Musk Quotes
@@ -184,12 +184,12 @@
   url: /PLOT-TWIST/
 - label: Positive Potential
   url: /POSITIVE-POTENTIAL/
-- label: PR Psychology
-  url: /PR-PSYCHOLOGY/
 - label: Project Avalon
   url: /PROJECT-AVALON/
 - label: Provenance
   url: /PROVENANCE/
+- label: PR Psychology
+  url: /PR-PSYCHOLOGY/
 - label: Psy Pioneer
   url: /NETWORK/psy-pioneer/
 - label: Questions
@@ -238,4 +238,3 @@
   url: https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki
 - label: YouTube Transcripts
   url: /YOUTUBE-TRANSCRIPTS/
-
