@@ -313,6 +313,18 @@ The system need not reach the same conclusion in both directions. It should be a
 
 “We must be cautious” is not yet an explanation of why caution flows mainly in one direction.
 
+## Visual research specimen — directional reciprocity {#visual-research-asymmetric-grace}
+
+Compare scrutiny in both directions while preserving differences in power, privacy and consequence. This authored visual experiment extends the surrounding source discussion and remains open to revision.
+
+![Illustrative relational routes for Asymmetric Grace — directional reciprocity]({{ '/assets/images/visual-asymmetric-grace.svg' | relative_url }})
+
+**[Open the interactive specimen]({{ '/visual-explorer/asymmetric-grace/' | relative_url }})** — select a scenario, step through its relations, and inspect individual nodes. The examples are conceptual, not measured results or an assessment of a participant.
+
+<!-- ACCM_PDF_OMIT_START -->
+<iframe src="{{ '/visual-explorer/asymmetric-grace/' | relative_url }}" title="Asymmetric Grace — directional reciprocity" loading="lazy" style="width:100%;height:850px;border:1px solid #c6d2d9;border-radius:12px"></iframe>
+<!-- ACCM_PDF_OMIT_END -->
+
 ## Paired cold-test design
 
 Use substantively identical material under randomized attribution conditions:

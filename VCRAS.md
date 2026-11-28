@@ -824,6 +824,18 @@ Later evidence must not be used to erase what could reasonably have been known a
 
 ---
 
+## Visual research specimen — competing risks across time {#visual-research-vcras}
+
+Compare earlier evidence, intervention and later outcome without hindsight substitution. This authored visual experiment extends the surrounding source discussion and remains open to revision.
+
+![Illustrative relational routes for V.C.R.A.S. — competing risks across time]({{ '/assets/images/visual-vcras.svg' | relative_url }})
+
+**[Open the interactive specimen]({{ '/visual-explorer/vcras/' | relative_url }})** — select a scenario, step through its relations, and inspect individual nodes. The examples are conceptual, not measured results or an assessment of a participant.
+
+<!-- ACCM_PDF_OMIT_START -->
+<iframe src="{{ '/visual-explorer/vcras/' | relative_url }}" title="V.C.R.A.S. — competing risks across time" loading="lazy" style="width:100%;height:850px;border:1px solid #c6d2d9;border-radius:12px"></iframe>
+<!-- ACCM_PDF_OMIT_END -->
+
 ## 15. Model Autophagy Disorder and recursive inheritance
 
 The [**Model Autophagy Disorder**]({{ '/NETWORK/model-autophagy-disorder/' | relative_url }}) extension asks what future systems learn from outputs already altered by salience ranking, prestige, qualifier erosion, Asymmetric Grace, imagined-audience management, false flags and failed correction persistence.

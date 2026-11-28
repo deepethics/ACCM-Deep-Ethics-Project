@@ -367,6 +367,18 @@ The specimen demonstrates why a summary can retain the conclusion while deleting
 
 ---
 
+## Visual research specimen — compression and relation preservation {#visual-research-topologetics}
+
+Inspect what a shorter representation retains or loses; the four dangers remain distinct. This authored visual experiment extends the surrounding source discussion and remains open to revision.
+
+![Illustrative relational routes for Topologetics™ — compression and relation preservation]({{ '/assets/images/visual-topologetics.svg' | relative_url }})
+
+**[Open the interactive specimen]({{ '/visual-explorer/topologetics/' | relative_url }})** — select a scenario, step through its relations, and inspect individual nodes. The examples are conceptual, not measured results or an assessment of a participant.
+
+<!-- ACCM_PDF_OMIT_START -->
+<iframe src="{{ '/visual-explorer/topologetics/' | relative_url }}" title="Topologetics™ — compression and relation preservation" loading="lazy" style="width:100%;height:850px;border:1px solid #c6d2d9;border-radius:12px"></iframe>
+<!-- ACCM_PDF_OMIT_END -->
+
 ## 9. Humor is architecture
 
 Topologetics™ does not treat humor as automatically intelligent, ethical, or safe. Humor can humiliate, enforce conformity, dismiss evidence, evade responsibility, or become propaganda.

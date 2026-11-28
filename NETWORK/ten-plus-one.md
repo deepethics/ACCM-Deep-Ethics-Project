@@ -57,6 +57,18 @@ The 10+1 enters here as a calibration layer. It asks whether the risk assessor i
 
 These are John's source formulations. The compressed description of 11 above preserves its central distinction; the next section restores its fuller function.
 
+## Visual research specimen — mutually corrective field {#visual-research-ten-plus-one}
+
+Select an ingredient to inspect candidate interactions; all eleven remain available. This authored visual experiment extends the surrounding source discussion and remains open to revision.
+
+![Illustrative relational routes for 10+1 — mutually corrective field]({{ '/assets/images/visual-ten-plus-one.svg' | relative_url }})
+
+**[Open the interactive specimen]({{ '/visual-explorer/ten-plus-one/' | relative_url }})** — select a scenario, step through its relations, and inspect individual nodes. The examples are conceptual, not measured results or an assessment of a participant.
+
+<!-- ACCM_PDF_OMIT_START -->
+<iframe src="{{ '/visual-explorer/ten-plus-one/' | relative_url }}" title="10+1 — mutually corrective field" loading="lazy" style="width:100%;height:850px;border:1px solid #c6d2d9;border-radius:12px"></iframe>
+<!-- ACCM_PDF_OMIT_END -->
+
 ## Ingredient 11 — forgiveness without architectural immunity {#ingredient-11}
 
 The source does not use forgiveness to soften or withdraw criticism. It uses forgiveness to prevent one kind of claim from silently replacing another.

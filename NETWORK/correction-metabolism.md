@@ -56,6 +56,18 @@ A supplied speaker label locates a passage without authenticating its producer. 
 
 The same relay withdrew a proposed property-table deletion after distinguishing corrigibility, correction, and adaptation. That is a bounded no-deletion finding. The stopping question applies to this method too: does retaining the repair free attention for further inquiry, or does repeated maintenance consume it? The next operation may be a case, a useful contribution, or a valid null.
 
+## Visual research specimen — persistence across encounters {#visual-research-correction-metabolism}
+
+Follow distinct correction states. Recognition and persistence require separate evidence. This authored visual experiment extends the surrounding source discussion and remains open to revision.
+
+![Illustrative relational routes for Correction Metabolism — persistence across encounters]({{ '/assets/images/visual-correction-metabolism.svg' | relative_url }})
+
+**[Open the interactive specimen]({{ '/visual-explorer/correction-metabolism/' | relative_url }})** — select a scenario, step through its relations, and inspect individual nodes. The examples are conceptual, not measured results or an assessment of a participant.
+
+<!-- ACCM_PDF_OMIT_START -->
+<iframe src="{{ '/visual-explorer/correction-metabolism/' | relative_url }}" title="Correction Metabolism — persistence across encounters" loading="lazy" style="width:100%;height:850px;border:1px solid #c6d2d9;border-radius:12px"></iframe>
+<!-- ACCM_PDF_OMIT_END -->
+
 ## Scope of a finding
 
 A conversational record can establish what a system output in that setting. A proposal about changes to weights or hidden mechanisms requires a different observation method. The source’s temporary field-condition language and future trajectory can remain visible without merging those levels.

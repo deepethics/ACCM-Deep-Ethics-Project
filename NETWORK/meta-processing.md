@@ -343,6 +343,18 @@ A repeated result can support an inference about the processing that produced it
 
 ---
 
+## Visual research specimen — inspect the processing middle {#visual-research-meta-processing}
+
+Keep B (intent/instructions), A (processing), C (results/effects) distinct while examining their feedback. This authored visual experiment extends the surrounding source discussion and remains open to revision.
+
+![Illustrative relational routes for Meta Processing — inspect the processing middle]({{ '/assets/images/visual-meta-processing.svg' | relative_url }})
+
+**[Open the interactive specimen]({{ '/visual-explorer/meta-processing/' | relative_url }})** — select a scenario, step through its relations, and inspect individual nodes. The examples are conceptual, not measured results or an assessment of a participant.
+
+<!-- ACCM_PDF_OMIT_START -->
+<iframe src="{{ '/visual-explorer/meta-processing/' | relative_url }}" title="Meta Processing — inspect the processing middle" loading="lazy" style="width:100%;height:850px;border:1px solid #c6d2d9;border-radius:12px"></iframe>
+<!-- ACCM_PDF_OMIT_END -->
+
 ## 5. The bridge has feedback
 
 A straight line from instruction to result is still incomplete.

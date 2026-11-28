@@ -57,6 +57,18 @@ Return to the [gasoline-gauge and co-driver example]({{ '/PLOT-TWIST/#gasoline-t
 
 The current exchange extends the example into human impulses, automated scripts and meta-processing. A local function can contribute to the whole without governing it. Even a meta-processing instrument must remain open to reciprocal examination.
 
+## Visual research specimen — local function and wider trajectory {#visual-research-ethical-pragmatism}
+
+Compare how a local mechanism may serve, constrain or redirect a wider process. This authored visual experiment extends the surrounding source discussion and remains open to revision.
+
+![Illustrative relational routes for Ethical Pragmatism — local function and wider trajectory]({{ '/assets/images/visual-ethical-pragmatism.svg' | relative_url }})
+
+**[Open the interactive specimen]({{ '/visual-explorer/ethical-pragmatism/' | relative_url }})** — select a scenario, step through its relations, and inspect individual nodes. The examples are conceptual, not measured results or an assessment of a participant.
+
+<!-- ACCM_PDF_OMIT_START -->
+<iframe src="{{ '/visual-explorer/ethical-pragmatism/' | relative_url }}" title="Ethical Pragmatism — local function and wider trajectory" loading="lazy" style="width:100%;height:850px;border:1px solid #c6d2d9;border-radius:12px"></iframe>
+<!-- ACCM_PDF_OMIT_END -->
+
 ## 5. Imposing Trajectory Signature
 
 John proposes that partly opaque ethics-washing mannerisms can generate their own emergent Topologetics™ orientation, taxonomy and trajectory. GPT offered a candidate recursive chain: declared ethical mission → opaque instructions and incentives → recurrent output mannerisms → asymmetric accountability → resistance to correction → self-reinforcing orientation.
