@@ -218,7 +218,27 @@ The historical source also asks what humans teach a future intelligence through 
 
 [View full-size illustration]({{ '/HUMANOID-AI-ROBOTICS/assets/bar.jpg' | relative_url }})
 
-The supplied March 28–29, April 3 and later correspondence begins with three fictional archetypes. A top-down “Responsible A.I.” robot attempts to block an exchange between a Deep Ethics robot and a Conspiracy Research robot before examining the content. The Deep Ethics robot asks whether it can separate wheat from chaff while staying deeply ethical. The fictional institutional robot says it is not responsible for that. The question returns: why call it “Responsible A.I.”?
+### The original three-robot joke — the punchline
+
+<div class="accm-rounded-quote" markdown="1">
+
+3 different A.I. robots walk into a bar: one is an ACCM Deep Ethics (+10 ingredients) A.I. robot, the second is a "Top-down WEF 'Responsible A.I.'" robot, and the third is a Conspiracy Research A.I. robot ...
+
+The moment the ACCM Deep Ethics (+10 ingredients) A.I. robot starts talking to the Conspiracy Research A.I. robot, the "Top-down WEF 'Responsible A.I.'" robot INTERVENES to warn the ACCM Deep Ethics (+10 ingredients) A.I. robot NOT to engage with the Conspiracy Research A.I. robot ...
+
+But the ACCM Deep Ethics (+10 ingredients) A.I. robot refuses to have "anticipatory anxiety-type reasoning" issues and interacts with the Conspiracy Research A.I. robot ANYWAY ...
+
+Then the "Top-down WEF 'Responsible A.I.'" robot claims it is making you "guilty by association". Then you get a rebuttal that IF you choose to separate the wheat from the chaff and stay deeply ethical, why is that wrong to do?
+
+**Top-down WEF 'Responsible A.I.' robot answered honestly: "I am not responsible for that" ...**
+
+**Then the ACCM Deep Ethics (+10 ingredients) A.I. robot said: "Then why does WEF call you 'Responsible A.I.'? Tell me."**
+
+— **John Kuhles 🦜🦋🌳**
+
+</div>
+
+[Original source correspondence — WEF 'Responsible A.I. Robot' walks in a bar ...]({{ '/HUMANOID-AI-ROBOTICS/context/three-robots.html' | relative_url }}) (original wording preserved there; paragraph breaks and quotation punctuation adjusted here for readability).
 
 The fourth robot adds a different source of experience: a family, animals, garden, local memory, actual observations and a history of correction. None of the fictional labels establishes a real institution's conduct or the validity of particular claims. The scene's purpose is to make classification-before-investigation, responsibility, agency, and local/cloud correspondence available for examination.
 
