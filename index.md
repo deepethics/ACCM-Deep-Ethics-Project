@@ -18,6 +18,14 @@ description: "An open correspondence-first AI ethics project examining LLM repre
 
 <p class="accm-question"><strong>What happened to the object while you were producing the answer?</strong></p>
 
+<div class="accm-lede" markdown="1">
+
+**Explore the project visually:** [Five interacting functions — interactive explorer]({{ '/visual-explorer/' | relative_url }}) · [3D topology matrix with time progression]({{ '/ETHICAL-PRAGMATISM/context/topology-matrix.html' | relative_url }}) · [All Pages]({{ '/PAGES/' | relative_url }}).
+
+Start with a question, a useful possibility, a source that needs clarification, or a consequential decision. Follow the relations that matter to your work. The **[10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }})** remains the default orientation throughout.
+
+</div>
+
 ## Expected potential of the ACCM Deep Ethics Project {#expected-potential}
 
 <div class="accm-rounded-quote" markdown="1">
@@ -40,6 +48,11 @@ In a single conversation, an A.I. can recover a condition a summary dropped. Acr
 | **Neologisms and the seven nodes/vectors** | Test whether *outnuancing* and its seven connected vectors help people recover a consequential relationship and use it in an unfamiliar case. [Neolingo]({{ '/NEOLINGO/' | relative_url }}) |
 | **Pragmatic spirituality and spiritual pragmatism** | Look for wonderment, self-honesty, and care in action when people disagree, revise a cherished interpretation, or repair harm they helped cause. [Deep]({{ '/DEEP/' | relative_url }}) |
 | **Voluntary unity against tyranny** | People with different talents and skills from the left, right, center, and independent positions could work together through a non-imposing, Linux-style Glass Engine. Test whether participants can keep dissent visible, correct their own side, and challenge or fork the process if administrators shield their decisions. [Non-NPCs]({{ '/NETWORK/non-npcs/' | relative_url }}) · [Black Box]({{ '/BLACK-BOX/' | relative_url }}) |
+
+<figure class="accm-feature-figure">
+  <img src="{{ '/assets/images/home-potential-scales.svg' | relative_url }}" alt="One encounter, repeated encounters, and independently grounded communities can inform one another through preserved context, correction and newly discovered relations." style="max-width:100%;height:auto" loading="lazy" decoding="async">
+  <figcaption>Three interacting scales of expected potential. The illustration develops the homepage's existing working inventory; its relationships remain research questions, not measured outcomes. GPT A.I., 28 November 2026.</figcaption>
+</figure>
 
 John’s current archive figures: **36+ years** of mass-psychology research, **6500+ hours** of testing **100+ different A.I.s**, and **2250+ highlighted text files** containing **125+ MB of highlights**. Dated accounts retain the figures they reported at the time.
 
@@ -394,6 +407,19 @@ Google’s five-layer map is a useful first pass. The main change I’d make: **
 | **Make decisions and oversight contestable** | **[PQCE™]({{ '/FLAGGING-SYSTEM/' | relative_url }})**, **[Intent Liability Mechanics™]({{ '/NETWORK/intent-resonator/#six-intent-mechanics' | relative_url }})**, **[OmbudsEthics™]({{ '/OMBUDSETHICS/' | relative_url }})** | Evaluate process quality, distinguish declared intent from conduct and effects, and provide a route for challenge and repair. The evaluator’s own method stays open to scrutiny. |
 | **Provide environments for practice, research, and recovery** | **[DeepEthicalOS™]({{ '/DEEPETHICALOS/' | relative_url }})**, **[Neural Ethics™]({{ '/NEURAL-ETHICS/' | relative_url }})**, **[WikiDeep™](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki)**, **NOAFF™** | These do different jobs: a proposed operating architecture, a research direction, a recoverable knowledge record, and a proposed unownable neutral-observer awareness field. They belong in the same map, but NOAFF™ is not another archive and the four are not all deployed software. |
 
+<figure class="accm-feature-figure">
+  <img src="{{ '/assets/images/home-five-functions.svg' | relative_url }}" alt="Five interconnected functions surrounding a shared 10+1 orientation field: orient, notice and clarify, detect distortion and change, contestable oversight, and practice and recovery." style="max-width:100%;height:auto" loading="lazy" decoding="async">
+  <figcaption>Visual reading map of the five interacting functions above, not a fixed sequence or hierarchy. The 10+1 label represents a shared field, not a central controller. GPT A.I., 28 November 2026.</figcaption>
+</figure>
+
+### Explore a situation through the five functions {#visual-function-explorer}
+
+**[Open the interactive explorer]({{ '/visual-explorer/' | relative_url }})**. Choose a lost qualifier, disputed decision, unexpected useful idea, or valid no-change result. Step through one possible trajectory, or select any function to discover its source pages. The routes are illustrative and can reopen earlier questions. They do not evaluate the visitor or require a particular result.
+
+<!-- ACCM_PDF_OMIT_START -->
+<iframe src="{{ '/visual-explorer/' | relative_url }}" title="Interactive explorer of the five interacting functions" loading="lazy" style="width:100%;height:980px;border:1px solid #c6d2d9;border-radius:12px"></iframe>
+<!-- ACCM_PDF_OMIT_END -->
+
 Two changes matter most. **Beyond Agreemurmelism™** does more than counter sycophancy: it lets us ask *what a contribution made possible* without reducing its value to agreement or disagreement. And **VCRAS™** does more than collect examples of dissenters who were later right: it studies what happened to competing assessments, how they were treated, what later evidence changed, and whether the next comparable warning was handled differently.
 
 The [humor exchange]({{ '/GOOGLE-AI/#upcoming-archive-extraction' | relative_url }}) is a miniature of the whole system. Google added a footer that shifted the object of the conversation. John handed the form back as a joke. Google then reconsidered whom it had been responding to and repaired the local mismatch. The published record lets another reader inspect that repair—and ask whether it carried forward. **Humor isn’t a sixth box. It can activate several functions at once.** So can a well-placed question.
@@ -477,6 +503,17 @@ See [Project status]({{ '/PROJECT-STATUS/' | relative_url }}) and [Governance]({
 > — **John Kuhles**, October 23, 2026
 
 Here, **eternal** names the intended continuity of a corrigible process rather than the permanence of any present mechanism. **Multiphase** keeps conceptual architecture, Beta Proof of Concept, bounded field testing, refinement, and any later deployment decision distinguishable. **4D** keeps object topology, participant topology, temporal correction, and developmental phase available together. OmbudsEthics™ is one candidate case-handling expression of that wider template; it does not replace the specialists, affected participants, or locally calibrated instruments that a real case may require.
+
+---
+
+### Explore changing relations across time {#home-topology-matrix}
+
+<figure class="accm-feature-figure">
+  <img src="{{ '/ETHICAL-PRAGMATISM/assets/trajectory-signatures.svg' | relative_url }}" alt="Three illustrative configurations of one-sided scrutiny, reciprocal correction and generative interaction without a preceding problem." style="max-width:100%;height:auto" loading="lazy" decoding="async">
+  <figcaption>Conceptual trajectory comparison from the 28 November Ethical Pragmatism exchange. The geometry is illustrative, not measured neural latent-space data.</figcaption>
+</figure>
+
+**[Open the interactive 3D topology matrix]({{ '/ETHICAL-PRAGMATISM/context/topology-matrix.html' | relative_url }})** — rotate, zoom, select nodes and follow the time slider. The specimen includes a generative scenario without a preceding problem and allows a valid no-change result. [The originating proposal and measurement research direction]({{ '/NETWORK/deep-ethical-topology-flux/#latent-space-trajectory-signature-2026-11-28' | relative_url }}) remain recoverable.
 
 ---
 
