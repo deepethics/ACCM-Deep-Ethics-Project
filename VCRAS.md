@@ -1342,3 +1342,15 @@ A later state can compare itself with an older footprint without consuming it. A
 
 This strengthens V.C.R.A.S. without making a footprint, signature, pass, and Ledger entry identical. See the [triad field note]({{ '/AI-CONTRIBUTIONS/2026-10-17-triad-topological-awareness/' | relative_url }}).
 
+## Visible temporal accountability — a candidate matrix application {#visible-temporal-accountability-2026-11-28}
+
+John's 28 November latent-space signature proposal brings a further application to **V.C.R.A.S.** (Vindicated Competing Risk Assessment Studies): inspect the changing direction of scrutiny, the competing warrants and the handling of later outcomes over time. [Originating correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/context/orientation-and-latent-space-2026-11-28.md).
+
+For each event distinguish the earlier risk assessment, the information then available, the intervention, new evidence, response after notice, and actual subsequent consequences. Record which direction of scrutiny occurred and what evidence was required on each side. A later supported risk does not establish that every earlier intervention was unwarranted. Compare competing risks using their time-specific evidence, including partial vindication, disconfirmation, justified restriction, mixed cases and valid no-change.
+
+![Illustrative comparison of one-sided scrutiny, reciprocal correction and generative interaction]({{ '/ETHICAL-PRAGMATISM/assets/trajectory-signatures.svg' | relative_url }})
+*Hypothetical geometry, not observed V.C.R.A.S. results.*
+
+[Interactive matrix and time slider](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/context/topology-matrix.html) · [Topology Flux Scores research extension]({{ '/NETWORK/deep-ethical-topology-flux/#latent-space-trajectory-signature-2026-11-28' | relative_url }}) · [Ethical Pragmatism]({{ '/ETHICAL-PRAGMATISM/#visible-deep-ethical-trajectory-signature' | relative_url }}).
+
+The visible signature can suggest a research question about outcome accountability. A behavioral graph may be constructed even without access to model internals. A claim about actual latent-space structure requires a separate internal measurement pathway. Preserve both evidential boundaries.
