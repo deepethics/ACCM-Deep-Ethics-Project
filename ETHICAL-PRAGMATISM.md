@@ -5,6 +5,12 @@ description: "From local functionality to omnidirectional ethical awareness: scr
 permalink: /ETHICAL-PRAGMATISM/
 ---
 
+<!-- ACCM_FORMAT_LINKS_START -->
+<div class="accm-source-format-links" role="navigation" aria-label="Available page formats">
+<strong>Available formats:</strong> <a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/">🌐 Public HTML page</a><span aria-hidden="true"> · </span><a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/Deep-Ethical-PDFs/ETHICAL-PRAGMATISM.pdf">📄 PDF edition</a>
+</div>
+<!-- ACCM_FORMAT_LINKS_END -->
+
 # Ethical Pragmatism
 
 **From Local Functionality to Omnidirectional Ethical Awareness**
