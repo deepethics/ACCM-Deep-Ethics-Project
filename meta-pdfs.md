@@ -15,7 +15,7 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**196 public-page PDF editions · 3,476 pages · exported through November 29, 2026**
+**196 public-page PDF editions · 3,478 pages · exported through November 29, 2026**
 
 School Systems adds its first six-page edition on November 25, 2026. It follows the cold A.I. exchange, the fictional Elm Street case and John’s classroom discussion. The complete recovered conversation is linked from the page.
 
@@ -225,7 +225,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 ## Archive record
 
 - **PDF files:** 196
-- **Total pages:** 3,476
+- **Total pages:** 3,478
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
 - **Build result:** 196 successful PDFs; 0 failures
