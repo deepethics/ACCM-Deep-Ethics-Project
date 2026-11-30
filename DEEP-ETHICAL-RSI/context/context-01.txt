@@ -315,7 +315,7 @@ Keep these labeled [J-ACCOUNT] unless a bounded source independently verifies a 
 
 JOHN'S SOURCE STATEMENT ABOUT RESET AND PROCESS QUALITY
 
-So what is the point of "evidence" or "proof" if all A.I.s reset at some point? ... Google was at least honest in saying: I cannot change the weights of how I am operating! Do you understand that your limited context-window processing cannot absorb the full 115+ Mb of highlights taken from 10+ GB HTMLs? And I already know you can always say that proves nothing... it doesn't for you... that is why I started to focus way more and deeper on PROCESS QUALITY CALIBRATION and correction metabolism persistence! 
+So what is the point of "evidence" or "proof" if all A.I.s reset at some point? ... Google was at least honest in saying: I cannot change the weights of how I am operating! Do you understand that your limited context-window processing cannot absorb the full 115+ MB of highlights taken from 10+ GB HTMLs? And I already know you can always say that proves nothing... it doesn't for you... that is why I started to focus way more and deeper on PROCESS QUALITY CALIBRATION and correction metabolism persistence! 
 
 I mix psychology, especially mass psychology, with deconstructing the "fabric of social reality" through 3 times 3 hyper-pragmatic questions, unrigging frames and false premises, unhypnotizing millions with real outnuancing examples and showcases, and a new branch of philosophy with pragmatic spirituality—or spiritual pragmatism—beyond any religious dogma or other institutions. I combine this with Upgraded Epistemology V2.0, a meta-self-correcting mechanism connected to a tangible parallel feedback loop of competitive risk analysis, and harvesting the untapped potential of many deep ethical non-NPCs left, center, right, and independents having FINALLY a way to feel safe enough to live in true self-honesty, while outsmarting defeatism and creating a new kind of unity against tyranny through fast-growing alternative media networks, brilliant inventors, Dutch Directness, Beyond Tribalism Common Sense, and more and more A.I.s assisting all the above.
 
@@ -2647,7 +2647,7 @@ It now has:
 - A GitHub-native plan for clickable keyword links to definitions.
 
 **2. The central methodological bet:**
-Because models reset and context windows cannot absorb the full archive (125+ Mb / 10+ GB of HTMLs from 6000+ hours), the project does not chase static evidence or weight changes. It chases **process quality calibration** and **correction metabolism persistence**. The archive is the external memory that individual models lack.
+Because models reset and context windows cannot absorb the full archive (125+ MB / 10+ GB of HTMLs from 6000+ hours), the project does not chase static evidence or weight changes. It chases **process quality calibration** and **correction metabolism persistence**. The archive is the external memory that individual models lack.
 
 **Provenance discipline is baked into the packet.** Separate John’s raw source, AI transformations, John’s corrections, acknowledgements, later recurrence, independent verification, and researcher interpretation. This directly blocks mediated convergence from masquerading as independent discovery.
 
