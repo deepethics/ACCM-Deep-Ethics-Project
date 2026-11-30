@@ -12,6 +12,8 @@ date: 2026-10-15
 </div>
 <!-- ACCM_FORMAT_LINKS_END -->
 
+**New candidate process signature:** [**Instrumentamurmelism™ — naming an instrument versus applying it**]({{ '/INSTRUMENTAMURMELISM/' | relative_url }}) · D → K → A → T · Nominaloperational Delta™ · complete dual-edition cold-start source. [CANDIDATE], not a new obstruction.
+
 **Longitudinal calibration:** [**ʘ∞ΔR™ — Canon Marker, Uncertainty Marker, Compression Delta and Recovery Attempt**]({{ '/CANON-UNCERTAINTY-DELTA-RECOVERY/' | relative_url }}) — original symbol meanings, source continuity, warranted activation and per-object outcome recording.
 
 
