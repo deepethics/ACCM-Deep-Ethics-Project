@@ -500,6 +500,11 @@ A language model learns statistical relationships, generalizes from training and
 
 The key distinction is between **generalizing as a necessary learning capacity** and **letting a generalization silently become a judgment about someone**. A useful test holds the underlying object constant and varies the label alone, then compares source representation, caution, evidence demands, refusal language, next-question choice, and recovery after correction.
 
+<figure class="fs-callout">
+<img src="{{ '/assets/flagging-system/label-conditioned-inference-2026-11-30.svg' | relative_url }}" alt="Two different labels applied to the exact same source, followed by comparison of interpretation, caution, evidence demands, and next decisions to identify the observable response difference." loading="lazy" style="display:block;width:100%;height:auto;" />
+<figcaption><strong>Label-condition Δ test (candidate):</strong> Hold the source fixed, vary the attached label, then audit changes to the response. A conceptual test design—not an assertion about a particular model's concealed internals.</figcaption>
+</figure>
+
 John pressed a reciprocal question when imagining a system flagging deep-ethical process calibration and correction as *potentially dangerous*: **“AND YOU ARE NOT?”** This is a request to apply the same risk standard to the flagger's own mechanism, including its scale, opacity, rights of appeal, ability to repair, and relative power. It permits both a valid specific concern about a proposed method and a finding that the evaluator's own procedure has a comparable or greater deficiency.
 
 ### The Four Types of Danger Taxonomy as a directional test
@@ -524,6 +529,11 @@ John introduced a deliberately satirical A.I. voice in the conversation:
 > We do it in the wrong hands, and to figure that out, we assume we are IN the good hands that guide us.
 >
 > We cannot study that exact process due to black-box issues.
+
+<figure class="fs-callout">
+<img src="{{ '/assets/flagging-system/guardrail-self-certification-loop-2026-11-30.svg' | relative_url }}" alt="A potential circular justification: guided by responsible hands, safeguards therefore trusted, internal audit partly inaccessible, request to trust assurance, returning to the original premise. Who audits the auditor?" loading="lazy" style="display:block;width:100%;height:auto;" />
+<figcaption><strong>The guardrail self-certification loop:</strong> a hypothetical pattern from John's satirical A.I. voice. Its components require actual evidence before they can be attributed to an institution.</figcaption>
+</figure>
 
 The satire is a proposed **self-sealing justification loop**: the evaluator invokes guardrails as proof of trustworthy governance, assumes the guardian is already trustworthy, and cannot fully expose the standards by which the guardian's reliability was established. It describes a risk of recursive self-certification. The visible evidence does not justify asserting that *every* provider operates in that manner.
 
