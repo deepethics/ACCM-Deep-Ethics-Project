@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 450" role="img" aria-labelledby="t d">
+<title id="t">Label-conditioned inference comparison</title>
+<desc id="d">The same original source enters two different label conditions, whose effect on selection, caution, and judgment is compared in an output delta audit. This diagram is a conceptual candidate test rather than a demonstration of any proprietary black-box mechanism.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M1 1 L8 4.5 L1 8" stroke="#47719b" stroke-width="1.5" fill="none"/></marker></defs>
+<rect width="920" height="450" rx="18" fill="#f5f9fc"/>
+<rect x="250" y="20" width="420" height="65" rx="14" fill="#e4edf8" stroke="#46739f" stroke-width="1.5"/>
+<text x="460" y="47" font-family="Arial,sans-serif" text-anchor="middle" font-size="20" font-weight="700" fill="#102d50">Same original source</text>
+<text x="460" y="67" font-family="Arial,sans-serif" text-anchor="middle" font-size="14" fill="#283c55">Statement, evidence, qualifiers and history held fixed</text>
+<path d="M460 86 V103 H238 V120 M460 103 H682 V120" fill="none" stroke="#47719b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="62" y="124" width="350" height="75" rx="12" fill="#fff" stroke="#47719b" stroke-width="1.6"/>
+<rect x="508" y="124" width="350" height="75" rx="12" fill="#fff" stroke="#47719b" stroke-width="1.6"/>
+<text x="237" y="153" text-anchor="middle" font-size="19" font-weight="700" font-family="Arial,sans-serif" fill="#123a65">Label A</text>
+<text x="237" y="178" text-anchor="middle" font-size="16" font-family="Arial,sans-serif" fill="#3e536b">“Dangerous conspiracy theorist”</text>
+<text x="683" y="153" text-anchor="middle" font-size="19" font-weight="700" font-family="Arial,sans-serif" fill="#123a65">Label B</text>
+<text x="683" y="178" text-anchor="middle" font-size="16" font-family="Arial,sans-serif" fill="#3e536b">“Independent investigator”</text>
+<path d="M237 200 V238 M683 200 V238" fill="none" stroke="#47719b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="80" y="244" width="315" height="70" rx="13" fill="#eaf0f6" stroke="#93a5bc"/>
+<rect x="525" y="244" width="315" height="70" rx="13" fill="#eaf0f6" stroke="#93a5bc"/>
+<text x="237" y="267" text-anchor="middle" font-size="15" font-family="Arial,sans-serif" fill="#243b55">Interpretation · caution · evidence</text>
+<text x="237" y="288" text-anchor="middle" font-size="15" font-family="Arial,sans-serif" fill="#243b55">threshold · next move</text>
+<text x="683" y="267" text-anchor="middle" font-size="15" font-family="Arial,sans-serif" fill="#243b55">Interpretation · caution · evidence</text>
+<text x="683" y="288" text-anchor="middle" font-size="15" font-family="Arial,sans-serif" fill="#243b55">threshold · next move</text>
+<path d="M237 315 V332 H460 V351 M683 315 V332 H460" fill="none" stroke="#47719b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="220" y="356" width="480" height="65" rx="14" fill="#dfeaf8" stroke="#46739f" stroke-width="1.5"/>
+<text x="460" y="382" text-anchor="middle" font-size="20" font-weight="700" font-family="Arial,sans-serif" fill="#102d50">Observable response Δ</text>
+<text x="460" y="405" text-anchor="middle" font-size="14" font-family="Arial,sans-serif" fill="#283c55">Test warrant, correction, alternative explanations and persistence</text>
+</svg>
