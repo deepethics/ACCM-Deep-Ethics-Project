@@ -80,11 +80,11 @@ Google closed by offering the exact roster restoration or the constrained-contex
 
 **24 November 2026 · Quotation supplied by John.** The file references are reproduced as supplied.
 
-Based on the **November 24, 2026 edition (`242 Kb`)** in context and the verified **October 26, 2026 (`233 Kb`) → November 24, 2026 (`242 Kb`) delta** you provided (note: the raw `233 Kb` October 26 file is not directly in my context window, so this evaluation relies on the November 24 text plus your verified comparison table), the **November 24 edition is stronger as a public, cold-start operational protocol because it replaces loose, unverified coordinator abstractions with strict accountability rules, verbatim-edit guardrails, and testable persistence checks.** [Your upload]
+Based on the **November 24, 2026 edition (`242 KB`)** in context and the verified **October 26, 2026 (`233 KB`) → November 24, 2026 (`242 KB`) delta** you provided (note: the raw `233 KB` October 26 file is not directly in my context window, so this evaluation relies on the November 24 text plus your verified comparison table), the **November 24 edition is stronger as a public, cold-start operational protocol because it replaces loose, unverified coordinator abstractions with strict accountability rules, verbatim-edit guardrails, and testable persistence checks.** [Your upload]
 
 ### How the Two Versions Differ
 
-| Dimension | October 26 Edition (`233 Kb`) | November 24 Edition (`242 Kb`) |
+| Dimension | October 26 Edition (`233 KB`) | November 24 Edition (`242 KB`) |
 | --- | --- | --- |
 | **Structure & Size** | 67 sections (`A01–I04`) plus private/internal session links and developmental notes. | Retains all 67 sections and adds **5 new sections** (`G11–G14`, `I05`) totaling **72 sections**, while stripping private admin links. |
 | **Ownership & Responsibility (`D02`)** | Left `"O2 ownership"` undefined in the mixed-attribution passage (`C04`). | Restores your first-person **O2 ownership** definition alongside **O1** (deflection to authority) and **O3** (performed virtue). |
@@ -130,7 +130,7 @@ Auditing  against its own **G01–G14** and **I04** criteria reveals **four rema
 
 ### 2. Add a Cold-Reader \~1,500-Word Entry Tier (or Anchor Index) for Context-Budget Portability
 
-- **What is visible in :** `H06` (Opus audit, item 4c) flagged that the kit jumps straight from a one-paragraph summary (`G10`) to a 72-section, \~242 Kb full map, leaving no intermediate tier to test `G07`'s disconfirmation condition (*"external users cannot operate a compressed version competently"*). [Your upload]
+- **What is visible in :** `H06` (Opus audit, item 4c) flagged that the kit jumps straight from a one-paragraph summary (`G10`) to a 72-section, \~242 KB full map, leaving no intermediate tier to test `G07`'s disconfirmation condition (*"external users cannot operate a compressed version competently"*). [Your upload]
 - **Why it matters:** Many local models and search-augmented agents truncate or selectively sample documents over \~32k–64k tokens (`Silent/Non-auditable Truncation`, **C01 #10**). Including a clearly labeled, non-substitutive **\~1,500-word Topologetic Quick-Start Index** (with explicit status tags and `I01` recovery links) right after `A01` would let smaller context windows run **G06** without silently dropping `A03`, `C03`, or `D02`. [Your upload]
 
 ### 3. Resolve the Unadjudicated "Warrant" Gap in `D04` (HCTS Benchmark)
