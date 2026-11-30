@@ -1,9 +1,9 @@
 ACCM Deep Ethics Project — Public Page PDF Export
-Export date: 2026-11-29
-Successful PDFs: 196
+Export date: 2026-11-30
+Successful PDFs: 197
 Failed PDFs: 0
-Total pages: 3479
-Total PDF bytes: 35175231
+Total pages: 3482
+Total PDF bytes: 35234363
 Text remains selectable/searchable; public and source links remain active.
 Emoji are represented with searchable text labels for PDF portability.
 Full-set refresh cadence: weekly.

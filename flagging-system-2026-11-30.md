@@ -6,6 +6,12 @@ permalink: /FLAGGING-SYSTEM/2026-11-30/
 date: 2026-11-30
 ---
 
+<!-- ACCM_FORMAT_LINKS_START -->
+<div class="accm-source-format-links" role="navigation" aria-label="Available page formats">
+<strong>Available formats:</strong> <a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/2026-11-30/">🌐 Public HTML page</a><span aria-hidden="true"> · </span><a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/Deep-Ethical-PDFs/FLAGGING-SYSTEM-2026-11-30.pdf">📄 PDF edition</a>
+</div>
+<!-- ACCM_FORMAT_LINKS_END -->
+
 # Flagging System — correspondence specimens, 30 November 2026
 
 **Status:** selected, speaker-attributed excerpts from the 30 November 2026 John Kuhles–GPT 6 conversation. This is a **selected source record**, not a claim to reproduce every turn. Spelling, capitalization, emphasis and qualifiers in the selected passages follow the actual supplied messages; no substantive editorial rewriting has been made to John's quoted words. Ellipses or shorter extracts are expressly labeled as extracts. GPT's passages are A.I.-attributed, not John-authored.

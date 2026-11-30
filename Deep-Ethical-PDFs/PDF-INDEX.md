@@ -1,6 +1,6 @@
 # ACCM Deep Ethics Project — Public PDF Index
 
-**Public pages exported:** 196
+**Public pages exported:** 197
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -83,6 +83,7 @@
 | [Extraction Starter Kit](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT/) | [EXTRACTION-STARTER-KIT.pdf](EXTRACTION-STARTER-KIT.pdf) | `EXTRACTION-STARTER-KIT.md` |
 | [Field Condition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FIELD-CONDITION/) | [FIELD-CONDITION.pdf](FIELD-CONDITION.pdf) | `FIELD-CONDITION.md` |
 | [Flagging System](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/) | [FLAGGING-SYSTEM.pdf](FLAGGING-SYSTEM.pdf) | `flagging-system.md` |
+| [Flagging System — 30 November 2026 Correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/2026-11-30/) | [FLAGGING-SYSTEM-2026-11-30.pdf](FLAGGING-SYSTEM-2026-11-30.pdf) | `flagging-system-2026-11-30.md` |
 | [Flagging System — Highlighted Exchanges](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/HIGHLIGHTS/) | [FLAGGING-SYSTEM-HIGHLIGHTS.pdf](FLAGGING-SYSTEM-HIGHLIGHTS.pdf) | `flagging-system-highlights.md` |
 | [Flagging System — Layered Processing Source Record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/LAYERED-SOURCES/) | [FLAGGING-SYSTEM-LAYERED-SOURCES.pdf](FLAGGING-SYSTEM-LAYERED-SOURCES.pdf) | `flagging-system-layered-sources.md` |
 | [Flagging System — Source and Correction Record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/SOURCES/) | [FLAGGING-SYSTEM-SOURCES.pdf](FLAGGING-SYSTEM-SOURCES.pdf) | `flagging-system-sources.md` |
