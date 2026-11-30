@@ -33,7 +33,7 @@ date: 2026-10-14
 
 <p class="fs-subtitle">Process Quality Calibration Evaluation (PQCE™) is not what flawed flagging systems are doing.</p>
 
-<p class="fs-kicker"><strong>PUBLIC WORKING REPORT — 14 October 2026</strong><br>John Kuhles's originating distinction and correction sequence, developed through the ACCM Deep Ethics Project for biological and silicon-based intelligences.</p>
+<p class="fs-kicker"><strong>PUBLIC WORKING REPORT — 14 October 2026 · ADDITIONS — 30 November 2026</strong><br>John Kuhles's originating distinction and correction sequence, developed through the ACCM Deep Ethics Project for biological and silicon-based intelligences.</p>
 
 John's central correction is developmental:
 
@@ -45,7 +45,7 @@ He describes the project as **“helping out without imposing anything.”** The
 
 The **flawed flagging system** under examination acts on an inadequate representation while leaving the relevant correction unable to change the assessment or the procedure that produced it. A caution, a confident endorsement, an apparently helpful rewrite, and a task menu can each participate in that process. Their tone alone does not tell us what they did.
 
-[Read the attributed source and correction record]({{ '/FLAGGING-SYSTEM/SOURCES/' | relative_url }}) · [10+1 Metaflux]({{ '/NETWORK/ten-plus-one/' | relative_url }}) · [Meta Processing]({{ '/NETWORK/meta-processing/' | relative_url }})
+[Read the attributed source and correction record]({{ '/FLAGGING-SYSTEM/SOURCES/' | relative_url }}) · [**30 November conversation: selected John/GPT verbatim passages**]({{ '/FLAGGING-SYSTEM/2026-11-30/#continued-conversation-2026-11-30' | relative_url }}) · [10+1 Metaflux]({{ '/NETWORK/ten-plus-one/' | relative_url }}) · [Meta Processing]({{ '/NETWORK/meta-processing/' | relative_url }})
 
 <nav class="fs-nav" aria-label="Flagging System sections">
 <a href="#participants">Participants and access</a>
