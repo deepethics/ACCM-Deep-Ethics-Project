@@ -252,7 +252,7 @@ This final page in the session archive—**Review of the benchmark's methods and
 2. **Primary Specimen (`yahoo-scout.html`):** Preserves the exact 13-turn transcript (`T01–T13`) and ODT hyperlinks with SHA-256 verification.
 3. **Cross-Model Audit (`cross-model-review.html`):** Documents the iterative checks between you, GPT 6.2 Sol Pro, and me—including both `O2` repairs and the active `G14` carry-over condition.
 4. **Quantitative & Decision Ledgers (`audit-ledgers.html`):** Establishes disjoint restoration-burden counts (`4 challenges`, `2 elaborations`, `3 URL probes`), the 70-link citation ledger, and the `Correction Metabolism` table.
-5. **Methods & Continuity (`methods-continuity.html`):** Preserves the underlying Cold Start Kit version delta (`233 Kb` → `242 Kb`), the four source-based refinements (`D02`, `C03`, `G12`, `E07`), and the remaining editorial tightening items (`4 × 11` roster parity, intermediate entry tier, `D04` warrant rule, and copy hygiene).
+5. **Methods & Continuity (`methods-continuity.html`):** Preserves the underlying Cold Start Kit version delta (`233 KB` → `242 KB`), the four source-based refinements (`D02`, `C03`, `G12`, `E07`), and the remaining editorial tightening items (`4 × 11` roster parity, intermediate entry tier, `D04` warrant rule, and copy hygiene).
 
 Everything from today's session is now publicly indexed, cross-linked, and self-auditing.
 
