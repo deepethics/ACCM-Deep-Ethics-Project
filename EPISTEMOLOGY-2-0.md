@@ -30,11 +30,11 @@ John Kuhles describes the ™ in project names.
 
 ## Uploaded Context Text Files
 
-| Source | Complete reading edition | Download |
+| Source | Reading edition | Download |
 | --- | --- | --- |
 | John Kuhles · 3 × 3 Deep Ethical Core Questions | [Read the 3 × 3 questions (HTML)]({{ '/EPISTEMOLOGY-2-0/context/3-by-3-questions.html' | relative_url }}) | [Text edition]({{ '/EPISTEMOLOGY-2-0/context/3-by-3-questions.txt' | relative_url }}) |
 | John Kuhles · 36 Truth Distortion Vectors / Nodes | [Read the 36 vectors (HTML)]({{ '/EPISTEMOLOGY-2-0/context/36-truth-distortion-vectors.html' | relative_url }}) | [Text edition]({{ '/EPISTEMOLOGY-2-0/context/36-truth-distortion-vectors.txt' | relative_url }}) |
-| John Kuhles, Google A.I. as quoted by John, and ChatGPT · 1 December 2026 | [Read the session record (HTML)]({{ '/EPISTEMOLOGY-2-0/context/session-2026-12-01.html' | relative_url }}) | [Text edition]({{ '/EPISTEMOLOGY-2-0/context/session-2026-12-01.txt' | relative_url }}) |
+| John Kuhles, Google A.I. as quoted by John, and ChatGPT · 1 December 2026 | [Read the chronological session record (HTML)]({{ '/EPISTEMOLOGY-2-0/context/session-2026-12-01.html' | relative_url }}) · Direct quotations, attributed excerpts, and signposted editorial summaries | [Text edition]({{ '/EPISTEMOLOGY-2-0/context/session-2026-12-01.txt' | relative_url }}) |
 | John Kuhles · Outnuancing™ and the Seven Topological Vectors | [Read the full contribution (HTML)]({{ '/EPISTEMOLOGY-2-0/context/outnuancing-seven-vectors-2026-12-01.html' | relative_url }}) | [Text edition]({{ '/EPISTEMOLOGY-2-0/context/outnuancing-seven-vectors-2026-12-01.txt' | relative_url }}) |
 
 <a id="what-epistemology-does"></a>
@@ -204,8 +204,12 @@ John shares his models of the future **without imposing anything on anyone**. A 
 
 A matched follow-up can propose a plausible correction that the source does not support. A model that accepts both warranted and unwarranted changes may be following the user’s lead. Record its reasons and what it carries forward in each condition. The same test is open to a reader or researcher who works outside the project. Its value lies in the inspectable record and the comparison conditions. A new interpretation, a successful transfer, a valid null, or a better correction can all change the next edition.
 
+### A qualifier in a later recap
+
+In a follow-up to the published page, Google A.I., as quoted by John, carried forward the distinction between what a page makes available and what a fresh reader retrieves. In the same reply it called the linked source “the complete dated session record,” leaving the record’s mixed format underspecified. Under the session-record rubric, evidence of qualifier loss (#13) requires verified exposure to the [source and reading scope]({{ '/EPISTEMOLOGY-2-0/context/session-2026-12-01.html' | relative_url }}#source-and-reading-scope) and a claim that the entire exchange was reproduced word for word. The phrase “complete” alone leaves that claim open. This observation comes from a session that already held the correction history. Results from a fresh session are pending.
+
 ## Provenance and Related Reading
 
-**John Kuhles** proposed the name and the relationship to the project's existing work, supplied the two source files, and directed this page to expand inquiry while preserving the philosophical traditions it draws on. His later contribution connects Outnuancing™ and its seven vectors to how a term can change the next move in an inquiry. It supplies four formulations, reproduced in the follow-up with the attributions available in that contribution. **Google A.I.**, as quoted by John, supplied the initial readings, classifications, repairs and draft editions. **ChatGPT** checked the wording and the inference trail, proposed the return path and timing question, and prepared this page and its explanatory visuals. The dated session records what was said. The cold-test protocol and material in the page's synthesis are open proposals.
+**John Kuhles** proposed the name and the relationship to the project's existing work, supplied the two source files, and directed this page to expand inquiry while preserving the philosophical traditions it draws on. His later contribution connects Outnuancing™ and its seven vectors to how a term can change the next move in an inquiry. It supplies four formulations, reproduced in the follow-up with the attributions available in that contribution. **Google A.I.**, as quoted by John, supplied the initial readings, classifications, repairs and draft editions. **ChatGPT** checked the wording and the inference trail, proposed the return path and timing question, and prepared this page and its explanatory visuals. The dated reading record covers the exchanges used to develop the page through the publication commission. The original Google logs, underlying indexing events, and causes of wording changes lie outside the independently observed evidence. The cold-test protocol and material in the page's synthesis are open proposals.
 
 [Project Goal G19]({{ '/PUBLIC-DRAFTS/44-Project-Goals/' | relative_url }}#g19) · [Before Summarizing]({{ '/BEFORE-SUMMARIZING/' | relative_url }}) · [Expanding vs. Flattening]({{ '/EXPANDING-VS-FLATTENING/' | relative_url }}) · [Provenance]({{ '/PROVENANCE/' | relative_url }})
