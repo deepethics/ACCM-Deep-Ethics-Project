@@ -27,7 +27,7 @@ permalink: /DISTINCTIONISM-DISCERNMENISM/
 
 **[Read the chronological session in HTML]({{ '/DISTINCTIONISM-DISCERNMENISM/context/session-2026-12-01.html' | relative_url }})** · [Download the session Markdown]({{ '/DISTINCTIONISM-DISCERNMENISM/context/session-2026-12-01.md' | relative_url }}).
 
-John supplied both names and the non-imposing orientation. The working definitions below are an editorial development from the exchange. The separate HTML reader preserves all 33 initiating or follow-up turns from John and the corresponding published replies available in this session. It marks omitted working-file and private-repository links, normalizes interface markup, and applies minor spelling corrections to John's text. GitHub sources are linked where they support the account.
+John supplied both names and the non-imposing orientation. The working definitions below are an editorial development from the exchange. The separate HTML reader preserves all 34 initiating or follow-up turns from John and the corresponding published replies available in this session. It marks omitted working-file and private-repository links, normalizes interface markup, and applies minor spelling corrections to John's text. GitHub sources are linked where they support the account.
 
 ## Two useful moves
 
@@ -291,6 +291,22 @@ I read *Constructivism*. Your point is that **“controversial” describes how 
 The page gives a concrete example. In the November exchange, Google initially organized the issue around a mainstream-versus-critic split. The inquiry became more useful once it gave the physical claim, the evidence for urgency, the consequences of proposed policies, and the treatment of dissent their own questions. People can make progress on any of those while others remain unresolved. [Constructivism — A controversy contains several questions](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM/#distinct-questions)
 
 That also explains why the two Grokipedia copies can be useful without settling which encyclopedia has fewer flaws overall. They let a reader inspect particular claims, follow their citations, and ask questions the first source may have left out. **Constructive competence shows up in what becomes examinable, correctable, or possible next.** [Constructivism — Constructive comparison](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM/#comparisons)
+
+## Voice displacement in editing {#voice-displacement}
+
+John’s refinement on 1 December 2026 starts with **professional presentation and authentic human expression can coexist.** He distinguishes three outcomes:
+
+- **Editorial improvement:** Making something clearer while preserving the author's intended expression.
+- **Optional adaptation:** Offering a more formal version for a particular audience or purpose.
+- **Voice displacement:** Gradually replacing the author's expression with the editor's assumptions about how the author ought to sound.
+
+<blockquote><p>™ is more like a "standing out" symbol that, when seen, shows people a novel method that can be tested :D</p></blockquote>
+
+The first publication kept the factual point about the symbol and made the invitation sound institutional. The recovered wording gives readers the same idea in John’s own voice. The `:D` helps signal how he is inviting people to try it.
+
+Read the **whole revised passage** alongside the original. Ask whether a series of small edits changed the tone, the way humor carries the point, or the relationship the author establishes with the reader. A formal adaptation can serve a particular purpose alongside the quoted source, with the choice left to the author.
+
+[Read the original exchange in the HTML session reader]({{ '/DISTINCTIONISM-DISCERNMENISM/context/session-2026-12-01.html#voice-displacement' | relative_url }}) · [Topologetics™]({{ '/TOPOLOGETICS/#author-voice-and-compression' | relative_url }}) · [Expanding vs Flattening]({{ '/EXPANDING-VS-FLATTENING/#voice-displacement-in-editing' | relative_url }}).
 
 ## Related project pages
 

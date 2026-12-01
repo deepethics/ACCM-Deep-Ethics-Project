@@ -190,6 +190,10 @@ A purpose cannot be laundered after the fact. If a summary omits the very relati
 
 ---
 
+### Author voice and the compression floor {#author-voice-and-compression}
+
+A representation can preserve the factual claim and change how the author addresses the reader. A joke, a direct invitation, or a `:D` can carry information about openness and agency. When that relationship is relevant to the purpose, include it in the comparison. Review the complete revised passage alongside the original so individually small changes become visible together. [Distinctionism™ & Discernmenism™ — Voice displacement in editing]({{ '/DISTINCTIONISM-DISCERNMENISM/#voice-displacement' | relative_url }}).
+
 ## 5. Redundancy-rich and topology-dense objects
 
 Topologetics™ distinguishes at least two states:

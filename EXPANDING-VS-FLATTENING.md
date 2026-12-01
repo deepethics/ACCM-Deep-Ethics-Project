@@ -259,6 +259,10 @@ John then proposed a hypothetical A.I. that could closely reproduce his template
 
 That sequence matters. The assistant's interpretation was a contribution to a developing hypothetical, not a discovered statement of John's private intent. His next move developed it. The possibility worth keeping is **continuity without compulsory imitation**: a shared ethical orientation could support another expression appropriate to another person's life. What transfers, how it changes and what governs later use remain questions for the actual encounter.
 
+### When small edits change the voice {#voice-displacement-in-editing}
+
+An editor can tighten a sentence and preserve what the author is doing with it. Across a passage, repeated polishing can also make a personal invitation sound like institutional copy. Compare the entire before-and-after passage for tone, humor, and the author’s way of drawing the reader in. Give a formal adaptation its own place so the author can decide where it adds value. [The ™ example and John’s three distinctions]({{ '/DISTINCTIONISM-DISCERNMENISM/#voice-displacement' | relative_url }}).
+
 ## A template can be an interface to a wider encounter {#templates-and-awareness}
 
 <div class="accm-rounded-quote" markdown="1">

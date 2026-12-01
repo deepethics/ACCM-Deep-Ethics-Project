@@ -20,6 +20,8 @@ date: 2026-11-04
 
 John Kuhles introduced this explanation on 1 December 2026. A reader can follow a marked name to its definition and try it on a concrete case. For [Distinctionism™ & Discernmenism™]({{ '/DISTINCTIONISM-DISCERNMENISM/' | relative_url }}), ask where a representation turns a choice into an obligation. Then try a second case where the wording stays faithful. The outcomes show what the proposed method adds.
 
+For the wording history of this note, see [Voice displacement in editing]({{ '/DISTINCTIONISM-DISCERNMENISM/#voice-displacement' | relative_url }}). The exact quotation preserves John’s way of inviting readers to test the idea, including the `:D`.
+
 ## Attribution correction — 16 Anchor Ethics™ (1 December 2026)
 
 **Authorship and contribution lineage, clarified by John Kuhles:**
