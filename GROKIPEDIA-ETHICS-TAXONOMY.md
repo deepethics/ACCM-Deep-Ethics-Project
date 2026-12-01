@@ -28,6 +28,15 @@ John searched Grokipedia for “deep ethics” and saw distinct traditions with 
 
 [Top 30](#top-30) · [Follow the public correction](#follow-the-public-correction) · [Combine the entries](#combine-the-entries) · [The same detour](#the-same-detour) · [Check the next case](#check-the-next-case) · [A.I., media, and public judgment](#ai-media-and-public-judgment) · [Properties expansion](#deep-ethics-taxonomy-properties-expansion)
 
+## Grokipedia source copies {#grokipedia-source-copies}
+
+John Kuhles supplied these article copies on 1 December 2026 during the discussion of his preference for Grokipedia when Wikipedia would otherwise be used. The HTML editions preserve the text and citations in the supplied copies.
+
+| Article | HTML reading edition | Original file | Grokipedia |
+| --- | --- | --- | --- |
+| Larry Sanger | [Read HTML]({{ '/GROKIPEDIA-ETHICS-TAXONOMY/sources/larry-sanger.html' | relative_url }}) | <a href="{{ '/GROKIPEDIA-ETHICS-TAXONOMY/sources/larry-sanger.odt' | relative_url }}" download>Download ODT</a> | [Source article](https://grokipedia.com/page/Larry_Sanger) |
+| Criticism of Wikipedia | [Read HTML]({{ '/GROKIPEDIA-ETHICS-TAXONOMY/sources/criticism-of-wikipedia.html' | relative_url }}) | <a href="{{ '/GROKIPEDIA-ETHICS-TAXONOMY/sources/criticism-of-wikipedia.odt' | relative_url }}" download>Download ODT</a> | [Source article](https://grokipedia.com/page/Criticism_of_Wikipedia) |
+
 <span id="top-20"></span>
 
 ## Top 30 {#top-30}

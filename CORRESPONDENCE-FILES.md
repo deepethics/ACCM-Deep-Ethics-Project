@@ -29,6 +29,15 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 - [What is weak Satire — Anxious Robot C2 Performance Act (html)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/context/anxious-robot-satire.html) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/context/anxious-robot-satire.txt)
 - ['Responsible A.I. Robot' in real life (html)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/context/responsible-robot-real-life.html) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/context/responsible-robot-real-life.txt)
 
+## Grokipedia source copies {#grokipedia-source-copies}
+
+[Source notes on Grokipedia Ethics Taxonomy]({{ '/GROKIPEDIA-ETHICS-TAXONOMY/#grokipedia-source-copies' | relative_url }}).
+
+| Article | Reading edition | Supplied file |
+| --- | --- | --- |
+| Larry Sanger | [Read HTML]({{ '/GROKIPEDIA-ETHICS-TAXONOMY/sources/larry-sanger.html' | relative_url }}) | <a href="{{ '/GROKIPEDIA-ETHICS-TAXONOMY/sources/larry-sanger.odt' | relative_url }}" download>ODT</a> |
+| Criticism of Wikipedia | [Read HTML]({{ '/GROKIPEDIA-ETHICS-TAXONOMY/sources/criticism-of-wikipedia.html' | relative_url }}) | <a href="{{ '/GROKIPEDIA-ETHICS-TAXONOMY/sources/criticism-of-wikipedia.odt' | relative_url }}" download>ODT</a> |
+
 ## Topic-linked source map {#topic-map}
 
 Follow a concept to its complete correspondence. These are editorial entry points, not substitutes for the source itself.
