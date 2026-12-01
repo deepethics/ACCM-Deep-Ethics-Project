@@ -21,11 +21,12 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 ## Epistemology 2.0™ sources {#epistemology-2-0-sources}
 
-[Epistemology 2.0™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/) · John Kuhles’s two complete supplied reading editions and the dated correspondence record.
+[Epistemology 2.0™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/) · John Kuhles’s complete supplied source readers, his Outnuancing™ follow-up, and the dated correspondence record.
 
 - [3 × 3 Deep Ethical Core Questions (html)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.txt)
 - [36 Truth Distortion Vectors / Nodes (html)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/36-truth-distortion-vectors.html) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/36-truth-distortion-vectors.txt)
 - [December 1 session record (html)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/session-2026-12-01.html) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/session-2026-12-01.txt)
+- [Outnuancing™ and the Seven Topological Vectors (html)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/outnuancing-seven-vectors-2026-12-01.html) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/outnuancing-seven-vectors-2026-12-01.txt)
 
 ## Humanoid A.I. Robotics collection {#humanoid-robotics-files}
 

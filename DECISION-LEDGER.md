@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-01 — Epistemology 2.0™ and Outnuancing™
+
+John Kuhles supplied the full seven-vector and four-audience contribution and connected it to the new page. The article distinguishes contextual use of the term, transfer of an operation and claims about model weights or deployment. The follow-up preserves John’s &#34;may&#34; about C2 and his longer-horizon proposal. The matched-label comparison is a candidate instrument. [Article section](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/#outnuancing-seven-vectors) · [Complete contribution](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/outnuancing-seven-vectors-2026-12-01.html).
+
 ## 2026-12-01 — Epistemology 2.0™
 
 John Kuhles proposed the name and the extension of epistemology, supplied the 3 × 3 and 36-vector sources, and directed the project to preserve earlier traditions on their own terms. Google A.I. contributed attributed readings and draft revisions. ChatGPT recovered the correction sequence, proposed timing and return-path checks, and prepared the article, source readers and illustrations. The dated specimen and proposed cold test have separate evidence statuses. [Epistemology 2.0™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/).

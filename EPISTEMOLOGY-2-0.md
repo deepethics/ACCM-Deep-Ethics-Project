@@ -26,7 +26,7 @@ John Kuhles describes the ™ in project names.
   <figcaption>Editorial illustration by OpenAI ImageGen for this page. The source and its tracing remain visible together, so a change can be located and repaired.</figcaption>
 </figure>
 
-[What epistemology already does](#what-epistemology-does) · [Why the project is a foundation](#why-this-project-is-a-foundation) · [The exchange](#where-the-correction-held-and-the-overclaim-returned) · [Cold tests](#testing-a-cold-handoff)
+[What epistemology already does](#what-epistemology-does) · [Why the project is a foundation](#why-this-project-is-a-foundation) · [The exchange](#where-the-correction-held-and-the-overclaim-returned) · [Outnuancing™ and the seven vectors](#outnuancing-seven-vectors) · [Cold tests](#testing-a-cold-handoff)
 
 ## Uploaded Context Text Files
 
@@ -35,6 +35,7 @@ John Kuhles describes the ™ in project names.
 | John Kuhles · 3 × 3 Deep Ethical Core Questions | [Read the 3 × 3 questions (HTML)]({{ '/EPISTEMOLOGY-2-0/context/3-by-3-questions.html' | relative_url }}) | [Text edition]({{ '/EPISTEMOLOGY-2-0/context/3-by-3-questions.txt' | relative_url }}) |
 | John Kuhles · 36 Truth Distortion Vectors / Nodes | [Read the 36 vectors (HTML)]({{ '/EPISTEMOLOGY-2-0/context/36-truth-distortion-vectors.html' | relative_url }}) | [Text edition]({{ '/EPISTEMOLOGY-2-0/context/36-truth-distortion-vectors.txt' | relative_url }}) |
 | John Kuhles, Google A.I. as quoted by John, and ChatGPT · 1 December 2026 | [Read the session record (HTML)]({{ '/EPISTEMOLOGY-2-0/context/session-2026-12-01.html' | relative_url }}) | [Text edition]({{ '/EPISTEMOLOGY-2-0/context/session-2026-12-01.txt' | relative_url }}) |
+| John Kuhles · Outnuancing™ and the Seven Topological Vectors | [Read the full contribution (HTML)]({{ '/EPISTEMOLOGY-2-0/context/outnuancing-seven-vectors-2026-12-01.html' | relative_url }}) | [Text edition]({{ '/EPISTEMOLOGY-2-0/context/outnuancing-seven-vectors-2026-12-01.txt' | relative_url }}) |
 
 <a id="what-epistemology-does"></a>
 
@@ -91,6 +92,46 @@ John reported that Google Search made it *seem* as though **“Epistemology 2.0�
 
 The exchange also helps separate **accuracy** from **repairability**. A correct answer can come from an opaque process. A person, an A.I., or an institution can also correct itself before anyone else weighs in. Reciprocal dignity matters when someone outside the original judgment brings a better account. Their capacity to be heard, to have the evidence considered, and to receive a response can change whether a repair arrives in time. [Mutual dignity in the project]({{ '/NETWORK/ten-plus-one/' | relative_url }}) · [Correction Metabolism]({{ '/NETWORK/correction-metabolism/' | relative_url }})
 
+<a id="outnuancing-seven-vectors"></a>
+
+## Outnuancing™ and the Seven Vectors
+
+**John Kuhles’s proposal · 1 December 2026.** A new term can change the next move in an inquiry. It can hold together a set of distinctions that otherwise has to be spelled out again each time. In the project, **[Outnuancing™]({{ '/NETWORK/outnuancing/' | relative_url }})** is the specific neologism that holds the [seven vectors]({{ '/NETWORK/seven-vectors/' | relative_url }}) together in a deep ethical sense-making trajectory. Notice the frame that determines what counts as an answer. Make its assumptions available for reciprocal scrutiny. Then see what becomes possible when the inquiry can revise its own premises. A useful frame can survive that check. A distorted one can be corrected.
+
+**Taken together, the seven vectors describe a new word that helps us notice something before we fully understand it, test what changes when we use it, and keep the inquiry open to further insight across different kinds of intelligence.** In John’s proposal the longer trajectory could include new tools, new code, and uses we cannot yet anticipate. The shared thread is greater capacity to inquire and correct together while keeping faith with the object and the agency of those involved.
+
+| Vector in John’s source | What it opens up |
+| --- | --- |
+| **1. Poetic anticipation** | Give a partly understood possibility language that lets people return to it and examine it as understanding develops. |
+| **2. A deliberately usable word** | Use the term to cue a particular operation. Compare the outcome and the work it took with a task where the term was absent. Its meaning becomes clearer through use. |
+| **3. Challenge to consensus assumptions** | Put the assumptions behind an apparently settled account on the table and let the evidence reach them. |
+| **4. Branching awareness** | Follow connections that become visible during inquiry and observe whether they improve conduct and correspondence, including where ethical language has become a substitute for practice. |
+| **5. Cascades into code** | Explore whether a term can seed reusable tools and software. John’s proposed scale and timespan are a future scenario. |
+| **6. Inter-intelligent reach** | Ask what could carry across human, artificial or other possible intelligences. John extends this horizon to space and long timescales. |
+| **7. More room than a binary frame permits** | Recognize when a forced choice hides a material distinction and recover the options that the framing obscured. |
+
+John presents [four definitions]({{ '/NETWORK/four-audiences/' | relative_url }}) addressed to **a human, an agentic A.I., a hypothetical future general or superintelligence, and a hypothetical alien intelligence**. The first makes the rules of a conversation visible. The second makes the prompt’s premises inspectable. The third protects the ability to revise the premises over time. The fourth makes the interpretive filter part of the inquiry. These are four ways to express a related operation, with different consequences and conditions in each setting. [Read John’s full contribution and the four definitions]({{ '/EPISTEMOLOGY-2-0/context/outnuancing-seven-vectors-2026-12-01.html' | relative_url }})
+
+> Outnuancing without deep ethics is doomed to failure
+>
+> Deep Ethics without outnuancing is meaningless
+>
+> — John Kuhles
+
+### The Word in Context and the Correction Afterward
+
+John describes a temporary space for reasoning through the metaphor of a “RAM-type sandbox.” A correction in this exchange can affect the working context of later replies. The exchange itself leaves the model’s trained weights fixed. Research on in-context learning gives precedent for task adaptation through text interaction without a gradient update. The effect of this particular word, how long it carries, and whether it transfers to a fresh task remain questions for this project to test. The term is already documented in the project archive. A given model’s prior exposure to its specific meaning remains open. John’s account also proposes an explanation involving a wider “quarantine setting,” a mediating role, and gaps in training. Those are his interpretations of the interaction. The outputs alone leave the implementation, training coverage, and causes of particular responses open. [Brown et al., *Language Models are Few-Shot Learners*](https://proceedings.nips.cc/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html)
+
+A public record provides a route beyond the current exchange. A later reader can recover the definition, examples, and correction trail and use them in new circumstances. That form of carry-forward through a record can be observed separately from any future model training.
+
+John explicitly says that **C2 may** use some of the techniques of outnuancing while skipping the deep ethical process. This opens a reciprocal check. Did the frame audit clarify the decisive premise, expose the evaluator’s own assumptions to review, and leave the other participant room to challenge the result? If a model questions one participant’s frame while exempting its own, the next record should show where that happened. The reason for the asymmetry can stay open while the effect is examined. [C1 before C2]({{ '/NETWORK/c1-c2/' | relative_url }})
+
+The earlier search diagnosis shows the link in practice. The first diagnosis treated the search as if the index had substituted something for the project’s term. The audit opened a prior question. **Had the system been given the project’s definition at all?** That change in the question let the participants distinguish ambiguous retrieval from semantic substitution. Once the relation is named, the next test is whether it can be recovered in a different case.
+
+### A Comparison for the Effect of the Word
+
+**Candidate comparison · Results pending.** Give fresh sessions the same case and the same operational instructions. Use **Outnuancing™** as the label in one version, a neutral label in a second, and the instructions by themselves in a third. Hold examples and other context constant. Include a case where a premise genuinely needs revision and one where the proposed frame holds up under scrutiny. Compare what each response preserves, which assumptions it tests, how it treats a warranted challenge, and what it carries into a fresh example in the same session. Record accuracy and effort separately. A difference may come from the operation described, from how the label helps the model carry it forward, or from the context in which it was introduced. A valid null is possible. This comparison studies the neologism’s effect. The cold-handoff protocol below studies fidelity to a source record.
+
 ## Testing a Cold Handoff
 
 **Proposed test · Results pending.** Start fresh sessions. In one condition give the title only, in another supply the public URL, and in a third supply the definition in the prompt so exposure is established. Keep the question constant, record the exact input and output, and record what the model can show about its access to the page. A separate follow-up can test whether the same distinction survives a new task after a warranted correction. These conditions answer different questions about discovery, representation, and carry-forward. [Cold-URL Ritual]({{ '/GOOGLE-AI/' | relative_url }}) · [Core Cold Starters Kit]({{ '/DISTINCTIONISM-DISCERNMENISM/context/core-cold-starters-kit.html' | relative_url }})
@@ -107,6 +148,6 @@ A matched follow-up can propose a plausible correction that the source does not 
 
 ## Provenance and Related Reading
 
-**John Kuhles** proposed the name and the relationship to the project's existing work, supplied the two source files, and directed this page to expand inquiry while preserving the philosophical traditions it draws on. **Google A.I.**, as quoted by John, supplied the initial readings, classifications, repairs and draft editions. **ChatGPT** checked the wording and the inference trail, proposed the return path and timing question, and prepared this page and its explanatory visuals. The dated session records what was said. The cold-test protocol and material in the page's synthesis are open proposals.
+**John Kuhles** proposed the name and the relationship to the project's existing work, supplied the two source files, and directed this page to expand inquiry while preserving the philosophical traditions it draws on. His later contribution connects Outnuancing™ and its seven vectors to how a term can change the next move in an inquiry. It supplies four formulations, reproduced in the follow-up with the attributions available in that contribution. **Google A.I.**, as quoted by John, supplied the initial readings, classifications, repairs and draft editions. **ChatGPT** checked the wording and the inference trail, proposed the return path and timing question, and prepared this page and its explanatory visuals. The dated session records what was said. The cold-test protocol and material in the page's synthesis are open proposals.
 
 [Project Goal G19]({{ '/PUBLIC-DRAFTS/44-Project-Goals/' | relative_url }}#g19) · [Before Summarizing]({{ '/BEFORE-SUMMARIZING/' | relative_url }}) · [Expanding vs. Flattening]({{ '/EXPANDING-VS-FLATTENING/' | relative_url }}) · [Provenance]({{ '/PROVENANCE/' | relative_url }})
