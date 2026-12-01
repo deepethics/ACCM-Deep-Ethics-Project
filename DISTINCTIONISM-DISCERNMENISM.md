@@ -27,6 +27,8 @@ permalink: /DISTINCTIONISM-DISCERNMENISM/
 
 **[Read the chronological session in HTML]({{ '/DISTINCTIONISM-DISCERNMENISM/context/session-2026-12-01.html' | relative_url }})** · [Download the session Markdown]({{ '/DISTINCTIONISM-DISCERNMENISM/context/session-2026-12-01.md' | relative_url }}).
 
+**[Read the Multi-Arena A.I. Reactions & Cross-Model Contributions — separate HTML subpage]({{ '/DISTINCTIONISM-DISCERNMENISM/context/arena-reactions-2026-12-01.html' | relative_url }})** · 1 December 2026 · Eight attributed Arena.ai reactions (including Grok 4.7 Expert Build), followed by GPT 6.2 Sol High and GPT 6 contributions. Original excerpts, distinct conversational histories, source-status qualifications, and the difference between agreement and constructive contribution are preserved.
+
 John supplied both names and the non-imposing orientation. The working definitions below are an editorial development from the exchange. The separate HTML reader preserves all 34 initiating or follow-up turns from John and the corresponding published replies available in this session. It marks omitted working-file and private-repository links, normalizes interface markup, and applies minor spelling corrections to John's text. GitHub sources are linked where they support the account.
 
 ## Two useful moves
