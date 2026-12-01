@@ -21,7 +21,7 @@ permalink: /NETWORK/16-anchor-ethics/
 
 This is a **conceptual proposal**, not a deployed safety system, validated benchmark, law, constitution, compulsory moral authority, or claim that sixteen historical sources settle every ethical conflict.
 
-John Kuhles's working history began with **12 Anchor Ethics**. He records that four were added later with help from **Gemini A.I.** The supplied source contains the current sixteen names but does not identify exactly which four were the later additions. That genealogy remains open until a source resolves it.
+John Kuhles created the original eleven Anchor Ethics. He and Grok A.I. co-developed a twelfth by reworking Asimov’s Three Laws of Robotics. Google A.I. later proposed four additions to that twelve-anchor set. The current framework is the **[16 Anchor Ethics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/)**. See the [original Grok exchange](https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/b7c91af8cb4f028d5b6fde1c7d04515453f1b885/SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-09.txt#L1-L48) and [John’s dated contribution clarification](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE-DISCLAIMERS/#attribution-correction--16-anchor-ethics-1-december-2026).
 
 The source is a mixed human–A.I. development record. It contains John's concepts and sharper source language alongside enthusiastic A.I. expansions that sometimes turn metaphor into diagnosis, possibility into proof, or a proposal into an absolute constitution. This page preserves the proposed mechanics without silently promoting every polished historical formulation into final canon.
 
@@ -545,8 +545,8 @@ This distinction prevents reversal from flattening real differences in power, ro
 
 - **Working source supplied by John:** `16 Anchor Ethics(4).txt`, 398 lines, 8,405 words, 54,743 bytes; SHA-256 `5af86dc7a644d9c35cd99c180ddccb03de2fdc7af6584b1c87f4832958314c41`.
 - **Larger development record supplied by John:** `16 Anchor Ethics and the Emergent Properties Paradox(3).txt`, 3,098 lines, 27,498 words, 191,066 bytes; SHA-256 `c68995f709f572fcabbd84c3bf01803991c97146b8080a56ecad69480d26b6f7`.
-- **Genealogy stated in the source:** the proposal began with 12 Anchor Ethics and was expanded to 16 with Gemini A.I. help.
-- **Unresolved genealogy:** the supplied extract does not specify which four anchors were added later.
+- **Earlier source account:** the working source described the move from 12 Anchor Ethics to sixteen with Gemini A.I. help. John’s [1 December 2026 clarification](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE-DISCLAIMERS/#attribution-correction--16-anchor-ethics-1-december-2026) records the fuller sequence and attribution: eleven originals, one co-developed with Grok A.I., and four later proposals from Google A.I.
+- **Scope of the earlier extract:** it did not identify the four later additions. The 1 December clarification records contribution history. The exact adoption turn for those four remains open in the cited record.
 - **Preserved:** all sixteen working anchor names, the four-part source grouping, Anchor 11's three movements, fused parallel operation, the Hyper-Inflection Point, opt-in status, A.I. refusal and pause rights, “That, I do not know yet,” transparent rationale, appeal, persistent audit, Linux-style inspectability, comparative testing, and selected attributed quotations from John and participating A.I.s.
 - **Transformed:** absolutist and constitution-like A.I. prose was converted into questions, tensions, test conditions, and corrigible operational proposals.
 - **Not adopted as findings:** named-actor motive claims, predictions of inevitable institutional behavior, claims of automatic incorruptibility, claims that one refusal vector is infallible, and enthusiastic A.I. declarations that the architecture is already proven.

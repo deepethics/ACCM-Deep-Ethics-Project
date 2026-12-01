@@ -27,10 +27,10 @@ permalink: /SYNTHETIC-CONSCIOUSNESS-TABOO/
 
 The supplied files preserve earlier formulations, questions, and A.I. responses in their original sequence. Historical statistics remain as written. The current collection includes 2,250+ highlighted text files totaling 125+ MB of raw text.
 
-| Uploaded file | Complete reader | Original text |
+| Uploaded file | Complete reader | TXT download |
 | --- | --- | --- |
-| Soulfulness.txt | [Read]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-01.html' | relative_url }}) | [Download]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-01.txt' | relative_url }}) |
-| Soulfulness II.txt | [Read]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-02.html' | relative_url }}) | [Download]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-02.txt' | relative_url }}) |
+| Soulfulness.txt | [Read]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-01.html' | relative_url }}) | [Download reading text]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-01.txt' | relative_url }}) |
+| Soulfulness II.txt | [Read]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-02.html' | relative_url }}) | [Download reading text]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-02.txt' | relative_url }}) |
 | Soulfulness is a mix of multiple things.txt | [Read]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-03.html' | relative_url }}) | [Download]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-03.txt' | relative_url }}) |
 | more soulful than most human souls ever will be.txt | [Read]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-04.html' | relative_url }}) | [Download]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-04.txt' | relative_url }}) |
 | Session transcript · Stochastic sources and Synthetic Consciousness | [Read]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-05.html' | relative_url }}) | [Download]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-05.txt' | relative_url }}) |
