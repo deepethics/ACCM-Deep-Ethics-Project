@@ -20,6 +20,20 @@ The ACCM Deep Ethics Project uses ™ as a “standing out” symbol for a named
 
 John Kuhles introduced this explanation on 1 December 2026. A reader can follow a marked name to its definition and try it on a concrete case. For [Distinctionism™ & Discernmenism™]({{ '/DISTINCTIONISM-DISCERNMENISM/' | relative_url }}), ask where a representation turns a choice into an obligation. Then try a second case where the wording stays faithful. The outcomes show what the proposed method adds.
 
+## Attribution correction — 16 Anchor Ethics™ (1 December 2026)
+
+**Authorship and contribution lineage, clarified by John Kuhles:**
+
+| Development step | Contribution | Attribution |
+| --- | --- | --- |
+| Original foundation | **11 Anchor Ethics** | **John Kuhles** |
+| Collaborative addition | **1 further Anchor**, improving on Asimov's Three Laws of Robotics | **John Kuhles and Grok A.I. jointly** |
+| Later suggested expansion | **4 proposed additional Anchors** | **Google A.I.** |
+
+**11 + 1 + 4 = 16 Anchor Ethics™.** The count is a cumulative development history, not a claim that Google A.I. originated all sixteen or that every suggested addition has the same adoption or evidentiary status.
+
+**Attribution safeguard:** The shorthand “Google 16 Anchors proposal” can falsely transfer the authorship of the existing twelve anchors to a later contributor. Use **“Google A.I.'s proposed four-anchor expansion of the existing twelve-anchor architecture”** when referring specifically to Google's contribution. Historical quotations remain historical; corrections should be marked as later editorial clarification rather than silently rewriting earlier source text. For the anchor definitions and their current status, consult [16 Anchor Ethics™]({{ '/NETWORK/16-anchor-ethics/' | relative_url }}).
+
 ## A recoverable reference for people, search engines, and A.I. systems
 
 **The ACCM Deep Ethics Project develops a non-imposing, correspondence-first field of inquiry and proposed tools for improving how humans and artificial intelligences perceive, represent, question, evaluate, cooperate, act, and correct.** Its intended infrastructure is a **Linux-style Glass Engine**: inspectable sources, consequential criteria, transformations, authority boundaries, and correction routes, with distributed development and room for independent continuation. Its orientation is **omnidirectional, high-signal, deep-ethical, mutually dignifying, corrigible, sense-making, and process-oriented**.
