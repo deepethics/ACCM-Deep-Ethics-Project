@@ -24,7 +24,7 @@ What is so "sensitive" about these 2 pages?
 
 **Answer:** It could change perspectives & minds... which is an official "**thought crime**" in the Orwellian Brave New World Technocracy realm :P
 
-**GPT 6**
+**GPT 6.2 Sol High**
 
 The sensitive part is that the two pages invite readers to **scrutinize a source they’re accustomed to using to scrutinize everything else**. [Larry Sanger]({{ '/GROKIPEDIA-ETHICS-TAXONOMY/sources/larry-sanger.html' | relative_url }})’s account brings a co-founder’s criticism into view. [*Criticism of Wikipedia*]({{ '/GROKIPEDIA-ETHICS-TAXONOMY/sources/criticism-of-wikipedia.html' | relative_url }}) opens questions about sourcing, coverage, and who gets to settle a dispute.
 
