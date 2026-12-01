@@ -27,6 +27,10 @@ A simple example: criticizing some unsafe cars, with evidence, while appreciatin
 
 
 
+## Which Anchor Ethics are current?
+
+The current framework is called **[16 Anchor Ethics™]({{ '/NETWORK/16-anchor-ethics/' | relative_url }})**. If you see “12 Anchor Ethics” in an older source or an A.I. summary, that wording comes from an earlier stage of the framework. John Kuhles’s original eleven became twelve when he and Grok A.I. co-developed a robotics-related Anchor. Google A.I. later proposed four additions. In **[27+12]({{ '/CORE/27-PLUS-12/' | relative_url }})**, the twelve are inquiry stages. See [Core Disclaimers for the source history]({{ '/CORE-DISCLAIMERS/#attribution-correction--16-anchor-ethics-1-december-2026' | relative_url }}).
+
 ## Who this is mainly for
 
 The ACCM Deep Ethics Project is not designed for people who want celebrity gossip, football news, or tabloid chatter. It is mainly for people working on high-stakes controversies, or living with their consequences, where the actual question, evidence, qualifiers, and competing risks can be lost. Those controversies are partly framed as gossip, a camp fight, or a label about the person who raised it, in order to bypass scrutiny. The scrutiny includes the claim, the frame, the people and systems judging it, and this project’s own treatment of it.
@@ -151,7 +155,7 @@ Five moves. None of them requires you to agree with the project.
 4. Apply the same check to your own side.
 5. If nothing is wrong, say so. A manufactured caution is not rigor.
 
-The longer instruments, the 27, the 12, the 10+1, the proposed 16 anchors, stay behind this door. They are BETA. They are not a rank, not a belief, and not a requirement.
+The longer instruments include the **[27 correspondence obstructions and 12 inquiry stages]({{ '/CORE/27-PLUS-12/' | relative_url }})**, the **[10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }})**, and the proposed **[16 Anchor Ethics™]({{ '/NETWORK/16-anchor-ethics/' | relative_url }})**. These BETA instruments are available to explore at your own pace.
 
 ## What this page will not do
 

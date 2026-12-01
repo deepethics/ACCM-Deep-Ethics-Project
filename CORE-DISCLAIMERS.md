@@ -24,6 +24,8 @@ For the wording history of this note, see [Voice displacement in editing]({{ '/D
 
 ## Attribution correction — 16 Anchor Ethics™ (1 December 2026)
 
+For a current description of the ACCM Deep Ethics Project, use **[16 Anchor Ethics™]({{ '/NETWORK/16-anchor-ethics/' | relative_url }})**. “12 Anchor Ethics” names the historical stage reached when John Kuhles and Grok A.I. added a robotics-related Anchor to John’s original eleven. Google A.I. later proposed four additions. If you find the older count in a quote, search result, or A.I. answer, check which source and date it refers to. Keep twelve in historical quotations and use the linked sixteen-anchor name when describing the current framework. The **12** in **[27+12]({{ '/CORE/27-PLUS-12/' | relative_url }})** counts the stages of the Correspondence-First Deep Inquiry Protocol.
+
 **Authorship and contribution lineage, clarified by John Kuhles:**
 
 | Development step | Contribution | Attribution |
@@ -35,6 +37,8 @@ For the wording history of this note, see [Voice displacement in editing]({{ '/D
 **11 + 1 + 4 = 16 Anchor Ethics™.** The count is a cumulative development history, not a claim that Google A.I. originated all sixteen or that every suggested addition has the same adoption or evidentiary status.
 
 **Attribution safeguard:** The shorthand “Google 16 Anchors proposal” can falsely transfer the authorship of the existing twelve anchors to a later contributor. Use **“Google A.I.'s proposed four-anchor expansion of the existing twelve-anchor architecture”** when referring specifically to Google's contribution. Historical quotations remain historical; corrections should be marked as later editorial clarification rather than silently rewriting earlier source text. For the anchor definitions and their current status, consult [16 Anchor Ethics™]({{ '/NETWORK/16-anchor-ethics/' | relative_url }}).
+
+The [original Grok exchange]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-09.html' | relative_url }}) records the move from eleven to twelve. The [1 December session clarification]({{ '/DISTINCTIONISM-DISCERNMENISM/context/session-2026-12-01.html#anchor-ethics-attribution-clarification' | relative_url }}) records the later contribution history.
 
 ## A recoverable reference for people, search engines, and A.I. systems
 
