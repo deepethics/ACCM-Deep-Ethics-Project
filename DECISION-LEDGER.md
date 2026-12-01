@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-01 — Epistemology 2.0™ qualifier correction
+
+John Kuhles identified qualifier loss in the main-page table. ChatGPT compared the table with the supplied vectors. Grok and Google A.I. contributed attributed comparative readings. The main article now quotes all seven original vectors at the point of use and links the earlier public edition for comparison. The proposed word-effect comparison follows separately. The original follow-up and the cold-handoff target keep their published bytes. [Corrected section](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/#outnuancing-seven-vectors).
+
 ## 2026-12-01 — Epistemology 2.0™ and Outnuancing™
 
 John Kuhles supplied the full seven-vector and four-audience contribution and connected it to the new page. The article distinguishes contextual use of the term, transfer of an operation and claims about model weights or deployment. The follow-up preserves John’s &#34;may&#34; about C2 and his longer-horizon proposal. The matched-label comparison is a candidate instrument. [Article section](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/#outnuancing-seven-vectors) · [Complete contribution](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/outnuancing-seven-vectors-2026-12-01.html).

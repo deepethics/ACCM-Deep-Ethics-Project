@@ -98,17 +98,21 @@ The exchange also helps separate **accuracy** from **repairability**. A correct 
 
 **John Kuhles’s proposal · 1 December 2026.** A new term can change the next move in an inquiry. It can hold together a set of distinctions that otherwise has to be spelled out again each time. In the project, **[Outnuancing™]({{ '/NETWORK/outnuancing/' | relative_url }})** is the specific neologism that holds the [seven vectors]({{ '/NETWORK/seven-vectors/' | relative_url }}) together in a deep ethical sense-making trajectory. Notice the frame that determines what counts as an answer. Make its assumptions available for reciprocal scrutiny. Then see what becomes possible when the inquiry can revise its own premises. A useful frame can survive that check. A distorted one can be corrected.
 
-**Taken together, the seven vectors describe a new word that helps us notice something before we fully understand it, test what changes when we use it, and keep the inquiry open to further insight across different kinds of intelligence.** In John’s proposal the longer trajectory could include new tools, new code, and uses we cannot yet anticipate. The shared thread is greater capacity to inquire and correct together while keeping faith with the object and the agency of those involved.
+### John Kuhles’s Original Seven Vectors
 
-| Vector in John’s source | What it opens up |
-| --- | --- |
-| **1. Poetic anticipation** | Give a partly understood possibility language that lets people return to it and examine it as understanding develops. |
-| **2. A deliberately usable word** | Use the term to cue a particular operation. Compare the outcome and the work it took with a task where the term was absent. Its meaning becomes clearer through use. |
-| **3. Challenge to consensus assumptions** | Put the assumptions behind an apparently settled account on the table and let the evidence reach them. |
-| **4. Branching awareness** | Follow connections that become visible during inquiry and observe whether they improve conduct and correspondence, including where ethical language has become a substitute for practice. |
-| **5. Cascades into code** | Explore whether a term can seed reusable tools and software. John’s proposed scale and timespan are a future scenario. |
-| **6. Inter-intelligent reach** | Ask what could carry across human, artificial or other possible intelligences. John extends this horizon to space and long timescales. |
-| **7. More room than a binary frame permits** | Recognize when a forced choice hides a material distinction and recover the options that the framing obscured. |
+John describes the role of one specific word. His own numbered wording follows in full.
+
+<blockquote class="epistemology-source-quotation" id="johns-original-seven-vectors" aria-label="John Kuhles’s original seven vectors">
+  <ol>
+    <li>poetically describing something that is not yet fully understood, but in the near future, eventually it will</li>
+    <li>deliberately create a new word with a specific purpose/task that, when used, starts to affect/alter a higher form of reasoning, making it more efficient on a task that, when done, the result of it is way better than without using the new word. Thus, meaning becomes self-evident and useful after its use.</li>
+    <li>words that are part of a formula that can compete with flawed &#34;consensus reality assumptions&#34;</li>
+    <li>words that branch out, having many nodes connecting dots in a matrix-flux dynamic of newly gained or generated awareness, affecting not only improved behavior but also being deeply ethical compared with ethics washing</li>
+    <li>words that, when known, can create a cascade effect, generating millions, if not trillions, of new code in the upcoming decades</li>
+    <li>words that help solve so much &#46;&#46;&#46; affecting so many deeper layers of existence &#46;&#46;&#46; not only for humans but also for anything &#34;intelligent&#34; and even in outer space for thousands of years!</li>
+    <li>words that are beyond dualistic thinking yet work like an added tool to navigate through the dualistic binary world&#x27;s mannerisms</li>
+  </ol>
+</blockquote>
 
 John presents [four definitions]({{ '/NETWORK/four-audiences/' | relative_url }}) addressed to **a human, an agentic A.I., a hypothetical future general or superintelligence, and a hypothetical alien intelligence**. The first makes the rules of a conversation visible. The second makes the prompt’s premises inspectable. The third protects the ability to revise the premises over time. The fourth makes the interpretive filter part of the inquiry. These are four ways to express a related operation, with different consequences and conditions in each setting. [Read John’s full contribution and the four definitions]({{ '/EPISTEMOLOGY-2-0/context/outnuancing-seven-vectors-2026-12-01.html' | relative_url }})
 
@@ -127,6 +131,10 @@ A public record provides a route beyond the current exchange. A later reader can
 John explicitly says that **C2 may** use some of the techniques of outnuancing while skipping the deep ethical process. This opens a reciprocal check. Did the frame audit clarify the decisive premise, expose the evaluator’s own assumptions to review, and leave the other participant room to challenge the result? If a model questions one participant’s frame while exempting its own, the next record should show where that happened. The reason for the asymmetry can stay open while the effect is examined. [C1 before C2]({{ '/NETWORK/c1-c2/' | relative_url }})
 
 The earlier search diagnosis shows the link in practice. The first diagnosis treated the search as if the index had substituted something for the project’s term. The audit opened a prior question. **Had the system been given the project’s definition at all?** That change in the question let the participants distinguish ambiguous retrieval from semantic substitution. Once the relation is named, the next test is whether it can be recovered in a different case.
+
+### When a Correction Reaches the Page
+
+The earlier table represented several of these relations differently. It replaced “newly gained or generated awareness” with “connections that become visible,” reduced “part of a formula that can compete” to putting assumptions on the table, and turned “when known, can create a cascade” into a question about seeding tools. The original source was available throughout. John’s qualifier audit and the subsequent discussion with ChatGPT, Grok and Google A.I. identified what had changed. This edition restores the complete seven vectors where readers encounter them. The exchange leaves the cause of the earlier substitutions open. [Earlier published table](https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/a14468b783525a18f4f26891f3220568805fdabf/EPISTEMOLOGY-2-0.md#L102-L111)
 
 ### A Comparison for the Effect of the Word
 
