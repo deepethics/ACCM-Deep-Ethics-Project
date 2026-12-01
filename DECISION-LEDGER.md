@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-01 — Prediction Signature, SyRI and the WGS follow-up
+
+John Kuhles connected qualifiers, non-imposition, and the authority to classify an objection. The Epistemology 2.0™ update links all seven original vectors to their proposed inquiries and adds a hypothetical Prediction Signature. VCRAS™ adds the 15-field SyRI case and follows notice and correction through the WGS implementation record. Cognitive Warfare identifies the separate question of who determines whether a challenge is heard. The court finding, official response, later legal safeguards, implementation evidence and open questions retain distinct statuses. [Epistemology 2.0™]({{ '/EPISTEMOLOGY-2-0/#prediction-signature' | relative_url }}) · [VCRAS™]({{ '/VCRAS/#syri-wgs-case' | relative_url }}) · [Cognitive Warfare]({{ '/COGNITIVE-WARFARE/#classification-and-the-right-to-challenge' | relative_url }}).
+
 ## 2026-12-01 — Epistemology 2.0™ qualifier correction
 
 John Kuhles identified qualifier loss in the main-page table. ChatGPT compared the table with the supplied vectors. Grok and Google A.I. contributed attributed comparative readings. The main article now quotes all seven original vectors at the point of use and links the earlier public edition for comparison. The proposed word-effect comparison follows separately. The original follow-up and the cold-handoff target keep their published bytes. [Corrected section](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/#outnuancing-seven-vectors).

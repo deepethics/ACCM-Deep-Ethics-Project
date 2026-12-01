@@ -442,6 +442,22 @@ The [documented naming-policy case on Superintelligence]({{ '/SUPERINTELLIGENCE/
 
 John's [stadium invitation]({{ '/SUPERINTELLIGENCE/#stadium-invitation' | relative_url }}) also matters here. An invitation to notice specific useful contributions can change a shared attention pattern and keep people available for cooperation. Its voluntary character preserves agency. In the [**1888 Method™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/) intelligence-properties field, perception, discrimination, relation, judgment, coordination and correction can then work on contributions that sustained fault-finding might otherwise leave unused.
 
+<a id="classification-and-the-right-to-challenge"></a>
+
+## Classification and the right to challenge it
+
+**1 December 2026 · A question for investigation.** John Kuhles proposes that Asymmetric Grace can become part of cognitive warfare **if** unequal scrutiny is used to shape which competing accounts can be heard. An official assessment may receive context and time to be corrected while a critic’s assessment is judged by a label before its evidence is examined. The consequential move is the admission decision itself. Someone decides whether the alternative enters the inquiry. [Asymmetric Grace and Bidirectional Scrutiny]({{ '/NETWORK/asymmetric-grace/' | relative_url }})
+
+| Where power enters | What to examine |
+| --- | --- |
+| **Classification of a person** | What evidence, model, and threshold produced the flag? Did the person learn enough to dispute it while the outcome was still open? |
+| **Classification of an objection** | Who decided whether a competing account deserved to be heard? Which label, evidentiary burden, or procedural rule governed that decision? Could the classifier’s own framing be challenged? |
+| **After notice** | Did a warranted correction change the classification, reach the people using it, and govern the next comparable case? Record the effect and the evidence for intent separately. |
+
+The Dutch **SyRI** judgment establishes the first kind of opacity. The court could not verify how the decision tree worked and questioned how a person could defend themselves against a report. A competing legal assessment nevertheless reached court and changed the State’s course. The judgment and the government response leave open whether the authorities used second-order classification to exclude challengers. The [15-field case and 2026 WGS follow-up]({{ '/VCRAS/#syri-wgs-case' | relative_url }}) preserve that boundary and follow the correction into the questions of individual notice, downloadable copies, and downstream use. [SyRI judgment, §§ 6.59 and 6.89–6.90](https://www.uitspraken.nl/uitspraak/rechtbank-den-haag/civiel-recht/civiel-recht-overig/bodemzaak/ecli-nl-rbdha-2020-1878) · [Dutch government response](https://zoek.officielebekendmakingen.nl/kst-17050-593.html)
+
+**John shares his models of the future without imposing anything on anyone.** An affected person’s freedom to decline carries different stakes from a setting in which a model can support an action that binds them. A [Prediction Signature]({{ '/EPISTEMOLOGY-2-0/#prediction-signature' | relative_url }}) lets others inspect a proposed future and follow what later happened. In an institutional case, the scrutiny also has to reach who can act on the model, who can contest its framing, and when a correction could matter.
+
 ## Questions that can change the next move
 
 ### Official concepts and operations

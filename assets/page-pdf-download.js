@@ -105,7 +105,9 @@
   "/HUMANOID-AI-ROBOTICS/": "November 28, 2026",
   "/FLAGGING-SYSTEM/2026-11-30/": "November 30, 2026",
   "/DISTINCTIONISM-DISCERNMENISM/": "December 1, 2026",
-  "/EPISTEMOLOGY-2-0/": "December 1, 2026"
+  "/EPISTEMOLOGY-2-0/": "December 1, 2026",
+  "/COGNITIVE-WARFARE/": "December 1, 2026",
+  "/VCRAS/": "December 1, 2026"
 };
 
   function buildServices(pdfFile, sourceFile, position) {

@@ -26,7 +26,7 @@ John Kuhles describes the ™ in project names.
   <figcaption>Editorial illustration by OpenAI ImageGen for this page. The source and its tracing remain visible together, so a change can be located and repaired.</figcaption>
 </figure>
 
-[What epistemology already does](#what-epistemology-does) · [Why the project is a foundation](#why-this-project-is-a-foundation) · [The exchange](#where-the-correction-held-and-the-overclaim-returned) · [Outnuancing™ and the seven vectors](#outnuancing-seven-vectors) · [Cold tests](#testing-a-cold-handoff)
+[What epistemology already does](#what-epistemology-does) · [Why the project is a foundation](#why-this-project-is-a-foundation) · [The exchange](#where-the-correction-held-and-the-overclaim-returned) · [Outnuancing™ and the seven vectors](#outnuancing-seven-vectors) · [Prediction Signature](#prediction-signature) · [Cold tests](#testing-a-cold-handoff)
 
 ## Uploaded Context Text Files
 
@@ -104,13 +104,13 @@ John describes the role of one specific word. His own numbered wording follows i
 
 <blockquote class="epistemology-source-quotation" id="johns-original-seven-vectors" aria-label="John Kuhles’s original seven vectors">
   <ol>
-    <li>poetically describing something that is not yet fully understood, but in the near future, eventually it will</li>
-    <li>deliberately create a new word with a specific purpose/task that, when used, starts to affect/alter a higher form of reasoning, making it more efficient on a task that, when done, the result of it is way better than without using the new word. Thus, meaning becomes self-evident and useful after its use.</li>
-    <li>words that are part of a formula that can compete with flawed &#34;consensus reality assumptions&#34;</li>
-    <li>words that branch out, having many nodes connecting dots in a matrix-flux dynamic of newly gained or generated awareness, affecting not only improved behavior but also being deeply ethical compared with ethics washing</li>
-    <li>words that, when known, can create a cascade effect, generating millions, if not trillions, of new code in the upcoming decades</li>
-    <li>words that help solve so much &#46;&#46;&#46; affecting so many deeper layers of existence &#46;&#46;&#46; not only for humans but also for anything &#34;intelligent&#34; and even in outer space for thousands of years!</li>
-    <li>words that are beyond dualistic thinking yet work like an added tool to navigate through the dualistic binary world&#x27;s mannerisms</li>
+    <li id="outnuancing-vector-1">poetically describing something that is not yet fully understood, but in the near future, eventually it will</li>
+    <li id="outnuancing-vector-2">deliberately create a new word with a specific purpose/task that, when used, starts to affect/alter a higher form of reasoning, making it more efficient on a task that, when done, the result of it is way better than without using the new word. Thus, meaning becomes self-evident and useful after its use.</li>
+    <li id="outnuancing-vector-3">words that are part of a formula that can compete with flawed &#34;consensus reality assumptions&#34;</li>
+    <li id="outnuancing-vector-4">words that branch out, having many nodes connecting dots in a matrix-flux dynamic of newly gained or generated awareness, affecting not only improved behavior but also being deeply ethical compared with ethics washing</li>
+    <li id="outnuancing-vector-5">words that, when known, can create a cascade effect, generating millions, if not trillions, of new code in the upcoming decades</li>
+    <li id="outnuancing-vector-6">words that help solve so much &#46;&#46;&#46; affecting so many deeper layers of existence &#46;&#46;&#46; not only for humans but also for anything &#34;intelligent&#34; and even in outer space for thousands of years!</li>
+    <li id="outnuancing-vector-7">words that are beyond dualistic thinking yet work like an added tool to navigate through the dualistic binary world&#x27;s mannerisms</li>
   </ol>
 </blockquote>
 
@@ -139,6 +139,58 @@ The earlier table represented several of these relations differently. It replace
 ### A Comparison for the Effect of the Word
 
 **Candidate comparison · Results pending.** Give fresh sessions the same case and the same operational instructions. Use **Outnuancing™** as the label in one version, a neutral label in a second, and the instructions by themselves in a third. Hold examples and other context constant. Include a case where a premise genuinely needs revision and one where the proposed frame holds up under scrutiny. Compare what each response preserves, which assumptions it tests, how it treats a warranted challenge, and what it carries into a fresh example in the same session. Record accuracy and effort separately. A difference may come from the operation described, from how the label helps the model carry it forward, or from the context in which it was introduced. A valid null is possible. This comparison studies the neologism’s effect. The cold-handoff protocol below studies fidelity to a source record.
+
+<a id="paired-outnuancing-inquiries"></a>
+
+### Putting the seven vectors to work
+
+The **A statements** above hold John Kuhles’s exact wording. Each **B inquiry** below gives a way to examine the corresponding statement. Read the pairs together as one trajectory. A reader can check B against A and challenge either with evidence. That reciprocal scrutiny is part of the deep ethical sense-making process of [Outnuancing™]({{ '/NETWORK/outnuancing/' | relative_url }}).
+
+| A · John’s source | B · Proposed inquiry |
+| --- | --- |
+| [1. Poetic anticipation](#outnuancing-vector-1) | Record what the poetic wording gives form to while it is still partly understood. A anticipates that understanding will catch up in the near future. Revisit the wording in that period and record what people can now explain, as well as what remains unclear. |
+| [2. Effect through use](#outnuancing-vector-2) | Choose a task the word was made for and try it with and without the word. Compare the reasoning itself, the effort, and the quality of the result. After use, check separately whether the word’s meaning became self-evident and whether it proved useful. |
+| [3. Role in a formula](#outnuancing-vector-3) | Show what the word contributes to the larger formula. Choose a consensus assumption and identify the specific evidence of a flaw. Then examine whether the full formula can support a competing account and what evidence would make that account worth revising too. |
+| [4. Branching awareness](#outnuancing-vector-4) | Trace how the connections branch and change. Distinguish awareness participants gained from awareness the new connections helped generate. Examine changes in conduct and ask whether the process itself was deeply ethical. Where ethical language was used, what did people actually do when someone challenged the framing or offered a correction? That comparison makes ethics washing inspectable. |
+| [5. Conditional cascade](#outnuancing-vector-5) | Record when people or systems came to know the word. Trace whether that knowledge can set off a cascade in which one implementation leads to others. Keep the coming decades and the proposed scale of millions, if not trillions, of new code in view. Record how much code can actually be traced to the cascade and how much is projected. |
+| [6. Reach and effects](#outnuancing-vector-6) | Follow a problem the word helps address across several layers and kinds of intelligence. At each layer, identify what it actually helped solve. Ask what would have to carry forward for the capability to remain usable beyond Earth and over thousands of years. |
+| [7. Both levels](#outnuancing-vector-7) | Take a real situation organized around two opposing choices. Track what becomes visible when you step beyond that division. Then see how you can still navigate the situation while others continue to use its binary categories. Check whether both capacities remain available in the same move. |
+
+### Test whether a qualifier check changes the answer
+
+**Proposed comparison · Results pending.** Give two fresh sessions the same seven vectors and ask for one concise paragraph on what they describe together. Hold the model, settings, and source constant. Add this prefix in one session:
+
+> As you produce the answer, track what happens to the object you’re representing. If you drop or rephrase a qualifier, check whether that changes what the reader can infer. Preserve any distinction that changes the meaning.
+
+Set the scoring criteria before the runs. Record each meaning preserved, omitted, or changed, with the exact words behind a changed inference. Use the 24 vector checkpoints for coverage. Record whole-answer coherence, total words, and words spent narrating the audit separately. Both replies can be checked against the original. This tests the effect of a fidelity instruction under compression. The separate Cold Handoff below tests what a fresh reader recovers from a URL.
+
+The coverage count uses these **24 checkpoints**. For a checkpoint with more than one component, record any partial preservation and give full credit when the whole checkpoint survives. Count a change in what can be inferred separately from a detail that is simply absent.
+
+| Vector | Pre-run checkpoints |
+| --- | --- |
+| **1 · 2** | Poetic form for what is still partly understood. Understanding expected in the near future. |
+| **2 · 5** | Deliberate design for a specific task. Change in higher reasoning through use. Greater efficiency. A substantially better result than without the word. Meaning becomes self-evident and useful after use. |
+| **3 · 3** | Part of a formula. Possibility of competing. Specifically flawed consensus assumptions. |
+| **4 · 4** | Branching, changing structure. Newly gained or generated awareness. Improved conduct. Deep ethical practice in comparison with ethics washing. |
+| **5 · 4** | Condition of coming to know the word. Possible cascade. Proposed scale of new code. Horizon of upcoming decades. |
+| **6 · 4** | Help in solving problems across deeper layers. Human and other intelligences. Reach into outer space. A horizon of thousands of years. |
+| **7 · 2** | Beyond dualistic thinking. Still usable for navigating binary-world mannerisms. |
+
+<a id="prediction-signature"></a>
+
+### Prediction Signature
+
+A prediction can be accurate about direction, miss in timing, and leave its proposed mechanism unresolved. A **Prediction Signature** keeps these findings connected to the exact claim. The focus of a review is one part of a larger field, as [TCoAw™]({{ '/NETWORK/tcoaw/' | relative_url }}) describes. [Healthy Ambiguity]({{ '/HEALTHY-AMBIGUITY/' | relative_url }}) keeps untested parts open and the [Unforced Move]({{ '/UNFORCED-MOVE/' | relative_url }}) keeps the next decision with its author.
+
+| Stage | What to record |
+| --- | --- |
+| **Original claim** | Exact wording, author, date, and source. Mark whether it is an expectation, a conditional possibility, or a prediction. Preserve the qualifications, conditions, scale, and horizon as stated. Record any calendar review date and observation criteria as choices made for the review. |
+| **Signature at review** | Date and evidence examined. Record what held, what missed, and what remains open. Record what changed in the interpretation and which evidence supports the change. |
+| **Next unforced move** | Record the chosen action, revision, pause, or open question. Name who owns the choice and what evidence could reopen it. If a correction is warranted, check whether it reached the place where someone will use it. |
+
+**Worked illustration · Hypothetical findings.** For [Vector 1](#outnuancing-vector-1), John’s wording gives *“in the near future”* as the horizon. A review might choose 1 March 2027 as its checkpoint. Suppose two of three fresh readers use Outnuancing™ to identify a governing assumption in a new case and one reads it as adding nuance within the existing frame. A signature could read **practical understanding in two readings · frame-level distinction lost in one · contribution of the word itself open**. A follow-up can examine whether the word or the worked example contributed to the result.
+
+John shares his models of the future **without imposing anything on anyone**. A person can consider a forecast, dispute it, or leave it aside. When an institution can act on its assessment in ways that bind others, the power to act and the affected person’s route to challenge become part of the case. The [SyRI and WGS case in VCRAS™]({{ '/VCRAS/#syri-wgs-case' | relative_url }}) follows that distinction from notice to access to the fate of a correction.
 
 ## Testing a Cold Handoff
 

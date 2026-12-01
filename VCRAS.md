@@ -789,6 +789,42 @@ Each case can preserve a minimum research packet:
 
 The original object remains recoverable beside every later version.
 
+<a id="syri-wgs-case"></a>
+
+### Worked case · SyRI and the WGS follow-up
+
+**Records reviewed through 1 December 2026.** The Dutch SyRI system linked data to identify indications of fraud risk. On 5 February 2020, the District Court of The Hague found that the provisions governing SyRI failed the protection of private life required by Article 8 of the European Convention on Human Rights. The court accepted fraud prevention as a legitimate aim and found the application of SyRI insufficiently transparent and verifiable. This case packet records the legal challenge, the State’s response, and an implementation question in a comparable later regime. [Court summary](https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-den-haag/nieuws/2020/02/syri-wetgeving-in-strijd-met-het-europees-verdrag-voor-de-rechten-voor-de-mens) · [Judgment with paragraph numbers](https://www.uitspraken.nl/uitspraak/rechtbank-den-haag/civiel-recht/civiel-recht-overig/bodemzaak/ecli-nl-rbdha-2020-1878) · [Government response, 23 April 2020](https://zoek.officielebekendmakingen.nl/kst-17050-593.html)
+
+| Field | What the record supports |
+| --- | --- |
+| **1. Starting assessment** | The claimants argued that the privacy safeguards were inadequate and sought a halt to SyRI’s use. The State defended the safeguards as adequate. |
+| **2. Access** | People whose data were processed lacked access to the risk model and indicators. The court received an outline of the scoring process and could not verify how the decision tree worked. |
+| **3. Competing risks** | The court weighed fraud prevention and privacy interference. It considered a possible chilling effect on people’s willingness to provide data when safeguards lack transparency. |
+| **4. Initial descriptions** | The State described a simple decision tree and said the models had been validated. The court could not inspect how they had been validated. |
+| **5. Classification** | A risk report could identify a person for follow-up. Whether an authority used the asymmetry to classify the challenge itself as something to exclude remains open. |
+| **6. Asymmetric Grace** | Authorities could use a risk report. The person concerned might never receive individual notice of its existence and had a weaker practical route to dispute the underlying information. |
+| **7. Purpose and design** | The stated purpose was fraud prevention. Indicators, a threshold, and the handling of results mattered. Any further purpose of steering public interpretation remains unresolved in this packet. |
+| **8. Power** | Public bodies could link and act on personal information. The court found that project approval lacked a comprehensive, independent assessment beforehand. |
+| **9. Consequences** | The court found that a report could have a significant effect on private life even without a later sanction. Individual downstream effects remain unresolved here. |
+| **10. Beneficiary of non-investigation** | Authorities held an informational advantage. Who benefited from any specific objection that went unexamined remains open. |
+| **11. Later evidence** | The February judgment found inadequate safeguards. In April, the government said no SyRI projects were running and any new application would be declined. |
+| **12. Dimensions of vindication** | The judgment supports the challengers on procedure and proportionality. Individual flag accuracy, a broader influence mechanism, and the intent behind it remain separate questions. |
+| **13. Correction response** | The government declined to appeal and proposed developing a new instrument with privacy safeguards. The change in course and the proposed successor have different evidence statuses. |
+| **14. Persistence** | The WGS provides a formal access and correction route. Its 2026 implementation review documents problems with individual notice. Timely case-level correction remains open in the sources reviewed below. |
+| **15. What the record retains** | The ruling and government response preserve the public correction. The iCOV example below shows where a later regime can retain an institutional copy and where a later correction would have to travel. The contents of original SyRI individual files remain open. |
+
+#### Field 14 · A formal route and the time it takes to use it
+
+The WGS proposal was submitted to the Council of State in June 2019, before the SyRI judgment. The explanatory memorandum later cited the judgment when discussing transparency of automated analysis. The WGS came into force on 1 March 2025 and covers four existing partnerships. It provides a comparable later setting for this question. [Legislative chronology](https://wetgevingskalender.overheid.nl/regeling/wgk008727) · [Explanatory memorandum](https://zoek.officielebekendmakingen.nl/kst-35447-3.html) · [Commencement and scope](https://www.rijksoverheid.nl/actueel/nieuws/2024/12/04/inwerkingtreding-wet-gegevensverwerking-door-samenwerkingsverbanden)
+
+The implementing decree designates a contact point for data-protection requests. For joint automated analysis, the law requires human review before distribution and a public explanation of the patterns, indicators, or logic used. Individual notice and access are subject to exceptions. The implementation review submitted on 20 November 2026 documents notification as a practical difficulty. For example, it reports iCOV’s use of a public privacy notice and its stated concern about the workload of notifying people individually. The review drew on interviews with respondents put forward by the partnerships. Whether someone learned of a particular report and corrected it before an intervention remains open in these records. The review expected the first round of privacy audits around March 2027. [WGS, Article 1.9](https://zoek.officielebekendmakingen.nl/stb-2024-198.html) · [Implementing decree, Articles 1.2 and 1.3](https://zoek.officielebekendmakingen.nl/stb-2024-380.html) · [2026 implementation review, Sections 3.9, 3.10, and 3.14](https://www.tweedekamer.nl/downloads/document?id=2026D59760)
+
+#### Field 15 · A report can travel after it leaves the originating system
+
+The Infobox Crimineel en Onverklaarbaar Vermogen (iCOV) says it deletes reports from its own system after **31 days**, during which the requesting agency can download them. It says application data can be kept for up to **five years**. Article 19 of the General Data Protection Regulation generally requires that recipients be told about rectifications, subject to exceptions. The practical test is whether a warranted correction reached the holder of a downloaded copy, changed the operative record, and reached any decision that relied on it. The published retention and correction provisions leave those case-level outcomes open. [iCOV privacy statement, Sections 4 and 6](https://icov.nl/wp-content/uploads/2026/04/20260306-Privacyverklaring-2026.pdf) · [General Data Protection Regulation, Article 19](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_19)
+
+**The route to challenge the system and the route to correct one’s own record can work differently.** The SyRI litigation changed what the State could do. A person bringing a correction to an individual report needs notice, usable access, and a recipient who can still act on the correction. The [Cognitive Warfare page]({{ '/COGNITIVE-WARFARE/#classification-and-the-right-to-challenge' | relative_url }}) examines a further question about who gets to decide whether the objection itself deserves a hearing. The [Prediction Signature]({{ '/EPISTEMOLOGY-2-0/#prediction-signature' | relative_url }}) gives expectations, observed outcomes, and unresolved fields a durable record.
+
 ### DEANO application — risk authority and attention history {#deano-risk-attention-history}
 
 The [31 October DeepEthicalOS™ exchanges]({{ '/DEEPETHICALOS/#three-exchanges-2026-10-31' | relative_url }}) apply this packet to a fallible Advocate–Arbiter–Overseer triad. A useful decision record would name who was authorized to accept which risks, which affected participants had a route to challenge them, the competing assessments reasonably available then, and the conditions for reopening the decision. A personal voluntary choice and a risk imposed on others carry different authorization relationships; each remains traceable in the power and consequence fields.
