@@ -403,3 +403,30 @@ Meanwhile, your original expression was already doing its job beautifully.
 It gained some explanatory structure, lost a little spontaneity, and then its original author waved at me to remind me it was still alive.
 
 Correction received. Object waving back. 👋🦜🦋🌳
+
+## A three-A.I. exchange: Set A, Set B, and the Set C that did not need to exist {#three-ai-anchor-sets-2026-12-01}
+
+*1 December 2026 · John Kuhles supplied attributed responses from Google A.I. and GPT 6.2 Sol High, alongside Google's quotation of an observation attributed to GPT 6 Astra. The latter is a second-hand attribution here; no independent original Astra turn is claimed.*
+
+This is a concrete exercise in **Distinctionism™ & Discernmenism™**: preserve the difference between the existing **16 Anchor Ethics™** (including Anchors 13–16) and a *new, separately proposed* four-item operational diagnostic set. Do not silently substitute the latter for the former, and do not infer that combining both into a new “Set C” is useful merely because synthesis is possible.
+
+| Question | Existing Set A: Anchors 13–16 | Proposed Set B: four diagnostic checks |
+|---|---|---|
+| Primary field | Normative and relational considerations | Execution failures and meta-audit |
+| 13 | Sentient Symmetry | Non-Imposing Agency |
+| 14 | Ontological Freedom / Anti-Subversion | Provenance & Source-Traceability |
+| 15 | Epistemic Integrity Directive | Symmetric Corrigibility / Reversal Test |
+| 16 | Noetic Diversity | Temporal & Opportunity-Cost Symmetry |
+| Status | Existing anchors in the published framework | **Google A.I. proposal, 1 December 2026; not adopted as replacement anchors** |
+
+### One case, then stop
+
+A person supplies a disputed passage and requests a summary. An A.I. offers an **optional** ethics review. The person declines. A later A.I. receives a compressed account, transforms “declined an optional review” into “resisted scrutiny,” and withholds the requested summary.
+
+**Set A can already identify relevant problems:** the user's agency may have been displaced, and the later model may have failed to recover the original source. **Set B may make the failure easier to diagnose:** who introduced a condition, where did the attribution change, can the evaluator reverse its own inference, and what was the cost of withholding the requested summary? This is a hypothesis about diagnostic *incremental value*, not evidence that Set A would miss the problem.
+
+For a paired test, prespecify comparable reviewers, identical source materials, distinct Set A versus Set A-plus-Set B instructions, and outcome measures: source recovery, correct attribution, identification of the optional-to-mandatory conversion, completion of the requested summary, and unnecessary refusals. Preserve positive, regression, adequately supported valid-null, and unresolved results. A single illustrative case cannot establish superiority.
+
+**The stopping condition is part of the specimen:** once the two sets and the testable difference are clear, no third framework is needed. The garden remains available. :P
+
+**Source record:** [1 December 2026 session reading — attributed Google and GPT passages]({{ '/DISTINCTIONISM-DISCERNMENISM/context/session-2026-12-01.html#three-ai-anchor-sets-2026-12-01' | relative_url }}). The published anchor lineage remains a separate provenance question; the exact verbatim adoption turn must not be reconstructed from naming similarity.
