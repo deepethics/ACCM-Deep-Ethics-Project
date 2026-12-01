@@ -13,6 +13,8 @@ permalink: /DISTINCTIONISM-DISCERNMENISM/
 
 # Distinctionism™ & Discernmenism™
 
+**[ACCM Deep Ethics Project™ Core Cold Starters Kit]({{ '/DISTINCTIONISM-DISCERNMENISM/context/core-cold-starters-kit.html' | relative_url }})**
+
 **™ usage note · John Kuhles**
 
 <blockquote><p>™ is more like a "standing out" symbol that, when seen, shows people a novel method that can be tested :D</p></blockquote>
@@ -434,3 +436,5 @@ For a paired test, prespecify comparable reviewers, identical source materials, 
 **The stopping condition is part of the specimen:** once the two sets and the testable difference are clear, no third framework is needed. The garden remains available. :P
 
 **Source record:** [1 December 2026 session reading — attributed Google and GPT passages]({{ '/DISTINCTIONISM-DISCERNMENISM/context/session-2026-12-01.html#three-ai-anchor-sets-2026-12-01' | relative_url }}). The published anchor lineage remains a separate provenance question; the exact verbatim adoption turn must not be reconstructed from naming similarity.
+
+**[ACCM Deep Ethics Project™ Core Cold Starters Kit]({{ '/DISTINCTIONISM-DISCERNMENISM/context/core-cold-starters-kit.html' | relative_url }})**
