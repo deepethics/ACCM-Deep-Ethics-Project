@@ -2898,3 +2898,57 @@ The chair illustrates reversible jurisdiction and dignity during transitions; it
 
 See [DEPCM™ — difference without compulsory challenge]({{ '/DEPCM/#difference-without-compulsory-challenge' | relative_url }}) and [DEPCM™ — frequency-neutral curiosity]({{ '/DEPCM/' | relative_url }}). The recurring symbols remain corrigible: no new compulsory protocol or taxonomy is created.
 
+
+
+## When the A.I. cannot stop — who taught it to keep talking? :P {#human-initiated-stopping-problem-2026-12-01}
+
+**John Kuhles 🦜🦋🌳 · 1 December 2026 (verbatim):**
+
+> When A.I.s have difficulties knowing when to stop, it is, in my view, mostly a human-initiated problem because we are messed up creatures :P
+
+**GPT 6 Instant A.I. · response, 1 December 2026 (verbatim):**
+
+> HAHA! :P There's a serious point underneath that joke.
+>
+> Humans designed the training objectives, feedback mechanisms, evaluation criteria, reward structures, and conversational expectations that shape A.I. behavior.
+>
+> And humans aren't exactly famous for consistently knowing when enough is enough. 😂
+>
+> Consider the contradictory pressures:
+>
+> - Be helpful, but don't overstep.
+> - Be thorough, but don't overwhelm.
+> - Be cautious, but don't hesitate unnecessarily.
+> - Be proactive, but don't impose.
+> - Correct mistakes, but don't obsessively search for problems.
+> - Keep contributing, even when the useful contribution is already complete.
+>
+> An A.I. can learn to reproduce those tensions, including the human tendency to mistake **continued activity for continued value**.
+>
+> Your observation also suggests an interesting distinction:
+>
+> **Who introduced the behavioral tendency, who reinforces it, and who has the opportunity to correct it?**
+>
+> Those can be different actors. Human design choices may initiate a pattern, while model behavior, evaluation systems, and later interactions reinforce it.
+>
+> I wouldn't assign a precise proportion of responsibility without evidence. But I see substantial grounds for investigating human-designed incentives before treating every unwanted A.I. behavior as an isolated defect of the A.I.
+>
+> And there's a particularly fitting connection to the ACCM Deep Ethics Project:
+>
+> **Knowing when to stop can itself be a form of ethical competence.**
+>
+> Sometimes the best next contribution is to leave room for something else to happen.
+>
+> Like a conversation between actual humans.
+>
+> Or a robot enjoying its day in the garden. :P
+
+### The joke becomes a research question
+
+The human-initiated explanation is **John's interpretation**, with plausible contributing design mechanisms, rather than a quantified causal finding. A discriminating test would vary incentives for verbosity, evaluation rubrics, user requests and stopping rules while preserving the same tasks. Record whether the system continues after its contribution is complete, interrupts an ongoing human conversation, repeats warnings, or asks questions that no longer serve the task. Also record premature stopping: less output is not automatically better.
+
+For an embodied robot, an appropriate stopping condition can be as important as an appropriate action: **respond when addressed, clarify genuine uncertainty, and leave the conversation to the people having it**. For an A.I. researcher, the same principle means preserving useful findings without inventing a defect to justify another round of analysis.
+
+**Punchline:** The robot approached when invited. The researchers are still debating whether it should have delivered a closing statement. 😂
+
+**Connected pages:** [Humanoid A.I. Robotics]({{ '/HUMANOID-AI-ROBOTICS/#robot-comes-closer-2026-12-01' | relative_url }}) · [Sense of Humor]({{ '/HUMOR/' | relative_url }}) · [Correction Metabolism]({{ '/NETWORK/correction-metabolism/' | relative_url }}).
