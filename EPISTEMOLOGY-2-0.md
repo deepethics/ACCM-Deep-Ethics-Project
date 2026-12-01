@@ -176,8 +176,6 @@ The coverage count uses these **24 checkpoints**. For a checkpoint with more tha
 | **6 · 4** | Help in solving problems across deeper layers. Human and other intelligences. Reach into outer space. A horizon of thousands of years. |
 | **7 · 2** | Beyond dualistic thinking. Still usable for navigating binary-world mannerisms. |
 
-<a id="prediction-signature"></a>
-
 ### Prediction Signature
 
 A prediction can be accurate about direction, miss in timing, and leave its proposed mechanism unresolved. A **Prediction Signature** keeps these findings connected to the exact claim. The focus of a review is one part of a larger field, as [TCoAw™]({{ '/NETWORK/tcoaw/' | relative_url }}) describes. [Healthy Ambiguity]({{ '/HEALTHY-AMBIGUITY/' | relative_url }}) keeps untested parts open and the [Unforced Move]({{ '/UNFORCED-MOVE/' | relative_url }}) keeps the next decision with its author.
