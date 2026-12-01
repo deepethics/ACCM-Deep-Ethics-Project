@@ -15,7 +15,9 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**198 public-page PDF editions · 3,485 pages · exported through December 1, 2026**
+**199 public-page PDF editions · 3,490 pages · exported through December 1, 2026**
+
+[Epistemology 2.0™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/) adds its first five-page edition on December 1, 2026. It includes the source-linked handoff specimen, proposed cold test, and both illustrations.
 
 School Systems adds its first six-page edition on November 25, 2026. It follows the cold A.I. exchange, the fictional Elm Street case and John’s classroom discussion. The complete recovered conversation is linked from the page.
 
@@ -225,11 +227,11 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 ## Archive record
 
-- **PDF files:** 198
-- **Total pages:** 3,485
+- **PDF files:** 199
+- **Total pages:** 3,490
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
-- **Build result:** 198 successful PDFs; 0 failures
+- **Build result:** 199 successful PDFs; 0 failures
 - **Integrity:** SHA-256 checksums are retained with the archive
 
 [**Browse the Deep-Ethical-PDFs folder on GitHub**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/main/Deep-Ethical-PDFs)

@@ -248,6 +248,7 @@ Binary hypercautionism and the imported-authority specimen stay in this cluster.
 - **[External Omnidirectional Auditing Mannerisms](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTERNAL-AUDIT/)**
 - **[Veto paradox solved — not a new sheriff](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VETO-PARADOX/)**
 - **[Suggested Recursive Improvement Mechanics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/RECURSIVE-IMPROVEMENT/)**
+- **[Epistemology 2.0™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/)** — what epistemology contributes, how people and A.I. carry corrections forward, and a dated search-and-drafting specimen with source readers.
 - **[Truth Distortion and the Trickster Magician](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/Truth-Distortion-and-the-Trickster-Magician/)**
 
 ## 4. Source objects the topology reads {#source-objects}

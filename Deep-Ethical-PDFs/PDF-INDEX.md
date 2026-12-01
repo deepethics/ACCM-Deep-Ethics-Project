@@ -1,6 +1,6 @@
 # ACCM Deep Ethics Project — Public PDF Index
 
-**Public pages exported:** 198
+**Public pages exported:** 199
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -68,6 +68,7 @@
 | [Due Process for Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS/) | [DUE-PROCESS-FOR-ETHICS.pdf](DUE-PROCESS-FOR-ETHICS.pdf) | `DUE-PROCESS-FOR-ETHICS.md` |
 | [Ego Police](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EGO-POLICE/) | [EGO-POLICE.pdf](EGO-POLICE.pdf) | `EGO-POLICE.md` |
 | [Emergent — Which Properties Are We Harnessing?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EMERGENT/) | [EMERGENT.pdf](EMERGENT.pdf) | `emergent.md` |
+| [Epistemology 2.0™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/) | [EPISTEMOLOGY-2-0.pdf](EPISTEMOLOGY-2-0.pdf) | `EPISTEMOLOGY-2-0.md` |
 | [Ethical Blind Spots](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-BLIND-SPOTS/) | [ETHICAL-BLIND-SPOTS.pdf](ETHICAL-BLIND-SPOTS.pdf) | `ETHICAL-BLIND-SPOTS.md` |
 | [Ethical Pragmatism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/) | [ETHICAL-PRAGMATISM.pdf](ETHICAL-PRAGMATISM.pdf) | `ETHICAL-PRAGMATISM.md` |
 | [Expanding vs Flattening](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPANDING-VS-FLATTENING/) | [EXPANDING-VS-FLATTENING.pdf](EXPANDING-VS-FLATTENING.pdf) | `EXPANDING-VS-FLATTENING.md` |

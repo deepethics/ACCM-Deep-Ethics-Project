@@ -149,7 +149,7 @@ Comparable to what Linus Torvalds did with the Linux project: usable by hyper-pr
 <a id="g19"></a>
 ### G19 — Make the case for Deep Ethical Epistemology V2.0
 
-Make the case for why it differs from current epistemology. The case is not finished on this page.
+The working proposal has a dedicated page, [Epistemology 2.0™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/). It explains what the older traditions contribute and follows a dated exchange to see which corrections survived the next task.
 
 <a id="g20"></a>
 ### G20 — Explain **[TCoAw](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/)** and opaque black-box issues

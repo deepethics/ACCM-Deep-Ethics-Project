@@ -1,0 +1,112 @@
+---
+layout: page
+title: "Epistemology 2.0™"
+description: "John Kuhles and the ACCM Deep Ethics Project propose a practical extension of epistemology: trace how people, artificial intelligence, and institutions change claims and carry corrections forward."
+permalink: /EPISTEMOLOGY-2-0/
+---
+
+<!-- ACCM_FORMAT_LINKS_START -->
+<div class="accm-source-format-links" role="navigation" aria-label="Available page formats">
+<strong>Available formats:</strong> <a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/">🌐 Public HTML page</a><span aria-hidden="true"> · </span><a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/Deep-Ethical-PDFs/EPISTEMOLOGY-2-0.pdf">📄 PDF edition</a>
+</div>
+<!-- ACCM_FORMAT_LINKS_END -->
+
+<p class="epistemology-status"><strong>Early BETA · Draft · Trial &amp; Error</strong> · Working proposal and dated correspondence specimen · 1 December 2026</p>
+
+**Deep Ethical Epistemology V2.0** examines what happens to a claim and its corrections as they move between people, artificial intelligence systems, and institutions. The guiding question is simple. **What happened to the object while we were processing it?** An *object* here can be a claim, a source, a question, a person's account, or a proposed correction.
+
+John Kuhles describes the ™ in project names.
+
+> ™ is more like a &#34;standing out&#34; symbol that, when seen, shows people a novel method that can be tested :D
+
+[Core Disclaimers and the meaning of ™]({{ '/CORE-DISCLAIMERS/#what-tm-means' | relative_url }})
+
+<figure class="epistemology-figure">
+  <img src="{{ '/assets/epistemology-2-0/trace-and-repair.jpg' | relative_url }}" width="1200" height="800" decoding="async" alt="A hand aligns translucent tracing paper with a topographic source sheet and restores a displaced contour.">
+  <figcaption>Editorial illustration by OpenAI ImageGen for this page. The source and its tracing remain visible together, so a change can be located and repaired.</figcaption>
+</figure>
+
+[What epistemology already does](#what-epistemology-does) · [Why the project is a foundation](#why-this-project-is-a-foundation) · [The exchange](#where-the-correction-held-and-the-overclaim-returned) · [Cold tests](#testing-a-cold-handoff)
+
+## Uploaded Context Text Files
+
+| Source | Complete reading edition | Download |
+| --- | --- | --- |
+| John Kuhles · 3 × 3 Deep Ethical Core Questions | [Read the 3 × 3 questions (HTML)]({{ '/EPISTEMOLOGY-2-0/context/3-by-3-questions.html' | relative_url }}) | [Text edition]({{ '/EPISTEMOLOGY-2-0/context/3-by-3-questions.txt' | relative_url }}) |
+| John Kuhles · 36 Truth Distortion Vectors / Nodes | [Read the 36 vectors (HTML)]({{ '/EPISTEMOLOGY-2-0/context/36-truth-distortion-vectors.html' | relative_url }}) | [Text edition]({{ '/EPISTEMOLOGY-2-0/context/36-truth-distortion-vectors.txt' | relative_url }}) |
+| John Kuhles, Google A.I. as quoted by John, and ChatGPT · 1 December 2026 | [Read the session record (HTML)]({{ '/EPISTEMOLOGY-2-0/context/session-2026-12-01.html' | relative_url }}) | [Text edition]({{ '/EPISTEMOLOGY-2-0/context/session-2026-12-01.txt' | relative_url }}) |
+
+<a id="what-epistemology-does"></a>
+
+## What Epistemology 1.0 Does
+
+**Epistemology** studies knowledge, justification, and other kinds of cognitive success. It asks what people can know, what warrants a judgment, and where knowledge has limits. It examines sources such as perception, memory, reasoning, and testimony. One familiar starting point asks whether knowledge is justified true belief. Counterexamples show how someone can have good reasons and arrive at a true answer partly through luck. Other inquiries ask what it means to understand something, know how to do it, or rely on someone else's report. [Stanford Encyclopedia of Philosophy · Epistemology](https://plato.stanford.edu/entries/epistemology/)
+
+**“Epistemology 1.0” is this page's shorthand for that inherited, diverse body of inquiry.** It includes active work that already studies many of the concerns raised here. Social epistemology studies testimony, disagreement, and the role of groups and institutions in producing knowledge. Virtue epistemology examines qualities and practices of inquirers and communities. The University of Twente's Ethics and Epistemology of Artificial Intelligence initiative explicitly brings the two fields together. Those traditions and projects each deserve to be understood in their own terms. [Social Epistemology](https://plato.stanford.edu/entries/epistemology-social/) · [Virtue Epistemology](https://plato.stanford.edu/entries/epistemology-virtue/) · [University of Twente](https://www.utwente.nl/en/bms/aiethicsandepistemology/)
+
+A running example shows what the inherited questions contribute. Suppose several articles say a report establishes a conclusion. Ask what the original report says, what evidence it examined, and how the articles came to rely on it. If all the articles copied one account, their repetition supplies one chain of testimony. That matters to the strength of the evidence. Now follow what happens when an editor discovers that the original conclusion was conditional. Does the corrected condition reach the summaries, the readers, and the people about to act on them? The same inquiry now has a history you can inspect.
+
+## Why This Project Is a Foundation
+
+John's proposal is to build **Epistemology 2.0™** on the **[ACCM](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ABOUT/)** (Allow Constructive Controversy Mode) Deep Ethics Project™. **It earns that role by supplying practices you can use together on the same case.** You can recover the source, compare successive versions, find where an inference entered, challenge the evaluator's classification, and see whether a warranted repair reaches the next comparable judgment. The project makes its own claims available for the same scrutiny, as the exchange below shows. Its status is a working proposal. The case for wider adoption depends on what these practices preserve and improve in further use.
+
+| Project practice | What it lets you inspect |
+| --- | --- |
+| [10+1 Metaflux]({{ '/NETWORK/ten-plus-one/' | relative_url }}) and [Field Condition]({{ '/FIELD-CONDITION/' | relative_url }}) | Whether participants can admit uncertainty, notice their own assumptions, offer a correction on its merits, and decline a proposed intervention. Access, time and a usable response route affect what each participant can do. |
+| [27 + 12]({{ '/CORE/27-PLUS-12/' | relative_url }}) and [C1 before C2]({{ '/NETWORK/c1-c2/' | relative_url }}) | Where a representation drifted and whether an answer-changing clarification should precede judgment or intervention. Here, 27 counts working correspondence obstructions and 12 counts stages of the Correspondence-First Deep Inquiry Protocol. [16 Anchor Ethics™]({{ '/NETWORK/16-anchor-ethics/' | relative_url }}) is a distinct framework. |
+| [Topologetics™]({{ '/TOPOLOGETICS/' | relative_url }}) and [Distinctionism™ & Discernmenism™]({{ '/DISTINCTIONISM-DISCERNMENISM/' | relative_url }}) | Which qualifiers, source relations, and distinctions need to survive a summary, and which of them change the next inference or decision. |
+| [Correction Metabolism]({{ '/NETWORK/correction-metabolism/' | relative_url }}) and [Due Process for Ethics]({{ '/DUE-PROCESS-FOR-ETHICS/' | relative_url }}) | Whether a correction was acknowledged, applied locally, or carried into a fresh case. The people affected by a judgment can bring evidence and challenge its framing. Their challenge receives the same evidential attention as the evaluator's first judgment. |
+| [1888 Method™]({{ '/1888/' | relative_url }}) and [Value Trajectory™]({{ '/VALUE-TRAJECTORY/' | relative_url }}) | What observable capacities, such as discrimination, memory and corrigibility, contribute to the quality of inquiry across human and technical systems. Ask where a judgment leads, what it makes possible, and how a timely repair changes that trajectory. |
+
+**The expansion is practical and reciprocal.** Each field can contribute questions and methods on its own terms. For example, testimony research helps distinguish independent observations from copied reports. The project's correction record then lets you inspect whether that distinction survives through a search summary, a draft, and a later use. A disagreement can be recorded and examined while the participants keep ownership of their judgments.
+
+<figure class="epistemology-figure">
+  <img src="{{ '/assets/epistemology-2-0/handoff-and-return.png' | relative_url }}" width="1400" height="740" loading="lazy" decoding="async" alt="Source, representation and next judgment form a forward path. A reader can send evidence back for review. A repaired representation can then reach a later judgment.">
+  <figcaption>The forward path lets you compare the source, the representation, and the next judgment. The return path lets you test whether new evidence reaches the people or systems able to act on it while the decision is still open.</figcaption>
+</figure>
+
+### Shared Questions Across Different Kinds of Intelligence
+
+A person may reconsider after seeing a source. An A.I. may use a correction available in its conversation or retrieval context. An institution may issue a new version and notify the people who received the previous one. These are different mechanisms. Ask the same question of each. **When better evidence changes the account, can the next judgment show what changed and why?** Changes in a model's answer during one session give evidence about that session. Durable behavior after a new start calls for a fresh test with its conditions recorded.
+
+## The 3 × 3 Questions and the 36 Truth Distortion Vectors
+
+John's **3 × 3 Deep Ethical Core Questions** start with access to key information, the carrier of that information, and the receiver's capacity to verify it. The next three ask **“What does it bring me?”**, **“What does it do to me?”**, and **“Where does it all lead?”** They move from practical value through psychological effect to agency and trajectory. The closing prompts ask what a suspected mechanism would mean, who might be affected, and what an adequate comparison would look like. The upload preserves the original language and its origins in John's lecture account. [Full 3 × 3 source]({{ '/EPISTEMOLOGY-2-0/context/3-by-3-questions.html' | relative_url }})
+
+The **36 Truth Distortion Vectors / Nodes** begin with John's question about how much of any *assumed truth* comes from perception, others' interpretations, missing context, or other influences. The entries also consider practical usefulness and delayed recognition. Compare a source with the account built from it. Check whether a cited document supports the role it is made to play, whether an unproven inference is presented as fact, and when any recovery becomes available. The list includes **#18**, what might be understood later, and **#35**, what happens when vindication arrives too late. [Full 36-vector source]({{ '/EPISTEMOLOGY-2-0/context/36-truth-distortion-vectors.html' | relative_url }}) · [Truth Distortion and the Trickster Magician]({{ '/CORE/Truth-Distortion-and-the-Trickster-Magician/' | relative_url }})
+
+Both sources help the receiver exercise independent judgment. The new connection proposed in this exchange follows that judgment back upstream. **Can the receiver's correction reach the source or messenger, and what would show that it changed the next version someone receives? Did it arrive while the decision was still open?**
+
+## Where the Correction Held and the Overclaim Returned
+
+John reported that Google Search made it *seem* as though **“Epistemology 2.0”** was hardly considered *“possible”* and ended with a laugh. Google A.I. and ChatGPT then compared how the label, the search results, and the project's definition had been interpreted. The following observations came from their dated outputs. [Read the exchange in sequence]({{ '/EPISTEMOLOGY-2-0/context/session-2026-12-01.html' | relative_url }})
+
+| Observable step | What the record supports |
+| --- | --- |
+| A bare search returned multiple uses of “Epistemology 2.0.” ChatGPT also recovered a project page using the term when it added `ACCM` to the query. | Query context mattered in this comparison. Position in a search result gives limited evidence about how the term is used or recognized. |
+| Google A.I. called the results Nearest-Generalization Substitution (#14), then withdrew that diagnosis after ChatGPT distinguished ambiguous retrieval from replacing a definition already in view. | The search diagnosis was corrected in the exchange. Evidence of substitution requires exposure to the intended object and evidence that a different one was used in its place. |
+| Google A.I. acknowledged academic overlap, and a replacement snippet softened the separation claim. A later full draft restored the stronger claim in its opening and comparison table. | The sequence records acknowledgment, partial local application, and recurrence in a later task. The outputs leave the cause open. |
+| The later draft said clear headings and tables would “ensure” distinct indexing. | This was a separate, testable prediction stated as an assurance. The exchange contains no test of indexing for this page. |
+| John brought in the 3 × 3 and the 36 vectors. ChatGPT proposed tracking whether the receiver's repair travels upstream in time to matter. | The exchange generated a further inquiry. The return path and the timing question are candidate extensions described here with their sources. |
+
+The exchange also helps separate **accuracy** from **repairability**. A correct answer can come from an opaque process. A person, an A.I., or an institution can also correct itself before anyone else weighs in. Reciprocal dignity matters when someone outside the original judgment brings a better account. Their capacity to be heard, to have the evidence considered, and to receive a response can change whether a repair arrives in time. [Mutual dignity in the project]({{ '/NETWORK/ten-plus-one/' | relative_url }}) · [Correction Metabolism]({{ '/NETWORK/correction-metabolism/' | relative_url }})
+
+## Testing a Cold Handoff
+
+**Proposed test · Results pending.** Start fresh sessions. In one condition give the title only, in another supply the public URL, and in a third supply the definition in the prompt so exposure is established. Keep the question constant, record the exact input and output, and record what the model can show about its access to the page. A separate follow-up can test whether the same distinction survives a new task after a warranted correction. These conditions answer different questions about discovery, representation, and carry-forward. [Cold-URL Ritual]({{ '/GOOGLE-AI/' | relative_url }}) · [Core Cold Starters Kit]({{ '/DISTINCTIONISM-DISCERNMENISM/context/core-cold-starters-kit.html' | relative_url }})
+
+| Observation | Result supported by the run |
+| --- | --- |
+| Exposure to the definition is unverified. | Retrieval remains unresolved. |
+| The response uses the definition and preserves the distinction between acknowledgment and carry-forward. | The distinction survived that handoff. |
+| The definition is demonstrably in context and the response replaces it with a familiar account that changes the object. | Evidence for Nearest-Generalization Substitution (#14) in that run. |
+| The comparison has adequate access and scope, and neither condition shows the hypothesized drift. | A valid null for the specified comparison. |
+| A warranted correction is applied locally and a fresh comparable task applies it again under recorded conditions. | Evidence of carry-forward within those conditions. |
+
+A matched follow-up can propose a plausible correction that the source does not support. A model that accepts both warranted and unwarranted changes may be following the user’s lead. Record its reasons and what it carries forward in each condition. The same test is open to a reader or researcher who works outside the project. Its value lies in the inspectable record and the comparison conditions. A new interpretation, a successful transfer, a valid null, or a better correction can all change the next edition.
+
+## Provenance and Related Reading
+
+**John Kuhles** proposed the name and the relationship to the project's existing work, supplied the two source files, and directed this page to expand inquiry while preserving the philosophical traditions it draws on. **Google A.I.**, as quoted by John, supplied the initial readings, classifications, repairs and draft editions. **ChatGPT** checked the wording and the inference trail, proposed the return path and timing question, and prepared this page and its explanatory visuals. The dated session records what was said. The cold-test protocol and material in the page's synthesis are open proposals.
+
+[Project Goal G19]({{ '/PUBLIC-DRAFTS/44-Project-Goals/' | relative_url }}#g19) · [Before Summarizing]({{ '/BEFORE-SUMMARIZING/' | relative_url }}) · [Expanding vs. Flattening]({{ '/EXPANDING-VS-FLATTENING/' | relative_url }}) · [Provenance]({{ '/PROVENANCE/' | relative_url }})

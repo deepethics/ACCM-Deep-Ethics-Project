@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-01 — Epistemology 2.0™
+
+John Kuhles proposed the name and the extension of epistemology, supplied the 3 × 3 and 36-vector sources, and directed the project to preserve earlier traditions on their own terms. Google A.I. contributed attributed readings and draft revisions. ChatGPT recovered the correction sequence, proposed timing and return-path checks, and prepared the article, source readers and illustrations. The dated specimen and proposed cold test have separate evidence statuses. [Epistemology 2.0™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/).
+
 ## 2026-12-01 — Distinctionism™ & Discernmenism™
 
 John Kuhles supplied the title and clarified that “requires” points to a condition of the PQCE™ process. GPT developed the working definitions, published the 21-turn chronological session reader, and diagrammed the candidate cascade. The dated Gemini and DeepSeek replies establish recurrence of a framing shift. Transmission remains unresolved. [Page]({{ '/DISTINCTIONISM-DISCERNMENISM/' | relative_url }}).

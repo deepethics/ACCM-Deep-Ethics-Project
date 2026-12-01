@@ -81,6 +81,7 @@ ADDITIONS = [
     ("Meta-PDFs", f"{BASE}/META-PDFS/", "META-PDFS.pdf", "meta-pdfs.md"),
     ("Mutual Fate", f"{BASE}/MUTUAL-FATE/", "MUTUAL-FATE.pdf", "MUTUAL-FATE.md"),
     ("Neolingo", f"{BASE}/NEOLINGO/", "NEOLINGO.pdf", "neolingo.md"),
+    ("Epistemology 2.0™", f"{BASE}/EPISTEMOLOGY-2-0/", "EPISTEMOLOGY-2-0.pdf", "EPISTEMOLOGY-2-0.md"),
     ("Neural Ethics", f"{BASE}/NEURAL-ETHICS/", "NEURAL-ETHICS.pdf", "NEURAL-ETHICS.md"),
     ("OmbudsEthics", f"{BASE}/OMBUDSETHICS/", "OMBUDSETHICS.pdf", "OMBUDSETHICS.md"),
     ("Validation Paradox", f"{BASE}/VALIDATION-PARADOX/", "VALIDATION-PARADOX.pdf", "VALIDATION-PARADOX.md"),

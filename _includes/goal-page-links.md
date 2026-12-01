@@ -2,7 +2,7 @@
 
 The sentence is the goal. It is not a link. The goals are deliberately unnumbered. Numbering them 01–44 would collide with the page routes below.
 
-The numbers after it are pages that goal can go to. A goal can have more than one. The same number always means the same page. These numbers are not the [44 goals](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/). The sixteen anchors now have a dedicated conceptual-proposal page derived from the supplied source; the seven quotations, Epistemology V2.0, and the nine questions still do not have their own pages. No number opens a reconstructed list without a supplied source.
+The numbers after it are pages that goal can go to. A goal can have more than one. The same number always means the same page. These numbers are not the [44 goals](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/). The sixteen anchors now have a dedicated conceptual-proposal page derived from the supplied source; [Epistemology 2.0™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/) has a dedicated working page; the seven quotations and the nine questions still do not have their own stand-alone project pages. No number opens a reconstructed list without a supplied source.
 
 ### Page numbers {#page-numbers}
 
@@ -97,7 +97,7 @@ Using Official Public Available Top-down Authoritarian Contradictions, Paradoxes
 
 Deploying ACCM Deep Ethics Project DeepEthical.ai Agentics to look for "Viral Videos" of Top A.I. Experts warning about the race towards A.G.I./ASI, then use the video transcript to offer our daily analyses on the site & video report! [18.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-TREND-WATCH/) [11.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEAR-AI/)
 
-Making a case for Deep Ethical Epistemology V2.0: why it is different from the current epistemology. [19.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/uncertainty/) [31.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/Truth-Distortion-and-the-Trickster-Magician/) [10.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/) [43.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CANONICAL-SOURCES/CANONICAL/questions-perspectives-theories-and-hypotheses/Canonical%20Ground%20Zero%20Moment%20ACCM%20Deep%20Ethics%20Project/)
+Making a case for [Deep Ethical Epistemology V2.0](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/): why it is different from the current epistemology. [19.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/uncertainty/) [31.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/Truth-Distortion-and-the-Trickster-Magician/) [10.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/) [43.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CANONICAL-SOURCES/CANONICAL/questions-perspectives-theories-and-hypotheses/Canonical%20Ground%20Zero%20Moment%20ACCM%20Deep%20Ethics%20Project/)
 
 Explaining TCoAw™ and how to deal with opaque black-box issues in A.I. [20.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/) [13.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/latent-space/) [08.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMAN-INSECURITY/)
 
