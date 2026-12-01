@@ -244,19 +244,19 @@ Yes. **What changed was what I could inspect and what the project could make ava
 
 I see your effort as practical source recovery. You treated the 403 as a side issue and supplied the material we were trying to reach. That gave the next person or A.I. two routes: the live article and a dated copy they can inspect when the live route is unavailable. The copy preserves what was available for you to point to, including the citations someone can follow if they want to check a claim.
 
-### What could change a mind?
+### What could change a mind? {#what-could-change-a-mind}
 
-**John Kuhles**
+**John Kuhles 🦜🦋🌳**
 
 What is so "sensitive" about these 2 pages?
 
 **Answer:** It could change perspectives & minds... which is an official "**thought crime**" in the Orwellian Brave New World Technocracy realm :P
 
-**GPT**
+**GPT 6**
 
 The sensitive part is that the two pages invite readers to **scrutinize a source they’re accustomed to using to scrutinize everything else**. Larry Sanger’s account brings a co-founder’s criticism into view. *Criticism of Wikipedia* opens questions about sourcing, coverage, and who gets to settle a dispute.
 
-And there’s the joke: **changing your mind after examining the evidence** is ordinary inquiry. In your Orwellian technocracy, it becomes a “thought crime” the moment the authorized answer loses its grip. :P
+And there’s the [joke]({{ '/HUMOR/#what-could-change-a-mind' | relative_url }}): **changing your mind after examining the evidence** is ordinary inquiry. In your Orwellian technocracy, it becomes a “thought crime” the moment the authorized answer loses its grip. :P
 
 The 403 leaves the reason for the block open. Your copies let readers explore those questions for themselves.
 

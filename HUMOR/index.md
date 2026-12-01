@@ -10,6 +10,22 @@ permalink: /HUMOR/
 </div>
 <!-- ACCM_FORMAT_LINKS_END -->
 
+## What could change a mind? {#what-could-change-a-mind}
+
+**John Kuhles 🦜🦋🌳**
+
+What is so "sensitive" about these 2 pages?
+
+**Answer:** It could change perspectives & minds... which is an official "**thought crime**" in the Orwellian Brave New World Technocracy realm :P
+
+**GPT 6**
+
+The sensitive part is that the two pages invite readers to **scrutinize a source they’re accustomed to using to scrutinize everything else**. [Larry Sanger]({{ '/GROKIPEDIA-ETHICS-TAXONOMY/sources/larry-sanger.html' | relative_url }})’s account brings a co-founder’s criticism into view. [*Criticism of Wikipedia*]({{ '/GROKIPEDIA-ETHICS-TAXONOMY/sources/criticism-of-wikipedia.html' | relative_url }}) opens questions about sourcing, coverage, and who gets to settle a dispute.
+
+And there’s the [joke]({{ '/DISTINCTIONISM-DISCERNMENISM/#what-could-change-a-mind' | relative_url }}): **changing your mind after examining the evidence** is ordinary inquiry. In your Orwellian technocracy, it becomes a “thought crime” the moment the authorized answer loses its grip. :P
+
+The 403 leaves the reason for the block open. Your copies let readers explore those questions for themselves.
+
 <a id="17-million-lines-2026-11-29"></a>
 
 ## 17 million lines of code — the unintended joke :P
