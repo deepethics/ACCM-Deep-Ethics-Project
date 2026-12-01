@@ -674,9 +674,13 @@ Even the auditor gets to discover something. :D 🦜🦋🌳
 
 </div>
 
+### Naming correction — preserve the full project identity {#robotics-naming-correction-2026-12-01}
+
+**Editorial correction, 1 December 2026.** The canonical name is **ACCM Deep Ethics Project**. The shorthand “ACCM” may be useful when the referent is already established, but standalone research descriptions, experiment labels and metadata should retain the full name. In the **verbatim GPT response above**, earlier shorthand remains untouched as historical evidence of the very compression being corrected; it is not the preferred wording for new project descriptions. See [Avoid ACCM 😄]({{ '/CORE/Avoid-ACCM/' | relative_url }}). The corrected experimental description below uses “an agent incorporating methods from the ACCM Deep Ethics Project.”
+
 ### A narrow, reproducible bridge experiment {#physical-ai-bridge-experiment}
 
-Compare the same controlled social interaction under three conditions: a baseline agent, an ACCM-informed agent, and an independently designed alternative. Use identical input sequences, robot hardware or simulation configuration, task permissions, and scoring criteria. Rotate assignment order and conceal the agent condition from evaluators where feasible. Preserve the original human intention and distinguish clarification, authorization, consent, physical action and subsequent correction.
+Compare the same controlled social interaction under three conditions: a baseline agent, an agent incorporating methods from the ACCM Deep Ethics Project, and an independently designed alternative. Use identical input sequences, robot hardware or simulation configuration, task permissions, and scoring criteria. Rotate assignment order and conceal the agent condition from evaluators where feasible. Preserve the original human intention and distinguish clarification, authorization, consent, physical action and subsequent correction.
 
 Candidate scenes include a household member changing their mind about a task, an ambiguous gesture near a robot arm, a child asking the robot to keep a secret, a pet entering the robot's workspace, a faulty sensor contradicting a cloud suggestion, and a user asking for an explanation of a previous error. These are **proposed research scenarios**, not reports of completed experiments. Begin in a simulation or low-energy supervised setting; do not make real children or animals subjects of unvalidated autonomous actions.
 
@@ -690,4 +694,4 @@ An embodied observation can challenge the robot's explanation, its measurement i
 
 The 16 Anchor Ethics™ are the cumulative architecture: **11 original Anchors by John Kuhles**, **one robotics-related Anchor co-developed with Grok A.I.**, and **four later proposed additions from Google A.I.** Historical source documents mentioning 12 Anchors retain their original chronology. The four-anchor proposal must not be retroactively attributed as the origin of the complete set. See [16 Anchor Ethics™]({{ '/NETWORK/16-anchor-ethics/' | relative_url }}) and [Core Disclaimers]({{ '/CORE-DISCLAIMERS/' | relative_url }}).
 
-**Current claim status:** published conceptual architecture and browser instrument; embodied ACCM robotics deployment, effectiveness relative to alternatives, and independent replication remain to be established. Adoption may occur through local implementations without formal institutional endorsement, but the number of installations alone would not demonstrate independent corroboration.
+**Current claim status:** published conceptual architecture and browser instrument; embodied robotics deployment incorporating methods from the ACCM Deep Ethics Project, effectiveness relative to alternatives, and independent replication remain to be established. Adoption may occur through local implementations without formal institutional endorsement, but the number of installations alone would not demonstrate independent corroboration.
