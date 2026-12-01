@@ -16,7 +16,7 @@ date: 2026-11-04
 
 ## What ™ means here {#what-tm-means}
 
-The ACCM Deep Ethics Project uses ™ as a “standing out” symbol for a named method, concept, or tool. It helps readers find the definition, see what is distinct about the proposal, and test what it adds.
+<blockquote><p>™ is more like a "standing out" symbol that, when seen, shows people a novel method that can be tested :D</p></blockquote>
 
 John Kuhles introduced this explanation on 1 December 2026. A reader can follow a marked name to its definition and try it on a concrete case. For [Distinctionism™ & Discernmenism™]({{ '/DISTINCTIONISM-DISCERNMENISM/' | relative_url }}), ask where a representation turns a choice into an obligation. Then try a second case where the wording stays faithful. The outcomes show what the proposed method adds.
 
