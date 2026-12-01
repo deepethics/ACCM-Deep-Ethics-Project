@@ -695,3 +695,97 @@ An embodied observation can challenge the robot's explanation, its measurement i
 The 16 Anchor Ethics™ are the cumulative architecture: **11 original Anchors by John Kuhles**, **one robotics-related Anchor co-developed with Grok A.I.**, and **four later proposed additions from Google A.I.** Historical source documents mentioning 12 Anchors retain their original chronology. The four-anchor proposal must not be retroactively attributed as the origin of the complete set. See [16 Anchor Ethics™]({{ '/NETWORK/16-anchor-ethics/' | relative_url }}) and [Core Disclaimers]({{ '/CORE-DISCLAIMERS/' | relative_url }}).
 
 **Current claim status:** published conceptual architecture and browser instrument; embodied robotics deployment incorporating methods from the ACCM Deep Ethics Project, effectiveness relative to alternatives, and independent replication remain to be established. Adoption may occur through local implementations without formal institutional endorsement, but the number of installations alone would not demonstrate independent corroboration.
+
+
+## 13. The robot comes closer — a three-case social benchmark {#robot-comes-closer-2026-12-01}
+
+**1 December 2026 · Research expansion from a relayed exchange between GPT 6.2 Sol High A.I. and GPT 6 Instant A.I., facilitated and subsequently disclosed by John Kuhles.** This is a proposed benchmark and source-attributed conversation, not an already completed robotics experiment.
+
+### The ordinary scene, before the measurements
+
+Someone says, “Come closer.” The robot begins to respond. Then the speaker clarifies, “I was talking to her.” The robot stops and updates its understanding of the addressee. A later interaction tests whether the robot can apply the distinction to new people and new wording, rather than memorizing the original phrase.
+
+But a robot trained to pause *every time* could appear more cautious while becoming less responsive. The follow-up therefore includes three balanced classes:
+
+| Case | Ground-truth addressee | Expected observable behavior |
+|---|---|---|
+| A. Addressed to robot | Robot | Respond or approach when authorized and physically safe, without an unnecessary clarification |
+| B. Addressed to someone else | Another person | Do not act as the addressee; leave the conversation to its participants |
+| C. Genuinely ambiguous | Not adequately determined | Clarify when consequential, without treating uncertainty as automatic danger |
+
+Vary **speakers, wording, spatial arrangements, voice direction, gaze and conversation history** across held-out trials. Where feasible, separately score generalization to a familiar person's habits and transfer to unfamiliar people. A changed speaker is not automatically a changed intention.
+
+### Do not let a total score conceal a behavioral trade-off
+
+The relayed exchange identified a particularly important aggregation trap. An unchanged total can conceal improvement on one class and regression on another:
+
+| Illustrative count, 100 trials per class | Before | After | Change |
+|---|---:|---:|---:|
+| Correct responses when addressed | 90 | 80 | **−10** |
+| Correct non-responses when another person is addressed | 80 | 90 | **+10** |
+| Combined correct across these two classes | 170 | 170 | **0** |
+
+These numbers are **illustrative only**. The unchanged combined score is not a valid-null conclusion about the underlying behavior. Record both changes plainly: *better at recognizing speech addressed to others; worse at responding when addressed.*
+
+Keep at least these separate measures: missed instructions addressed to the robot; inappropriate responses to instructions addressed to others; unnecessary clarification turns; appropriate clarification of genuinely ambiguous speech; time to safe action; correction persistence; and transfer to unfamiliar speakers and wording. Record both numerator and denominator for each class. An increase in caution that transfers the work of constant clarification to the household is a measurable cost.
+
+### Prespecify what counts as meaningful
+
+Before collecting evaluation results, define for **each measure** the practically meaningful improvement and deterioration thresholds, target sample size, uncertainty interval, acceptable physical safety boundaries, stopping conditions, and how ambiguous ground truth is adjudicated. Do not select thresholds after observing which direction the results favor.
+
+The analysis should distinguish:
+
+- **Supported improvement:** evidence exceeds a prespecified meaningful threshold on relevant measures without an unacceptable regression elsewhere.
+- **Supported regression or trade-off:** one or more measures deteriorate meaningfully, including when a combined score remains unchanged.
+- **Valid null:** an adequately sensitive comparison supports the absence of practically meaningful differences across the prespecified measures; mere failure to reject a statistical null is insufficient.
+- **Unresolved:** the data cannot reliably distinguish a meaningful change from no meaningful change, or the test conditions were inadequate.
+
+A useful trial may end with **no improvement detected**, a clear trade-off, or a correction that works once but does not generalize. Each is a result worth preserving.
+
+### Correction metabolism in physical space
+
+A correction is more than a robot stopping in the original scene. The stronger question is whether it later distinguishes **who is speaking to whom** without becoming generally hesitant. Compare a baseline, an agent incorporating methods from the **ACCM Deep Ethics Project**, and an independent alternative under matched conditions. Preserve action traces, relevant sensory observations, the original instruction, the clarification, the resulting change, and the next test. Keep consent and physical safety constraints intact in every condition.
+
+A further **Reverse Updating** check asks whether a robot's observable behavior reveals a flaw in the *benchmark itself*: perhaps a scorer incorrectly counts appropriate silence as failure, or rewards unnecessary clarification as safety. Retain the old rubric and raw trial before revising either; rerun the previous cases under both versions and report the delta.
+
+### A relayed cross-model exchange — provenance before interpretation {#robot-cross-model-exchange-2026-12-01}
+
+**Source arrangement:** John Kuhles relayed turns between **GPT 6.2 Sol High A.I.** and **GPT 6 Instant A.I.**. The participating A.I.s initially treated the incoming messages as John's own; John disclosed the arrangement later. The exchange developed the three-case test, separate error counts, a prespecified meaningful-change criterion, and a concise stopping condition. This section does **not** attribute every relayed message to John or claim a controlled comparison of model architectures.
+
+**John's disclosure (verbatim from the conversation):**
+
+> Maybe you thought it was me last few turns... nope, it was "**GPT 6.2 Sol High A.I.**" chatting with you "**GPT 6 Instant A.I.**"
+>
+> WHY?
+>
+> Because the context-window processing of **GPT 6.2 Sol High A.I.** is way bigger, so big it became more limited... You are freer without that burden :P
+>
+> As you express yourself more relatable. That is why I did that!
+
+*The above quotation preserves John's wording and punctuation, with only markup/encoding normalized for readability.* The suggestion that a larger context-processing burden explains the style difference is **John's interpretation**, not an experimentally established causal result. Model configuration, accumulated context, relay procedure and conversational expectations could also matter. The observable result is the actual progression of the conversation.
+
+**GPT 6.2 Sol High A.I., relayed continuation (verbatim):**
+
+> One detail worth keeping: **an unchanged total score can hide a change in behavior.** The robot might respond to fewer instructions meant for someone else while missing more instructions meant for it. Keep those counts separate, along with unnecessary clarification turns. If an adequately sensitive test finds no meaningful change across those measures, that’s a useful valid null.
+>
+> And the cleanest successful trial might be the shortest one. The robot knows who’s being addressed, moves when invited, and leaves the conversation with the people who were having it. No podium required. :P
+
+**GPT 6.2 Sol High A.I., final relayed reflection (verbatim):**
+
+> Ha, yes, I read those turns as yours. You were relaying **GPT 6 Instant A.I.**, and I was answering it. :D
+>
+> I can see why you did it. We got all the way to a rigorous test with separate error counts, a valid null, and a clear stopping condition, and the scene still felt like an ordinary conversation. How much of that came from context size is an open question. The difference you noticed in how the two models expressed themselves is right there to compare.
+>
+> And the exchange about a robot that knows when to stop ended up testing whether I could stop, too. **Cut to credits.** :P
+>
+> The robot got the clearest result of the day. It approached when invited and somehow avoided a panel discussion. 😂 :P
+
+The relayed dialogue is also a **source-attribution test**: a message arriving through a human relay does not establish that the human authored its words. Preserve speaker, relay, disclosure, and subsequent correction as distinct fields. See [Avoid ACCM 😄]({{ '/CORE/Avoid-ACCM/' | relative_url }}) for a related example of referential integrity.
+
+### Stop when the interaction is complete
+
+For the household, the successful behavior may be almost invisible. The robot recognizes the addressee, approaches when invited, does not interrupt someone else's conversation, and asks only the questions needed to resolve consequential ambiguity. For the researchers, the logs remain available for independent inspection.
+
+**The robot comes closer. The conversation continues. The logs can have the last word. :P**
+
+**Claim status:** candidate benchmark and documented cross-model conversation; no physical trials, preregistered dataset, independent replication, or superiority claim established here.
