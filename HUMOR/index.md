@@ -10,6 +10,8 @@ permalink: /HUMOR/
 </div>
 <!-- ACCM_FORMAT_LINKS_END -->
 
+**™ usage note.** The ACCM Deep Ethics Project uses ™ as a “standing out” symbol for a named method, concept, or tool. It helps readers find the definition, see what is distinct about the proposal, and test what it adds. [Core Disclaimers]({{ '/CORE-DISCLAIMERS/#what-tm-means' | relative_url }}).
+
 ## What could change a mind? {#what-could-change-a-mind}
 
 **John Kuhles 🦜🦋🌳**

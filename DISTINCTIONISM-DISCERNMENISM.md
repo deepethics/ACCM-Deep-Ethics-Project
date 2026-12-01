@@ -13,6 +13,8 @@ permalink: /DISTINCTIONISM-DISCERNMENISM/
 
 # Distinctionism™ & Discernmenism™
 
+**™ usage note.** The ACCM Deep Ethics Project uses ™ as a “standing out” symbol for a named method, concept, or tool. It helps readers find the definition, see what is distinct about the proposal, and test what it adds. [Core Disclaimers]({{ '/CORE-DISCLAIMERS/#what-tm-means' | relative_url }}).
+
 > Yes, I know both words officially do not exist… *So what?* :P
 >
 > Many **neologisms** started like that too; no crime committed here ;)
