@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parents[2]
 PDF_DIR = ROOT / "Deep-Ethical-PDFs"
 BASE = "https://deepethics.github.io/ACCM-Deep-Ethics-Project"
 ADDITIONS = [
+    ("Distinctionism™ & Discernmenism™", f"{BASE}/DISTINCTIONISM-DISCERNMENISM/", "DISTINCTIONISM-DISCERNMENISM.pdf", "DISTINCTIONISM-DISCERNMENISM.md"),
     ("Flagging System — 30 November 2026 Correspondence", f"{BASE}/FLAGGING-SYSTEM/2026-11-30/", "FLAGGING-SYSTEM-2026-11-30.pdf", "flagging-system-2026-11-30.md"),
     ("Humanoid A.I. Robotics", f"{BASE}/HUMANOID-AI-ROBOTICS/", "HUMANOID-AI-ROBOTICS.pdf", "HUMANOID-AI-ROBOTICS.md"),
     ("Ethical Pragmatism", f"{BASE}/ETHICAL-PRAGMATISM/", "ETHICAL-PRAGMATISM.pdf", "ETHICAL-PRAGMATISM.md"),

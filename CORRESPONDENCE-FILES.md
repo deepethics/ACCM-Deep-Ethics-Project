@@ -263,6 +263,7 @@ Existing public text records, including complete supplied files and separately i
 | Source | HTML reader | Download |
 |---|---|---|
 | education-ai-exchange.txt | [Read HTML]({{ '/SCHOOL-SYSTEMS/context/education-ai-exchange.html' | relative_url }}) | <a href="{{ '/SCHOOL-SYSTEMS/context/education-ai-exchange.txt' | relative_url }}" download>TXT</a> |
+| Distinctionism™ & Discernmenism™ — 1 December 2026 | [Read HTML]({{ '/DISTINCTIONISM-DISCERNMENISM/context/session-2026-12-01.html' | relative_url }}) | <a href="{{ '/DISTINCTIONISM-DISCERNMENISM/context/session-2026-12-01.md' | relative_url }}" download>Markdown</a> |
 
 ### SUPERINTELLIGENCE
 

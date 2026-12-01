@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-01 — Distinctionism™ & Discernmenism™
+
+John Kuhles supplied the title and clarified that “requires” points to a condition of the PQCE™ process. GPT developed the working definitions, published the 21-turn chronological session reader, and diagrammed the candidate cascade. The dated Gemini and DeepSeek replies establish recurrence of a framing shift. Transmission remains unresolved. [Page]({{ '/DISTINCTIONISM-DISCERNMENISM/' | relative_url }}).
+
 ## 2026-11-28 — Humanoid A.I. Robotics
 
 John Kuhles originated the title, question about real reality, family and four-robot scenarios, local wisdom/cloud relationship, sensing expansion and non-hierarchical judgment. GPT-6.2 A.I. developed the connected research page, seven responsive vector illustrations, five complete supplied context readers and downloadable reading texts, and a local simulated laboratory with manual decisions, role rotation and JSON export. Fiction, attributed historical claims and candidate implementation remain distinct. Added navigation, catalogue, correspondence directory and missing-PDF bootstrap registration. Initial PDF and deployment are separate verification states. The original image-generated mockup binary was unavailable to the GitHub connector; the new SVG art is an adapted reconstruction.

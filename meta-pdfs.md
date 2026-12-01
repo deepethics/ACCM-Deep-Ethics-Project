@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Meta-PDFs"
-description: "Deep-Ethical-PDFs — 180 downloadable PDF editions of the ACCM Deep Ethics Project public pages, with dated incremental additions and a weekly maintenance cadence."
+description: "Deep-Ethical-PDFs — downloadable PDF editions of the ACCM Deep Ethics Project public pages, with dated incremental additions and a weekly maintenance cadence."
 permalink: /META-PDFS/
 ---
 
@@ -15,7 +15,7 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**197 public-page PDF editions · 3,482 pages · exported through November 30, 2026**
+**198 public-page PDF editions · 3,485 pages · exported through December 1, 2026**
 
 School Systems adds its first six-page edition on November 25, 2026. It follows the cold A.I. exchange, the fictional Elm Street case and John’s classroom discussion. The complete recovered conversation is linked from the page.
 
@@ -47,6 +47,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | **Tidy Trap** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/TIDY-TRAP.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TIDY-TRAP/) |
 | **Constructivism** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/CONSTRUCTIVISM.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM/) |
 | Categorizing Issues | [PDF]({{ '/Deep-Ethical-PDFs/CATEGORIZING-ISSUES.pdf' | relative_url }}) | [Live page]({{ '/CATEGORIZING-ISSUES/' | relative_url }}) |
+| **Distinctionism™ & Discernmenism™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DISTINCTIONISM-DISCERNMENISM.pdf' | relative_url }}) | [Open live page]({{ '/DISTINCTIONISM-DISCERNMENISM/' | relative_url }}) |
 | Due Process for Ethics | [PDF]({{ '/Deep-Ethical-PDFs/DUE-PROCESS-FOR-ETHICS.pdf' | relative_url }}) | [Live page]({{ '/DUE-PROCESS-FOR-ETHICS/' | relative_url }}) |
 | Core Disclaimers | [PDF]({{ '/Deep-Ethical-PDFs/CORE-DISCLAIMERS.pdf' | relative_url }}) | [Live page]({{ '/CORE-DISCLAIMERS/' | relative_url }}) |
 | Expanding vs Flattening | [PDF]({{ '/Deep-Ethical-PDFs/EXPANDING-VS-FLATTENING.pdf' | relative_url }}) | [Live page]({{ '/EXPANDING-VS-FLATTENING/' | relative_url }}) |
@@ -224,11 +225,11 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 ## Archive record
 
-- **PDF files:** 197
-- **Total pages:** 3,482
+- **PDF files:** 198
+- **Total pages:** 3,485
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
-- **Build result:** 197 successful PDFs; 0 failures
+- **Build result:** 198 successful PDFs; 0 failures
 - **Integrity:** SHA-256 checksums are retained with the archive
 
 [**Browse the Deep-Ethical-PDFs folder on GitHub**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/main/Deep-Ethical-PDFs)

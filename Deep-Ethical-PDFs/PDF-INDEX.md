@@ -1,6 +1,6 @@
 # ACCM Deep Ethics Project — Public PDF Index
 
-**Public pages exported:** 197
+**Public pages exported:** 198
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -64,6 +64,7 @@
 | [A Deeper Introduction — Before the Verdict](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEPER-INTRODUCTION/) | [DEEPER-INTRODUCTION.pdf](DEEPER-INTRODUCTION.pdf) | `deeper-introduction-site.md` |
 | [DeepEthicalOS](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEPETHICALOS/) | [DEEPETHICALOS.pdf](DEEPETHICALOS.pdf) | `DEEPETHICALOS.md` |
 | [DEPCM™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEPCM/) | [DEPCM.pdf](DEPCM.pdf) | `DEPCM.md` |
+| [Distinctionism™ & Discernmenism™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DISTINCTIONISM-DISCERNMENISM/) | [DISTINCTIONISM-DISCERNMENISM.pdf](DISTINCTIONISM-DISCERNMENISM.pdf) | `DISTINCTIONISM-DISCERNMENISM.md` |
 | [Due Process for Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS/) | [DUE-PROCESS-FOR-ETHICS.pdf](DUE-PROCESS-FOR-ETHICS.pdf) | `DUE-PROCESS-FOR-ETHICS.md` |
 | [Ego Police](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EGO-POLICE/) | [EGO-POLICE.pdf](EGO-POLICE.pdf) | `EGO-POLICE.md` |
 | [Emergent — Which Properties Are We Harnessing?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EMERGENT/) | [EMERGENT.pdf](EMERGENT.pdf) | `emergent.md` |
