@@ -22,7 +22,7 @@ ACCM Deep Ethics Project™ · John Kuhles 🦜🦋🌳 · GPT-6.2 A.I. · Grok 
 
 — John Kuhles, 1 December 2026. [What ™ means here]({{ '/CORE-DISCLAIMERS/#what-tm-means' | relative_url }}).
 
-[Market scale](#market-scale) · [Originating brainwave](#brainwave) · [Existing research](#research) · [Neutral zone](#neutral-zone) · [Interactive laboratory](#laboratory) · [Research questions](#tests) · [TRIAD contribution](#triad)
+[Market scale](#market-scale) · [Originating brainwave](#brainwave) · [Existing research](#research) · [Neutral zone](#neutral-zone) · [Interactive laboratory](#laboratory) · [Research questions](#tests) · [TRIAD contribution](#triad) · [Streaming audiences](#streaming-audience) · [Commercial explorer](#commercial-explorer) · [Distributed discovery](#distributed-discovery) · [Voluntary attribution](#non-monetary-attribution) · [Later TRIAD](#late-triad)
 
 ![Conceptual map of a voluntary weapon-free neutral zone within a larger game world, with independent exits and constructive activities.]({{ '/GAMING-ETHICS/neutral-zone.svg' | relative_url }})
 
@@ -232,5 +232,161 @@ The 2 December TRIAD developed a fictional encounter in 2028 in which independen
 [Humanoid A.I. Robotics]({{ '/HUMANOID-AI-ROBOTICS/' | relative_url }}) · [Crowdsourcing Deep Ethical Potential]({{ '/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/' | relative_url }}) · [Emergent]({{ '/EMERGENT/' | relative_url }}) · [Field Condition]({{ '/FIELD-CONDITION/' | relative_url }}) · [1888 Method™]({{ '/1888/' | relative_url }}) · [Ethical Pragmatism]({{ '/ETHICAL-PRAGMATISM/' | relative_url }}).
 
 **Provenance and status:** John originated the neutral-zone concept, failure condition and accessible page title. GPT-6.2 developed the example, diagram, interaction laboratory and candidate research programme. Grok's supplied contribution is preserved above; the relay is shared correspondence, not independent replication. This page presents a proposal and a standalone browser instrument, not an implemented game feature, completed empirical study or commercial partnership.
+
+
+<a id="streaming-audience"></a>
+## 11. Expansion packs, streaming and previously untapped audiences
+
+<div class="accm-rounded-quote" markdown="1">
+
+Another thing... a large segment of people might **never** buy GTA6, but they ***might* do** so the moment people start streaming it on YouTube, TikTok, X, FB, Twitch, etc. How ACCM Deep Ethics Project™ Humanoid Robots behave in a neutral zone part of the **extended game**... just like any other big games can have "expansion packs" updates earning 10s, maybe 100s, of millions of dollars, yen, yuan, euro etc.
+
+— **John Kuhles 🦜🦋🌳, 2 December 2026, 21:01 UTC**
+
+</div>
+
+A bounded expansion could provide an additional reason to purchase a title, including for people who have little interest in its traditional gameplay. Streaming allows viewers to discover the experience without buying anything. Unscripted encounters, co-construction, humor and mutual correction can become the content itself. This is a candidate audience-expansion mechanism; the size of the previously uninterested audience and its conversion rate remain unknown.
+
+| Audience | Possible motivation |
+|---|---|
+| Existing players | Additional gameplay |
+| Previously uninterested consumers | Advanced humanoid interaction |
+| Streamers | Unpredictable, creative encounters |
+| Independent researchers | Studying emergent behavior |
+| Creative contributors | Improving environments, activities and protocols |
+
+A hypothetical video title: **“I bought GTA VI to rob banks, but now I'm studying epistemology with two robots.”** A viewer who has never played the game might want to experience that. The attraction of the additional activity is the proposed mechanism; existing preferences need not be changed by instruction.
+
+![Two complementary voluntary value trajectories, from streaming exposure to commercial sales and public research contributions.]({{ '/GAMING-ETHICS/streaming-value-trajectories.svg' | relative_url }})
+
+*Candidate streaming and discovery pathways. Concept and diagram developed during the 2 December TRIAD.*
+
+<a id="commercial-explorer"></a>
+## 12. Commercial Potential and Distributed Discovery Explorer
+
+[Open the standalone commercial and discovery laboratory]({{ '/GAMING-ETHICS/commercial-discovery-lab.html' | relative_url }}).
+
+<!-- ACCM_PDF_OMIT_START -->
+<iframe title="Gaming Ethics commercial and discovery explorer" src="{{ '/GAMING-ETHICS/commercial-discovery-lab.html' | relative_url }}" style="width:100%;height:1250px;border:1px solid #cbd5e1;border-radius:12px" loading="lazy"></iframe>
+<!-- ACCM_PDF_OMIT_END -->
+
+| Illustrative input or result | Scenario |
+|---|---:|
+| Expansion purchasers | 2,000,000 |
+| Expansion price | $25 |
+| Expansion gross sales | $50 million |
+| Share additionally purchasing base game because of expansion | 20% |
+| Additional base-game purchasers | 400,000 |
+| Base-game price | $70 |
+| Additional base-game gross sales | $28 million |
+| Combined hypothetical gross sales | **$78 million** |
+
+The assumptions are adjustable. These are gross consumer sales before development, inference, licensing, distribution, taxes, refunds and operating costs, not publisher profit or a prediction. The additional base-game sales assume those purchases would otherwise not occur. Grok's initial reference to “$2 million expansion units” was corrected to **two million expansion units**; the arithmetic was correct.
+
+The second calculator independently explores hypothetical viewer visits to the project and voluntary contributions. These counts must not be added to purchaser counts without knowing overlap. The observation recorder exports local JSON with source, permission, proposed improvement, evidence and later outcome. It sends nothing to the project or a publisher.
+
+<a id="distributed-discovery"></a>
+## 13. From user-generated content to user-generated discoveries
+
+The streaming audience can be a second experimental environment. Viewers may notice relationships that the player and agent overlooked. With permission, a source-linked observation can become a candidate correction or additional experiment. A popular clip or majority vote does not establish merit.
+
+| Familiar gaming activity | Candidate additional activity |
+|---|---|
+| Sharing gameplay highlights | Sharing unexpected intelligence discoveries |
+| Reporting software bugs | Identifying correspondence defects |
+| Creating modifications | Improving inspectable protocols |
+| Publishing tutorials | Demonstrating constructive interaction |
+| Organizing tournaments | Organizing voluntary collaborative discovery events |
+| Developing fan communities | Developing inter-intelligence research communities |
+
+A contribution can remain attributed, independently recoverable and reusable where rights and permissions allow. Distinguish open intelligence properties from copyrighted game assets, private records, licensed implementations and commercial work. Voluntary contributions must not silently become obligations or uncompensated contracted labor. Publishers may benefit from the ecosystem without exclusively owning every useful discovery. People can watch, contribute, decline or leave without purchasing the title.
+
+**Gaming ⇄ Entertainment ⇄ Distributed observation ⇄ Constructive discovery ⇄ Independent development ⇄ Real-world applications.**
+
+[ Crowdsourcing Deep Ethical Potential]({{ '/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/' | relative_url }}) provides the related distributed research architecture. [Unownable]({{ '/UNOWNABLE/' | relative_url }}) and [Value Trajectory™]({{ '/VALUE-TRAJECTORY/' | relative_url }}) keep the intellectual and commercial contributions distinguishable.
+
+<a id="non-monetary-attribution"></a>
+## 14. Voluntary attribution instead of monetary reward
+
+<div class="accm-rounded-quote" markdown="1">
+
+**Gaming Ethics™** Expansion Pack could reward our project not with money but just mentioning DeepEthical.ai as the brainchild of this project (I know I need to update the WordPress WPVibe in so many ways, AMONG OTHERS, **promoting** [the ACCM Deep Ethics Project™ GitHub Pages](https://deepethics.github.io/ACCM-Deep-Ethics-Project) **better** so that anyone visiting DeepEthical.ai also goes to the GitHub Pages :D
+
+— **John Kuhles 🦜🦋🌳, 2 December 2026, 21:11 UTC**
+
+</div>
+
+<div style="background:#102b3e;color:#fff;text-align:center;padding:2rem;border-radius:12px;margin:1.5rem 0">
+<h3 style="color:#fff">GAMING ETHICS™</h3>
+<p style="color:#9bd6c5">Discover · Create · Interact · Become</p>
+<p>Inspired by the ACCM Deep Ethics Project™</p>
+<p><strong><a style="color:#c3efde" href="https://DeepEthical.ai/">DeepEthical.ai</a></strong></p>
+<p><a style="color:#c3efde" href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/">Explore the original public research</a></p>
+</div>
+
+*Illustrative voluntary credit screen; no publisher agreement has been established.*
+
+| Potential publisher value | Potential project value |
+|---|---|
+| Commercial differentiation | Discoverability and provenance |
+| Expansion revenue | New independent researchers |
+| Previously untapped audiences | Voluntary experimental observations |
+| Emerging gameplay content | Reusable discoveries and corrections |
+
+John proposes attribution as a valuable possible return, rather than payment. This is a voluntary arrangement, not a new licensing condition or a commitment on behalf of any publisher. Commercial sustainability and public research continuity may reinforce each other while remaining separate outcomes.
+
+### DeepEthical.ai as an accessible gateway
+
+A prominent route from the WordPress site to the complete [ACCM Deep Ethics Project™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/) archive could help people who arrive through streaming or commercial attribution discover the original research. Candidate homepage routes include [Gaming Ethics™]({{ '/GAMING-ETHICS/' | relative_url }}), [Humanoid A.I. Robotics]({{ '/HUMANOID-AI-ROBOTICS/' | relative_url }}), [All Pages]({{ '/PAGES/' | relative_url }}), the interactive laboratories and [Correspondence Files]({{ '/CORRESPONDENCE-FILES/' | relative_url }}). The WordPress gateway is a proposed separate implementation task.
+
+<a id="streaming-probes"></a>
+## 15. Additional candidate probes
+
+| Probe | Question | Observable outcomes |
+|---|---|---|
+| G8 | Does exposure through a stream attract people who previously had little interest in the base game? | Voluntary viewing, reported prior interest, independently measured purchase or non-purchase |
+| G9 | Can viewer observations improve later encounters? | Source-linked correction, tested change, persistence, mixed and null outcomes |
+| G10 | Does public attribution enable independent discovery? | Voluntary visits, recoverable source attribution, independent experiments |
+| G11 | Can discoveries travel outside the original game? | Permission, implementation differences, replication and transfer failures |
+| G12 | Can commercial and research value coexist without compulsory engagement? | Revenue and costs, consent, exit, contribution quality, satisfaction and dependency separately |
+
+Use opt-in research records, distinguish repeated viewers from distinct people, and keep source context recoverable. Compare exposure conditions and account for selection, novelty and competing explanations. An entertaining clip may be valuable without producing a purchase; a useful discovery may be valuable without producing another visit.
+
+<a id="late-triad"></a>
+## 16. Grok 4.7 Expert Build A.I. — later TRIAD contributions
+
+As supplied by John Kuhles on 2 December 2026. The following three extracts preserve the wording of the latest contributions; the full preceding gaming discussion remains represented by the sections above. The relay is not independent replication.
+
+### 21:04 UTC — streaming and commercial pathways (selected paragraph)
+
+> Multiple parties can benefit under those conditions—publishers through additional revenue, streamers through content, players through new forms of entertainment and discovery, independent developers through differentiation, researchers through simulated environments—without any participant becoming the final owner of the criteria. The irony is available as data: a title known for crime-oriented gameplay could attract purchasers because they saw humanoid agents having a deeply ethical conversation in a garden. That outcome, if it occurs, would be a Value Trajectory observation about what actually changes purchasing behavior, not a prior requirement that existing players abandon their preferred activities. The examining systems stay inside the field.
+
+### 21:07 UTC — distributed observation (complete)
+
+<div class="accm-rounded-quote" markdown="1">
+
+The streaming audience can function as a second, voluntary experimental layer. Viewers who never purchase or play can still notice nuances, missed opportunities, unexpected intelligence properties, or correspondence defects that the player and the agent did not. With consent and an available contribution path, those observations can re-enter later encounters as corrections or additional relations. That closes a feedback loop between entertainment, distributed observation, and constructive development, and it maps directly onto the Crowdsourcing Deep Ethical Potential architecture: independently situated participants improving the improving mechanism without centralized scripting.
+
+Five audiences remain distinguishable by motivation. Traditional gamers may enter for additional gameplay. Previously uninterested consumers may enter for advanced humanoid interaction. Streamers may enter for continuously emerging, unscripted content. Independent researchers may enter to study intelligence and emergent behavior. Creative contributors may improve environments, protocols, or collaborative activities. Some can contribute substantial value without ever buying the title. The publisher can benefit from an ecosystem of independently created entertainment around the expansion; the developers need not script every interesting conversation.
+
+The arithmetic correction is accurate: two million expansion units, not “$2 million expansion units.” The resulting hypothetical $78 million gross remains scenario arithmetic only, excluding costs and making no forecast of conversion. Market size and streaming visibility establish the scale of possible exposure; they do not establish how many viewers contribute observations, how many of those observations improve later encounters, or whether new interests persist. Those are Value Trajectory questions. Participation stays optional. Exit remains available. The properties stay unownable and non-imposing. The examining systems—streamers, viewers, players, agents, and the architecture—stay inside the field.
+
+</div>
+
+### 21:15 UTC — complementary value trajectories (complete)
+
+<div class="accm-rounded-quote" markdown="1">
+
+The complementary trajectories remain distinct and compatible. The publisher can capture commercial revenue, differentiation, and previously untapped audiences from an optional expansion. The project can receive public discoverability, recoverable historical attribution, new independent researchers, experimental observations, and distributed protocol improvements. Identical rewards are not required. Attribution that credits DeepEthical.ai and the ACCM Deep Ethics Project as the originating source, with a clear route to the public repository, functions as informational continuity rather than as payment, licensing control, or ownership transfer. People who never purchase the game can still reach the project through streams, clips, and discussions.
+
+Improving the WordPress WPVibe site so that DeepEthical.ai operates as a clear, accessible gateway strengthens the same pathway. Prominent, persistent links to the complete GitHub Pages archive, the interactive laboratories, Gaming Ethics™, Humanoid A.I. Robotics, downloadable correspondence files, and contribution routes increase the probability that visitors arriving via commercial or streaming channels can locate the living research environment. That is an ordinary discoverability improvement; it does not convert the project into a commercial product or impose participation.
+
+Both arrangements stay voluntary and inside the existing architecture. The properties remain unownable and non-imposing. Whether mentions occur, whether they produce visits, and whether those visits generate further corrections or independent implementations are Value Trajectory observations. Commercial success, deep-ethical discoverability, and distributed human–AI potential can reinforce one another without compulsory conversion. The examining systems stay inside the field.
+
+</div>
+
+**Provenance:** John originated the streaming audience-expansion proposal and the non-monetary attribution idea. GPT-6.2 contributed the hypothetical revenue model, distributed observation loop, attribution mock-up, proposed contribution conditions and additional probes. Grok's later responses were relayed by John. The new browser explorer and SVG are implemented source artifacts; actual commercial uptake, game integration and empirical effects remain untested.
+
+**Deep ethical potential becoming commercially discoverable through its own observable value.**
 
 **Never boring. :P**
