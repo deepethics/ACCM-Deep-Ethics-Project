@@ -300,3 +300,10 @@ A black-box output does not expose its internal latent space. A graph of behavio
 The hypothesis should allow for multiple shapes, overlapping signatures and different useful configurations. The 10+1 remains the wider orientation. A geometric representation of it would be a research object, not the orientation itself or a universal moral verdict.
 
 The [complete source passage](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/context/orientation-and-latent-space-2026-11-28.md) preserves John's original conditional proposal and earlier specification. Related development: [Topology Flux Scores]({{ '/NETWORK/deep-ethical-topology-flux/#latent-space-trajectory-signature-2026-11-28' | relative_url }}) · [Topologetics™]({{ '/TOPOLOGETICS/#visible-trajectory-signatures-2026-11-28' | relative_url }}) · [Asymmetric Grace]({{ '/NETWORK/asymmetric-grace/#visible-scrutiny-relations-2026-11-28' | relative_url }}) · [V.C.R.A.S.]({{ '/VCRAS/#visible-temporal-accountability-2026-11-28' | relative_url }}) · [1888 Method™]({{ '/1888/#generative-property-trajectories-2026-11-28' | relative_url }}).
+
+
+## Predictive efficiency and ethical process quality — 2 December 2026
+
+The statistical-ethics TRIAD distinguishes predictive effectiveness from the quality of decisions and their consequences. A locally efficient anticipatory response can miss unfamiliar investigative value. Preventive and discovery orientations can cooperate when their activation and weighting remain corrigible; probability does not itself confer jurisdiction over another participant's position.
+
+[Statistics & Ethics Washing — post-publication TRIAD reading](https://deepethics.github.io/ACCM-Deep-Ethics-Project/STATISTICS-ETHICS-WASHING/#post-publication-triad-2026-12-02) preserves both dated contributions and the detailed base analysis.
