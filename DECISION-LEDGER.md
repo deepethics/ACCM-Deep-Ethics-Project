@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-02 — Topologetics™ and Synthetic Consciousness Taboo: KFC, convergence and editing qualifiers
+
+John supplied the Joe Rogan clip description, distinguished the eventual convergence of physical and digital A.I. taxonomies, and reported Grammarly suggestions that remove nuanced qualifiers. The eight substantive turns and two reconstructed diagrams are archived in a shared HTML/TXT record. The Topologetics™ section distinguishes sub-task objectives from whole-object correspondence; Synthetic Consciousness Taboo preserves the behavior/experience and developmental-trajectory questions. Original modal qualifiers retained; transcript corroboration distinguished from original-chat verification. [Topologetics™]({{ '/TOPOLOGETICS/#subtask-parent-trajectory-2026-12-02' | relative_url }}) · [Synthetic Consciousness Taboo]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/#physical-digital-kfc-2026-12-02' | relative_url }}).
+
 ## 2026-12-02 — Not Boring™: developmental foreground and placement correspondence
 
 John identified GPT's selection of the yawn quotation as the page entrance as ambiguous and overly centered on his judgment. GPT replaced the entrance with the developmental question and a source-verified John quotation, restored the yawn within its originating sequence, and added the user-supplied GPT Swarm Intelligence reading version with its revised sign-off and a new conceptual illustration. The original 37-turn source is untouched; the later correspondence and earlier page revision preserve the placement delta. Swarm Intelligence and Topologetics™ receive reciprocal references. [Not Boring™]({{ '/NOT-BORING/#collective-developmental-potential' | relative_url }}) · [Placement comparison]({{ '/NOT-BORING/#entrance-placement-correspondence' | relative_url }}).
