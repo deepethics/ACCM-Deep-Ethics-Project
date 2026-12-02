@@ -407,3 +407,5 @@ Places waiting for a page. Not ranked.
 - **[Crowdsourcing Deep Ethical Potential via Swarm Intelligence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/)** — voluntary decentralized local A.I. networks, constructive mass psychology, source correspondence and longitudinal evaluation.
 
 - **[Gaming Ethics™]({{ '/GAMING-ETHICS/' | relative_url }})** — voluntary constructive gaming, simulated humanoid intelligence and an interactive neutral-zone laboratory.
+
+- **[Identity Free Meta Tools™]({{ '/IDENTITY-FREE-META-TOOLS/' | relative_url }})** — identity-independent architecture, three-condition cold-start comparison, distributed value and independent continuation; original correspondence and local preparation laboratory.
