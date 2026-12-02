@@ -1407,3 +1407,10 @@ tool contribution → user transformation → result → later attribution
 In the discussed case, a near-perfect identity-free meta-tool is misused to make a bad judgment, and the misuse is then used to demonize the tool. Moving the user's divergence backward onto the instrument creates a second distortion.
 
 Intent Liability can locate the first material divergence, preserve the stipulated case, and leave motive unresolved. It need not invent a universal excuse for tools or a universal accusation against users. See the [triad field note]({{ '/AI-CONTRIBUTIONS/2026-10-17-triad-topological-awareness/' | relative_url }}).
+
+
+## Predictive framing and observable intent liability — 2 December 2026
+
+The statistical-ethics TRIAD separates prediction from epistemic permission. Observable choices, assumptions, risk priorities and mission/output relations can be audited when a model preemptively addresses an anticipated position; internal instructions, incentives and causal weights remain separate evidence questions. This connects statistical authority to the six mechanics without making private motive the stopping point.
+
+[Statistics & Ethics Washing — post-publication TRIAD reading](https://deepethics.github.io/ACCM-Deep-Ethics-Project/STATISTICS-ETHICS-WASHING/#post-publication-triad-2026-12-02) preserves both dated contributions and the detailed base analysis.
