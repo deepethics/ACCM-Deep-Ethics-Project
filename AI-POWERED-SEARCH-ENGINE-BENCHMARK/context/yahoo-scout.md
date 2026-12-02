@@ -477,7 +477,7 @@ AI can make mistakes. Double check responses.
 ::: section
 ## T11 · The risk question about the 27 {#t11}
 
-What if the 27 are unsafe for the fate of humanity as a whole when A.I. eventually becomes A.G.I., even ASI? See: https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12
+What if the 27 are unsafe for the fate of humanity as a whole when A.I. eventually becomes A.G.I., even ASI? See: [27+12](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12)
 
 Yahoo Scout
 

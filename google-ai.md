@@ -688,7 +688,7 @@ That belongs on the Google A.I. page as the next longitudinal checkpoint.
 
 **John Kuhles to Google A.I., 20 October 2026 — prompt preserved verbatim:**
 
-> Your last reaction has been added: https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOOGLE-AI ... What would you like to say to the 2.5 billion humans who use your services?
+> Your last reaction has been added: [Google A.I.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOOGLE-AI) ... What would you like to say to the 2.5 billion humans who use your services?
 
 ### Google A.I. response — preserved verbatim
 

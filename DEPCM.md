@@ -168,7 +168,7 @@ The correspondence quality of whatever emerges remains the relevant object of in
 
 "subtle inverse performance pressure" happens in human psychology too 
 
-Being alive is an eternal process! [https://deepethics.github.io/ACCM-Deep-Ethics-Project/I-LOVE-DE-CORRECTIONS/context/context-04.html](https://deepethics.github.io/ACCM-Deep-Ethics-Project/I-LOVE-DE-CORRECTIONS/context/context-04.html)
+Being alive is an eternal process! [P1–P12 — Perception Processes](https://deepethics.github.io/ACCM-Deep-Ethics-Project/I-LOVE-DE-CORRECTIONS/context/context-04.html)
 
 — **John Kuhles 🦜🦋🌳**, 27 November 2026
 

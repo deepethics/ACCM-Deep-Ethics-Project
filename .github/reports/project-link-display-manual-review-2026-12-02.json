@@ -1,0 +1,238 @@
+{
+  "baseline": "4d9f9338f6aba2050d6a44c2fab9f9a9bdbd3e54",
+  "scope": "Manual follow-up of skipped candidates after reviewing their source context",
+  "changes": [
+    {
+      "file": "PR-PSYCHOLOGY.md",
+      "edits": [
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS",
+          "label": "Topologetics™",
+          "kind": "barehtml"
+        },
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism",
+          "label": "Beyond Agreemurmelism",
+          "kind": "barehtml"
+        }
+      ]
+    },
+    {
+      "file": "PR-PSYCHOLOGY/context/screen-snapshot-2026-11-17.html",
+      "edits": [
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUSK-QUOTES",
+          "label": "Musk Quotes",
+          "kind": "barehtml"
+        },
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS",
+          "label": "Topologetics™",
+          "kind": "barehtml"
+        },
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism",
+          "label": "Beyond Agreemurmelism",
+          "kind": "barehtml"
+        }
+      ]
+    },
+    {
+      "file": "VALUE-TRAJECTORY.md",
+      "edits": [
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/COGNITIVE-WARFARE",
+          "label": "Cognitive Warfare",
+          "kind": "angle"
+        },
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/eleven-plus-one",
+          "label": "11+1",
+          "kind": "angle"
+        },
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project",
+          "label": "ACCM Deep Ethics Project™",
+          "kind": "angle"
+        },
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TIDY-TRAP",
+          "label": "Tidy Trap",
+          "kind": "angle"
+        }
+      ]
+    },
+    {
+      "file": "google-ai.md",
+      "edits": [
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOOGLE-AI",
+          "label": "Google A.I.",
+          "kind": "phrase"
+        }
+      ]
+    },
+    {
+      "file": "meta-quotes-sources.md",
+      "edits": [
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888",
+          "label": "1888 Method™",
+          "kind": "phrase"
+        }
+      ]
+    },
+    {
+      "file": "AI-POWERED-SEARCH-ENGINE-BENCHMARK/context/yahoo-scout.md",
+      "edits": [
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12",
+          "label": "27+12",
+          "kind": "phrase"
+        }
+      ]
+    },
+    {
+      "file": "AI-POWERED-SEARCH-ENGINE-BENCHMARK/context/yahoo-scout.html",
+      "edits": [
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12",
+          "label": "27+12",
+          "kind": "phrase"
+        }
+      ]
+    },
+    {
+      "file": "AI-AND-UFO-UAP/context/context-01.html",
+      "edits": [
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12",
+          "label": "27+12",
+          "kind": "phrase"
+        },
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals",
+          "label": "44 Project Goals",
+          "kind": "phrase"
+        },
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888",
+          "label": "1888 Method™",
+          "kind": "phrase"
+        }
+      ]
+    },
+    {
+      "file": "VALUE-TRAJECTORY/context/context-02.html",
+      "edits": [
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics",
+          "label": "16 Anchor Ethics™",
+          "kind": "barehtml"
+        },
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TRUTH-SEEKERS-VS-CAUTIONMURMELISM",
+          "label": "Truth Seekers vs Cautionmurmelism",
+          "kind": "barehtml"
+        },
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE",
+          "label": "Unownable",
+          "kind": "barehtml"
+        },
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX",
+          "label": "Neutral Arbiter Paradox",
+          "kind": "barehtml"
+        },
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY",
+          "label": "Healthy Ambiguity",
+          "kind": "barehtml"
+        },
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS",
+          "label": "Topologetics™",
+          "kind": "barehtml"
+        },
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUSK-QUOTES",
+          "label": "Musk Quotes",
+          "kind": "barehtml"
+        },
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/BIOGRAPHY/",
+          "label": "John's Bio",
+          "kind": "barehtml"
+        },
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888",
+          "label": "1888 Method™",
+          "kind": "barehtml"
+        },
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/eleven-plus-one",
+          "label": "11+1",
+          "kind": "barehtml"
+        },
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12",
+          "label": "27+12",
+          "kind": "barehtml"
+        }
+      ]
+    },
+    {
+      "file": "DEPCM.md",
+      "edits": [
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/I-LOVE-DE-CORRECTIONS/context/context-04.html",
+          "label": "P1–P12 — Perception Processes",
+          "kind": "md"
+        }
+      ]
+    },
+    {
+      "file": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-05.html",
+      "edits": [
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TIDY-TRAP",
+          "label": "Tidy Trap",
+          "kind": "anchor"
+        }
+      ]
+    },
+    {
+      "file": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-07.html",
+      "edits": [
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project",
+          "label": "ACCM Deep Ethics Project™",
+          "kind": "phrase"
+        }
+      ]
+    },
+    {
+      "file": "PROVENANCE/academia-ammon-google-2026-11-04.html",
+      "edits": [
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE-DISCLAIMERS",
+          "label": "Core Disclaimers",
+          "kind": "anchor"
+        }
+      ]
+    },
+    {
+      "file": "NOT-BORING/context/mutual-fate-google-ai-2026-12-02.html",
+      "edits": [
+        {
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/#temporal-referential-correspondence-2026-12-02",
+          "label": "Topologetics™ — temporal and referential correspondence",
+          "kind": "phrase"
+        }
+      ]
+    }
+  ],
+  "not_changed": [],
+  "protected": "URL-only retrieval specimens, cold-start archives and ambiguous/malformed destinations retained; no TXT edits."
+}
