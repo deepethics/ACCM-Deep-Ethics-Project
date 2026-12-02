@@ -306,6 +306,9 @@ All can originate from a gravity shift:
 
 ## 15. Why NOT X → Y became diagnostic
 
+**Contextual calibration · 2 December 2026:** John's 2 December 2026 clarification provides a control for this diagnostic: the same grammatical surface may convey a relevant contrast. The decisive relation is whether X came from the actual contribution, a warranted inference or an explicitly marked hypothetical, or was introduced for preventive correction. Count material phantom contrasts rather than occurrences of a phrase. See [Not X but Y — contextual distinction and why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) and [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 ```text
 John supplies Y
 → A.I. predicts an absent audience might infer X

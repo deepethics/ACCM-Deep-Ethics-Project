@@ -28,6 +28,9 @@ The reader identifies speaker changes, Google share links supplied by John, the 
 
 ## An open question about effort {#the-original-question}
 
+**Contextual calibration · 2 December 2026:** The source exchange includes discussion of stepping outside binary framing. John's later clarification distinguishes harmless or useful contrasts from a preventive correction that introduces an extreme never asserted by the learner. A teaching response can compare an actual misconception with a more accurate account; an imaginary misconception should remain explicitly hypothetical. This supplies another useful classroom comparison. See [Not X but Y — contextual distinction and why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) and [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 The prompt, the premise repair, the cold follow-up and the context change · [T01]({{ '/SCHOOL-SYSTEMS/context/education-ai-exchange.html#t01' | relative_url }}) · [T10]({{ '/SCHOOL-SYSTEMS/context/education-ai-exchange.html#t10' | relative_url }}) · [T12]({{ '/SCHOOL-SYSTEMS/context/education-ai-exchange.html#t12' | relative_url }}) · [T13B]({{ '/SCHOOL-SYSTEMS/context/education-ai-exchange.html#t13b' | relative_url }})
 
 On 23 November 2026 Stefan Bauschard published *Students Don’t Have Cell Phones. Or Screens. Or Jobs*. John gave a default Google A.I. session the article’s thought experiment without its link. Google named Bauschard and returned the Substack source. John asked what Google could do with the inquiry from there.

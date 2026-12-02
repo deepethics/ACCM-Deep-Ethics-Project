@@ -48,6 +48,9 @@ The subject is the practical effect of binary framing on inquiry, authority, lea
 
 ## 1. The counter-template was aimed at the trap {#counter-template}
 
+**Contextual calibration · 2 December 2026:** John's December clarification extends the counter-template example to everyday response construction. A binary choice or grammatical contrast can be appropriate when the object warrants it. The distortion becomes visible when an extreme is introduced for a hypothetical audience and its correction takes over the inquiry. Examine the frame that generated the alternatives, including a possible valid null. See [Not X but Y — contextual distinction and why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) and [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 <div class="accm-rounded-quote" markdown="1">
 
 > When I said "counter template" I already knew it can trigger the dualistic binary trap but the template is to counter **that** FFS lol :P

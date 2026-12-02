@@ -1134,6 +1134,9 @@ Difference can therefore become **informational nutrition** rather than a status
 
 #### The NOT-X preamble as binary-valence repair
 
+**Contextual calibration · 2 December 2026:** The later December 2 clarification helps distinguish a possible repair reflex from a useful contrast. A model can correct an actual misconception about ability and value; it can also introduce one nobody expressed and then correct its own projection. The observable source-to-response delta can be examined without assuming the A.I.'s private psychological state. See [Not X but Y — contextual distinction and why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) and [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 Some NOT-X constructions may function as a **binary-valence repair mechanism**:
 
 ```text

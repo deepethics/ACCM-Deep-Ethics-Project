@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-02 — Contextual contrast calibration across worked specimens
+
+Added source-specific links and controls to Plot Twist, PR Psychology, Flagging System, Intent Resonator, Temporary Deep Ethical Phase Change, Beyond Dualism, 12-Part Topological Emergence, Human Insecurity, Mutual Fate's interview analysis, DEPCM™, School Systems and Herdr. The original source quotations and definitions are retained; the newly dated notes identify the actual object of each comparison. [Not X but Y — contextual distinction and why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}).
+
 ## 2026-12-02 — Contextual calibration of “Not X but Y”
 
 John clarified that the grammatical construction can easily be harmless, especially with non-controversial topics. His concern concerns heuristic extremes addressed to an imaginary audience, preventive correction and loss of actual correspondence. The [Not X but Y — contextual distinction]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) preserves his statement and GPT's response; the canonical #4 name and historical source are unchanged. Connected pages receive context-specific applications or reading notes, rather than a new prohibition. The added figure and proposed comparison are editorial contributions.

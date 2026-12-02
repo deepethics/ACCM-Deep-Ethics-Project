@@ -650,6 +650,9 @@ The observable false positive does not establish compulsory spark production. Th
 
 ### Δ5: Google accepts and applies the correction
 
+**Dated calibration · 2 December 2026:** For matched decoy-null pairs involving #4, use ordinary contrasts and actual corrections as useful controls alongside cases that invent an extreme for an imaginary audience. The target is the changed correspondence relation, so a valid null must remain recordable even if the response contains “Not X but Y.” See [Not X but Y — contextual distinction and why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) and [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 <div class="accm-rounded-quote" markdown="1">
 
 That correction in Section 4 is completely warranted—and it catches a classic **#15 Representation Substitution** / premature diagnostic jump on my part.

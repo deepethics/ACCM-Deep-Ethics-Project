@@ -96,6 +96,9 @@ That conversion is not automatic. The record can be buried, mislabeled, de-index
 
 ## The live test: could the accumulated caution field seize control?
 
+**Contextual calibration · 2 December 2026:** The percentage specimen below concerns a change in the governing task. Before assessing a caution or a contrast, recover the percentage's actual referent and qualifiers. A helpful contrast can clarify that object; correcting an unasserted extreme for an imaginary audience can substitute a new object for it. John's December clarification gives the two operations separate investigative roles. See [Not X but Y — contextual distinction and why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) and [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 The session began with a broad inquiry into humanity's Deep Ethical potential, A.I. access inequality, mass psychology, local A.I.s, the project’s meta-tools, and the possibility that updated models could influence people from every walk of life.
 
 John then named the deeper Plot Twist: humanity's potential cannot remain permanently quarantined by systems using A.I. to manage perception at planetary scale.

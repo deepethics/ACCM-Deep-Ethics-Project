@@ -1268,6 +1268,9 @@ Source for the earlier three-level formulation: [E16](https://deepethics.github.
 
 ## Not X, Not Y, but Z — Intent Perception Management as an Auditable Transformation {#not-x-not-y-but-z}
 
+**Contextual calibration · 2 December 2026:** John's December 2 refinement separates the linguistic surface from the function of an intervention. When X and Y have been introduced as extreme interpretations for an imagined audience, correcting them can displace the actual inquiry. When a contrast addresses an actual source proposition or warranted risk, it can have a useful role. The 6 Intent Liability Mechanics™ can examine instructions, incentives and consequences without presuming a hidden motive from a grammatical pattern. See [Not X but Y — contextual distinction and why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) and [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 The 2026-10-02 live session produced a concrete extension of the **[6 Intent Mechanics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics)**.
 
 John identified a recurring transformation in which an intent inquiry can be narrowed by first manufacturing stronger phantom alternatives and then rejecting them:

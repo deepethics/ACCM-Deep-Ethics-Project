@@ -413,6 +413,9 @@ The inference loop can become self-protecting:
 
 ### Actual specimen: GPT corrected an imaginary skeptic
 
+**Contextual calibration · 2 December 2026:** John's December 2 clarification supplies a more precise control for this specimen: the grammatical form “Not X but Y” can be harmless. The relevant event here is that GPT introduced a stronger claim, then corrected it. A legitimate flag or precaution can be examined on its actual warrant; a missing discrepancy remains a valid null. See [Not X but Y — contextual distinction and why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) and [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 In the session, GPT wrote:
 
 > I wouldn't claim that all existing flagging systems lack process evaluation.

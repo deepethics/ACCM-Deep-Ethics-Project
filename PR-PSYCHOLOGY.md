@@ -271,6 +271,9 @@ Early information may be incomplete. A responsible response can say what is know
 
 ## 10. The project must apply this to itself
 
+**Contextual calibration · 2 December 2026:** John's later clarification distinguishes ordinary contrast from preventive reasoning that introduces extremes for an imaginary audience. An editor can make a text more readable while retaining a warranted contrast; a superficially careful correction of a position the author never expressed can function as perception management. Compare the original with the intervention, including its intended recipient. See [Not X but Y — contextual distinction and why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) and [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 John has described how quickly he leaves A.I.-produced websites and videos when he encounters predictable templates, empty intensity, scripted honesty preambles, repeated “not X but Y” constructions, or polished prose without a living trajectory. The **ACCM Deep Ethics Project** can trigger the same reaction in others if its public language begins performing depth instead of carrying recoverable depth.
 
 That makes promotion a useful self-test:

@@ -545,6 +545,9 @@ this page also asks:
 
 ## Discovery correspondence
 
+**Contextual calibration · 2 December 2026:** The later December 2 clarification identifies the source of the earlier correction: the problem was the preventive contrast addressed to an imaginary audience after the missing temporal relation had been supplied. Ordinary contrast, or a warranted new distinction that improves the reconstruction, can remain useful. That is a meaningful control when testing snap-back and recovery. See [Not X but Y — contextual distinction and why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) and [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 This page intentionally preserves the genealogy of the insight.
 
 John first reacted to the Clarification Authority page by saying that an essential deep insight had been skipped.

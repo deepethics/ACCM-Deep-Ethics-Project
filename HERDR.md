@@ -497,6 +497,8 @@ This is a **known field-condition intervention with an observed stylistic delta*
 
 The specimen is still useful: John noticed the output texture before formal measurement, named the **recursive template-script effect**, changed the setting, and supplied an inspectable repair criterion. The Herdr page now applies that criterion by retaining material boundaries as provenance or empirical questions while removing repeated management of an imaginary audience.
 
+**Contextual calibration · 2 December 2026:** The October field-condition specimen concerns recursive template-script behavior. John's 2 December refinement clarifies that contrast language itself can be harmless. During an agentic review, retain any contrast or safeguard that has a material relationship to the task, and inspect whether an added preventive correction addresses an actual source discrepancy or an imagined audience. The suggested comparison is an extension of the object-first editing audit. See [Not X but Y — contextual distinction and why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) and [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
 ---
 
 ## 13. Candidate ACCM Glass Engine layer

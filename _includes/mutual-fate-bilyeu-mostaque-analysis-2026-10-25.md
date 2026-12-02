@@ -54,6 +54,9 @@ This is the [Plot Twist]({{ '/PLOT-TWIST/' | relative_url }}) relation in anothe
 
 ### C. Recognizable A.I. mannerisms may disappear before substitution does
 
+**Dated editorial bridge · 2 December 2026:** John clarified that ordinary “Not X but Y” can be harmless, while preventive correction of introduced extremes can displace actual correspondence. The surface form may disappear while the same substitution persists; conversely a recognizable contrast can carry a useful distinction. Trace the source and the actual addressee before coding the operation. See [Not X but Y — contextual distinction and why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) and [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 **Emad**, under the supplied label, identifies a familiar writing pattern:
 
 > “You know, it's not X but Y.”
