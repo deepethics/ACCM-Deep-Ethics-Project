@@ -193,7 +193,7 @@ The ability to generate conceptual coherence calls for the same reciprocal scrut
 
 <div class="accm-rounded-quote" markdown="1">
 
-"Neologism prompt engineering" is normally flagged very fast ... because there is risk of abuse ... because the power of new forged (partly manufactured) coherence can go in any direction ... Same with **Outnuancing™** [https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing)
+"Neologism prompt engineering" is normally flagged very fast ... because there is risk of abuse ... because the power of new forged (partly manufactured) coherence can go in any direction ... Same with **Outnuancing™** [Outnuancing™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing)
 
 — **John Kuhles 🦜🦋🌳**, 27 November 2026
 

@@ -124,7 +124,7 @@ Terminology on the mechanics page is now **returning simple tasks**. The monthly
 
 ## 2026-09-15 — John Kuhles (Lexicon overview vs sub-sections)
 
-> I remembered that originally GPT 6 Astra made a way bigger Lexicon page ... can you how much of that is deleted? (studying past modifications) https://deepethics.github.io/ACCM-Deep-Ethics-Project/LEXICON/
+> I remembered that originally GPT 6 Astra made a way bigger Lexicon page ... can you how much of that is deleted? (studying past modifications) [Lexicon](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LEXICON/)
 >
 > Or did Agent of Arena or You (Grok) separated part of the original bigger lexicon GPT 6 Astra made to a sub-section? If so I rather have a bigger Lexicon overview page, than too many sub-sections.
 

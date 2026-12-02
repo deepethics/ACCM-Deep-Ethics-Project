@@ -4465,7 +4465,7 @@ Then come back here: the Declaration is corrigible, and the **[Humor / Funnymism
 
 <div class="accm-rounded-quote" markdown="1">
 
-> Imagine almost all Top A.I. Experts in the world having FRIENDS send them this page: https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR, and many big platforms start discussing that page WITH them, not against them!
+> Imagine almost all Top A.I. Experts in the world having FRIENDS send them this page: [Humor](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR), and many big platforms start discussing that page WITH them, not against them!
 
 </div>
 

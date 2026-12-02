@@ -16,7 +16,7 @@
 >
 > Using the 11+1 Clusters™ in Mass Psychology that could partially explain LLMs’ mannerisms, then use that visualize complex social & psychological dynamics that can change over time … in an interactive topological 3D matrix with nodes, vectors & clusters, with an added dimension called: “time” … with a time-progression slider below it … with clickable nodes that, when clicked on the right side or below, will display more detailed context information and disappear when you click on something else within the zoomable & rotatable 3D Topological Matrix … where clusters can have specific assigned colors …
 >
-> https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/deep-ethical-topology-flux
+> [Visible Interactive Deep Ethical Topology Flux Scores](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/deep-ethical-topology-flux)
 
 ## Source status
 

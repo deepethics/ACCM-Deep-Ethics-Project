@@ -122,7 +122,7 @@ The attempted full stop has become a footnote. 😄
 
 ### John Kuhles — 14 October 2026, 11:43:40 UTC {#verbatim-humor-request}
 
-Add that to the humor page :D [https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/)
+Add that to the humor page :D [Humor](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/)
 
 ### GPT / Astra — reply to John's 11:43:40 UTC message {#verbatim-gpt-humor-reply}
 

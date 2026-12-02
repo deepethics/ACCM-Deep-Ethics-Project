@@ -581,7 +581,7 @@ Now THAT would be an interesting 10,000-turn experiment. :P
 </div>
 <div class="accm-rounded-quote" markdown="1">
 
-[https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/)
+[TCoAw™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/)
 
 — **John Kuhles 🦜🦋🌳**, 27 November 2026
 

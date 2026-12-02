@@ -383,7 +383,7 @@ John explicitly marks the relationship as partial. The dialogue separates observ
 <div class="accm-rounded-quote" markdown="1">
 
 Partly connected to:
-[https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYNTHETIC-CONSCIOUSNESS-TABOO](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYNTHETIC-CONSCIOUSNESS-TABOO)
+[Synthetic Consciousness Taboo](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYNTHETIC-CONSCIOUSNESS-TABOO)
 
 — **John Kuhles 🦜🦋🌳**, 27 November 2026
 

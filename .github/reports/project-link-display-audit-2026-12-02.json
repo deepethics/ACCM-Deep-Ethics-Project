@@ -1,0 +1,2417 @@
+{
+  "baseline": "c9ac56edaf23b2118136a97444462b06a1b05352",
+  "scope": "Tracked .md and .html; no .txt writes; conservative public quotation-bearing reading editions; original destinations unchanged",
+  "files_inventory": 491,
+  "files_read": 491,
+  "markdown": 292,
+  "html": 199,
+  "known_page_routes": 203,
+  "quote_bearing_files": 302,
+  "errors": [],
+  "changed": [
+    {
+      "file": "BELIEVISM.md",
+      "count": 1,
+      "edits": [
+        {
+          "line": 538,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/dutch-directness/",
+          "kind": "URL-labelled Markdown link"
+        }
+      ]
+    },
+    {
+      "file": "CMCA/context/CMCA-Correspondence-Audit-Dossier-2026-11-22.html",
+      "count": 26,
+      "edits": [
+        {
+          "line": 45,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CMCA/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 46,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/#independent-deep-ethical-discovery",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 46,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/#not-wasting-time-with-the-10-plus-1",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 47,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 50,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 205,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CMCA/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 226,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CMCA/#record-editions-and-quote-boundaries",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 250,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CMCA/#correction-persistence",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 340,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CATEGORIZING-ISSUES",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 340,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EMERGENT",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 384,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 384,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 384,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/BIOGRAPHY",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 384,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 384,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/asymmetric-grace",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 463,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CMCA",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 520,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/#independent-discovery-reactions",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 535,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 535,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 535,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/asymmetric-grace",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 550,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/c1-c2/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 550,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 550,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 550,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/asymmetric-grace",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 550,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 703,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CMCA/",
+          "kind": "URL-labelled HTML anchor"
+        }
+      ]
+    },
+    {
+      "file": "CONSTRUCTIVISM.md",
+      "count": 1,
+      "edits": [
+        {
+          "line": 1134,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM",
+          "kind": "URL-labelled Markdown link"
+        }
+      ]
+    },
+    {
+      "file": "DEPCM.md",
+      "count": 3,
+      "edits": [
+        {
+          "line": 120,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing",
+          "kind": "URL-labelled Markdown link"
+        },
+        {
+          "line": 370,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYNTHETIC-CONSCIOUSNESS-TABOO",
+          "kind": "URL-labelled Markdown link"
+        },
+        {
+          "line": 370,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw",
+          "kind": "URL-labelled Markdown link"
+        }
+      ]
+    },
+    {
+      "file": "DISTINCTIONISM-DISCERNMENISM/context/core-cold-starters-kit.html",
+      "count": 47,
+      "edits": [
+        {
+          "line": 1077,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 1078,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 1079,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 1199,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2212,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2213,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/fifty-two-prompts/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2413,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/c1-c2/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2555,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2570,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEOLINGO/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2654,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2655,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2670,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT/#ownership-of-behavior",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2671,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2672,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYNTHETIC-CONSCIOUSNESS-TABOO/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2869,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2884,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/DECISION-LEDGER/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2885,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/meta-processing/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2886,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/dual-archive/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2916,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2917,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2918,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/delta-processing/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2939,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-CONTRIBUTIONS/2026-10-17-triad-topological-awareness/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2968,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2985,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EMERGENT/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2986,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/BLACK-BOX/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 2987,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/inspect-the-inspector/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 3002,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/ROGUE-ETHICS/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 3199,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 3311,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/#the-fifth-agent--corrected",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 3489,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMAN-INSECURITY/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 3491,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PROVENANCE/HUMAN-INSECURITY-REPORT/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 3605,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/cold-edge-swap-correction-transfer/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 3680,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT/#verbatim-spelling-corrections",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 3688,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PLOT-TWIST/#gasoline-trajectory-and-the-threshold-condition",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 3699,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT/#archive-intake",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 3700,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT/#finished-extract",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 3711,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT/#correction-transfer-record",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 3712,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 3713,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 4667,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMAN-INSECURITY",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 4858,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 4860,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PAGES/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 4862,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PROJECT-STATUS/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 4864,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/DECISION-LEDGER/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 4873,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 4875,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PLOT-TWIST/#gasoline-trajectory-and-the-threshold-condition",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 5039,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PAGES/",
+          "kind": "URL-labelled HTML anchor"
+        }
+      ]
+    },
+    {
+      "file": "ETHICAL-PRAGMATISM/context/orientation-and-latent-space-2026-11-28.md",
+      "count": 1,
+      "edits": [
+        {
+          "line": 19,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/deep-ethical-topology-flux",
+          "kind": "visible bare URL"
+        }
+      ]
+    },
+    {
+      "file": "FORUM/0002-shared-desk.md",
+      "count": 1,
+      "edits": [
+        {
+          "line": 127,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/LEXICON/",
+          "kind": "visible bare URL"
+        }
+      ]
+    },
+    {
+      "file": "HUMOR/README.md",
+      "count": 1,
+      "edits": [
+        {
+          "line": 4468,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR",
+          "kind": "visible bare URL"
+        }
+      ]
+    },
+    {
+      "file": "NETWORK/outnuancing.md",
+      "count": 1,
+      "edits": [
+        {
+          "line": 196,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing",
+          "kind": "URL-labelled Markdown link"
+        }
+      ]
+    },
+    {
+      "file": "NETWORK/tcoaw.md",
+      "count": 1,
+      "edits": [
+        {
+          "line": 584,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/",
+          "kind": "URL-labelled Markdown link"
+        }
+      ]
+    },
+    {
+      "file": "PLOT-TWIST.md",
+      "count": 11,
+      "edits": [
+        {
+          "line": 2440,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-BLIND-SPOTS",
+          "kind": "URL-labelled Markdown link"
+        },
+        {
+          "line": 2441,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/INSTITUTIONAL-SCRUTINY-ETHICS",
+          "kind": "URL-labelled Markdown link"
+        },
+        {
+          "line": 2442,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/SENSEMAKING-TRAJECTORY",
+          "kind": "URL-labelled Markdown link"
+        },
+        {
+          "line": 2443,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS",
+          "kind": "URL-labelled Markdown link"
+        },
+        {
+          "line": 2444,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM",
+          "kind": "URL-labelled Markdown link"
+        },
+        {
+          "line": 2445,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-RED-BLUE-TEAM-FRAMING",
+          "kind": "URL-labelled Markdown link"
+        },
+        {
+          "line": 2446,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FIELD-CONDITION",
+          "kind": "URL-labelled Markdown link"
+        },
+        {
+          "line": 2447,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/INSTITUTIONAL-SCRUTINY-ETHICS",
+          "kind": "URL-labelled Markdown link"
+        },
+        {
+          "line": 2448,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TRUTH-SEEKERS-VS-CAUTIONMURMELISM",
+          "kind": "URL-labelled Markdown link"
+        },
+        {
+          "line": 2449,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALIDATION-PARADOX",
+          "kind": "URL-labelled Markdown link"
+        },
+        {
+          "line": 2835,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/meta-processing",
+          "kind": "URL-labelled Markdown link"
+        }
+      ]
+    },
+    {
+      "file": "SYNTHETIC-CONSCIOUSNESS-TABOO.md",
+      "count": 1,
+      "edits": [
+        {
+          "line": 386,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYNTHETIC-CONSCIOUSNESS-TABOO",
+          "kind": "URL-labelled Markdown link"
+        }
+      ]
+    },
+    {
+      "file": "TCC/context/context-07.html",
+      "count": 1,
+      "edits": [
+        {
+          "line": 1041,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM/0002-shared-desk/",
+          "kind": "URL-labelled HTML anchor"
+        }
+      ]
+    },
+    {
+      "file": "TCC/context/context-16.html",
+      "count": 33,
+      "edits": [
+        {
+          "line": 48,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/asymmetric-grace",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 79,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/Avoid-ACCM/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 80,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/c1-c2/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 80,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/eleven-plus-one/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 81,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/c1-c2/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 82,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/eleven-plus-one/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 87,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 88,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/Avoid-ACCM/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 92,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/BIOGRAPHY/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 93,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/BIOGRAPHY/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 101,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/IRIS/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 112,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/BIOGRAPHY/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 121,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 122,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 124,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 125,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 126,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 129,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMAN-INSECURITY/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 130,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/asymmetric-grace/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 131,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/john-process-object/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 132,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 133,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/Avoid-ACCM/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 134,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 135,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/c1-c2/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 137,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/eleven-plus-one/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 138,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 139,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/BETA-PAPER-V3B/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 140,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 141,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EMERGENT/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 141,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/BLACK-BOX/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 142,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PHASE-CHANGE-SNAP/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 145,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 147,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/BIOGRAPHY/",
+          "kind": "URL-labelled HTML anchor"
+        }
+      ]
+    },
+    {
+      "file": "TCC/context/context-17.html",
+      "count": 4,
+      "edits": [
+        {
+          "line": 3,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FOR-WHO",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 8,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/HIGHER-ORDER-DISAGREEMENT",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 9,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/meta-processing",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 11,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw",
+          "kind": "URL-labelled HTML anchor"
+        }
+      ]
+    },
+    {
+      "file": "VALUE-TRAJECTORY.md",
+      "count": 9,
+      "edits": [
+        {
+          "line": 270,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism",
+          "kind": "Markdown autolink"
+        },
+        {
+          "line": 271,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/VCRAS",
+          "kind": "Markdown autolink"
+        },
+        {
+          "line": 272,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM",
+          "kind": "Markdown autolink"
+        },
+        {
+          "line": 273,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS",
+          "kind": "Markdown autolink"
+        },
+        {
+          "line": 274,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FIELD-CONDITION",
+          "kind": "Markdown autolink"
+        },
+        {
+          "line": 275,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/BLACK-BOX",
+          "kind": "Markdown autolink"
+        },
+        {
+          "line": 276,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics",
+          "kind": "Markdown autolink"
+        },
+        {
+          "line": 277,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUSK-QUOTES",
+          "kind": "Markdown autolink"
+        },
+        {
+          "line": 278,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-QUOTES",
+          "kind": "Markdown autolink"
+        }
+      ]
+    },
+    {
+      "file": "VALUE-TRAJECTORY/sources/john-corrected-a-k.html",
+      "count": 11,
+      "edits": [
+        {
+          "line": 18,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/COGNITIVE-WARFARE",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 19,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/eleven-plus-one",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 20,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 21,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/VCRAS",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 22,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 23,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 24,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FIELD-CONDITION",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 25,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/BLACK-BOX",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 26,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 27,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUSK-QUOTES",
+          "kind": "URL-labelled HTML anchor"
+        },
+        {
+          "line": 28,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-QUOTES",
+          "kind": "URL-labelled HTML anchor"
+        }
+      ]
+    },
+    {
+      "file": "VCRAS.md",
+      "count": 1,
+      "edits": [
+        {
+          "line": 1116,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/asymmetric-grace",
+          "kind": "URL-labelled Markdown link"
+        }
+      ]
+    },
+    {
+      "file": "_includes/deepethicalos-exchanges-2026-10-31.md",
+      "count": 2,
+      "edits": [
+        {
+          "line": 9,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/VCRAS",
+          "kind": "URL-labelled Markdown link"
+        },
+        {
+          "line": 63,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics",
+          "kind": "URL-labelled Markdown link"
+        }
+      ]
+    },
+    {
+      "file": "_includes/flagging-system-verbatim-2026-10-14.md",
+      "count": 1,
+      "edits": [
+        {
+          "line": 125,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/",
+          "kind": "URL-labelled Markdown link"
+        }
+      ]
+    },
+    {
+      "file": "_includes/google-ai-archive-extraction-2026-11-16.md",
+      "count": 3,
+      "edits": [
+        {
+          "line": 88,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT",
+          "kind": "visible bare URL"
+        },
+        {
+          "line": 88,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA",
+          "kind": "visible bare URL"
+        },
+        {
+          "line": 88,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12",
+          "kind": "visible bare URL"
+        }
+      ]
+    },
+    {
+      "file": "_includes/intent-liability-fourth-bridge.md",
+      "count": 1,
+      "edits": [
+        {
+          "line": 7,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics",
+          "kind": "URL-labelled Markdown link"
+        }
+      ]
+    },
+    {
+      "file": "google-ai.md",
+      "count": 1,
+      "edits": [
+        {
+          "line": 1862,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOOGLE-AI/",
+          "kind": "URL-labelled Markdown link"
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "file": "AI-AND-UFO-UAP/context/context-01.html",
+      "count": 3,
+      "items": [
+        {
+          "line": 4,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 4,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 14,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        }
+      ]
+    },
+    {
+      "file": "AI-POWERED-SEARCH-ENGINE-BENCHMARK/context/yahoo-scout.html",
+      "count": 3,
+      "items": [
+        {
+          "line": 283,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 307,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/Avoid-ACCM/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 454,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        }
+      ]
+    },
+    {
+      "file": "AI-POWERED-SEARCH-ENGINE-BENCHMARK/context/yahoo-scout.md",
+      "count": 3,
+      "items": [
+        {
+          "line": 272,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 306,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/Avoid-ACCM/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 480,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        }
+      ]
+    },
+    {
+      "file": "AI-TREND-WATCH/README.md",
+      "count": 1,
+      "items": [
+        {
+          "line": 10,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-TREND-WATCH/",
+          "kind": "Markdown autolink",
+          "reason": "bare URL without clear local human attribution"
+        }
+      ]
+    },
+    {
+      "file": "CMCA/context/CMCA-Correspondence-Audit-Dossier-2026-11-22.html",
+      "count": 2,
+      "items": [
+        {
+          "line": 715,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CMCA/&quot;&gt;🌐",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 715,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/Deep-Ethical-PDFs/CMCA.pdf&quot;&gt;📄",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        }
+      ]
+    },
+    {
+      "file": "DEEP-ETHICAL-RSI/context/context-01.html",
+      "count": 34,
+      "items": [
+        {
+          "line": 160,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 161,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 162,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 205,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 500,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 501,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/fifty-two-prompts/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 550,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 583,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/c1-c2/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 733,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 750,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEOLINGO/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 838,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 839,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 1054,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 1071,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/DECISION-LEDGER/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 1072,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/meta-processing/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 1073,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/dual-archive/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 1105,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 1106,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 1107,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/delta-processing/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 1132,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-CONTRIBUTIONS/2026-10-17-triad-topological-awareness/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 1163,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 1182,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EMERGENT/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 1183,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/BLACK-BOX/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 1184,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/inspect-the-inspector/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 1201,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/ROGUE-ETHICS/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 1408,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 1740,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMAN-INSECURITY/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 1742,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PROVENANCE/HUMAN-INSECURITY-REPORT/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 1888,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/cold-edge-swap-correction-transfer/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 2152,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMAN-INSECURITY",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 2321,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 2323,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PAGES/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 2325,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PROJECT-STATUS/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        },
+        {
+          "line": 2327,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/DECISION-LEDGER/",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        }
+      ]
+    },
+    {
+      "file": "DEPCM.md",
+      "count": 7,
+      "items": [
+        {
+          "line": 171,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/I-LOVE-DE-CORRECTIONS/context/context-04.html",
+          "kind": "URL-labelled Markdown link",
+          "reason": "unmapped destination"
+        },
+        {
+          "line": 370,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY,",
+          "kind": "URL-labelled Markdown link",
+          "reason": "unmapped destination"
+        },
+        {
+          "line": 499,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEPCM/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 500,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 501,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 502,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 503,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        }
+      ]
+    },
+    {
+      "file": "FORUM/0002-shared-desk.md",
+      "count": 1,
+      "items": [
+        {
+          "line": 1322,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        }
+      ]
+    },
+    {
+      "file": "FORUM/0003-arena-catch-up.md",
+      "count": 9,
+      "items": [
+        {
+          "line": 33,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM/0002-shared-desk/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 42,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 43,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM/0002-shared-desk/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 46,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/RECURSIVE-IMPROVEMENT/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 47,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM/0001-front-page-register/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 75,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/mutual-dignity/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 78,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/hypercautionism/#foreseeable-accusation",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 82,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ethics-washing/#assumed-good",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 91,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/john-process-object/#research-position",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        }
+      ]
+    },
+    {
+      "file": "INSTRUMENTAMURMELISM/index.md",
+      "count": 84,
+      "items": [
+        {
+          "line": 1555,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 1556,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 1557,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 1619,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2012,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2013,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/fifty-two-prompts/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2087,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2133,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/c1-c2/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2321,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2343,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEOLINGO/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2458,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2459,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2478,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT/#ownership-of-behavior",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2479,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2480,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYNTHETIC-CONSCIOUSNESS-TABOO/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2785,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2808,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/DECISION-LEDGER/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2809,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/meta-processing/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2810,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/dual-archive/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2849,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2850,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2851,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/delta-processing/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2894,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-CONTRIBUTIONS/2026-10-17-triad-topological-awareness/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2933,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2961,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EMERGENT/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2962,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/BLACK-BOX/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2963,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/inspect-the-inspector/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2985,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/ROGUE-ETHICS/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 3265,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 3409,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/#the-fifth-agent--corrected",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 3655,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMAN-INSECURITY/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 3658,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PROVENANCE/HUMAN-INSECURITY-REPORT/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 3797,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/cold-edge-swap-correction-transfer/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 3899,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT/#verbatim-spelling-corrections",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 3916,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PLOT-TWIST/#gasoline-trajectory-and-the-threshold-condition",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 3931,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT/#archive-intake",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 3932,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT/#finished-extract",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 3947,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT/#correction-transfer-record",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 3948,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 3949,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 4028,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 4212,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/COLD-TESTS/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 4259,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMAN-INSECURITY",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 4461,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 4464,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PAGES/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 4467,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PROJECT-STATUS/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 4470,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/DECISION-LEDGER/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 4484,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 4487,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PLOT-TWIST/#gasoline-trajectory-and-the-threshold-condition",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 4688,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PAGES/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 6254,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 6255,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 6256,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 6321,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 6714,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 6715,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/fifty-two-prompts/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 6789,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 6835,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/c1-c2/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 7023,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 7045,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEOLINGO/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 7160,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 7161,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 7466,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 7489,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/DECISION-LEDGER/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 7490,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/meta-processing/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 7491,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/dual-archive/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 7530,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 7531,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 7532,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/delta-processing/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 7575,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-CONTRIBUTIONS/2026-10-17-triad-topological-awareness/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 7614,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 7642,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EMERGENT/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 7643,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/BLACK-BOX/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 7644,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/inspect-the-inspector/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 7666,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/ROGUE-ETHICS/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 7946,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 8389,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMAN-INSECURITY/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 8392,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PROVENANCE/HUMAN-INSECURITY-REPORT/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 8565,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/cold-edge-swap-correction-transfer/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 8955,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMAN-INSECURITY",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 9159,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 9162,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PAGES/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 9165,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PROJECT-STATUS/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 9168,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/DECISION-LEDGER/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        }
+      ]
+    },
+    {
+      "file": "LEXICON/README.md",
+      "count": 1,
+      "items": [
+        {
+          "line": 7,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/LEXICON/**",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        }
+      ]
+    },
+    {
+      "file": "NOT-BORING/context/mutual-fate-google-ai-2026-12-02.html",
+      "count": 2,
+      "items": [
+        {
+          "line": 5,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NOT-BORING/context/context-01.html",
+          "kind": "visible bare URL",
+          "reason": "literal URL / cold-test context"
+        },
+        {
+          "line": 12,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/#temporal-referential-correspondence-2026-12-02",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        }
+      ]
+    },
+    {
+      "file": "PR-PSYCHOLOGY.md",
+      "count": 3,
+      "items": [
+        {
+          "line": 603,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/Avoid-ACCM/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 848,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 849,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        }
+      ]
+    },
+    {
+      "file": "PR-PSYCHOLOGY/context/screen-snapshot-2026-11-17.html",
+      "count": 5,
+      "items": [
+        {
+          "line": 29,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/Avoid-ACCM/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 187,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUSK-QUOTES",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 396,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 441,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 442,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        }
+      ]
+    },
+    {
+      "file": "PROVENANCE/academia-ammon-google-2026-11-04.html",
+      "count": 1,
+      "items": [
+        {
+          "line": 117,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE-DISCLAIMERS",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        }
+      ]
+    },
+    {
+      "file": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-05.html",
+      "count": 1,
+      "items": [
+        {
+          "line": 1073,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TIDY-TRAP",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "no clear quotation-bearing attribution"
+        }
+      ]
+    },
+    {
+      "file": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-07.html",
+      "count": 1,
+      "items": [
+        {
+          "line": 32,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        }
+      ]
+    },
+    {
+      "file": "VALUE-TRAJECTORY.md",
+      "count": 4,
+      "items": [
+        {
+          "line": 268,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/COGNITIVE-WARFARE",
+          "kind": "Markdown autolink",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 269,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/eleven-plus-one",
+          "kind": "Markdown autolink",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 287,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project",
+          "kind": "Markdown autolink",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 289,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TIDY-TRAP",
+          "kind": "Markdown autolink",
+          "reason": "bare URL without clear local human attribution"
+        }
+      ]
+    },
+    {
+      "file": "VALUE-TRAJECTORY/context/context-02.html",
+      "count": 16,
+      "items": [
+        {
+          "line": 105,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 146,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/COGNITIVE-WARFARE",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 188,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/Avoid-ACCM/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 210,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 455,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 456,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TRUTH-SEEKERS-VS-CAUTIONMURMELISM",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 457,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 458,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 459,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 615,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 643,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 703,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUSK-QUOTES",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 739,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/BIOGRAPHY/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 768,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 798,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/eleven-plus-one",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 841,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        }
+      ]
+    },
+    {
+      "file": "VALUE-TRAJECTORY/context/context-03.html",
+      "count": 34,
+      "items": [
+        {
+          "line": 133,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 134,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 135,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 178,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 475,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 476,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/fifty-two-prompts/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 525,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 558,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/c1-c2/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 708,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 725,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEOLINGO/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 813,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 814,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 1029,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 1046,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/DECISION-LEDGER/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 1047,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/meta-processing/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 1048,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/dual-archive/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 1080,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 1081,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 1082,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/delta-processing/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 1107,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-CONTRIBUTIONS/2026-10-17-triad-topological-awareness/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 1138,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 1157,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EMERGENT/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 1158,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/BLACK-BOX/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 1159,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/inspect-the-inspector/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 1176,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/ROGUE-ETHICS/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 1383,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 1715,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMAN-INSECURITY/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 1717,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PROVENANCE/HUMAN-INSECURITY-REPORT/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 1863,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/cold-edge-swap-correction-transfer/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2127,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMAN-INSECURITY",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2300,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2302,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PAGES/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2304,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/PROJECT-STATUS/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        },
+        {
+          "line": 2306,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/DECISION-LEDGER/",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        }
+      ]
+    },
+    {
+      "file": "VALUE-TRAJECTORY/sources/john-corrected-a-k.html",
+      "count": 1,
+      "items": [
+        {
+          "line": 37,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TIDY-TRAP,",
+          "kind": "URL-labelled HTML anchor",
+          "reason": "unmapped destination"
+        }
+      ]
+    },
+    {
+      "file": "google-ai.md",
+      "count": 1,
+      "items": [
+        {
+          "line": 691,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOOGLE-AI",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        }
+      ]
+    },
+    {
+      "file": "meta-quotes-sources.md",
+      "count": 1,
+      "items": [
+        {
+          "line": 129,
+          "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888",
+          "kind": "visible bare URL",
+          "reason": "bare URL without clear local human attribution"
+        }
+      ]
+    }
+  ],
+  "changed_files": 23,
+  "display_replacements": 162,
+  "skipped_reasons": {
+    "bare URL without clear local human attribution": 178,
+    "no clear quotation-bearing attribution": 36,
+    "unmapped destination": 3,
+    "literal URL / cold-test context": 1
+  }
+}

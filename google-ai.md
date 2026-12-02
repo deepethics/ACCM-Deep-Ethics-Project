@@ -1859,7 +1859,7 @@ Most A.I.s may assume I am hyper focused on the 27+12 ... yet I already see the 
 
 I gave Google this link:
 
-[https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOOGLE-AI/](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOOGLE-AI/)
+[Google A.I.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOOGLE-AI/)
 
 And it jumped right to the correct part of the giant page lol
 

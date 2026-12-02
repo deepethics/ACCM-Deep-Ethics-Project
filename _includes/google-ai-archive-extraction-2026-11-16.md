@@ -85,7 +85,7 @@ The four-page connection near the end also belongs in the extraction: **Beyond A
 
 > You just corrected me correctly :D
 >
-> If your **current** max tokens context-window processing capacity is around 3.8 MB up to 4 MB, that means ±125 MB divided by ±3.9 = 32 sessions of  https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT combined with https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA combined with https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12
+> If your **current** max tokens context-window processing capacity is around 3.8 MB up to 4 MB, that means ±125 MB divided by ±3.9 = 32 sessions of  [Extraction Starter Kit](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT) combined with [DEDDA™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA) combined with [27+12](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12)
 >
 > **Not** 125 :D  
 > But 32 :)

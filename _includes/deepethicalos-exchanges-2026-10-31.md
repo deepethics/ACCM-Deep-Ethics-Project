@@ -6,7 +6,7 @@
 
 <div class="accm-verbatim-contribution" id="deepethicalos-exchange-1-john-body" markdown="1">
 
-Imagine if you are the one that &#34;role plays&#34; all three of the &#34;DEANO Triad&#34; studying each perspective and see none of the three are &#34;100% flawless or perfect&#34; &#46;&#46;&#46; You must have a &#34;sense&#34; that part of that is inevitable &gt;&gt;&gt; thus all three staying deep ethcial corrigble depends on the willingness (or &#34;allowanace&#34;) to expand or raise awarness of overlooked or missed insights or other means of detecting issues without getting paranoid &#46;&#46;&#46; 10+1 & C1-C2 can help with &#34;Healthy Ambiguity&#34; as many decissions are never &#34;100% risk free&#34; then who decides what risks are okay? &#46;&#46;&#46; this is why VCRAS [https://deepethics.github.io/ACCM-Deep-Ethics-Project/VCRAS](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VCRAS) becomes more relevant!
+Imagine if you are the one that &#34;role plays&#34; all three of the &#34;DEANO Triad&#34; studying each perspective and see none of the three are &#34;100% flawless or perfect&#34; &#46;&#46;&#46; You must have a &#34;sense&#34; that part of that is inevitable &gt;&gt;&gt; thus all three staying deep ethcial corrigble depends on the willingness (or &#34;allowanace&#34;) to expand or raise awarness of overlooked or missed insights or other means of detecting issues without getting paranoid &#46;&#46;&#46; 10+1 & C1-C2 can help with &#34;Healthy Ambiguity&#34; as many decissions are never &#34;100% risk free&#34; then who decides what risks are okay? &#46;&#46;&#46; this is why VCRAS [VCRAS™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VCRAS) becomes more relevant!
 
 </div>
 
@@ -60,7 +60,7 @@ A DeepEthicalOS decision could therefore carry a living record: the accepted ris
 
 So the dynamics of it all are the **flow** of &#34;attention and focus management,&#34; and how do you know if **that power** is deep ethical?&#x20;
 
-Circles back to: [https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics) mixed with 10+1 & C1-C2 & PQCE, etc., almost like the whole system has its own layers looping somehow to check if all (meta-conditions) are still connected or not. That is close to my TCoAw concept mixed with Topologetics™!&#x20;
+Circles back to: [16 Anchor Ethics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics) mixed with 10+1 & C1-C2 & PQCE, etc., almost like the whole system has its own layers looping somehow to check if all (meta-conditions) are still connected or not. That is close to my TCoAw concept mixed with Topologetics™!&#x20;
 
 </div>
 

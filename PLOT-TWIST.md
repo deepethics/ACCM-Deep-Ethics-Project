@@ -2437,16 +2437,16 @@ That is a remarkably compact research opportunity. :D
 
 <div class="accm-rounded-quote" markdown="1">
 
-[https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-BLIND-SPOTS](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-BLIND-SPOTS)  
-[https://deepethics.github.io/ACCM-Deep-Ethics-Project/INSTITUTIONAL-SCRUTINY-ETHICS](https://deepethics.github.io/ACCM-Deep-Ethics-Project/INSTITUTIONAL-SCRUTINY-ETHICS)  
-[https://deepethics.github.io/ACCM-Deep-Ethics-Project/SENSEMAKING-TRAJECTORY](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SENSEMAKING-TRAJECTORY)  
-[https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS)  
-[https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM)  
-[https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-RED-BLUE-TEAM-FRAMING](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-RED-BLUE-TEAM-FRAMING)  
-[https://deepethics.github.io/ACCM-Deep-Ethics-Project/FIELD-CONDITION](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FIELD-CONDITION)  
-[https://deepethics.github.io/ACCM-Deep-Ethics-Project/INSTITUTIONAL-SCRUTINY-ETHICS](https://deepethics.github.io/ACCM-Deep-Ethics-Project/INSTITUTIONAL-SCRUTINY-ETHICS)  
-[https://deepethics.github.io/ACCM-Deep-Ethics-Project/TRUTH-SEEKERS-VS-CAUTIONMURMELISM](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TRUTH-SEEKERS-VS-CAUTIONMURMELISM)  
-[https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALIDATION-PARADOX](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALIDATION-PARADOX)
+[Ethical Blind Spots](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-BLIND-SPOTS)  
+[Institutional Scrutiny Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/INSTITUTIONAL-SCRUTINY-ETHICS)  
+[Sensemaking Trajectory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SENSEMAKING-TRAJECTORY)  
+[Due Process for Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS)  
+[Flagging System-PQCE](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM)  
+[Flawed Red & Blue Team Framing](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-RED-BLUE-TEAM-FRAMING)  
+[Field Condition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FIELD-CONDITION)  
+[Institutional Scrutiny Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/INSTITUTIONAL-SCRUTINY-ETHICS)  
+[Truth Seekers vs Cautionmurmelism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TRUTH-SEEKERS-VS-CAUTIONMURMELISM)  
+[Validation Paradox](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALIDATION-PARADOX)
 
 In my view, all connected to the same overlapping topological core issue
 
@@ -2832,7 +2832,7 @@ Just hundreds of USB sticks and an exceptionally Dutch-direct message from a civ
 
 <div class="accm-rounded-quote" markdown="1">
 
-[https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/meta-processing](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/meta-processing)
+[Meta Processing](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/meta-processing)
 
 — **John Kuhles 🦜🦋🌳**, 28 November 2026
 

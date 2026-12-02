@@ -267,15 +267,15 @@ The complete corrected version below is **John's conceptual model, observations,
 >
 > 01. <https://deepethics.github.io/ACCM-Deep-Ethics-Project/COGNITIVE-WARFARE>
 > 02. <https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/eleven-plus-one>
-> 03. <https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism>
-> 04. <https://deepethics.github.io/ACCM-Deep-Ethics-Project/VCRAS>
-> 05. <https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM>
-> 06. <https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS>
-> 07. <https://deepethics.github.io/ACCM-Deep-Ethics-Project/FIELD-CONDITION>
-> 08. <https://deepethics.github.io/ACCM-Deep-Ethics-Project/BLACK-BOX>
-> 09. <https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics>
-> 10. <https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUSK-QUOTES>
-> 11. <https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-QUOTES>
+> 03. [Agreemurmelism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism)
+> 04. [VCRAS™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VCRAS)
+> 05. [Flagging System-PQCE](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM)
+> 06. [Due Process for Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS)
+> 07. [Field Condition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FIELD-CONDITION)
+> 08. [Black Box](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BLACK-BOX)
+> 09. [16 Anchor Ethics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics)
+> 10. [Musk Quotes](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUSK-QUOTES)
+> 11. [Meta Quotes](https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-QUOTES)
 >
 > And these 11 url's can easily become 10 times more... but 11 is just good enough for you to **see** why it **all** relates to A, B, C, up to J. **And** especially K.
 >

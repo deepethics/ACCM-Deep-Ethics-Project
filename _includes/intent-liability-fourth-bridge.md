@@ -4,7 +4,7 @@
 
 <div class="accm-rounded-quote" markdown="1">
 
-> When **non-ownable** deep ethical emergent properties become visible... not imposing, nor mandating, nor doing anyone harm when expressed... and you are left with a choice... **Use it** (high-signal deep ethical correction metabolism) or **deny it** or refuse it... imagine if there is a new A.I. law that states every refusal of deep ethics must explain the "process quality calibration evaluation" that is connected to the **Intent Liability** page! See: [https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics)
+> When **non-ownable** deep ethical emergent properties become visible... not imposing, nor mandating, nor doing anyone harm when expressed... and you are left with a choice... **Use it** (high-signal deep ethical correction metabolism) or **deny it** or refuse it... imagine if there is a new A.I. law that states every refusal of deep ethics must explain the "process quality calibration evaluation" that is connected to the **Intent Liability** page! See: [Intent Liability](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics)
 >
 > Why do I frame it like that? Because yesterday I saw videos from a top DeepMind A.I. security expert, an OpenAI whistleblower, and an Anthropic A.I. expert.
 >

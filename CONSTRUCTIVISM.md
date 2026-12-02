@@ -1131,7 +1131,7 @@ On 26 November 2026, after the discussion of public provenance and mutual dignit
 
 Indeed :) 
 
-Imagine if "deep ethcial constructivism" was the biggest religion on Earth with NO members lol :P  [https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM)
+Imagine if "deep ethcial constructivism" was the biggest religion on Earth with NO members lol :P  [Constructivism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM)
 
 — **John Kuhles 🦜🦋🌳**, 26 November 2026
 

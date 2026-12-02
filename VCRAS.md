@@ -1113,7 +1113,7 @@ So real VCRAS might be the genuine bridge between the **eventually** vindicated 
 
 When the "automated" mental reflex defense mechanism tries to claim the accused has "flaws" that supposedly were the "cause of the trigger" to be flagged... but does not do the same in reverse!
 
-Hence the page: [https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/asymmetric-grace](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/asymmetric-grace)
+Hence the page: [Asymmetric Grace](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/asymmetric-grace)
 
 From what I have seen after 36+ years of deep research, a top-down system can be 15% correct and 85% flawed, and the focus is on the 15% to justify whatever they want, **meanwhile** deploying a top-down system that flags 15% flaws even if the remaining 85% is extremely useful & accurate for the "unrecognized" outside perspectives (VCRAS).
 

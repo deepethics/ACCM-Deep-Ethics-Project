@@ -535,7 +535,7 @@ The following exchange originated in the review of the November 24 (2) Cold Star
 >
 > You STILL focus on checking if that is correct ... with belief the need for checking is near zero ...
 >
-> That is why I use Dutch Directness Pragmatism (not soft style that backfires via psychological group dynamics) [https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/dutch-directness/](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/dutch-directness/)
+> That is why I use Dutch Directness Pragmatism (not soft style that backfires via psychological group dynamics) [Dutch Directness](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/dutch-directness/)
 >
 > — **John Kuhles 🦜🦋🌳**, 26 November 2026
 
