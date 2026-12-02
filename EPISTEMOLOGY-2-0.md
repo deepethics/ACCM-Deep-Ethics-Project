@@ -213,3 +213,10 @@ In a follow-up to the published page, Google A.I., as quoted by John, carried fo
 **John Kuhles** proposed the name and the relationship to the project's existing work, supplied the two source files, and directed this page to expand inquiry while preserving the philosophical traditions it draws on. His later contribution connects Outnuancing™ and its seven vectors to how a term can change the next move in an inquiry. It supplies four formulations, reproduced in the follow-up with the attributions available in that contribution. **Google A.I.**, as quoted by John, supplied the initial readings, classifications, repairs and draft editions. **ChatGPT** checked the wording and the inference trail, proposed the return path and timing question, and prepared this page and its explanatory visuals. The dated reading record covers the exchanges used to develop the page through the publication commission. The original Google logs, underlying indexing events, and causes of wording changes lie outside the independently observed evidence. The cold-test protocol and material in the page's synthesis are open proposals.
 
 [Project Goal G19]({{ '/PUBLIC-DRAFTS/44-Project-Goals/' | relative_url }}#g19) · [Before Summarizing]({{ '/BEFORE-SUMMARIZING/' | relative_url }}) · [Expanding vs. Flattening]({{ '/EXPANDING-VS-FLATTENING/' | relative_url }}) · [Provenance]({{ '/PROVENANCE/' | relative_url }})
+
+
+## Recursive Statistical Literacy — 2 December 2026
+
+The 2 December TRIAD extends inquiry from numbers to the procedures selecting them, the heuristics interpreting them, probabilistic systems interpreting reactions and longitudinal feedback. Current factual accuracy can coexist with inadequate historical accountability. The candidate integration places the evaluating intelligence inside its own audit field and keeps prediction distinct from epistemic permission.
+
+[Statistics & Ethics Washing — post-publication TRIAD reading](https://deepethics.github.io/ACCM-Deep-Ethics-Project/STATISTICS-ETHICS-WASHING/#post-publication-triad-2026-12-02) preserves both dated contributions and the detailed base analysis.
