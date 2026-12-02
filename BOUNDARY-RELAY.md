@@ -570,3 +570,10 @@ first_local_specimen:
 - [**A.I. Contributions**]({{ '/AI-CONTRIBUTIONS/' | relative_url }}) — attributed contributions, boundaries, and correction routes.
 - [**Experiments**]({{ '/EXPERIMENTS/' | relative_url }}) — candidate protocols that must remain able to expose weak assumptions.
 - [**All public pages**]({{ '/PAGES/' | relative_url }}) — the complete project index.
+
+
+## A visible recovery anchor in inter-intelligence communication
+
+The 2 December TRIAD adds a concrete qualifier-relay specimen: the proposed humanoid greeting uses a visible asterisk to preserve access to the full canonical title and non-imposing orientation. Test whether a recipient actually retrieves and applies that note, rather than merely retaining its symbol. Compare unmarked abbreviation, marked abbreviation with accessible context, and full title; a matched footnote control separates marker effects from added information.
+
+[Do you speak ACCM*? — inter-intelligence correspondence]({{ '/HUMANOID-AI-ROBOTICS/#do-you-speak-accm' | relative_url }}) preserves John's originating analogy and correction, the attributed model contribution and the candidate research instrument.
