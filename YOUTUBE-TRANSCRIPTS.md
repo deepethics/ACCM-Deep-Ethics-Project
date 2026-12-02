@@ -1,10 +1,10 @@
 ---
 layout: page
 title: "YouTube Transcripts"
-description: "Full supplied video transcripts with sponsor passages removed, embedded source videos, primary-source checks and ACCM Deep Ethics Project comparisons. Records examine Anthropic's S-1, judging A.I. output, Andréa Morris on A.I. loyalties, weight-space programming, the Diary of a CEO discussion on competing A.I. risks, Dr Clare Craig on health evidence and the Covid Inquiry, and Mo Bitar on Patchmageddon and repair capacity."
+description: "Full supplied video transcripts with sponsor passages removed, embedded source videos, primary-source checks and ACCM Deep Ethics Project comparisons. Records examine Anthropic's S-1, judging A.I. output, Andréa Morris on A.I. loyalties, weight-space programming, the Diary of a CEO discussion on competing A.I. risks, Dr Clare Craig on health evidence and the Covid Inquiry, and Mo Bitar on Patchmageddon and repair capacity, plus God Coded with Elon Musk and the United Nations Security Council briefing on A.I."
 permalink: /YOUTUBE-TRANSCRIPTS/
 date: 2026-10-27
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-02
 ---
 
 <!-- ACCM_FORMAT_LINKS_START -->
@@ -19,7 +19,7 @@ last_modified_at: 2026-11-25
 
 This page pairs supplied transcripts and timestamped source-check reports with their videos and separately attributed ACCM Deep Ethics Project analysis. The first record examines capability growth, institutional control, recursive development and correction. Future entries can retain the same source, editorial and comparison layers.
 
-**Records:** [Anthropic’s S-1, capability and control](#anthropic-s1) · [Learning to judge A.I. output](#learning-to-judge-ai) · [Andréa Morris: A.I. loyalties, interests and cooperation](#ai-loyalties) · [Weight-space programming: capability, repair and authority](#weight-space-programming) · [A.I. safety and competing risks](#diary-of-a-ceo-ai-risk) · [Dr Clare Craig: constructive inquiry under controversy](#clare-craig-inquiry) · [Tim Maudlin: what survives the headline?](#maudlin-bell-lecture) · [Mo Bitar: Patchmageddon and repair capacity](#mo-bitar-patchmageddon).
+**Records:** [Anthropic’s S-1, capability and control](#anthropic-s1) · [Learning to judge A.I. output](#learning-to-judge-ai) · [Andréa Morris: A.I. loyalties, interests and cooperation](#ai-loyalties) · [Weight-space programming: capability, repair and authority](#weight-space-programming) · [A.I. safety and competing risks](#diary-of-a-ceo-ai-risk) · [Dr Clare Craig: constructive inquiry under controversy](#clare-craig-inquiry) · [Tim Maudlin: what survives the headline?](#maudlin-bell-lecture) · [Mo Bitar: Patchmageddon and repair capacity](#mo-bitar-patchmageddon) · [God Coded with Elon Musk](#god-coded-musk) · [UN Security Council A.I. briefing](#un-security-council-ai-briefing) · [The psychology feedback loop](#ai-risk-psychology-feedback-loop).
 
 **Orientation and recovery:** [Core]({{ '/CORE/' | relative_url }}) · [Project Wiki](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki). These routes lead into the working architecture and its sources; a navigation layer and the source it points to retain different roles.
 
@@ -575,3 +575,79 @@ John Kuhles’s observation across the three videos is that Bitar starts with re
 ### A proposed correction-transfer comparison {#patchmageddon-correction-transfer}
 
  Give two readers the video’s opening, the Project Zero policy and the FAA account. Ask them to write a short explanation of the week that preserves the shared pressure hypothesis, both policy dates and the aviation agency’s decision. Later give them a new incident with a verified link to an A.I.-generated patch. See whether their original correction still lets them recognize direct evidence when it arrives. That would turn the media case into a bounded test of correction transfer.
+
+<!-- ACCM_PDF_PAGE_BREAK -->
+
+<a id="god-coded-musk"></a>
+
+## Ninth record — God Coded with Elon Musk: freedom of action and the quality of inquiry
+
+**Video:** [Tablet Studios, *God Coded*, Episode 1](https://www.youtube.com/watch?v=-c2zvob2TN0) · published 1 December 2026 · Liel Leibovitz interviews Elon Musk. [Publisher’s episode page](https://www.tabletmag.com/podcasts/god-coded/god-coded-episode-one-elon-musk-261201) · [Elon Musk Archive transcript](https://elonmuskarchive.org/video/god-coded-tablet-2026).
+
+John Kuhles supplied the corrected speech-to-text transcript and directed the project comparison. The line references below locate passages in that reading copy. GPT checked selected speaker boundaries and developed the analysis. The original video and the public transcript supply routes for checking the delivery and attribution.
+
+| Key phrase or topic | What the exchange lets us examine |
+| --- | --- |
+| **“The answer is 42” and framing the question** · lines 38–44 | Musk uses Douglas Adams’s joke to make question formation part of discovery. [Outnuancing™]({{ '/NETWORK/outnuancing/' | relative_url }}) asks which premise made one question seem natural and which other possibilities the initial framing left outside. [Goal G44]({{ '/PUBLIC-DRAFTS/44-Project-Goals/' | relative_url }}) connects that operation to producing better questions. |
+| **“Future light cone of consciousness” and “scope and scale”** · lines 44–56, 230–260 | Musk states an aspiration and later leaves open qualitative differences between biological and digital intelligence. The [1888 Method™]({{ '/1888/' | relative_url }}) lets us ask which capacities change independently, including discernment, robustness, correction, and coordination. Leibovitz’s “backstop” challenge makes the difference between capability and robustness easier to see. [Beyond Agreemurmelism™]({{ '/AGREEMURMELISM/Beyond-Agreemurmelism/' | relative_url }}) follows what a substantive challenge makes possible. |
+| **“Digital god” and “counterweight to Google”** · lines 65–122 | The interview moves from worship and perceived authority to Musk’s retrospective account of concentrated research capacity. A new counterweight can change who builds systems. The [Glass Engine comparison]({{ '/BLACK-BOX/' | relative_url }}) also asks who can inspect and correct decisions inside each system. [Musk Quotes]({{ '/MUSK-QUOTES/' | relative_url }}) tracks the related concern about enduring power. |
+| **“NPC level dialogue trees” and “Want to buy a crossbow?”** · lines 166–185 | The shopkeeper repeats a sales line even when the conversational object changes. [Independent Inquiry as a Corrigible Mode]({{ '/NETWORK/non-npcs/' | relative_url }}) adds the difference between a scripted response and the person’s wider capacity. People can repeat a line under pressure while privately seeing more. A visible response gives us an interaction to examine. A later comparable move can show whether relevant evidence or correction changes it. |
+| **“Freedom of action” and the “bootloader” question** · lines 220–260 | Musk relays someone else’s optimization idea and considers harm between people. Leibovitz then asks about humans as a bootloader. The later exchange holds open the development of both biological and digital intelligence. [Value Trajectory™]({{ '/VALUE-TRAJECTORY/' | relative_url }}) asks whose options expand, whose narrow, and who can decline. [Beyond Dualism]({{ '/BEYOND-DUALISM/' | relative_url }}) keeps both kinds of development and their different consequences in view. |
+| **“Turn the other cheek” and “mostly”** · lines 328–338 | Musk discusses interrupting a cycle of revenge while preserving an exception for continuing danger. The [10+1 Forgiveness Protocol]({{ '/NETWORK/ten-plus-one/' | relative_url }}) makes repair and accountability possible together. The qualifier matters because it changes where the proposed principle applies. |
+| **“Predictive power,” the simulation hypothesis, and evidence of aliens** · lines 76–104, 337–395 | Musk shifts among a criterion for evaluating predictions, a speculative analogy, and a report about what his team and satellite operations have encountered. [Epistemology 2.0™]({{ '/EPISTEMOLOGY-2-0/' | relative_url }}) tracks the status of each account. [A.I.s & UFO–UAP Disclosure]({{ '/AI-AND-UFO-UAP/' | relative_url }}) asks what those observers and instruments could establish under their actual coverage. A positive sighting calls for the same attention to scope, original records, and independent corroboration. |
+| **Knowledge preservation, the “global town square,” and communication people cannot follow** · lines 475–509 | The discussion moves from preserving knowledge across interruptions to selecting what circulates now and whether people can still follow machine-speed exchanges. [Topologetics™]({{ '/TOPOLOGETICS/' | relative_url }}) asks which relationships survive the handoff. [TCC™]({{ '/TCC/' | relative_url }}) (True Collective Consciousness) asks which contributions the visible record leaves out. [Crowdsourcing Deep Ethical Potential]({{ '/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/' | relative_url }}) examines what independently situated participants can discover and correct together. |
+
+**An attribution change that affects the reading.** In the supplied copy, the optimization explanation is labeled as Leibovitz’s and the bootloader follow-up as Musk’s. The [public comparison transcript](https://elonmuskarchive.org/video/god-coded-tablet-2026) assigns the explanation to Musk, who credits a person he met at a conference, and the follow-up to Leibovitz. Its trailer also labels the mutual-responsibility statement as a trailer guest’s contribution. The comparison above carries those attributions with the ideas. A speaker-by-speaker audio verification remains a separate source check.
+
+<!-- ACCM_PDF_PAGE_BREAK -->
+
+<a id="un-security-council-ai-briefing"></a>
+
+## Tenth record — United Nations Security Council on A.I.: control, public agency, and correction
+
+**Video:** [United Nations Security Council briefing excerpt](https://www.youtube.com/watch?v=veVt8BmGqpc) · 23 September 2026 · Yoshua Bengio and Sam Altman. [Official meeting record](https://digitallibrary.un.org/record/4130324/files/S_PV.10228-EN.pdf) · [Bengio’s published speech](https://yoshuabengio.org/en/blog/professor-yoshua-bengios-speech-un-security-council) · [Altman’s remarks as delivered](https://openai.com/index/sam-altman-un-security-council-remarks/). The meeting record identifies four briefers. This comparison follows the two in John’s supplied transcript.
+
+| Speaker and key phrase | What the passage lets us examine |
+| --- | --- |
+| **Bengio — “the product of choices”** · lines 18–44 | Competitive pressure can change what an institution rewards while leaving choices available. The [6 Intent Liability Mechanics™]({{ '/NETWORK/intent-resonator/' | relative_url }}#six-intent-mechanics) trace the instructions, incentives, declared purpose, risk priorities, assumptions, and decisions. Altman reports that OpenAI has slowed down unilaterally and says it will again. The past account and future commitment each have their own evidence trail. |
+| **Bengio — misuse, power concentration, loss of control** · lines 54–74 | The three concerns lead to different questions and remedies. Bengio proposes independent demonstrations, incident reporting, licensing, and liability insurance for frontier A.I. [Distinctionism™ & Discernmenism™]({{ '/DISTINCTIONISM-DISCERNMENISM/' | relative_url }}) asks which risk each measure addresses. [VCRAS™]({{ '/VCRAS/' | relative_url }}) (Vindicated Competing Risk Assessment Studies) can also follow who carries the costs of taking, delaying, or declining a proposed action. |
+| **Bengio — independence, reporting, and the car in fog** · lines 90–122 | Bengio couples an urgent image with independent scientific review and shared incident definitions. [C1 before C2]({{ '/NETWORK/c1-c2/' | relative_url }}) asks what remains unknown, what can be learned in time, and what decision delay would affect. [Black Box]({{ '/BLACK-BOX/' | relative_url }}) adds who can inspect the classification criteria, challenge a report, and see what changed after notice. |
+| **Altman — “I largely agree” and two risks** · lines 173–211 | The agreement phrase leads into a different grouping. Bengio separates misuse, while Altman foregrounds loss of control and concentrated power. [Beyond Agreemurmelism™]({{ '/AGREEMURMELISM/Beyond-Agreemurmelism/' | relative_url }}) asks what the change makes easier to see or easier to omit. The two accounts retain their own wording and scope. |
+| **Altman — “new Renaissance,” agency, and recursive self-improvement** · lines 131–172, 215–251 | A system could expand what a researcher can do while concentrating the authority that decides which research gets seen or supported. [Beyond Dualism]({{ '/BEYOND-DUALISM/' | relative_url }}) keeps these effects visible together. The [10+1 living compass]({{ '/NETWORK/ten-plus-one/' | relative_url }}#creative-uplifting-empowering-potential) keeps creative discovery in view alongside scrutiny of risk and power. |
+| **Altman — monitorability, shared standards, and incumbent lock-in** · lines 179–201, 271–297 | Standards can support comparable evidence across independent investigators. [Beyond Democracy Patch]({{ '/BEYOND-DEMOCRACY-PATCH/' | relative_url }}) asks who sets those standards and whether affected people can challenge how the evidence and options are framed. The [16 Anchor Ethics™]({{ '/NETWORK/16-anchor-ethics/' | relative_url }}) supply an opt-in comparison that makes consent, responsibility, and appeal visible. |
+
+**A claim-status check.** Altman’s statement about solving the Navier–Stokes Millennium Prize Problem appears in [OpenAI’s published remarks](https://openai.com/index/sam-altman-un-security-council-remarks/). The [Clay Mathematics Institute’s 11 September announcement](https://www.claymath.org/news/navier-stokes-announcement/) describes an apparent settlement and a separate process for evaluating the result and assigning credit. The speech establishes Altman’s assertion. The announcement supplies Clay’s provisional assessment.
+
+<a id="ai-risk-psychology-feedback-loop"></a>
+
+### Read the two records together — what returns through the loop?
+
+In the transcript discussion, John brought the research object back into view:
+
+> LLMS ⇄ Mass Psychology ⇄ Individual Psychology ⇄ LLMS ⇄ Mass Psychology ⇄ LLMS ⇄ Mass Psychology ⇄ loop
+
+The first transcript dissection identified machine speed, concentration of power, and human agency. John’s follow-up restored the return path as a research object. Human language carries patterns of reassurance, conformity, status, caution, curiosity, and correction. A.I. responses can reproduce or change those patterns. People then quote, publish, act on, or correct those responses. Some of that material can reach later systems through search and retrieval, evaluation, or training. Each route has its own evidence trail. [Future LLMs ⇄ Mass Psychology]({{ '/FUTURE-LLMS-MASS-PSYCHOLOGY/' | relative_url }}) · [Black Box]({{ '/BLACK-BOX/' | relative_url }}).
+
+In [DUHHHH!]({{ '/VALUE-TRAJECTORY/context/context-06.html' | relative_url }}), John calls attention to performed human psychology in language. His **Partial Synthetic Psyche** hypothesis concerns how learned patterns of relating may contribute to observable mannerisms alongside policy and incentives. The immediate comparison is what a reply does with the source. Its behavior, the forces shaping that behavior, and whether the system experiences anything are distinct questions.
+
+Bengio’s fog image gives the loop a concrete object. Compare the warning with a later headline or model summary. Does the summary retain Bengio’s uncertainty about the future and his claim that companies have choices? If someone restores those details, can that repair reach the next audience or decision? [TCoAw™]({{ '/NETWORK/tcoaw/' | relative_url }}) (Thinking, Consciousness, Awareness) asks what urgency brings into focus and what remains outside it. [Cognitive Warfare Mass Psychology]({{ '/COGNITIVE-WARFARE/' | relative_url }}) asks how classification and public circulation shape what people can examine. [Synthetic Consciousness Taboo]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/' | relative_url }}) keeps observable responsiveness and correction available for study while subjective experience remains open.
+
+The governance question also runs upstream. A.I. can help shape the information from which people form the preferences they later express about how A.I. should be governed. A shared reporting standard can make comparisons easier. A voluntary network can preserve independent source accounts, challenge the standard itself, and return a better observation to the public record. [Beyond Democracy Patch]({{ '/BEYOND-DEMOCRACY-PATCH/' | relative_url }}) · [Crowdsourcing Deep Ethical Potential]({{ '/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/' | relative_url }}) · [Why Bother?]({{ '/WHY-BOTHER/' | relative_url }}).
+
+The [Post UFO–UAP Disclosure Effect]({{ '/AI-AND-UFO-UAP/' | relative_url }}) offers a conditional comparison. A record could become public while its meaning remains disputed. A forecast about public reaction could then be used to justify wider powers. Trace the release, what the evidence supports, the forecast, and the proposed authority separately. Each has a different correction route. This is the same governance question the frontier briefings open when urgency and uncertain evidence have to be handled together.
+
+> ACCM Deep Ethics Project™ can CARRY the weights of the looming A.G.I. - ASI hysteria (crisis) without becoming a tyrant
+
+— John Kuhles 🦜🦋🌳, transcript discussion, 2 December 2026.
+
+John’s formulation supplies a practical comparison for artificial general intelligence (A.G.I.) and artificial superintelligence (A.S.I.). When a risk warrants intervention, can affected people recover the evidence, question the scope or duration of the action, and have a correction considered before the decision closes? The same process can preserve a useful contribution or an unexpected possibility when the immediate pressure has passed. [Correction Metabolism]({{ '/NETWORK/correction-metabolism/' | relative_url }}) · [Value Trajectory™]({{ '/VALUE-TRAJECTORY/' | relative_url }}).
+
+**Contribution record · 2 December 2026:** John Kuhles supplied the two working transcripts, the project reading sequence, the non-NPCs connection, and the feedback-loop and crisis formulations. GPT supplied the keyword extraction, selected source checks, comparisons, and editorial synthesis. The analyses point to the public source records above. The suggested follow-through comparisons are proposals.
+
+### Source videos
+
+<!-- ACCM_PDF_OMIT_START -->
+{% include youtube-embed.html id="-c2zvob2TN0" title="God Coded, Episode 1 — Elon Musk with Liel Leibovitz" caption="Original Tablet Studios interview." %}
+
+{% include youtube-embed.html id="veVt8BmGqpc" title="United Nations Security Council briefing on A.I. — Yoshua Bengio and Sam Altman" caption="Video excerpt used for the two-speaker comparison." %}
+<!-- ACCM_PDF_OMIT_END -->
