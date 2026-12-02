@@ -403,3 +403,7 @@ The purpose of reversal is to discover whether the logic travels with the declar
 The later TRIAD develops a test of compressed naming: an unfamiliar intelligence may classify an abbreviation before recovering its original qualifiers. The proposed visible asterisk in the humanoid greeting provides a contextual recovery route. Compare its actual retrieval and subsequent handling with unmarked and full-title conditions; this extends the inquiry into predictive framing without presupposing a defect.
 
 [Do you speak ACCM*? — inter-intelligence correspondence]({{ '/HUMANOID-AI-ROBOTICS/#do-you-speak-accm' | relative_url }}) preserves John's originating analogy and correction, the attributed model contribution and the candidate research instrument.
+
+## Gaming market boundaries and voluntary participation
+
+[Gaming Ethics™]({{ '/GAMING-ETHICS/' | relative_url }}) applies the distinction between differently scoped industry forecasts and hypothetical participation arithmetic. It also proposes an opt-in context for qualifier tracking and correction persistence.
