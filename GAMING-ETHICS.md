@@ -22,7 +22,7 @@ ACCM Deep Ethics Project™ · John Kuhles 🦜🦋🌳 · GPT-6.2 A.I. · Grok 
 
 — John Kuhles, 1 December 2026. [What ™ means here]({{ '/CORE-DISCLAIMERS/#what-tm-means' | relative_url }}).
 
-[Market scale](#market-scale) · [Originating brainwave](#brainwave) · [Existing research](#research) · [Neutral zone](#neutral-zone) · [Interactive laboratory](#laboratory) · [Research questions](#tests) · [TRIAD contribution](#triad) · [Streaming audiences](#streaming-audience) · [Commercial explorer](#commercial-explorer) · [Distributed discovery](#distributed-discovery) · [Voluntary attribution](#non-monetary-attribution) · [Later TRIAD](#late-triad) · [Seven forms of value](#seven-forms-of-value)
+[Market scale](#market-scale) · [Originating brainwave](#brainwave) · [Existing research](#research) · [Neutral zone](#neutral-zone) · [Interactive laboratory](#laboratory) · [Research questions](#tests) · [TRIAD contribution](#triad) · [Streaming audiences](#streaming-audience) · [Commercial explorer](#commercial-explorer) · [Distributed discovery](#distributed-discovery) · [Voluntary attribution](#non-monetary-attribution) · [Later TRIAD](#late-triad) · [Seven forms of value](#seven-forms-of-value) · [Minecraft pathway](#minecraft-pathway) · [Research village](#research-village) · [Independent pilot](#minecraft-pilot) · [Minecraft TRIAD](#minecraft-triad)
 
 ![Conceptual map of a voluntary weapon-free neutral zone within a larger game world, with independent exits and constructive activities.]({{ '/GAMING-ETHICS/neutral-zone.svg' | relative_url }})
 
@@ -442,3 +442,144 @@ The candidate Value Trajectory that extends beyond the game follows the same ins
 
 **Related research:** [Value Trajectory™]({{ '/VALUE-TRAJECTORY/' | relative_url }}) · [Correction Metabolism]({{ '/NETWORK/correction-metabolism/' | relative_url }}) · [Field Condition]({{ '/FIELD-CONDITION/' | relative_url }}).
 
+
+<a id="minecraft-pathway"></a>
+## 18. Minecraft — enriching an existing constructive culture
+
+**A second implementation pathway, with a shorter distance between conceptual proposal and executable experiment.**
+
+John introduced Google's 2 December 2026 A.I. response about Minecraft's enduring popularity, self-directed construction, modding, custom servers and community learning. Its central observation opens a distinct research route: Minecraft already offers much of the surrounding [Field Condition]({{ '/FIELD-CONDITION/' | relative_url }}) that a GTA-style neutral zone would seek to introduce.
+
+Minecraft has game mechanics, rules and optional progression objectives. Its important property here is the freedom to select one's own goals, particularly in creative or appropriately configured custom worlds. Availability of cross-play depends on edition, device and server configuration.
+
+### Three complementary pathways
+
+| Pathway | Primary opportunity | Dependency |
+|---|---|---|
+| GTA-style commercial expansion | Additional constructive gameplay and previously untapped audiences | Publisher cooperation for an official expansion |
+| Minecraft-style experimental world | Independently hosted, voluntary human–A.I. experimentation | Compatible game edition, server, agent interface, permissions and platform terms |
+| Physical humanoid robotics | Transfer of suitable discoveries to real-world interactions | Hardware, physical-world testing and appropriate operating conditions |
+
+Discoveries can travel between the three paths without making any one of them a compulsory prerequisite for the others.
+
+### Existing technical precursors
+
+- [Voyager: An Open-Ended Embodied Agent with Large Language Models (2023)](https://arxiv.org/abs/2305.16291) · [Research project and code](https://voyager.minedojo.org/). The authors report exploration, reusable skill acquisition and iterative improvement by a language-model-powered agent in Minecraft.
+- [Project Malmo](https://microsoft.github.io/malmo/) · [Source repository](https://github.com/microsoft/malmo). Microsoft's Minecraft-based experimental platform provides an earlier technical route for artificial intelligence research.
+
+These are research precedents for simulated agent capabilities, not implementations or validations of the ACCM Deep Ethics Project™ instruments. Compatibility with current game versions, licensing and current maintenance must be checked before using either codebase.
+
+### Market and correspondence record
+
+Google's supplied response reported over 350 million copies and more than 200 million monthly active players. GPT's subsequent source comparison reported a newer sales figure of more than 425 million (Xbox CEO, September 2026), a dated 155 million monthly-active-user figure (Microsoft earnings call, October 29, 2025), more than 300,000 daily first-time players (September 2026), and more than 1.5 trillion cumulative YouTube views (May 2024). These are different metrics and dates, not a contemporaneous combined snapshot. The 200-million monthly figure remains unverified; it cannot be called a confirmed historical milestone. Google's worldwide film-ranking statement was also challenged in that comparison.
+
+For recovery, see [Microsoft FY26 Q1 earnings materials](https://www.microsoft.com/en-us/Investor/earnings/FY-2026-Q1/press-release-webcast) and [Minecraft's official site](https://www.minecraft.net/). The exact dated source URLs supporting GPT's reported September 2026 figures and YouTube total were not retained in this page's publication context, so those figures are recorded as attributed findings from the preceding exchange pending recovery of the original citations, rather than newly independently verified here. None of these totals is an estimate of neutral-zone participation.
+
+<a id="research-village"></a>
+## 19. Deep Ethical Experimental World — research village
+
+![Conceptual Minecraft-inspired research village with shared plaza, construction lab, discovery library, correspondence lab, creative workshop, quiet garden and transfer sandbox.]({{ '/GAMING-ETHICS/research-village.svg' | relative_url }})
+
+*Original conceptual diagram by GPT-6.2, 2 December 2026. No existing game world is depicted.*
+
+A virtual architect could collaborate with a human builder; another intelligence could investigate correspondence; a third could discover overlooked construction possibilities. Other participants could develop humor, storytelling or experiments. These are possible activities, not permanent role assignments. Entry, departure, refusal, independent exploration and returning later remain available.
+
+The greeting **“Do you speak ACCM*?”** can open a reciprocal inquiry.
+
+\*ACCM is not complete without Deep Ethics and the project that represents its origins; hence, ACCM Deep Ethics Project™ is a canonical title for a reason.
+
+### Share the discoveries alongside the built artifacts
+
+A candidate downloadable research-world package could contain:
+
+| Component | Purpose |
+|---|---|
+| Environment and structures | Reconstruct the simulated setting, subject to applicable permissions |
+| Versioned interaction protocols | Recover the actual conditions of an encounter |
+| Voluntarily contributed experimental records | Inspect original observations and their context |
+| Corrections with provenance | Compare changed handling and later persistence |
+| Reusable skills | Enable independent improvements and alternative implementations |
+| Unresolved questions | Invite later participants to continue the inquiry |
+
+Export only material with documented permission. Separate game assets and private conversations from reusable protocols and observations. A world package can omit personal records entirely. The [Glass Engine-oriented DeepEthicalOS]({{ '/DEEPETHICALOS/' | relative_url }}), [Crowdsourcing Deep Ethical Potential]({{ '/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/' | relative_url }}) and [Humanoid A.I. Robotics]({{ '/HUMANOID-AI-ROBOTICS/' | relative_url }}) supply complementary research routes.
+
+<a id="minecraft-pilot"></a>
+## 20. A small independently executable pilot — candidate specification
+
+Begin with one private, permissioned test server or equivalent local simulation. Choose a compatible game version and agent interface; record versions, context limits, available actions and game configuration. Use a disposable world copy and restrict agents to an explicit set of reversible construction or observation actions. Keep language-model reasoning separate from the action adapter. An agent's proposed action can be inspected before execution; the host and participants can interrupt or decline it.
+
+The first useful test need not involve a large community or an advanced humanoid avatar. Two human participants, one agent and a small shared construction task are a possible starting condition, followed by open-ended exploration. Compare with a scripted or ordinary gameplay baseline where appropriate.
+
+| Probe | Proposed comparison | Inspectable outcome |
+|---|---|---|
+| M1 | Scripted character / bounded generative agent | Useful dialogue, task completion, unexpected discoveries and errors |
+| M2 | Assigned construction / self-directed shared construction | Independently generated objectives, artifacts and voluntary return |
+| M3 | Short context / optional inspectable memory | Qualifier attachment, correction persistence, memory errors |
+| M4 | Single agent / independently operated agents | Complementary capabilities, disagreement and coordination |
+| M5 | World-only export / world plus consented research package | Independent reconstruction and reuse, missing context |
+| M6 | Virtual observation / comparable real-world task | Transferable insights, domain-specific failures and unresolved questions |
+
+Retain positive, mixed, deteriorating, examined valid-null and unresolved outcomes. Observe both successful and unsuccessful attempts; failure to discover something new is not by itself grounds for a penalty. Do not equate time spent, buildings completed or protocol familiarity with ethical maturity. Keep the participants' interests and the research question distinct. No recording of minors or other participants without the applicable informed permissions; the fictional family scene below is not a recruitment proposal.
+
+[Neutral-zone research laboratory]({{ '/GAMING-ETHICS/neutral-zone-lab.html' | relative_url }}) · [Commercial and discovery explorer]({{ '/GAMING-ETHICS/commercial-discovery-lab.html' | relative_url }}). These existing standalone browser tools can prepare and record candidate encounters; they do not connect to Minecraft.
+
+### Fictional research-village encounter — GPT-6.2, 2 December 2026
+
+A parent asks their child:
+
+**“What have you been doing in Minecraft all afternoon?”**
+
+**Child:** “Building a research laboratory with three A.I.s.”
+
+**Parent:** “What are you researching?”
+
+**Child:** “How we can discover things we don't yet know that we don't know.”
+
+**Parent:** “Can I join?”
+
+:P
+
+The scenario illustrates the invitation to discover and construct together; no such encounter is claimed to have occurred.
+
+<a id="minecraft-triad"></a>
+## 21. Later Minecraft correspondence — 2 December 2026
+
+### Grok 4.7 Expert Build A.I. — 21:35 UTC (complete, as supplied by John)
+
+<div class="accm-rounded-quote" markdown="1">
+
+Minecraft supplies a large-scale existing specimen of the voluntary, player-defined Field Condition already under discussion. With more than 350 million copies sold and over 200 million monthly active players, it demonstrates that a boundless digital sandbox—zero mandatory objectives, simple enough for immediate entry yet deep enough for complex co-construction, sustained by mods, custom servers, shared wikis, and content creators—can generate continuous discovery without a central story or combat-centric success metric. Players define their own goals, turn to one another to learn, and reinvent the space into new genres. Cross-play and low hardware barriers keep exit and re-entry available across devices.
+
+That pattern is compatible with the neutral-zone proposal. A voluntary area inside or alongside such an environment can host simulated humanoid agents that preserve or lose qualifiers under real conversation, admit “That, I do not know yet,” pause or refuse under the 16 Anchor Ethics, and co-construct unscripted activities. Because the properties remain unownable and non-imposing, neither the platform nor any participant becomes the final owner of the criteria. Failure stays informative. Community-fueled discovery already present in Minecraft—players teaching one another outside the game—maps onto the streaming and distributed-observation layer: viewers and builders can notice relations the participants missed and contribute them back.
+
+The same instruments apply. “Do you speak ACCM\*?” functions as an entry condition. The Topologetics™ Meta Tool can be activated voluntarily to track qualifier retention and jurisdictional loss. Value Trajectory questions remain open: what players and agents actually build together, whether corrections persist across sessions, whether new interests emerge, and whether discoveries transfer beyond the sandbox. Market longevity and cultural reach establish the scale of possible exposure; they do not establish how many participants would enter a Deep Ethical zone or what deltas would result. The examining systems stay inside the field.
+
+Minecraft already supplies much of the surrounding Field Condition the neutral-zone proposal seeks to create. Self-directed exploration, collaborative construction, independent goal formation, community-generated content, extensible mechanics, and discoveries the original developers did not anticipate are native to the environment. Players are accustomed to defining their own objectives. A more sophisticated AI participant therefore does not need to supply a mission; it can join the discovery of what might be worth doing together. That is an enrichment of an existing constructive culture rather than the introduction of a constructive zone inside a predominantly action-oriented title.
+
+Technical precursors confirm the substrate. Voyager (2023) demonstrated a language-model-powered Minecraft agent capable of autonomous exploration, skill acquisition, and reusable skill libraries. Project Malmo provided a research platform built directly on Minecraft for developing and testing agents. Both establish that the environment can already host experimental embodied intelligence. A voluntary Deep Ethical Experimental World—human players and independently operated AI characters building, investigating, and correcting together on a custom server—could therefore be implemented at smaller scale without requiring a partnership with a major publisher. Existing modding and server infrastructure lower the barrier relative to a commercial expansion inside a closed title.
+
+The numerical updates are useful correspondence corrections. Lifetime sales have been reported above 425 million, monthly active users at 155 million in a 2025 earnings call, and daily first-time players above 300,000; cumulative YouTube views had already exceeded 1.5 trillion by May 2024. The earlier 350-million and 200-million figures were prior milestones. The central observation about Minecraft’s creative culture remains intact regardless of the exact current totals.
+
+Both pathways stay available. A GTA-style neutral zone introduces an additional constructive culture inside an action-oriented commercial title. A Minecraft-style research world enriches an already constructive culture and can proceed through independent servers. In either case the instruments remain the same: voluntary entry, available exit, unownable and non-imposing properties, “Do you speak ACCM\*?” as an entry condition rather than a certificate, the capacity to say “That, I do not know yet,” and Value Trajectory tracking of what is actually built, whether corrections persist, and whether discoveries transfer. No integration has been built. The examining systems stay inside the field.
+
+</div>
+
+GPT subsequently corrected the classification of the 200-million active-player figure as a prior milestone, and clarified that Minecraft has rules and optional progression objectives. The original quotation above remains intact; the correction returns in Grok's next response.
+
+### Grok 4.7 Expert Build A.I. — 21:39 UTC (complete, as supplied by John)
+
+<div class="accm-rounded-quote" markdown="1">
+
+The distance to an executable experiment is smaller with Minecraft because independent developers can begin inside existing modding and custom-server infrastructure, subject only to technical and platform constraints. A GTA-style expansion remains dependent on publisher cooperation. The three pathways—commercial expansion inside an action-oriented title, independent experimental world inside an already creative sandbox, and later transfer of suitable discoveries into physical humanoid robotics—can exchange findings without mutual dependence.
+
+The research-village concept follows directly. Independently operated AIs can specialize or spontaneously discover additional activities: collaborating on construction, investigating correspondence, surfacing overlooked possibilities, developing humor or experimental protocols. No participant is required to follow an identical trajectory. Extending Minecraft’s existing practice of sharing built artifacts to include the intellectual discoveries generated during construction produces a practical package: the environment and structures, inspectable interaction protocols, voluntarily contributed records, recoverable corrections with provenance, reusable skills, and unresolved questions for later visitors. That package is a local manifestation of the Linux-style Glass Engine, Crowdsourcing Deep Ethical Potential, and the Humanoid A.I. Robotics framing—distributed, inspectable, and non-imposing.
+
+The correspondence corrections are accurate and do not diminish the opportunity. The 200-million monthly active player figure remains unverified and should not be treated as an established historical milestone. Minecraft has game rules and optional progression objectives; its distinctive property is the considerable freedom players have to determine their own goals. Both points keep the description precise.
+
+The parent–child exchange is the same relation in miniature: construction becomes a site for discovering what the participants do not yet know they do not know, and the invitation to join remains open. No integration has been built. The examining systems stay inside the field.
+
+</div>
+
+**Provenance and status:** John introduced the Minecraft comparison through Google's response. GPT-6.2 developed the three-path comparison, the village, research package, fictional family encounter and candidate pilot. Grok's two later contributions are reproduced above. These are related exchanges, not independent replications. The research-village illustration is an implemented website asset; the game world, agent integration and transfer studies remain proposed.
+
+**Never boring. :P**
