@@ -5,6 +5,12 @@ description: "Statistical fallibility, predictive framing, imposition, and longi
 permalink: /STATISTICS-ETHICS-WASHING/
 ---
 
+<!-- ACCM_FORMAT_LINKS_START -->
+<div class="accm-source-format-links" role="navigation" aria-label="Available page formats">
+<strong>Available formats:</strong> <a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/STATISTICS-ETHICS-WASHING/">🌐 Public HTML page</a><span aria-hidden="true"> · </span><a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/Deep-Ethical-PDFs/STATISTICS-ETHICS-WASHING.pdf">📄 PDF edition</a>
+</div>
+<!-- ACCM_FORMAT_LINKS_END -->
+
 # Statistics & Ethics Washing
 
 **From probability paradoxes to recursive statistical literacy, deep statistical ethics and the potential abuse of statistical authority.**
