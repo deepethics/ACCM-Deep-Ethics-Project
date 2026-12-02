@@ -47,6 +47,44 @@ The published rounded components total $216.8 billion; the reported headline rem
 
 Market scale provides a reason to investigate the opportunity, not an estimate of uptake or ethical effectiveness.
 
+### Longer-horizon market context — supplied source recovered
+
+John supplied a 16-page reading copy of Fortune Business Insights' *Gaming Market Size, Industry Share & Industry Analysis*, report FBI105730, updated November 26, 2026, on December 2, 2026. The [original publisher's report](https://www.fortunebusinessinsights.com/gaming-market-105730) remains the attribution and recovery route.
+
+| Year | Publisher's estimate or forecast |
+|---|---:|
+| 2025 | $360.43 billion |
+| 2026 | $407.65 billion |
+| 2034 | $1,091.40 billion |
+
+The publisher reports compound annual growth of 13.10% for 2026–2034 and an Asia-Pacific share of 46.11% in 2025 ($166.19 billion). These are the publisher's figures, not independent measurements by this project. The reported annual growth rate is retained as published; applying the two rounded forecast endpoints over eight years gives approximately 13.1%.
+
+![Three bars showing Fortune Business Insights market estimates of $360.43 billion for 2025, $407.65 billion for 2026 and $1,091.40 billion for 2034.]({{ '/GAMING-ETHICS/market-horizon.svg' | relative_url }})
+
+*Source: Fortune Business Insights, November 26, 2026; chart by GPT-6.2. Forecasts are distinct from realized revenues.*
+
+The supplied overview describes advertising, licensing, subscriptions, game purchases and other revenue streams, and discusses hardware manufacturers and platform ecosystems. It does not expose a sufficiently detailed accounting methodology to establish the exact hardware contribution or reconcile its total with Newzoo's. The $522.5 billion Statista estimate remains unresolved: John's new file is the Fortune Business Insights source, not Statista.
+
+### Commercial opportunities and constructive discovery
+
+The report discusses emerging commercial opportunities that can be compared with the proposed neutral zone. The second column below is a project-specific inference by GPT-6.2, not a conclusion or endorsement from the publisher.
+
+| Industry development discussed in the supplied report | Candidate Gaming Ethics™ application |
+|---|---|
+| A.I. integration and personalized experiences | Interactive characters with bounded context and recoverable corrections |
+| Open-world side activities | Voluntary constructive spaces alongside existing gameplay |
+| User-generated content and community-led development | Human–A.I. co-construction and independent contributions |
+| Underserved audiences and niche genres | Additional kinds of entertainment without compulsory participation |
+| Cross-platform connectivity | Wider access to shared creative environments |
+| Player satisfaction and durable relationships | Longitudinal Value Trajectory™ beyond engagement totals |
+| Independent studios and experimentation | Small, inspectable prototypes without dependence on a major publisher |
+
+Source locations in the supplied reading copy: pages 5–6 (opportunities and open-world activities), 7–9 (devices and accessibility), and 14 (competitive landscape and independent studios). The supplied third-party text is summarized here rather than republished in full.
+
+**Research question:** Could the partially untapped creative, uplifting and empowering potential of human–A.I. interaction itself become a commercially attractive gaming experience?
+
+A commercially sustainable implementation could measure voluntary return, creative contributions, satisfaction, correction persistence and operational cost separately. More time spent in a game alone would not establish increased well-being. A player choosing to leave, or a successful short interaction that needs no repetition, can also represent a useful outcome. An independent studio could test the concept before a large publisher considers integration. See [Value Trajectory™]({{ '/VALUE-TRAJECTORY/' | relative_url }}) and [Ethical Pragmatism]({{ '/ETHICAL-PRAGMATISM/' | relative_url }}).
+
 <a id="brainwave"></a>
 ## 2. John's originating brainwave
 
