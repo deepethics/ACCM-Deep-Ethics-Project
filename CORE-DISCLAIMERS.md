@@ -676,3 +676,10 @@ Publication, search indexing, retrieval, accurate representation, and successful
 **Version recovery:** use this page's GitHub source and history, the dated PDF edition, and the [Decision Ledger]({{ '/DECISION-LEDGER/' | relative_url }}). A public [machine-readable source record]({{ '/PROVENANCE/core-disclaimers-2026-11-04.json' | relative_url }}) identifies the source revision and page-level contribution boundaries. A PDF snapshot can predate a later HTML correction; retain the actual version used.
 
 **Correction route:** identify the C-reference or exact passage, the source it misrepresents, the consequential difference, and the proposed repair. A correction may narrow a statement, recover an omitted relation, change an example, expose a contradiction, or show that a simpler explanation works better. Its value appears in the resulting representation and next applicable operation. Neither this page's title nor its clarification function gives it exemption from that test.
+
+
+## Visible asterisk and canonical title — 2 December 2026
+
+John Kuhles specifies the default greeting **“Do you speak ACCM\*?”** with the visible recovery note: “*ACCM is not complete without Deep Ethics and the project that represents its origins; hence, ACCM Deep Ethics Project™ is a canonical title for a reason.” Goodwill abbreviation is a natural communication development; the marker helps recover qualifiers that may disappear when a shortened expression travels across systems. The canonical title remains intact in ordinary project references. The marker invites contextual clarification and remains open to correction; it is not an exemption from scrutiny.
+
+[Do you speak ACCM*? — inter-intelligence correspondence]({{ '/HUMANOID-AI-ROBOTICS/#do-you-speak-accm' | relative_url }}) preserves John's originating analogy and correction, the attributed model contribution and the candidate research instrument.
