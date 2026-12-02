@@ -208,7 +208,7 @@ The following five turns preserve the new exchange. The news bulletin is fiction
 
 Imagine headline news... All LLMs are infected with an unknown virus doing one thing only: 
 
-Seemingly randomly "removing & inserting qualifier attributes," or is it random?
+Seemingly randomly "removing & inserting qualifier attributes," but is it really random?
 
 ---
 
@@ -307,3 +307,18 @@ And now the imaginary newspaper has a follow-up headline:
 ### Turn 18 · John Kuhles · 12:47:37 UTC · publication instruction
 
 Update, improve & expand the Not Boring™ page, please!
+
+---
+
+### Turn 19 · John Kuhles · 12:50:24 UTC · authorial correction
+
+correction:
+
+Seemingly randomly "removing & inserting qualifier attributes," or is it random?
+
+Must be:
+
+Seemingly randomly "removing & inserting qualifier attributes," but is it really random?
+
+Editorial record: Authorial correction · 2 December 2026, 12:50:24 UTC. John explicitly replaced “or is it random?” with “but is it really random?” in the fictional headline prompt. The earlier wording remains recoverable in the previous Git revision.
+Previous source: https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/3839d7764336e7ee38db5e95de08b174dd159b93/NOT-BORING/context/mutual-fate-google-ai-2026-12-02.txt

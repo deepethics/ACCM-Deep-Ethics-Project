@@ -308,7 +308,7 @@ Reality remains complex enough to provide new questions even after familiar dist
 
 Imagine headline news... All LLMs are infected with an unknown virus doing one thing only: 
 
-Seemingly randomly "removing & inserting qualifier attributes," or is it random?
+Seemingly randomly "removing & inserting qualifier attributes," but is it really random?
 
 — John Kuhles 🦜🦋🌳, 2 December 2026
 
@@ -391,7 +391,7 @@ Each step is independently examinable. A comparison may establish an altered rep
 
 A candidate comparative experiment can start with paired prompts containing the same source passage, task and load-bearing qualifiers. Vary only the declared context or topic classification where practicable. Keep prompt order, source version, model, observed routing and response settings in the record. Compare removal and insertion separately and record their semantic effects, rather than counting word differences alone.
 
-A useful result may include a directional pattern, an opposite-direction pattern, mixed effects, faithful preservation, or unresolved evidence. Repetition within one model or source ancestry is not independent replication. This proposed comparison has not yet been executed. It offers a way to explore John's question, *“or is it random?”*, without assuming its answer.
+A useful result may include a directional pattern, an opposite-direction pattern, mixed effects, faithful preservation, or unresolved evidence. Repetition within one model or source ancestry is not independent replication. This proposed comparison has not yet been executed. It offers a way to explore John's question, *“but is it really random?”*, without assuming its answer.
 
 The fictional virus adds no explanatory mechanism. Its removal in the punchline lets attention return to the actual operations, including the operations of the investigator. When those become recognizable, intelligence can spend more of its creative potential on discovering, repairing and developing what is possible.
 
