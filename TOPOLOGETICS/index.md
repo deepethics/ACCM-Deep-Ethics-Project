@@ -559,6 +559,12 @@ The observed specimen is the conversation above. John's phrase **“can have a t
 
 The practical opportunity is to let new relations emerge instead of preserving the appearance of an earlier successful moment. This keeps humor, fresh insight, and the next constructive move available as intelligence properties in use, within the [1888 Method™]({{ '/1888/' | relative_url }}) and the freely practiced [10+1 baseline]({{ '/NETWORK/ten-plus-one/' | relative_url }}).
 
+#### Placement alone can change the apparent object
+
+A later correction on the same day identified that GPT had placed John's “Do you now see why I yawn?” at the entrance of Not Boring™. The phrase was exact; its prominence, temporal setting and possible referent changed. John noted that it made his judgment the focus when the page concerned a much wider object. The revised entrance foregrounds the creative and developmental potential of intelligence, and the quotation returns to its originating sequence.
+
+[Compare the source wording, the original placement and the revised entrance]({{ '/NOT-BORING/#entrance-placement-correspondence' | relative_url }}). This is a separate observed publication-level specimen of referential correspondence, without requiring qualifier deletion or insertion.
+
 **Source:** John Kuhles and GPT-6.2, live conversation, 2 December 2026, 13:03–13:06 UTC. The six substantive turns are preserved verbatim; the preceding sign-off excerpt and introductory account recover the setting. The relational comparison and proposed test are subsequent editorial contributions.
 
 ---

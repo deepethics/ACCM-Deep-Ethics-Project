@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-02 — Not Boring™: developmental foreground and placement correspondence
+
+John identified GPT's selection of the yawn quotation as the page entrance as ambiguous and overly centered on his judgment. GPT replaced the entrance with the developmental question and a source-verified John quotation, restored the yawn within its originating sequence, and added the user-supplied GPT Swarm Intelligence reading version with its revised sign-off and a new conceptual illustration. The original 37-turn source is untouched; the later correspondence and earlier page revision preserve the placement delta. Swarm Intelligence and Topologetics™ receive reciprocal references. [Not Boring™]({{ '/NOT-BORING/#collective-developmental-potential' | relative_url }}) · [Placement comparison]({{ '/NOT-BORING/#entrance-placement-correspondence' | relative_url }}).
+
 ## 2026-12-02 — Topologetics™: temporal and referential correspondence
 
 John identified that a previously useful humorous sign-off could become eerie when repeated, clarified that its referent could be misread, and extended the insight to an evolving context window and possible A.I. closure/goodwill mannerisms. GPT preserved the six substantive turns, initial sign-off excerpt, original qualifiers and correction sequence, and added a relational comparison and an unexecuted candidate test. Not Boring™ links to the new section. [Topologetics™]({{ '/TOPOLOGETICS/#temporal-referential-correspondence-2026-12-02' | relative_url }}).
