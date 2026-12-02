@@ -1044,3 +1044,10 @@ The intended transition is bidirectional developmental enrichment: from a human 
 ## Related application: Institutional Scrutiny Ethics {#institutional-scrutiny}
 
 [Institutional Scrutiny Ethics]({{ '/INSTITUTIONAL-SCRUTINY-ETHICS/' | relative_url }}) develops a transferable process-first research territory for institutional networks, media scrutiny and A.I.-mediated classification. Its proposed paired tests connect operational activation, developmental reactivation, reciprocal scrutiny and correction persistence to the information ecosystem. The WEF material is one initial sample, not a predetermined conclusion. See the [open-ended extraction plan]({{ '/INSTITUTIONAL-SCRUTINY-ETHICS/#extraction' | relative_url }}).
+
+
+## Statistical prevalence and correspondence feedback — 2 December 2026
+
+Statistical generalization, filtering, weighting and repetition can support learning or amplify a framing through human–AI feedback. Population-level predictive effectiveness can diverge from correspondence to a particular individual's inquiry. The TRIAD supplies a conversational specimen of this distinction and proposes investigating how frequency can increase without independent gains in fidelity.
+
+[Statistics & Ethics Washing — post-publication TRIAD reading](https://deepethics.github.io/ACCM-Deep-Ethics-Project/STATISTICS-ETHICS-WASHING/#post-publication-triad-2026-12-02) preserves both dated contributions and the detailed base analysis.
