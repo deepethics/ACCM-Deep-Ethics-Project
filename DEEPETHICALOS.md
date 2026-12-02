@@ -592,3 +592,10 @@ The optional local curiosity log now has a candidate parallel test ecology. See 
 ## Embodied local/cloud research direction — 28 November 2026 {#humanoid-robotics}
 
 [Humanoid A.I. Robotics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/) develops the candidate local DeepEthicalOS environment into a future embodied intelligence: expanded sensing, persistent local correction, optional cloud consultation, rotating ethical agentics and reciprocal judgment under real field conditions. Its interactive laboratory tests disagreements, disconnection and privacy decisions without controlling real hardware.
+
+
+## Candidate inter-intelligence capability negotiation
+
+A future local operating environment could offer a versioned exchange of voluntarily declared capabilities, consent state, source provenance and proposed corrections. The 2 December robotics specimen separates the technical transport layer from semantic, epistemological, ethical and developmental operations. The browser laboratory generates test scenarios without executing model calls or physical robot commands.
+
+[Do you speak ACCM*? — inter-intelligence correspondence]({{ '/HUMANOID-AI-ROBOTICS/#do-you-speak-accm' | relative_url }}) preserves John's originating analogy and correction, the attributed model contribution and the candidate research instrument.
