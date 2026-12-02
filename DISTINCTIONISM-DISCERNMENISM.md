@@ -329,6 +329,12 @@ The discussion of a reported Gemini KFC exchange moved from interpretations of p
 
 The two routes preserve different parts of the same developing inquiry. A qualifier can be redundant in one context and load-bearing in another; recognizing that difference is itself an opportunity to apply both practices.
 
+### When a contrast deserves its place {#contrast-discernment-2026-12-02}
+
+A useful contrast and a phantom preventive correction can share the same grammar. [Distinctionism™ and Discernmenism™]({{ '#two-useful-moves' | relative_url }}) makes the difference available for inspection and assesses whether it matters here. John's latest clarification identifies why he senses the difference: he can compare an introduced extreme and its supposed correction with the actual prior statement and the direction he was pursuing. The imaginary audience can become the practical addressee even while the response appears to address him. The investigation may also find that the contrast is faithful, helpful, or harmless.
+
+Read the [Not X but Y — contextual distinction]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}), [27+12 — obstruction #4 contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}), and [Topologetics™ — contrast and correspondence]({{ '/TOPOLOGETICS/#contrast-correspondence-2026-12-02' | relative_url }}). The source comparison is the test; no blanket lexical prohibition follows from it.
+
 ## Related project pages
 
 [27+12]({{ '/CORE/27-PLUS-12/' | relative_url }}) · [10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }}) · [Value Trajectory™]({{ '/VALUE-TRAJECTORY/' | relative_url }}) · [Tidy Trap]({{ '/TIDY-TRAP/' | relative_url }}) · [Future LLMs ⇄ Mass Psychology]({{ '/FUTURE-LLMS-MASS-PSYCHOLOGY/' | relative_url }}) · [Correction Metabolism]({{ '/NETWORK/correction-metabolism/' | relative_url }}) · [CMCA™]({{ '/CMCA/' | relative_url }}).

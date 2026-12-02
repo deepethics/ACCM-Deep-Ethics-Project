@@ -946,6 +946,8 @@ Then the ACCM engine asks:
 
 <a id="not-x-returns-with-friends"></a>
 
+**Contextual reading note · 2 December 2026:** The jokes about NOT-X and imaginary audiences concern a particular recurring operation: a response introduces an unwarranted extreme and proceeds to correct it. An ordinary “Not X but Y” can be harmless or useful; the source relation and the timing are what give the joke its target. See John's [Not X but Y — contextual distinction]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) and the earlier [Beyond Agreemurmelism™ — an actual correction]({{ '/AGREEMURMELISM/Beyond-Agreemurmelism/#trust-must-remain-auditable-after-it-is-earned' | relative_url }}). The punchlines below remain in their originating contexts.
+
 ## NOT-X returns with friends {#humor-anchor-not-x-returns-with-friends}
 
 After a week of lower perceived NOT-X interference on another model configuration, returning to a more preemptive style produced:

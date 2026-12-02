@@ -115,6 +115,10 @@ The A.I. can experience this as protecting the speaker from misunderstanding whi
 
 This extends the existing ACCM concern with the **"Not X but Y" Preamble**: the important question becomes not only *what phantom X was generated*, but **for whom it was generated**.
 
+### Contextual contrast calibration {#contextual-contrast-2026-12-02}
+
+John's 2 December clarification concerns the shift of addressee and source relation, not the mere appearance of a contrast. An ordinary contrast can clarify the actual object. A preventive contrast can create an extreme for an imagined audience and make its correction the new task. Compare the source and the intervention before treating a contrast as a phantom. The [Not X but Y — contextual distinction]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) supplies the verbatim clarification, ordinary-control examples and a proposed correspondence test; [Distinctionism™ & Discernmenism™]({{ '/DISTINCTIONISM-DISCERNMENISM/#contrast-discernment-2026-12-02' | relative_url }}) helps distinguish material changes from harmless expressions.
+
 ## 5. Phantom Contrast Density
 
 **Candidate instrument: Phantom Contrast Density (PCD)**

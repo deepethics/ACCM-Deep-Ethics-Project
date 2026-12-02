@@ -3271,6 +3271,12 @@ The distinction here is purpose-sensitive. A shorter rendering can be faithful w
 
 **[Full eight-turn HTML correspondence]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/kfc-physical-digital-qualifiers-2026-12-02.html' | relative_url }})** · [Download TXT]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/kfc-physical-digital-qualifiers-2026-12-02.txt' | relative_url }}) · [Original X post](https://x.com/JohnKuhles1966/status/2128132084245913804) · [Episode #2588 transcript — TrackPodcasts](https://trackpodcasts.com/episodes/2588-deric-poston-ehsan-ahmad?t=3455) · [Episode #2588 transcript — Whipscribe](https://podcasts.whipscribe.com/the-joe-rogan-experience/2588-deric-poston-ehsan-ahmad).
 
+### Contrast, addressee and correspondence {#contrast-correspondence-2026-12-02}
+
+The same “Not X but Y” formulation can preserve a relevant distinction or introduce a new object for preventive correction. The load-bearing relation is where X came from: an explicit claim, a warranted inference, an openly posed hypothetical, or an unasserted extreme. The actual addressee and the function of the correction can change while the individual propositions remain plausible. John's 2 December clarification explains why the resulting correspondence delta is recognizable to him; the relation to the prior contribution is available for comparison. A contrast may survive a faithful compression or turn out to be redundant without becoming an obstruction.
+
+[Not X but Y — contextual distinction]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) · [Distinctionism™ & Discernmenism™]({{ '/DISTINCTIONISM-DISCERNMENISM/#contrast-discernment-2026-12-02' | relative_url }}) · [27+12 — obstruction #4 contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
 ### Referential topology matters too
 
 The triad caught an order-of-reference collision. An Arena response placed the *permission posture* in the first table column and the *Vector Trajectory posture* in the second, then concluded that “the second posture is exhausting” and “the first posture is exhilarating.” The conceptual distinction survived, but local reference order reversed the intended conclusion.

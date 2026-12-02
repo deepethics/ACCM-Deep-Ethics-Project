@@ -587,6 +587,8 @@ This is one of the clearest examples of humour functioning beyond criticism, sat
 
 ---
 
+**Related live clarification (2 December 2026):** The joke's target is an invented preventive-correction operation, rather than every occurrence of ordinary contrast. Read John's [Not X but Y — contextual distinction]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) for the distinction and why the source comparison matters.
+
 ## 5. The browser crash — imaginary audience overflow
 
 *Live Human–A.I. comedy · September 28, 2026*

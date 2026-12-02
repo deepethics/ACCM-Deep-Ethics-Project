@@ -1538,3 +1538,7 @@ Does this give you deep ethical sense-making process tools to counter obstacles 
 - [**Model Autophagy Disorder**]({{ '/NETWORK/model-autophagy-disorder/' | relative_url }}) — separates the established research term from the project’s proposed extension.
 - [**C1 Before C2**]({{ '/NETWORK/c1-c2/' | relative_url }}) — clarifies the object before an obstruction label becomes an intervention.
 - [**External Audit**]({{ '/EXTERNAL-AUDIT/' | relative_url }}) — ensures the taxonomy and its evaluator receive the same scrutiny.
+
+## Dated reading note — obstruction #4 (2 December 2026) {#not-x-but-y-reading-note-2026-12-02}
+
+The preceding source is retained in its historical form. John's later clarification distinguishes a potentially harmless grammatical contrast from an unnecessary contrast that introduces an unasserted extreme and corrects it for an imaginary audience. Read the [Not X but Y — contextual distinction]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) and [27+12 — obstruction #4 contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}) beside the original definition. This is a separate editorial cross-reference; it does not rewrite the archived source.

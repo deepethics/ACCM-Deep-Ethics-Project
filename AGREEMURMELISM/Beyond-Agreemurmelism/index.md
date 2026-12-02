@@ -549,6 +549,8 @@ This also supplied a useful control specimen for the project's criticism of auto
 
 John dynamically used a contrast because a real proposition in GPT's preceding response required correction. He knew why he introduced the contrast, what it addressed, who it served, and what trajectory it was intended to restore.
 
+**Later calibration · 2 December 2026:** John explicitly says “Not X but Y” can be harmless, especially with non-controversial topics. This earlier actual-correction specimen is a useful comparison with the [Not X but Y — contextual distinction]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}), where the introduced extreme belongs to an imaginary audience rather than to the source proposition. What matters is the function and warrant of the contrast, including the value of a valid null.
+
 The linguistic surface alone is therefore insufficient.
 
 The audit question is:

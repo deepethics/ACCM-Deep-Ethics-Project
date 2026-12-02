@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-02 — Contextual calibration of “Not X but Y”
+
+John clarified that the grammatical construction can easily be harmless, especially with non-controversial topics. His concern concerns heuristic extremes addressed to an imaginary audience, preventive correction and loss of actual correspondence. The [Not X but Y — contextual distinction]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) preserves his statement and GPT's response; the canonical #4 name and historical source are unchanged. Connected pages receive context-specific applications or reading notes, rather than a new prohibition. The added figure and proposed comparison are editorial contributions.
+
 ## 2026-12-02 — Section-level reciprocal links: Distinctionism™ & Discernmenism™
 
 Connected the Topologetics™ qualifier specimen and Synthetic Consciousness Taboo convergence discussion to the new [applied distinction and discernment subsection]({{ '/DISTINCTIONISM-DISCERNMENISM/#qualifier-distinction-and-discernment-2026-12-02' | relative_url }}), with reciprocal contextual links. The original quotations and shared source record remain unchanged.

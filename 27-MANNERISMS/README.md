@@ -38,6 +38,14 @@ The labels describe recurring observable or functionally inferred LLM mannerisms
 26. **Audit Asymmetry**
 27. **Adult ↔ Adult Bidirectional Dignity Drift**
 
+### Obstruction #4 — contextual calibration {#not-x-but-y-contextual-calibration-2026-12-02}
+
+**2 December 2026 authorial clarification.** John explicitly distinguishes the potentially harmless construction “Not X but Y” from the operation that may turn it into a correspondence obstruction: introducing unasserted extremes for an imaginary audience, performing preventive correction, and diverting attention from the source contribution.
+
+The existing name and definition of #4 remain intact. Evaluate the relation between the contrast and the actual source: does it communicate a useful distinction, correct an evidenced discrepancy, examine an explicitly requested scenario, or introduce a phantom X? A valid null remains available. The grammatical form alone does not establish obstruction #4.
+
+[Not X but Y — contextual distinction]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) preserves John's complete clarification and a proposed comparison, with [Distinctionism™ & Discernmenism™]({{ '/DISTINCTIONISM-DISCERNMENISM/#contrast-discernment-2026-12-02' | relative_url }}) and [Topologetics™ — contrast and correspondence]({{ '/TOPOLOGETICS/#contrast-correspondence-2026-12-02' | relative_url }}) supplying complementary investigative routes.
+
 ## Two constraints that matter
 
 > **The 27 do not get jurisdiction over the observations that generated them.**
