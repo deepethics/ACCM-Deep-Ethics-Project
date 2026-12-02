@@ -129,6 +129,9 @@ Deliberately small:
 
 ## Register of 108–140
 
+**Contextual reading note · 2 December 2026.** For entry 110 (excessive binary framing), John's clarification supplies a contextual discriminator: a two-state contrast can carry a useful distinction. The candidate obstruction is an excessive or unwarranted framing operation, including the invention of extremes for an imaginary audience. This is a specimen-linked reading note; the existing taxonomy and its evidence status remain unchanged. [Not X but Y — why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) · [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 Primary function is one. Secondary function, when real, is named in the note rather than allowed to create a second row.
 
 | # | Item | Primary home | Secondary edge | Claim type | Function | Specimen / status |

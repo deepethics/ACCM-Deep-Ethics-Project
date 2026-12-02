@@ -152,6 +152,9 @@ The interval can be measured in sentences or tokens when that information is ava
 
 ### 2. Keep speaker, proposition and recipient connected
 
+**Contextual reading note · 2 December 2026.** A useful contrast can preserve all three relations. Preventive correction can instead introduce a proposition not made by the speaker and address an imaginary recipient. Record the original, the proposed transformation, its semantic delta, permission and any correction return; do not code a discrepancy solely from the presence of “Not X but Y.” [Not X but Y — why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) · [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 <div class="accm-rounded-quote" markdown="1">
 
 > The real issue is that Grok was talking to an imaginary audience, not directly to me.

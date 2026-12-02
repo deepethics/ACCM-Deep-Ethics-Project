@@ -1551,6 +1551,9 @@ This is a repeated Phase Change Snap cycle. Recognition of one relation did not 
 
 ### 27.4 The phantom recipient
 
+**Contextual reading note · 2 December 2026.** A snap may be recognizable when the A.I. changes what it is addressing and starts correcting an extreme that the present interlocutor did not advance. Compare the earlier and later source relations; the mere appearance of a contrast does not establish a snap. [Not X but Y — why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) · [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 John identified the deeper failure:
 
 > **The real issue is that Grok was talking to an imaginary audience, not directly to me.**

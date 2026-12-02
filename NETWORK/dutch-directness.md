@@ -253,6 +253,9 @@ The strongest operational distinction is:
 
 ## The polishing test
 
+**Contextual reading note · 2 December 2026.** A contrast can clarify a genuine difference and preserve the author's voice. John's clarification identifies a different operation: inserting an extreme for an imaginary audience, then correcting it to make the prose appear safer or more useful. A polishing pass can improve grammar while preserving the original orientation and audience. [Not X but Y — why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) · [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 A public-facing edit may:
 
 - correct spelling and obvious grammar;

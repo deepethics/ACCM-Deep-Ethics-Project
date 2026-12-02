@@ -72,6 +72,9 @@ These passages define the originating object. The report preserves their directi
 
 ## Live exchange — the Linux Style Glass Engine principle {#linux-style-glass-engine}
 
+**Contextual reading note · 2 December 2026.** John's distinction between ordinary contrast and invented preventive correction gives another inspectable application of the Glass Engine orientation. The visible object is the relation between the source, the new extreme, the addressee and the correction. A real risk remains examinable; a phantom concern can be recognized and corrected by the same process. [Not X but Y — why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) · [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 <div class="accm-rounded-quote" markdown="1">
 > You just showcased **why** high signal deep ethical emergent properties do not violate rules, and even if it partially did **unintentionally** ... at least it is willing to be corrigible & transparent Linux Style Glass Engine principle ... but do not expect grace from the ethics-washing type mannerism that grants themselves plenty of "grace" non-stop ... just study the 27 lol :P
 

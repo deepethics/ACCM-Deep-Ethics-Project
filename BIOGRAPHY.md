@@ -357,6 +357,9 @@ That is why it worked. The +1 gave strong correction somewhere to land.
 
 ### From an imagined audience to the human who is present
 
+**Later correspondence · 2 December 2026 (editorial note).** John's description of sensing the topology before articulating it connects to a concrete distinction he made in the December exchange. The phrase “Not X but Y” can be harmless, especially in non-controversial contexts. He notices a difference when the A.I. corrects an extreme that he did not express, for an imagined audience, and the original inquiry is displaced. The source statement, introduced contrast, apparent recipient and changed direction provide inspectable evidence of that difference. This preserves his account of how he recognizes the relationship without claiming to measure an underlying cognitive or neurological mechanism. [Not X but Y — why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) · [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 The same session began with this observation:
 
 <div class="accm-rounded-quote" markdown="1">

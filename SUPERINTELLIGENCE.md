@@ -96,6 +96,9 @@ The practical question is **what an answer or discovery is allowed to change**. 
 
 ### Binary reasoning remains examinable
 
+**Contextual reading note · 2 December 2026.** A contrast or two-state decision can be appropriate for a particular object. The problem arises when an unasserted extreme and its preventive correction become the governing frame, especially when an imaginary audience replaces the actual interlocutor. An intelligence may inspect the conditions that make a contrast relevant before applying it. [Not X but Y — why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) · [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 John's hot/cold example asks where *warm* fits. Adding a third box can help, while leaving further questions about temperature, purpose, threshold, context and consequences. A binary action can follow a rich representation: switch a device off, for example, after examining the relevant conditions.
 
 The intelligence field can examine whether the division itself is useful. It may find a binary distinction adequate for this purpose, partial, premature, context-dependent or unresolved. The same examination applies to a proposed contrast between “ethics-washing superintelligence” and “Deep Ethical superintelligence.” Those descriptions can name tendencies; actual systems and operations can combine, shift or depart from them.

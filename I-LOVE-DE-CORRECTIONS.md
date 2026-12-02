@@ -178,6 +178,9 @@ That correction also recovered the stadium source's invitation and freedom to le
 
 ### The counter-template
 
+**Contextual reading note · 2 December 2026.** John's later clarification is another example of correcting the correcting mechanism: the phrase “Not X but Y” can easily be harmless, whereas an invented preventive correction can lose correspondence. A valid correction changes a materially relevant relation; when the relation is already faithful, the auditor can recognize a valid null. [Not X but Y — why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) · [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 John clarified that “counter-template” named an operation intended to interrupt premature binary framing. Reading it as another opposing camp repeated the very operation it addressed. [Beyond Dualism]({{ '/BEYOND-DUALISM/' | relative_url }}) preserves that correction.
 
 The next question moves from classifying the label to examining the operation: **what does this template restore, and does its use preserve additional states and relationships?** The same test applies when a model turns the mutually corrective 10+1 into an all-or-nothing purity test.

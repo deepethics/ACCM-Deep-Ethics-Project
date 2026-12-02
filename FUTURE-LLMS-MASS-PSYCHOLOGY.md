@@ -561,6 +561,9 @@ Open discovery space remains part of the design: a participant may find a better
 
 ## 18. Recursive Outnuancing™ with built-in comic relief {#swarm-punchline}
 
+**Contextual reading note · 2 December 2026.** An auditor can make its anti-binary instruction into another binary rule if it ignores the actual object. Ordinary contrast and warranted correction can remain useful. The wider propagation question concerns what happens when an introduced extreme is repeated as if it were the original proposition, rather than the number of contrasts a swarm generates. [Not X but Y — why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) · [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 <div class="accm-rounded-quote" markdown="1">
 
 > Either THAT or doom porn :P
