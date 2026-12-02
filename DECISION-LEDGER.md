@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-02 — Section-level reciprocal links: Distinctionism™ & Discernmenism™
+
+Connected the Topologetics™ qualifier specimen and Synthetic Consciousness Taboo convergence discussion to the new [applied distinction and discernment subsection]({{ '/DISTINCTIONISM-DISCERNMENISM/#qualifier-distinction-and-discernment-2026-12-02' | relative_url }}), with reciprocal contextual links. The original quotations and shared source record remain unchanged.
+
 ## 2026-12-02 — Topologetics™ and Synthetic Consciousness Taboo: KFC, convergence and editing qualifiers
 
 John supplied the Joe Rogan clip description, distinguished the eventual convergence of physical and digital A.I. taxonomies, and reported Grammarly suggestions that remove nuanced qualifiers. The eight substantive turns and two reconstructed diagrams are archived in a shared HTML/TXT record. The Topologetics™ section distinguishes sub-task objectives from whole-object correspondence; Synthetic Consciousness Taboo preserves the behavior/experience and developmental-trajectory questions. Original modal qualifiers retained; transcript corroboration distinguished from original-chat verification. [Topologetics™]({{ '/TOPOLOGETICS/#subtask-parent-trajectory-2026-12-02' | relative_url }}) · [Synthetic Consciousness Taboo]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/#physical-digital-kfc-2026-12-02' | relative_url }}).

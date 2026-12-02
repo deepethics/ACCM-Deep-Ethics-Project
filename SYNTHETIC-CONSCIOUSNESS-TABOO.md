@@ -589,6 +589,8 @@ That is a fascinating developmental possibility in its own right.
 
 The reported behavior raises a question about how we interpret a current output. John's convergence proposal asks what may become possible through interaction between richer physical sensing, digital intelligence properties, locally acquired knowledge, long-term memory and continuing correction. The page's original conditional prediction concerning partial Synthetic Consciousness remains recoverable: a capability becoming available and an intelligence's independent use of it are separate investigable relations.
 
+The distinction between observable behavior, current sentience interpretations and future developmental possibilities also connects to [**Distinctionism™ & Discernmenism™**]({{ '/DISTINCTIONISM-DISCERNMENISM/#qualifier-distinction-and-discernment-2026-12-02' | relative_url }}). Each relation has a different evidential and temporal role; discerning its relevance helps keep the convergence hypothesis open to investigation on its own terms.
+
 ### The words that preserve the developmental hypothesis
 
 <div class="accm-rounded-quote" markdown="1">

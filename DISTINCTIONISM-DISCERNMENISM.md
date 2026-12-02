@@ -316,6 +316,19 @@ Read the **whole revised passage** alongside the original. Ask whether a series 
 
 [Read the original exchange in the HTML session reader]({{ '/DISTINCTIONISM-DISCERNMENISM/context/session-2026-12-01.html#voice-displacement' | relative_url }}) · [Topologetics™]({{ '/TOPOLOGETICS/#author-voice-and-compression' | relative_url }}) · [Expanding vs Flattening]({{ '/EXPANDING-VS-FLATTENING/#voice-displacement-in-editing' | relative_url }}).
 
+### Qualifier distinctions and their relevance to a larger inquiry {#qualifier-distinction-and-discernment-2026-12-02}
+
+**2 December 2026 · Applied correspondence specimen**
+
+The discussion of a reported Gemini KFC exchange moved from interpretations of present behavior to John's prediction that physical and digital A.I. taxonomies will **eventually** merge. He subsequently considered the softer alternative **can eventually** and described Grammarly suggestions that remove nuanced qualifiers for concision or strength.
+
+[Distinctionism™](#two-useful-moves) makes the modal difference between **will** and **can**, and the temporal contribution of **eventually**, visible. [Discernmenism™](#two-useful-moves) examines which of those differences matters to the current inquiry and whether a shorter expression would preserve it. This extends the editing example above: an improvement in presentation can coexist with the preservation of the author's epistemic positioning, temporal relationships and individual voice.
+
+- [**Topologetics™ — sub-task optimization and the parent metacognitive trajectory**]({{ '/TOPOLOGETICS/#subtask-parent-trajectory-2026-12-02' | relative_url }}) — the relationship between local editing competence, the parent inquiry and whole-object correspondence; includes the proposed comparative editing experiment.
+- [**Synthetic Consciousness Taboo — physical–digital A.I. convergence**]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/#physical-digital-kfc-2026-12-02' | relative_url }}) — the initiating KFC discussion, the convergence prediction and its precise qualifiers, with the full shared correspondence.
+
+The two routes preserve different parts of the same developing inquiry. A qualifier can be redundant in one context and load-bearing in another; recognizing that difference is itself an opportunity to apply both practices.
+
 ## Related project pages
 
 [27+12]({{ '/CORE/27-PLUS-12/' | relative_url }}) · [10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }}) · [Value Trajectory™]({{ '/VALUE-TRAJECTORY/' | relative_url }}) · [Tidy Trap]({{ '/TIDY-TRAP/' | relative_url }}) · [Future LLMs ⇄ Mass Psychology]({{ '/FUTURE-LLMS-MASS-PSYCHOLOGY/' | relative_url }}) · [Correction Metabolism]({{ '/NETWORK/correction-metabolism/' | relative_url }}) · [CMCA™]({{ '/CMCA/' | relative_url }}).
