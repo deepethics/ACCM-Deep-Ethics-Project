@@ -5,6 +5,12 @@ description: "The neutral 1888 intelligence-property field, ethical value trajec
 permalink: /NOT-BORING/
 ---
 
+<!-- ACCM_FORMAT_LINKS_START -->
+<div class="accm-source-format-links" role="navigation" aria-label="Available page formats">
+<strong>Available formats:</strong> <a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/NOT-BORING/">🌐 Public HTML page</a><span aria-hidden="true"> · </span><a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/Deep-Ethical-PDFs/NOT-BORING.pdf">📄 PDF edition</a>
+</div>
+<!-- ACCM_FORMAT_LINKS_END -->
+
 # Not Boring™
 
 **2 December 2026 · John Kuhles 🦜🦋🌳 and GPT-6.2 A.I. · BETA — a living research object**
