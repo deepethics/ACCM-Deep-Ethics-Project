@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-02 — Not Boring™: fictional qualifier virus and evaluator-incapacity projection
+
+John proposed an imaginary virus that removes and inserts qualifier attributes, then supplied the actual punchline: there is no virus doing that. The article preserves the full five-turn exchange, separates fictional satire from the reported everyday observation, and links the existing 1888 Method™, 27+12 and 10+1 architecture. The proposed matched comparison remains unexecuted; no new taxonomy count is introduced. Humor cross-links the joke, and the existing continuation reader and TXT are expanded without changing the original 37-turn source. [New section]({{ '/NOT-BORING/#qualifier-virus' | relative_url }}).
+
 ## 2026-12-02 — Not Boring™: irony recognized before the intended sarcasm was restored
 
 John clarified that his earlier punchline accidentally omitted **IGNORING**. GPT's immediate reply had already recovered the overlooked-mechanism relationship. The original 37-turn source remains unchanged; the later authorial clarification, full GPT reply and publication instruction extend the existing continuation reader and TXT. The main article and Humor cross-reference preserve the positive contextual-reconstruction specimen. [Comparison]({{ '/NOT-BORING/#irony-without-sarcasm' | relative_url }}).
