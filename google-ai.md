@@ -1581,6 +1581,9 @@ This episode puts the principle to work on the record itself. Google A.I. helped
 
 <span id="cold-url-ritual"></span>
 
+**2 December 2026 — related observation:** [Not Boring™ — Trickster Magician non-response specimen]({{ '/NOT-BORING/#google-non-response' | relative_url }}) preserves two same-thread screenshots as text transcriptions and the raw-file/HTML carrier comparison. It is a contextualized specimen; fresh Cold-URL controls remain proposed.
+
+
 ## The Cold-URL Ritual — spontaneous discovery and longitudinal calibration
 
 *26 November 2026 · continuation of the living Google A.I. experiment · John Kuhles, Google A.I. and GPT.*

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "inventory_date": "2026-12-02",
-  "source_tree": "be7bdd8921b6d739bf1a313e26758b401d325c21",
+  "source_tree": "c27ca035c5552cb1d1ed84e2b36c021d90a4a888",
   "scope": "Public source/reading records, not a count of unique uploads. Raw originals retained, not promoted.",
   "records": [
     {
@@ -1093,6 +1093,16 @@
         "txt": "NOT-BORING/context/session-2026-12-02.txt"
       },
       "title": "Not Boring™ — complete session, 2 December 2026",
+      "collection": "Not Boring™"
+    },
+    {
+      "id": "NOT-BORING/context/mutual-fate-google-ai-2026-12-02",
+      "group": "NOT-BORING",
+      "formats": {
+        "html": "NOT-BORING/context/mutual-fate-google-ai-2026-12-02.html",
+        "txt": "NOT-BORING/context/mutual-fate-google-ai-2026-12-02.txt"
+      },
+      "title": "Not Boring™ — Google A.I., Mutual Fate and recursive psychology",
       "collection": "Not Boring™"
     },
     {

@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-02 — Not Boring™: sincere carriers and mutual, overlapping fate
+
+John supplied two Google A.I. screenshots, the sincere-carrier analogy and the exact recursive LLM/mass/individual psychology sequence. GPT added an attributed continuation with relevant screenshot text transcriptions, retained the same-thread and unknown-cause distinctions, linked existing project research and added a seven-position conceptual diagram. Correspondence Files now includes the continuation as record 180; the original 37-turn source is unchanged. [Not Boring™]({{ '/NOT-BORING/#google-non-response' | relative_url }}) · [Mutual Fate]({{ '/MUTUAL-FATE/' | relative_url }}).
+
 ## 2026-12-02 — Correspondence Files centralized overview
 
 John requested a centralized recovery route and better source presentation with qualifiers intact. GPT indexed 179 public records across 30 collections against the current tree, preserved earlier topic anchors and preferred-edition routes, added static searchable HTML and JSON/TSV inventory, and provided a source-preserving adjustable reading view for 167 text-based records. Four Not Boring source readers now use paragraph layout without rewriting their source text. The archive is a public subset; the source files and raw originals were retained. [Overview]({{ '/CORRESPONDENCE-FILES/overview.html' | relative_url }}) · [Correspondence Files]({{ '/CORRESPONDENCE-FILES/' | relative_url }}).

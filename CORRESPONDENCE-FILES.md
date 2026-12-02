@@ -23,7 +23,7 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **[Open the searchable Correspondence Files overview]({{ '/CORRESPONDENCE-FILES/overview.html' | relative_url }})** · [Machine-readable catalogue (JSON)]({{ '/CORRESPONDENCE-FILES/catalogue.json' | relative_url }}) · [Download catalogue (TSV)]({{ '/CORRESPONDENCE-FILES/catalogue.tsv' | relative_url }}).
 
-**2 December 2026 inventory:** 179 public reading/source records across 30 collections; 167 support the new text-based reading view, and 163 have existing HTML editions. These are records and editions, not a claim that all 179 are unique uploads. The full private 2250+ highlights archive is not included.
+**2 December 2026 inventory:** 180 public reading/source records across 30 collections; 168 support the new text-based reading view, and 164 have existing HTML editions. These are records and editions, not a claim that all 180 are unique uploads. The full private 2250+ highlights archive is not included.
 
 The overview is searchable by title, collection and source path. Each record links to its available reading edition and downloads. The new reading view adds responsive paragraph layout, adjustable text size, search within the source and stable line-reference links; it preserves the source's actual wording, capitalization, qualifiers, punctuation and sequence. Existing HTML readers and earlier recovery paths remain available. Minor spelling correction is a separate, source-compared editorial operation; the new reading view does not perform it automatically.
 
@@ -40,6 +40,8 @@ For future human and A.I. references: use the actual source record, recover the 
 | 1930s thought experiment | [Read HTML]({{ '/NOT-BORING/context/context-03.html' | relative_url }}) | [TXT]({{ '/NOT-BORING/context/context-03.txt' | relative_url }}) |
 | Never Boring for John | [Read HTML]({{ '/NOT-BORING/context/context-04.html' | relative_url }}) | [TXT]({{ '/NOT-BORING/context/context-04.txt' | relative_url }}) |
 | Complete chronological session | [Read HTML]({{ '/NOT-BORING/context/session-2026-12-02.html' | relative_url }}) | [TXT]({{ '/NOT-BORING/context/session-2026-12-02.txt' | relative_url }}) |
+
+| Google A.I., Mutual Fate and recursive psychology — continuation | [Read HTML]({{ '/NOT-BORING/context/mutual-fate-google-ai-2026-12-02.html' | relative_url }}) | [TXT]({{ '/NOT-BORING/context/mutual-fate-google-ai-2026-12-02.txt' | relative_url }}) |
 
 ### Additional recent collections
 
