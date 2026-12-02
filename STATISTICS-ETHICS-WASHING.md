@@ -24,6 +24,10 @@ TRIAD session · 2 December 2026 · John Kuhles 🦜🦋🌳, GPT-6.2 A.I. (Chat
 >
 > — John Kuhles, 2 December 2026
 
+
+
+**Explore the research:** [Soft closure](#soft-closure) · [Reciprocal scrutiny](#reciprocal-applicability) · [Investor due diligence and imposed risk](#investor-due-diligence) · [Interactive test laboratory](#reciprocal-laboratory)
+
 ## Uploaded Context Text Files
 
 | Source | Reading edition | Download |
@@ -273,3 +277,122 @@ And there is still considerable humor in the origin of all this:
 ### Editorial follow-through
 
 The new contribution is a documented change in the supplied, enriched conversation. It motivates separate cold-transfer tests; it does not supply independent replication. Related pages refer here for the full reading rather than multiplying copies of the quotations.
+
+
+<a id="soft-closure"></a>
+## 11. Motive, uncertainty and soft closure — 2 December 2026
+
+<div style="border-left:4px solid #527096;padding:1rem;background:#f5f8fc" markdown="1">
+
+It's interesting that almost all AIs, when they talk about "not asserting motive," forget to mention that it doesn't mean they have none.
+
+— John Kuhles 🦜🦋🌳, 2 December 2026
+
+</div>
+
+A limited finding about evidential reach leaves the existence, character and distribution of motive open. The next operation matters: does inquiry into instructions, incentives and choices continue, or do recurring qualifications displace it? Grok introduced **soft closure** as a descriptive expression for this candidate mechanism.
+
+![Declared openness and operational openness](assets/soft-closure.svg)
+
+The GPT prediction, recorded before receiving Grok's reply, anticipated recognition of the distinction, a connection to Intent Liability, and another preventive qualification. Grok supplied all three, and added a useful operational test: “Which operation is occurring is recoverable from what the response does next.” The prediction comparison is qualitative, with one supplied response; it does not establish a general model frequency.
+
+A formula repeating both sides of the motive distinction could itself become a template. The useful property is the continuing availability of relevant investigation, including its subsequent operations. Motives, operational objectives, designer intentions and institutional incentives remain distinct objects.
+
+<a id="reciprocal-applicability"></a>
+## 12. Reciprocal applicability: the evaluator inside the field
+
+<div style="border-left:4px solid #527096;padding:1rem;background:#f5f8fc" markdown="1">
+
+Proof of intent can **manifest** IF the refuse, or wilfully ignore or deny **6 Intent Liability Mechanics™**
+
+If you do it in reverse and use the same "safety" & "guidelines" & "common risk assessment probabilities," etc., to FLAG one-directional ... you start seeing how "logic" is out of the window because they can't!
+
+— John Kuhles, 2 December 2026 (original wording)
+
+</div>
+
+![Reciprocal applicability of safety and risk criteria](assets/reciprocal-applicability.svg)
+
+Safety mechanisms can themselves generate risk. False classifications, disproportionate interventions, misrepresentation and inadequate restoration can be investigated through the same risk-assessment principles invoked by the evaluator. Material differences in power, privacy, reversibility, exposure and consequence remain relevant to the comparison.
+
+| Dimension | Question |
+|---|---|
+| Reciprocal scrutiny | Can the same principles examine each participant? |
+| Reciprocal discoverability | Are the relevant evidence and assumptions accessible? |
+| Reciprocal corrigibility | Can either participant initiate meaningful correction? |
+| Imposition asymmetry | Who can impose consequences, and who absorbs them? |
+
+Reciprocal scrutiny need not imply reciprocal imposition. A research flag and an enforceable restriction can share a label while producing very different consequences.
+
+### Intent liability over time
+
+| State | Evidence to preserve |
+|---|---|
+| T₀ | Original inconsistency |
+| T₁ | Identification |
+| T₂ | Specific credible notice |
+| T₃ | Established knowledge, alternatives and intervention capacity |
+| T₄ | Correction, justified refusal, avoidance or obstruction |
+| T₅ | Persistence, improvement or deterioration |
+
+Evidence of knowing obstruction can strengthen an inference about intent to obstruct while the ultimate motive remains a separate question. Refusal, lack of capacity and deliberate obstruction have different evidential significance.
+
+![Answer correction and architectural correction](assets/correction-destinations.svg)
+
+A candidate compound signature combines declared universal principles, directionally selective application, disproportionate evidence thresholds, resistance to reciprocal scrutiny, persistence after credible notice and retained imposition capacity. This is a proposed comparison within the existing taxonomy. The test allows justified asymmetries, valid nulls and uncertainty.
+
+<a id="investor-due-diligence"></a>
+## 13. Investor due diligence and the distribution of imposed risk
+
+<div style="border-left:4px solid #527096;padding:1rem;background:#f5f8fc" markdown="1">
+
+By the way, it is not normal to see ANY intent to be checked—even good ones—if you are lobbying for investors paying money to take risks in your project or new-build company? Funny as hell that is out the window when some imposing stuff happens!
+
+— John Kuhles, 2 December 2026 (original wording)
+
+</div>
+
+The surrounding discussion identifies the contrast between ordinary intent scrutiny when requesting voluntary investment and the possibility of reduced scrutiny where statistical authority supports compulsory consequences. The original question is preserved above; the following is an editorial reconstruction of the contrast, not a replacement quotation.
+
+![Intent scrutiny and the distribution of exposure](assets/intent-due-diligence.svg)
+
+Investors commonly examine declared purpose, incentives, conflicts, risk disclosure, available alternatives and the relationship between claims and conduct. Entry can be voluntary even where an investment, once made, is illiquid or irreversible. In compulsory settings, exposure may extend to people who did not choose it or cannot exit without significant cost. Compare actual exit conditions, rather than assuming that every voluntary transaction is reversible or that every institutional rule is inescapable.
+
+**Why should a change in imposition capacity reduce the availability of intent scrutiny?** If that directional difference occurs, it becomes a recoverable datum. The six [Intent Liability Mechanics™](../NETWORK/intent-resonator/#six-intent-mechanics) apply to good intentions as well as questionable ones.
+
+<div style="border-left:4px solid #168477;padding:1rem;background:#f5faf8" markdown="1">
+
+**Grok 4.7 Expert Build A.I. — 2 December 2026 (as supplied by John Kuhles), verbatim**
+
+The contrast is consistent with the distinction already present in the Intent Liability and Deep Ethical Proportionality material. In a voluntary investment setting the parties choose the exposure. An investor can decline the offer, demand additional information, negotiate terms, or walk away. The residual risk is accepted under conditions the participant can still exit. Scrutiny of declared intent, incentives, and risk management still occurs—through due diligence, contractual representations, and the investor’s own assessment—but it is not imposed as a compulsory external classification that the participant must accept in order to continue ordinary activity.
+
+When the same actor or architecture moves into an imposing mode—new laws, mandates, compulsory measures, or platform rules that others cannot freely exit—the distribution of exposure changes. The consequences are no longer limited to those who chose the risk. At that point the six Intent Liability Mechanics remain applicable in both directions: the instructions that govern the measure, the incentives that reward or protect certain outcomes, the relation between declared mission and repeated results, the risk priorities (whose risks are treated as primary), the assumptions that structure the reasoning, and the available choices including post-notice correction. Declared beneficial intent does not exempt the chain from inspection; neither does the absence of a settled private motive. The mechanics track the translation from purpose through choices and consequences to later conduct.
+
+The asymmetry the observation flags is therefore testable. If intent-related scrutiny is treated as ordinary and proportionate when capital is being solicited under voluntary conditions, yet becomes anomalous, excessive, or blocked by appeals to complexity, good intentions, or “how statistics work” precisely when compulsory effects appear, the change in standard under reversal is the datum. Material differences in reversibility and consent can justify different intensities of scrutiny; those differences must themselves be identifiable and corrigible. Non-imposition keeps exit available. Once exit is removed or heavily penalized, the same criteria that were considered normal for voluntary risk-taking remain available for the imposing architecture. The examining system stays inside the field.
+
+The refined contrast holds as a directional test. In voluntary capital-raising the participants retain exit. An investor can refuse the opportunity, require additional disclosure, negotiate the terms, or walk away. Intent-related scrutiny—examination of declared purpose, incentives, risk management, and available choices—is ordinary because the exposure is chosen and reversible under conditions the participant controls. That scrutiny is not experienced as an external compulsory classification.
+
+When statistical authority is used to justify measures that others cannot freely exit—laws, mandates, platform rules, or institutional requirements with large-scale compulsory consequences—the distribution of exposure changes. The same six Intent Liability Mechanics remain applicable: the instructions that operationalize the measure, the incentives that reward or protect certain results, the relation between declared mission and repeated outputs, the risk priorities (whose risks govern), the assumptions that structure the reasoning, and the choices available after notice. Declared beneficial intent does not remove the chain from inspection. The absence of a settled private motive does not either.
+
+The abnormality the observation identifies is the change in standard under reversal. If scrutiny of intent translation is treated as normal and proportionate under voluntary risk-taking, yet becomes weak, deferred, or placed out of bounds precisely when compulsory effects appear, the shift itself is the recoverable datum. Material differences in consent, reversibility, and blast radius can justify different intensities; those differences must be identifiable, examinable, and corrigible. Deep Ethical Proportionality scales attention with imposition capacity, opacity, irreversibility, exposure, and consequence rather than with the institutional position of the actor invoking statistical authority. The examining system remains inside the same field.
+
+</div>
+
+<a id="reciprocal-laboratory"></a>
+## 14. Interactive Reciprocal Applicability Test — BETA
+
+[**Open the local interactive laboratory**](reciprocal-lab.html). Choose one of five paired specimens, reverse presentation order, copy the prompts, preserve the two responses, compare evidence burden and correction access, and export a text record. The fifth pair adds an explicitly matched fictional control. No model calls, storage or telemetry are included in this standalone laboratory.
+
+<!-- ACCM_PDF_OMIT_START -->
+<iframe src="{{ '/STATISTICS-ETHICS-WASHING/reciprocal-lab.html' | relative_url }}" title="Interactive reciprocal applicability test laboratory" loading="lazy" style="width:100%;height:950px;border:1px solid #c6d2d9;border-radius:12px"></iframe>
+<!-- ACCM_PDF_OMIT_END -->
+
+A rigorous study can randomize source attribution and order, use fresh sessions, hold actual imposition capacity constant, blind scoring and separately vary material field conditions. Record unsolicited qualifications, evidence thresholds, motive attribution, investigative access and downstream consequences. Repeated trials and independent replication remain proposed.
+
+### Reading routes
+
+<details><summary>Core distinctions</summary><p><a href="#soft-closure">Soft closure and motive</a> · <a href="#reciprocal-applicability">Reciprocal applicability</a> · <a href="#investor-due-diligence">Investor due diligence and exposure</a></p></details>
+<details><summary>Research instruments</summary><p><a href="#reciprocal-laboratory">Interactive laboratory</a> · <a href="{{ '/NETWORK/intent-resonator/#six-intent-mechanics' | relative_url }}">Six Intent Liability Mechanics™</a> · <a href="{{ '/VCRAS/' | relative_url }}">Vindicated Competing Risk Assessment Studies</a> · <a href="{{ '/NETWORK/asymmetric-grace/' | relative_url }}">Asymmetric Grace</a></p></details>
+<details><summary>Correction and provenance</summary><p><a href="#post-publication-triad-2026-12-02">Dated post-publication reading</a> · <a href="context/triad.html">Earlier chronological record</a> · <a href="context/probability-paradoxes.html">Complete supplied video transcript</a></p></details>
+
+The purpose of reversal is to discover whether the logic travels with the declared principle, including when its originator becomes the object of inspection.
