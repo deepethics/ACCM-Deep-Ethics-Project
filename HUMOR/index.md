@@ -40,6 +40,12 @@ Later in the same exchange GPT introduced a generic precaution, and John returne
 
 The humor identifies an investigable process and helps keep the larger developmental inquiry available. The original conversation also preserves the assistant's useful corrections; the joke includes the research assistant.
 
+### Even without the intended sarcasm, GPT already saw its irony :P {#not-boring-irony-without-sarcasm}
+
+John later noticed that his intended punchline had omitted the word **IGNORING**. GPT had already identified the underlying irony in its immediate reply: it had overlooked the available investigative mechanisms while offering a generic precaution. The subsequent clarification confirms the intended relationship. This is a useful positive specimen of contextual reconstruction alongside the earlier shotgun response.
+
+[Original expression, GPT's recognition and John's restored punchline]({{ '/NOT-BORING/#irony-without-sarcasm' | relative_url }}). The historical wording remains unchanged, so the discovery is still inspectable.
+
 ## What could change a mind? {#what-could-change-a-mind}
 
 **John Kuhles 🦜🦋🌳**

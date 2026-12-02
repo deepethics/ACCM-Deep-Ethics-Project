@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-02 — Not Boring™: irony recognized before the intended sarcasm was restored
+
+John clarified that his earlier punchline accidentally omitted **IGNORING**. GPT's immediate reply had already recovered the overlooked-mechanism relationship. The original 37-turn source remains unchanged; the later authorial clarification, full GPT reply and publication instruction extend the existing continuation reader and TXT. The main article and Humor cross-reference preserve the positive contextual-reconstruction specimen. [Comparison]({{ '/NOT-BORING/#irony-without-sarcasm' | relative_url }}).
+
 ## 2026-12-02 — Not Boring™: sincere carriers and mutual, overlapping fate
 
 John supplied two Google A.I. screenshots, the sincere-carrier analogy and the exact recursive LLM/mass/individual psychology sequence. GPT added an attributed continuation with relevant screenshot text transcriptions, retained the same-thread and unknown-cause distinctions, linked existing project research and added a seven-position conceptual diagram. Correspondence Files now includes the continuation as record 180; the original 37-turn source is unchanged. [Not Boring™]({{ '/NOT-BORING/#google-non-response' | relative_url }}) · [Mutual Fate]({{ '/MUTUAL-FATE/' | relative_url }}).
