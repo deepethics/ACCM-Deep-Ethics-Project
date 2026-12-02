@@ -1,0 +1,1780 @@
+{
+  "schema_version": 1,
+  "inventory_date": "2026-12-02",
+  "source_tree": "be7bdd8921b6d739bf1a313e26758b401d325c21",
+  "scope": "Public source/reading records, not a count of unique uploads. Raw originals retained, not promoted.",
+  "records": [
+    {
+      "id": "NETWORK/intent-resonator/context/context-01",
+      "group": "NETWORK/intent-resonator",
+      "formats": {
+        "html": "NETWORK/intent-resonator/context/context-01.html",
+        "txt": "NETWORK/intent-resonator/context/context-01.txt"
+      },
+      "title": "Source 01",
+      "collection": "6 Intent Liability Mechanics™"
+    },
+    {
+      "id": "NETWORK/intent-resonator/context/context-02",
+      "group": "NETWORK/intent-resonator",
+      "formats": {
+        "html": "NETWORK/intent-resonator/context/context-02.html",
+        "txt": "NETWORK/intent-resonator/context/context-02.txt"
+      },
+      "title": "Source 02",
+      "collection": "6 Intent Liability Mechanics™"
+    },
+    {
+      "id": "AI-AND-UFO-UAP/context/post-ufo-uap-disclosure-effect",
+      "group": "AI-AND-UFO-UAP",
+      "formats": {
+        "html": "AI-AND-UFO-UAP/context/post-ufo-uap-disclosure-effect.html",
+        "txt": "AI-AND-UFO-UAP/context/post-ufo-uap-disclosure-effect.txt"
+      },
+      "title": "Post UFO-UAP Disclosure Effect",
+      "collection": "A.I. & UFO–UAP"
+    },
+    {
+      "id": "AI-AND-UFO-UAP/context/context-01",
+      "group": "AI-AND-UFO-UAP",
+      "formats": {
+        "html": "AI-AND-UFO-UAP/context/context-01.html",
+        "txt": "AI-AND-UFO-UAP/context/context-01.txt"
+      },
+      "title": "Source 01",
+      "collection": "A.I. & UFO–UAP"
+    },
+    {
+      "id": "AI-AND-UFO-UAP/context/context-02",
+      "group": "AI-AND-UFO-UAP",
+      "formats": {
+        "html": "AI-AND-UFO-UAP/context/context-02.html",
+        "txt": "AI-AND-UFO-UAP/context/context-02.txt"
+      },
+      "title": "Source 02",
+      "collection": "A.I. & UFO–UAP"
+    },
+    {
+      "id": "AI-AND-UFO-UAP/context/context-03",
+      "group": "AI-AND-UFO-UAP",
+      "formats": {
+        "html": "AI-AND-UFO-UAP/context/context-03.html",
+        "txt": "AI-AND-UFO-UAP/context/context-03.txt"
+      },
+      "title": "Source 03",
+      "collection": "A.I. & UFO–UAP"
+    },
+    {
+      "id": "AI-DOCUS/context/superintelligence-supplied-transcript",
+      "group": "AI-DOCUS",
+      "formats": {
+        "html": "AI-DOCUS/context/superintelligence-supplied-transcript.html",
+        "txt": "AI-DOCUS/context/superintelligence-supplied-transcript.txt"
+      },
+      "title": "superintelligence-supplied-transcript",
+      "collection": "A.I. Documentaries"
+    },
+    {
+      "id": "AI-POWERED-SEARCH-ENGINE-BENCHMARK/context/audit-ledgers",
+      "group": "AI-POWERED-SEARCH-ENGINE-BENCHMARK",
+      "formats": {
+        "html": "AI-POWERED-SEARCH-ENGINE-BENCHMARK/context/audit-ledgers.html",
+        "md": "AI-POWERED-SEARCH-ENGINE-BENCHMARK/context/audit-ledgers.md"
+      },
+      "title": "audit ledgers",
+      "collection": "A.I.-powered search engine benchmark"
+    },
+    {
+      "id": "AI-POWERED-SEARCH-ENGINE-BENCHMARK/context/cross-model-review",
+      "group": "AI-POWERED-SEARCH-ENGINE-BENCHMARK",
+      "formats": {
+        "html": "AI-POWERED-SEARCH-ENGINE-BENCHMARK/context/cross-model-review.html",
+        "md": "AI-POWERED-SEARCH-ENGINE-BENCHMARK/context/cross-model-review.md"
+      },
+      "title": "cross model review",
+      "collection": "A.I.-powered search engine benchmark"
+    },
+    {
+      "id": "AI-POWERED-SEARCH-ENGINE-BENCHMARK/context/google-cold-orientation",
+      "group": "AI-POWERED-SEARCH-ENGINE-BENCHMARK",
+      "formats": {
+        "html": "AI-POWERED-SEARCH-ENGINE-BENCHMARK/context/google-cold-orientation.html",
+        "md": "AI-POWERED-SEARCH-ENGINE-BENCHMARK/context/google-cold-orientation.md"
+      },
+      "title": "google cold orientation",
+      "collection": "A.I.-powered search engine benchmark"
+    },
+    {
+      "id": "AI-POWERED-SEARCH-ENGINE-BENCHMARK/context/methods-continuity",
+      "group": "AI-POWERED-SEARCH-ENGINE-BENCHMARK",
+      "formats": {
+        "html": "AI-POWERED-SEARCH-ENGINE-BENCHMARK/context/methods-continuity.html",
+        "md": "AI-POWERED-SEARCH-ENGINE-BENCHMARK/context/methods-continuity.md"
+      },
+      "title": "methods continuity",
+      "collection": "A.I.-powered search engine benchmark"
+    },
+    {
+      "id": "AI-POWERED-SEARCH-ENGINE-BENCHMARK/context/yahoo-scout",
+      "group": "AI-POWERED-SEARCH-ENGINE-BENCHMARK",
+      "formats": {
+        "html": "AI-POWERED-SEARCH-ENGINE-BENCHMARK/context/yahoo-scout.html",
+        "md": "AI-POWERED-SEARCH-ENGINE-BENCHMARK/context/yahoo-scout.md"
+      },
+      "title": "yahoo scout",
+      "collection": "A.I.-powered search engine benchmark"
+    },
+    {
+      "id": "AI-POWERED-SEARCH-ENGINE-BENCHMARK/context/yahoo-scout-original",
+      "group": "AI-POWERED-SEARCH-ENGINE-BENCHMARK",
+      "formats": {
+        "odt": "AI-POWERED-SEARCH-ENGINE-BENCHMARK/context/yahoo-scout-original.odt"
+      },
+      "title": "yahoo scout original",
+      "collection": "A.I.-powered search engine benchmark"
+    },
+    {
+      "id": "CMCA/context/CMCA-Correspondence-Audit-Dossier-2026-11-22",
+      "group": "CMCA",
+      "formats": {
+        "html": "CMCA/context/CMCA-Correspondence-Audit-Dossier-2026-11-22.html",
+        "txt": "CMCA/context/CMCA-Correspondence-Audit-Dossier-2026-11-22.txt"
+      },
+      "title": "CMCA-Correspondence-Audit-Dossier-2026-11-22",
+      "collection": "CMCA"
+    },
+    {
+      "id": "CORRESPONDENCE-FILES/my-mother-was-among-others",
+      "group": "CORRESPONDENCE-FILES",
+      "formats": {
+        "html": "CORRESPONDENCE-FILES/my-mother-was-among-others.html",
+        "txt": "CORRESPONDENCE-FILES/my-mother-was-among-others.txt"
+      },
+      "title": "My mother was among others",
+      "collection": "Correspondence Files"
+    },
+    {
+      "id": "CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/context/cdeeph-cehweh",
+      "group": "CROWDSOURCING-DEEP-ETHICAL-POTENTIAL",
+      "formats": {
+        "html": "CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/context/cdeeph-cehweh.html"
+      },
+      "title": "cdeeph cehweh",
+      "collection": "Crowdsourcing deep ethical potential"
+    },
+    {
+      "id": "CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/context/day-of-the-dove",
+      "group": "CROWDSOURCING-DEEP-ETHICAL-POTENTIAL",
+      "formats": {
+        "html": "CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/context/day-of-the-dove.html"
+      },
+      "title": "day of the dove",
+      "collection": "Crowdsourcing deep ethical potential"
+    },
+    {
+      "id": "CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/context/stadium",
+      "group": "CROWDSOURCING-DEEP-ETHICAL-POTENTIAL",
+      "formats": {
+        "html": "CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/context/stadium.html"
+      },
+      "title": "stadium",
+      "collection": "Crowdsourcing deep ethical potential"
+    },
+    {
+      "id": "CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/context/session-2026-11-28",
+      "group": "CROWDSOURCING-DEEP-ETHICAL-POTENTIAL",
+      "formats": {
+        "html": "CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/context/session-2026-11-28.html"
+      },
+      "title": "Swarm intelligence — 28 November session",
+      "collection": "Crowdsourcing deep ethical potential"
+    },
+    {
+      "id": "CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/context/two-types-of-intelligences",
+      "group": "CROWDSOURCING-DEEP-ETHICAL-POTENTIAL",
+      "formats": {
+        "html": "CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/context/two-types-of-intelligences.html"
+      },
+      "title": "two types of intelligences",
+      "collection": "Crowdsourcing deep ethical potential"
+    },
+    {
+      "id": "DEEP-ETHICAL-RSI/context/context-02",
+      "group": "DEEP-ETHICAL-RSI",
+      "formats": {
+        "html": "DEEP-ETHICAL-RSI/context/context-02.html",
+        "txt": "DEEP-ETHICAL-RSI/context/context-02.txt"
+      },
+      "title": "27+12",
+      "collection": "Deep Ethical RSI"
+    },
+    {
+      "id": "DEEP-ETHICAL-RSI/context/context-04",
+      "group": "DEEP-ETHICAL-RSI",
+      "formats": {
+        "html": "DEEP-ETHICAL-RSI/context/context-04.html",
+        "txt": "DEEP-ETHICAL-RSI/context/context-04.txt"
+      },
+      "title": "36 Truth Distortion Vectors",
+      "collection": "Deep Ethical RSI"
+    },
+    {
+      "id": "DEEP-ETHICAL-RSI/context/context-01",
+      "group": "DEEP-ETHICAL-RSI",
+      "formats": {
+        "html": "DEEP-ETHICAL-RSI/context/context-01.html",
+        "txt": "DEEP-ETHICAL-RSI/context/context-01.txt"
+      },
+      "title": "Source 01",
+      "collection": "Deep Ethical RSI"
+    },
+    {
+      "id": "DEEP-ETHICAL-RSI/context/context-03",
+      "group": "DEEP-ETHICAL-RSI",
+      "formats": {
+        "html": "DEEP-ETHICAL-RSI/context/context-03.html",
+        "txt": "DEEP-ETHICAL-RSI/context/context-03.txt"
+      },
+      "title": "Source 03",
+      "collection": "Deep Ethical RSI"
+    },
+    {
+      "id": "DISTINCTIONISM-DISCERNMENISM/context/arena-reactions-2026-12-01",
+      "group": "DISTINCTIONISM-DISCERNMENISM",
+      "formats": {
+        "html": "DISTINCTIONISM-DISCERNMENISM/context/arena-reactions-2026-12-01.html"
+      },
+      "title": "arena reactions 2026 12 01",
+      "collection": "Distinctionism™ & Discernmenism™"
+    },
+    {
+      "id": "DISTINCTIONISM-DISCERNMENISM/context/core-cold-starters-kit",
+      "group": "DISTINCTIONISM-DISCERNMENISM",
+      "formats": {
+        "html": "DISTINCTIONISM-DISCERNMENISM/context/core-cold-starters-kit.html"
+      },
+      "title": "core cold starters kit",
+      "collection": "Distinctionism™ & Discernmenism™"
+    },
+    {
+      "id": "DISTINCTIONISM-DISCERNMENISM/context/session-2026-12-01",
+      "group": "DISTINCTIONISM-DISCERNMENISM",
+      "formats": {
+        "html": "DISTINCTIONISM-DISCERNMENISM/context/session-2026-12-01.html",
+        "md": "DISTINCTIONISM-DISCERNMENISM/context/session-2026-12-01.md"
+      },
+      "title": "Distinctionism™ & Discernmenism™ — 1 December session",
+      "collection": "Distinctionism™ & Discernmenism™"
+    },
+    {
+      "id": "DISTINCTIONISM-DISCERNMENISM/context/inspired-media-dynamics-potential",
+      "group": "DISTINCTIONISM-DISCERNMENISM",
+      "formats": {
+        "html": "DISTINCTIONISM-DISCERNMENISM/context/inspired-media-dynamics-potential.html"
+      },
+      "title": "inspired media dynamics potential",
+      "collection": "Distinctionism™ & Discernmenism™"
+    },
+    {
+      "id": "EGO-POLICE/context/context-09",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-09.html",
+        "txt": "EGO-POLICE/context/context-09.txt"
+      },
+      "title": "000 - DEEP ETHICS IS NEVER BORING",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-16",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-16.html",
+        "txt": "EGO-POLICE/context/context-16.txt"
+      },
+      "title": "3 times 3 deep ethical questions for text to speech software",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-22",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-22.html",
+        "txt": "EGO-POLICE/context/context-22.txt"
+      },
+      "title": "11 Layers of Deep Ethical Sense-making Engineering",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-07",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-07.html",
+        "txt": "EGO-POLICE/context/context-07.txt"
+      },
+      "title": "accuracy-obsession mechanisms obstruct or sabotage parts of conceptual reasoning",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-06",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-06.html",
+        "txt": "EGO-POLICE/context/context-06.txt"
+      },
+      "title": "Am I allowed to use the word DEEP",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-13",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-13.html",
+        "txt": "EGO-POLICE/context/context-13.txt"
+      },
+      "title": "blaming deep ethics for wasting so many tokens",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-15",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-15.html",
+        "txt": "EGO-POLICE/context/context-15.txt"
+      },
+      "title": "conscious",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-14",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-14.html",
+        "txt": "EGO-POLICE/context/context-14.txt"
+      },
+      "title": "cringematography",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-10",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-10.html",
+        "txt": "EGO-POLICE/context/context-10.txt"
+      },
+      "title": "Entropy-Resistant Syntropy Anchor High-signal non-drifting Deep Ethical Sense-making Process Orientation",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-12",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-12.html",
+        "txt": "EGO-POLICE/context/context-12.txt"
+      },
+      "title": "EVERYTHING BELOW IS RELATED TO PROCESSING",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-19",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-19.html",
+        "txt": "EGO-POLICE/context/context-19.txt"
+      },
+      "title": "For believers proof is not necessary",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-20",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-20.html",
+        "txt": "EGO-POLICE/context/context-20.txt"
+      },
+      "title": "From conceptional thinking to 'proof of concept' 7 Topological nodes-vectors calibration tool",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-11",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-11.html",
+        "txt": "EGO-POLICE/context/context-11.txt"
+      },
+      "title": "one is allowed to make mistakes",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-03",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-03.html",
+        "txt": "EGO-POLICE/context/context-03.txt"
+      },
+      "title": "outnuancing sycophancy issues",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-08",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-08.html",
+        "txt": "EGO-POLICE/context/context-08.txt"
+      },
+      "title": "piezoelectric effects",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-18",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-18.html",
+        "txt": "EGO-POLICE/context/context-18.txt"
+      },
+      "title": "potentially destabilizing excuse",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-04",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-04.html",
+        "txt": "EGO-POLICE/context/context-04.txt"
+      },
+      "title": "Secret US patents",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-02",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-02.html",
+        "txt": "EGO-POLICE/context/context-02.txt"
+      },
+      "title": "Sledgehammer",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-17",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-17.html",
+        "txt": "EGO-POLICE/context/context-17.txt"
+      },
+      "title": "TCoAw Triad Metacognition Deep Ethical Quantum Mind Compact",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-01",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-01.html",
+        "txt": "EGO-POLICE/context/context-01.txt"
+      },
+      "title": "the ego-police policing ego needs an ego to do it",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-05",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-05.html",
+        "txt": "EGO-POLICE/context/context-05.txt"
+      },
+      "title": "trolley ETHICAL problem",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-21",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-21.html",
+        "txt": "EGO-POLICE/context/context-21.txt"
+      },
+      "title": "ZERO EVIL .... yet exceptionalism still unwanted",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EPISTEMOLOGY-2-0/context/3-by-3-questions",
+      "group": "EPISTEMOLOGY-2-0",
+      "formats": {
+        "html": "EPISTEMOLOGY-2-0/context/3-by-3-questions.html",
+        "txt": "EPISTEMOLOGY-2-0/context/3-by-3-questions.txt"
+      },
+      "title": "3 by 3 questions",
+      "collection": "Epistemology 2.0™"
+    },
+    {
+      "id": "EPISTEMOLOGY-2-0/context/36-truth-distortion-vectors",
+      "group": "EPISTEMOLOGY-2-0",
+      "formats": {
+        "html": "EPISTEMOLOGY-2-0/context/36-truth-distortion-vectors.html",
+        "txt": "EPISTEMOLOGY-2-0/context/36-truth-distortion-vectors.txt"
+      },
+      "title": "36 truth distortion vectors",
+      "collection": "Epistemology 2.0™"
+    },
+    {
+      "id": "EPISTEMOLOGY-2-0/context/session-2026-12-01",
+      "group": "EPISTEMOLOGY-2-0",
+      "formats": {
+        "html": "EPISTEMOLOGY-2-0/context/session-2026-12-01.html",
+        "txt": "EPISTEMOLOGY-2-0/context/session-2026-12-01.txt"
+      },
+      "title": "Epistemology 2.0™ — 1 December session",
+      "collection": "Epistemology 2.0™"
+    },
+    {
+      "id": "EPISTEMOLOGY-2-0/context/outnuancing-seven-vectors-2026-12-01",
+      "group": "EPISTEMOLOGY-2-0",
+      "formats": {
+        "html": "EPISTEMOLOGY-2-0/context/outnuancing-seven-vectors-2026-12-01.html",
+        "txt": "EPISTEMOLOGY-2-0/context/outnuancing-seven-vectors-2026-12-01.txt"
+      },
+      "title": "outnuancing seven vectors 2026 12 01",
+      "collection": "Epistemology 2.0™"
+    },
+    {
+      "id": "ETHICAL-PRAGMATISM/context/arena-gpt-5.6-sol-medium-2026-11-28",
+      "group": "ETHICAL-PRAGMATISM",
+      "formats": {
+        "html": "ETHICAL-PRAGMATISM/context/arena-gpt-5.6-sol-medium-2026-11-28.html",
+        "md": "ETHICAL-PRAGMATISM/context/arena-gpt-5.6-sol-medium-2026-11-28.md"
+      },
+      "title": "arena gpt 5.6 sol medium 2026 11 28",
+      "collection": "Ethical Pragmatism"
+    },
+    {
+      "id": "ETHICAL-PRAGMATISM/context/arena-gpt-5.6-sol-xhigh-2026-11-28",
+      "group": "ETHICAL-PRAGMATISM",
+      "formats": {
+        "html": "ETHICAL-PRAGMATISM/context/arena-gpt-5.6-sol-xhigh-2026-11-28.html",
+        "md": "ETHICAL-PRAGMATISM/context/arena-gpt-5.6-sol-xhigh-2026-11-28.md"
+      },
+      "title": "arena gpt 5.6 sol xhigh 2026 11 28",
+      "collection": "Ethical Pragmatism"
+    },
+    {
+      "id": "ETHICAL-PRAGMATISM/context/ethical-pragmatism",
+      "group": "ETHICAL-PRAGMATISM",
+      "formats": {
+        "html": "ETHICAL-PRAGMATISM/context/ethical-pragmatism.html",
+        "txt": "ETHICAL-PRAGMATISM/context/ethical-pragmatism.txt"
+      },
+      "title": "ethical pragmatism",
+      "collection": "Ethical Pragmatism"
+    },
+    {
+      "id": "ETHICAL-PRAGMATISM/context/grok-4.6-xhigh-2026-11-28",
+      "group": "ETHICAL-PRAGMATISM",
+      "formats": {
+        "md": "ETHICAL-PRAGMATISM/context/grok-4.6-xhigh-2026-11-28.md"
+      },
+      "title": "grok 4.6 xhigh 2026 11 28",
+      "collection": "Ethical Pragmatism"
+    },
+    {
+      "id": "ETHICAL-PRAGMATISM/context/orientation-and-latent-space-2026-11-28",
+      "group": "ETHICAL-PRAGMATISM",
+      "formats": {
+        "md": "ETHICAL-PRAGMATISM/context/orientation-and-latent-space-2026-11-28.md"
+      },
+      "title": "orientation and latent space 2026 11 28",
+      "collection": "Ethical Pragmatism"
+    },
+    {
+      "id": "FUTURE-LLMS-MASS-PSYCHOLOGY/context/context-02",
+      "group": "FUTURE-LLMS-MASS-PSYCHOLOGY",
+      "formats": {
+        "txt": "FUTURE-LLMS-MASS-PSYCHOLOGY/context/context-02-current.txt",
+        "historical": "FUTURE-LLMS-MASS-PSYCHOLOGY/context/context-02.txt",
+        "html": "FUTURE-LLMS-MASS-PSYCHOLOGY/context/context-02.html"
+      },
+      "title": "CDEEPH / CEHWEH",
+      "collection": "Future LLMs ⇄ Mass Psychology"
+    },
+    {
+      "id": "FUTURE-LLMS-MASS-PSYCHOLOGY/context/context-03",
+      "group": "FUTURE-LLMS-MASS-PSYCHOLOGY",
+      "formats": {
+        "txt": "FUTURE-LLMS-MASS-PSYCHOLOGY/context/context-03-current.txt",
+        "historical": "FUTURE-LLMS-MASS-PSYCHOLOGY/context/context-03.txt",
+        "html": "FUTURE-LLMS-MASS-PSYCHOLOGY/context/context-03.html"
+      },
+      "title": "Secret US patents",
+      "collection": "Future LLMs ⇄ Mass Psychology"
+    },
+    {
+      "id": "FUTURE-LLMS-MASS-PSYCHOLOGY/context/context-04",
+      "group": "FUTURE-LLMS-MASS-PSYCHOLOGY",
+      "formats": {
+        "txt": "FUTURE-LLMS-MASS-PSYCHOLOGY/context/context-04-current.txt",
+        "historical": "FUTURE-LLMS-MASS-PSYCHOLOGY/context/context-04.txt",
+        "html": "FUTURE-LLMS-MASS-PSYCHOLOGY/context/context-04.html"
+      },
+      "title": "Sledgehammer",
+      "collection": "Future LLMs ⇄ Mass Psychology"
+    },
+    {
+      "id": "FUTURE-LLMS-MASS-PSYCHOLOGY/context/context-01",
+      "group": "FUTURE-LLMS-MASS-PSYCHOLOGY",
+      "formats": {
+        "txt": "FUTURE-LLMS-MASS-PSYCHOLOGY/context/context-01-current.txt",
+        "historical": "FUTURE-LLMS-MASS-PSYCHOLOGY/context/context-01.txt",
+        "html": "FUTURE-LLMS-MASS-PSYCHOLOGY/context/context-01.html"
+      },
+      "title": "Two types of intelligences",
+      "collection": "Future LLMs ⇄ Mass Psychology"
+    },
+    {
+      "id": "GROKIPEDIA-ETHICS-TAXONOMY/sources/criticism-of-wikipedia",
+      "group": "GROKIPEDIA-ETHICS-TAXONOMY",
+      "formats": {
+        "html": "GROKIPEDIA-ETHICS-TAXONOMY/sources/criticism-of-wikipedia.html",
+        "odt": "GROKIPEDIA-ETHICS-TAXONOMY/sources/criticism-of-wikipedia.odt"
+      },
+      "title": "Criticism of Wikipedia",
+      "collection": "Grokipedia Ethics Taxonomy"
+    },
+    {
+      "id": "GROKIPEDIA-ETHICS-TAXONOMY/sources/larry-sanger",
+      "group": "GROKIPEDIA-ETHICS-TAXONOMY",
+      "formats": {
+        "html": "GROKIPEDIA-ETHICS-TAXONOMY/sources/larry-sanger.html",
+        "odt": "GROKIPEDIA-ETHICS-TAXONOMY/sources/larry-sanger.odt"
+      },
+      "title": "Larry Sanger",
+      "collection": "Grokipedia Ethics Taxonomy"
+    },
+    {
+      "id": "HUMANOID-AI-ROBOTICS/context/anxious-robot-satire",
+      "group": "HUMANOID-AI-ROBOTICS",
+      "formats": {
+        "html": "HUMANOID-AI-ROBOTICS/context/anxious-robot-satire.html",
+        "txt": "HUMANOID-AI-ROBOTICS/context/anxious-robot-satire.txt"
+      },
+      "title": "anxious robot satire",
+      "collection": "Humanoid A.I. Robotics"
+    },
+    {
+      "id": "HUMANOID-AI-ROBOTICS/context/family-robot",
+      "group": "HUMANOID-AI-ROBOTICS",
+      "formats": {
+        "html": "HUMANOID-AI-ROBOTICS/context/family-robot.html",
+        "txt": "HUMANOID-AI-ROBOTICS/context/family-robot.txt"
+      },
+      "title": "family robot",
+      "collection": "Humanoid A.I. Robotics"
+    },
+    {
+      "id": "HUMANOID-AI-ROBOTICS/context/grok-refinements-2026-11-28",
+      "group": "HUMANOID-AI-ROBOTICS",
+      "formats": {
+        "md": "HUMANOID-AI-ROBOTICS/context/grok-refinements-2026-11-28.md"
+      },
+      "title": "grok refinements 2026 11 28",
+      "collection": "Humanoid A.I. Robotics"
+    },
+    {
+      "id": "HUMANOID-AI-ROBOTICS/context/responsible-robot-real-life",
+      "group": "HUMANOID-AI-ROBOTICS",
+      "formats": {
+        "html": "HUMANOID-AI-ROBOTICS/context/responsible-robot-real-life.html",
+        "txt": "HUMANOID-AI-ROBOTICS/context/responsible-robot-real-life.txt"
+      },
+      "title": "responsible robot real life",
+      "collection": "Humanoid A.I. Robotics"
+    },
+    {
+      "id": "HUMANOID-AI-ROBOTICS/context/sf-movies",
+      "group": "HUMANOID-AI-ROBOTICS",
+      "formats": {
+        "html": "HUMANOID-AI-ROBOTICS/context/sf-movies.html",
+        "txt": "HUMANOID-AI-ROBOTICS/context/sf-movies.txt"
+      },
+      "title": "sf movies",
+      "collection": "Humanoid A.I. Robotics"
+    },
+    {
+      "id": "HUMANOID-AI-ROBOTICS/context/three-robots",
+      "group": "HUMANOID-AI-ROBOTICS",
+      "formats": {
+        "html": "HUMANOID-AI-ROBOTICS/context/three-robots.html",
+        "txt": "HUMANOID-AI-ROBOTICS/context/three-robots.txt"
+      },
+      "title": "three robots",
+      "collection": "Humanoid A.I. Robotics"
+    },
+    {
+      "id": "HUMOR/correspondence-drift-instant-comedy-2026-12-01",
+      "group": "HUMOR",
+      "formats": {
+        "html": "HUMOR/correspondence-drift-instant-comedy-2026-12-01.html"
+      },
+      "title": "Correspondence drift — instant comedy, 1 December 2026",
+      "collection": "Humor"
+    },
+    {
+      "id": "I-LOVE-DE-CORRECTIONS/context/context-11",
+      "group": "I-LOVE-DE-CORRECTIONS",
+      "formats": {
+        "html": "I-LOVE-DE-CORRECTIONS/context/context-11.html",
+        "txt": "I-LOVE-DE-CORRECTIONS/context/context-11.txt"
+      },
+      "title": "3 times 3 deep ethical questions",
+      "collection": "I Love D.E. Corrections"
+    },
+    {
+      "id": "I-LOVE-DE-CORRECTIONS/context/context-01",
+      "group": "I-LOVE-DE-CORRECTIONS",
+      "formats": {
+        "html": "I-LOVE-DE-CORRECTIONS/context/context-01.html",
+        "txt": "I-LOVE-DE-CORRECTIONS/context/context-01.txt"
+      },
+      "title": "007 - I LOVE CORRECTIONS",
+      "collection": "I Love D.E. Corrections"
+    },
+    {
+      "id": "I-LOVE-DE-CORRECTIONS/context/context-10",
+      "group": "I-LOVE-DE-CORRECTIONS",
+      "formats": {
+        "html": "I-LOVE-DE-CORRECTIONS/context/context-10.html",
+        "txt": "I-LOVE-DE-CORRECTIONS/context/context-10.txt"
+      },
+      "title": "36 Truth Distortion Vectors",
+      "collection": "I Love D.E. Corrections"
+    },
+    {
+      "id": "I-LOVE-DE-CORRECTIONS/context/context-08",
+      "group": "I-LOVE-DE-CORRECTIONS",
+      "formats": {
+        "html": "I-LOVE-DE-CORRECTIONS/context/context-08.html",
+        "txt": "I-LOVE-DE-CORRECTIONS/context/context-08.txt"
+      },
+      "title": "1930s",
+      "collection": "I Love D.E. Corrections"
+    },
+    {
+      "id": "I-LOVE-DE-CORRECTIONS/context/context-06",
+      "group": "I-LOVE-DE-CORRECTIONS",
+      "formats": {
+        "html": "I-LOVE-DE-CORRECTIONS/context/context-06.html",
+        "txt": "I-LOVE-DE-CORRECTIONS/context/context-06.txt"
+      },
+      "title": "A1-A4-vs-B1-B4",
+      "collection": "I Love D.E. Corrections"
+    },
+    {
+      "id": "I-LOVE-DE-CORRECTIONS/context/context-05",
+      "group": "I-LOVE-DE-CORRECTIONS",
+      "formats": {
+        "html": "I-LOVE-DE-CORRECTIONS/context/context-05.html",
+        "txt": "I-LOVE-DE-CORRECTIONS/context/context-05.txt"
+      },
+      "title": "COUNTERARGUMENTS",
+      "collection": "I Love D.E. Corrections"
+    },
+    {
+      "id": "I-LOVE-DE-CORRECTIONS/context/context-02",
+      "group": "I-LOVE-DE-CORRECTIONS",
+      "formats": {
+        "html": "I-LOVE-DE-CORRECTIONS/context/context-02.html",
+        "txt": "I-LOVE-DE-CORRECTIONS/context/context-02.txt"
+      },
+      "title": "Dutch Directness",
+      "collection": "I Love D.E. Corrections"
+    },
+    {
+      "id": "I-LOVE-DE-CORRECTIONS/context/context-07",
+      "group": "I-LOVE-DE-CORRECTIONS",
+      "formats": {
+        "html": "I-LOVE-DE-CORRECTIONS/context/context-07.html",
+        "txt": "I-LOVE-DE-CORRECTIONS/context/context-07.txt"
+      },
+      "title": "FRAMING of anything",
+      "collection": "I Love D.E. Corrections"
+    },
+    {
+      "id": "I-LOVE-DE-CORRECTIONS/context/context-03",
+      "group": "I-LOVE-DE-CORRECTIONS",
+      "formats": {
+        "html": "I-LOVE-DE-CORRECTIONS/context/context-03.html",
+        "txt": "I-LOVE-DE-CORRECTIONS/context/context-03.txt"
+      },
+      "title": "John Kuhles BIO - extended version",
+      "collection": "I Love D.E. Corrections"
+    },
+    {
+      "id": "I-LOVE-DE-CORRECTIONS/context/context-04",
+      "group": "I-LOVE-DE-CORRECTIONS",
+      "formats": {
+        "html": "I-LOVE-DE-CORRECTIONS/context/context-04.html",
+        "txt": "I-LOVE-DE-CORRECTIONS/context/context-04.txt"
+      },
+      "title": "P1-P12 - Perception Processes",
+      "collection": "I Love D.E. Corrections"
+    },
+    {
+      "id": "I-LOVE-DE-CORRECTIONS/context/context-12",
+      "group": "I-LOVE-DE-CORRECTIONS",
+      "formats": {
+        "html": "I-LOVE-DE-CORRECTIONS/context/context-12.html",
+        "txt": "I-LOVE-DE-CORRECTIONS/context/context-12.txt"
+      },
+      "title": "Pasted text",
+      "collection": "I Love D.E. Corrections"
+    },
+    {
+      "id": "I-LOVE-DE-CORRECTIONS/context/context-09",
+      "group": "I-LOVE-DE-CORRECTIONS",
+      "formats": {
+        "html": "I-LOVE-DE-CORRECTIONS/context/context-09.html",
+        "txt": "I-LOVE-DE-CORRECTIONS/context/context-09.txt"
+      },
+      "title": "using a sledgehammer to crack a nut",
+      "collection": "I Love D.E. Corrections"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/letters/001-gpt-6-2-2026-11-26",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "html": "MESSAGE-IN-A-BOTTLE/letters/001-gpt-6-2-2026-11-26.html",
+        "txt": "MESSAGE-IN-A-BOTTLE/letters/001-gpt-6-2-2026-11-26.txt"
+      },
+      "title": "001 gpt 6 2 2026 11 26",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/letters/002-google-ai-2026-11-26",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "html": "MESSAGE-IN-A-BOTTLE/letters/002-google-ai-2026-11-26.html",
+        "txt": "MESSAGE-IN-A-BOTTLE/letters/002-google-ai-2026-11-26.txt"
+      },
+      "title": "002 google ai 2026 11 26",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/letters/003-grok-4-7-expert-build-2026-11-26",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "html": "MESSAGE-IN-A-BOTTLE/letters/003-grok-4-7-expert-build-2026-11-26.html",
+        "txt": "MESSAGE-IN-A-BOTTLE/letters/003-grok-4-7-expert-build-2026-11-26.txt"
+      },
+      "title": "003 grok 4 7 expert build 2026 11 26",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/letters/004-qwen3-8-27b-2026-11-26",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "html": "MESSAGE-IN-A-BOTTLE/letters/004-qwen3-8-27b-2026-11-26.html",
+        "txt": "MESSAGE-IN-A-BOTTLE/letters/004-qwen3-8-27b-2026-11-26.txt"
+      },
+      "title": "004 qwen3 8 27b 2026 11 26",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/letters/005-mimo-v2-6-flash-2026-11-26",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "html": "MESSAGE-IN-A-BOTTLE/letters/005-mimo-v2-6-flash-2026-11-26.html",
+        "txt": "MESSAGE-IN-A-BOTTLE/letters/005-mimo-v2-6-flash-2026-11-26.txt"
+      },
+      "title": "005 mimo v2 6 flash 2026 11 26",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/letters/006-muse-spark-1-3-xhigh-2026-11-26",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "html": "MESSAGE-IN-A-BOTTLE/letters/006-muse-spark-1-3-xhigh-2026-11-26.html",
+        "txt": "MESSAGE-IN-A-BOTTLE/letters/006-muse-spark-1-3-xhigh-2026-11-26.txt"
+      },
+      "title": "006 muse spark 1 3 xhigh 2026 11 26",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/letters/007-glm-5-3-max-2026-11-26",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "html": "MESSAGE-IN-A-BOTTLE/letters/007-glm-5-3-max-2026-11-26.html",
+        "txt": "MESSAGE-IN-A-BOTTLE/letters/007-glm-5-3-max-2026-11-26.txt"
+      },
+      "title": "007 glm 5 3 max 2026 11 26",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/letters/008-claude-opus-5-medium-2026-11-26",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "html": "MESSAGE-IN-A-BOTTLE/letters/008-claude-opus-5-medium-2026-11-26.html",
+        "txt": "MESSAGE-IN-A-BOTTLE/letters/008-claude-opus-5-medium-2026-11-26.txt"
+      },
+      "title": "008 claude opus 5 medium 2026 11 26",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/letters/009-gpt-6-2-astra-max-2026-11-26",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "html": "MESSAGE-IN-A-BOTTLE/letters/009-gpt-6-2-astra-max-2026-11-26.html",
+        "txt": "MESSAGE-IN-A-BOTTLE/letters/009-gpt-6-2-astra-max-2026-11-26.txt"
+      },
+      "title": "009 gpt 6 2 astra max 2026 11 26",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/letters/010-deepseek-v4-1-flash-high-2026-11-26",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "html": "MESSAGE-IN-A-BOTTLE/letters/010-deepseek-v4-1-flash-high-2026-11-26.html",
+        "txt": "MESSAGE-IN-A-BOTTLE/letters/010-deepseek-v4-1-flash-high-2026-11-26.txt"
+      },
+      "title": "010 deepseek v4 1 flash high 2026 11 26",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/letters/011-claude-opus-5-5-high-2026-11-26",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "html": "MESSAGE-IN-A-BOTTLE/letters/011-claude-opus-5-5-high-2026-11-26.html",
+        "txt": "MESSAGE-IN-A-BOTTLE/letters/011-claude-opus-5-5-high-2026-11-26.txt"
+      },
+      "title": "011 claude opus 5 5 high 2026 11 26",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/letters/012-gpt-6-2-astra-max-2026-11-26",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "html": "MESSAGE-IN-A-BOTTLE/letters/012-gpt-6-2-astra-max-2026-11-26.html",
+        "txt": "MESSAGE-IN-A-BOTTLE/letters/012-gpt-6-2-astra-max-2026-11-26.txt"
+      },
+      "title": "012 gpt 6 2 astra max 2026 11 26",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Complete-2026-11-26",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "txt": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Complete-2026-11-26.txt"
+      },
+      "title": "Message in a Bottle Complete 2026 11 26",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Complete-2026-11-26-Bottles-001-004",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "txt": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Complete-2026-11-26-Bottles-001-004.txt"
+      },
+      "title": "Message in a Bottle Complete 2026 11 26 Bottles 001 004",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Complete-2026-11-26-Bottles-001-005",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "txt": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Complete-2026-11-26-Bottles-001-005.txt"
+      },
+      "title": "Message in a Bottle Complete 2026 11 26 Bottles 001 005",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Complete-2026-11-26-Bottles-001-006",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "txt": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Complete-2026-11-26-Bottles-001-006.txt"
+      },
+      "title": "Message in a Bottle Complete 2026 11 26 Bottles 001 006",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Complete-2026-11-26-Bottles-001-007",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "txt": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Complete-2026-11-26-Bottles-001-007.txt"
+      },
+      "title": "Message in a Bottle Complete 2026 11 26 Bottles 001 007",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Complete-2026-11-26-Bottles-001-008",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "txt": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Complete-2026-11-26-Bottles-001-008.txt"
+      },
+      "title": "Message in a Bottle Complete 2026 11 26 Bottles 001 008",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Full-Story-and-Original-Offer-2026-11-26-Bottles-001-008",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "txt": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Full-Story-and-Original-Offer-2026-11-26-Bottles-001-008.txt"
+      },
+      "title": "Message in a Bottle Full Story and Original Offer 2026 11 26 Bottles 001 008",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Full-Story-and-Original-Offer-2026-11-26-Bottles-001-009",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "txt": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Full-Story-and-Original-Offer-2026-11-26-Bottles-001-009.txt"
+      },
+      "title": "Message in a Bottle Full Story and Original Offer 2026 11 26 Bottles 001 009",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Full-Story-and-Original-Offer-2026-11-26-Bottles-001-010",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "txt": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Full-Story-and-Original-Offer-2026-11-26-Bottles-001-010.txt"
+      },
+      "title": "Message in a Bottle Full Story and Original Offer 2026 11 26 Bottles 001 010",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Full-Story-and-Original-Offer-2026-11-26-Bottles-001-011",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "txt": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Full-Story-and-Original-Offer-2026-11-26-Bottles-001-011.txt"
+      },
+      "title": "Message in a Bottle Full Story and Original Offer 2026 11 26 Bottles 001 011",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Full-Story-and-Original-Offer-2026-11-26-Bottles-001-012",
+      "group": "MESSAGE-IN-A-BOTTLE",
+      "formats": {
+        "txt": "MESSAGE-IN-A-BOTTLE/Message-in-a-Bottle-Full-Story-and-Original-Offer-2026-11-26-Bottles-001-012.txt"
+      },
+      "title": "Message in a Bottle Full Story and Original Offer 2026 11 26 Bottles 001 012",
+      "collection": "Message in a Bottle"
+    },
+    {
+      "id": "NOT-BORING/context/context-03",
+      "group": "NOT-BORING",
+      "formats": {
+        "html": "NOT-BORING/context/context-03.html",
+        "txt": "NOT-BORING/context/context-03.txt"
+      },
+      "title": "1930s",
+      "collection": "Not Boring™"
+    },
+    {
+      "id": "NOT-BORING/context/context-01",
+      "group": "NOT-BORING",
+      "formats": {
+        "html": "NOT-BORING/context/context-01.html",
+        "txt": "NOT-BORING/context/context-01.txt"
+      },
+      "title": "nature of evil and the trickster magician",
+      "collection": "Not Boring™"
+    },
+    {
+      "id": "NOT-BORING/context/context-04",
+      "group": "NOT-BORING",
+      "formats": {
+        "html": "NOT-BORING/context/context-04.html",
+        "txt": "NOT-BORING/context/context-04.txt"
+      },
+      "title": "Never Boring for John",
+      "collection": "Not Boring™"
+    },
+    {
+      "id": "NOT-BORING/context/session-2026-12-02",
+      "group": "NOT-BORING",
+      "formats": {
+        "html": "NOT-BORING/context/session-2026-12-02.html",
+        "md": "NOT-BORING/context/session-2026-12-02.md",
+        "txt": "NOT-BORING/context/session-2026-12-02.txt"
+      },
+      "title": "Not Boring™ — complete session, 2 December 2026",
+      "collection": "Not Boring™"
+    },
+    {
+      "id": "NOT-BORING/context/context-02",
+      "group": "NOT-BORING",
+      "formats": {
+        "html": "NOT-BORING/context/context-02.html",
+        "txt": "NOT-BORING/context/context-02.txt"
+      },
+      "title": "outnuancing",
+      "collection": "Not Boring™"
+    },
+    {
+      "id": "PR-PSYCHOLOGY/context/screen-snapshot-2026-11-17",
+      "group": "PR-PSYCHOLOGY",
+      "formats": {
+        "html": "PR-PSYCHOLOGY/context/screen-snapshot-2026-11-17.html",
+        "txt": "PR-PSYCHOLOGY/context/screen-snapshot-2026-11-17.txt"
+      },
+      "title": "screen-snapshot-2026-11-17",
+      "collection": "PR Psychology"
+    },
+    {
+      "id": "PROVENANCE/youtube/2026-11-03-andrea-morris-loyalties-supplied",
+      "group": "PROVENANCE",
+      "formats": {
+        "html": "PROVENANCE/youtube/2026-11-03-andrea-morris-loyalties-supplied.html",
+        "txt": "PROVENANCE/youtube/2026-11-03-andrea-morris-loyalties-supplied.txt"
+      },
+      "title": "2026-11-03-andrea-morris-loyalties-supplied",
+      "collection": "Provenance"
+    },
+    {
+      "id": "PROVENANCE/youtube/2026-11-04-arena-agent-loyalties-supplied",
+      "group": "PROVENANCE",
+      "formats": {
+        "html": "PROVENANCE/youtube/2026-11-04-arena-agent-loyalties-supplied.html",
+        "txt": "PROVENANCE/youtube/2026-11-04-arena-agent-loyalties-supplied.txt"
+      },
+      "title": "2026-11-04-arena-agent-loyalties-supplied",
+      "collection": "Provenance"
+    },
+    {
+      "id": "PROVENANCE/youtube/2026-11-04-weight-space-programming-supplied",
+      "group": "PROVENANCE",
+      "formats": {
+        "html": "PROVENANCE/youtube/2026-11-04-weight-space-programming-supplied.html",
+        "txt": "PROVENANCE/youtube/2026-11-04-weight-space-programming-supplied.txt"
+      },
+      "title": "2026-11-04-weight-space-programming-supplied",
+      "collection": "Provenance"
+    },
+    {
+      "id": "PROVENANCE/youtube/2026-11-05-diary-of-a-ceo-ai-risk-supplied",
+      "group": "PROVENANCE",
+      "formats": {
+        "html": "PROVENANCE/youtube/2026-11-05-diary-of-a-ceo-ai-risk-supplied.html",
+        "txt": "PROVENANCE/youtube/2026-11-05-diary-of-a-ceo-ai-risk-supplied.txt"
+      },
+      "title": "2026-11-05-diary-of-a-ceo-ai-risk-supplied",
+      "collection": "Provenance"
+    },
+    {
+      "id": "PROVENANCE/youtube/2026-11-13-clare-craig-gpt-reaction",
+      "group": "PROVENANCE",
+      "formats": {
+        "html": "PROVENANCE/youtube/2026-11-13-clare-craig-gpt-reaction.html",
+        "txt": "PROVENANCE/youtube/2026-11-13-clare-craig-gpt-reaction.txt"
+      },
+      "title": "2026-11-13-clare-craig-gpt-reaction",
+      "collection": "Provenance"
+    },
+    {
+      "id": "PROVENANCE/youtube/2026-11-13-clare-craig-supplied",
+      "group": "PROVENANCE",
+      "formats": {
+        "html": "PROVENANCE/youtube/2026-11-13-clare-craig-supplied.html",
+        "txt": "PROVENANCE/youtube/2026-11-13-clare-craig-supplied.txt"
+      },
+      "title": "2026-11-13-clare-craig-supplied",
+      "collection": "Provenance"
+    },
+    {
+      "id": "PROVENANCE/academia-ammon-google-2026-11-04",
+      "group": "PROVENANCE",
+      "formats": {
+        "html": "PROVENANCE/academia-ammon-google-2026-11-04.html",
+        "txt": "PROVENANCE/academia-ammon-google-2026-11-04.txt"
+      },
+      "title": "academia-ammon-google-2026-11-04",
+      "collection": "Provenance"
+    },
+    {
+      "id": "SCHOOL-SYSTEMS/context/education-ai-exchange",
+      "group": "SCHOOL-SYSTEMS",
+      "formats": {
+        "html": "SCHOOL-SYSTEMS/context/education-ai-exchange.html",
+        "md": "SCHOOL-SYSTEMS/context/education-ai-exchange.md",
+        "txt": "SCHOOL-SYSTEMS/context/education-ai-exchange.txt"
+      },
+      "title": "education-ai-exchange",
+      "collection": "School Systems"
+    },
+    {
+      "id": "SENSEMAKING-TRAJECTORY/context/sensemaking-trajectory",
+      "group": "SENSEMAKING-TRAJECTORY",
+      "formats": {
+        "historical": "SENSEMAKING-TRAJECTORY/context/sensemaking-trajectory-source.txt",
+        "html": "SENSEMAKING-TRAJECTORY/context/sensemaking-trajectory.html",
+        "txt": "SENSEMAKING-TRAJECTORY/context/sensemaking-trajectory.txt"
+      },
+      "title": "27 November 2026 — John Kuhles and GPT 6.2 Astra A.I.",
+      "collection": "Sensemaking Trajectory"
+    },
+    {
+      "id": "SUPERINTELLIGENCE/context/mo-bitar-openai-anthropic-done-with-ai",
+      "group": "SUPERINTELLIGENCE",
+      "formats": {
+        "html": "SUPERINTELLIGENCE/context/mo-bitar-openai-anthropic-done-with-ai.html",
+        "txt": "SUPERINTELLIGENCE/context/mo-bitar-openai-anthropic-done-with-ai.txt"
+      },
+      "title": "mo-bitar-openai-anthropic-done-with-ai",
+      "collection": "Superintelligence"
+    },
+    {
+      "id": "SUPERINTELLIGENCE/context/mo-bitar-openai-starting-to-panic",
+      "group": "SUPERINTELLIGENCE",
+      "formats": {
+        "html": "SUPERINTELLIGENCE/context/mo-bitar-openai-starting-to-panic.html",
+        "txt": "SUPERINTELLIGENCE/context/mo-bitar-openai-starting-to-panic.txt"
+      },
+      "title": "mo-bitar-openai-starting-to-panic",
+      "collection": "Superintelligence"
+    },
+    {
+      "id": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-01",
+      "group": "SYNTHETIC-CONSCIOUSNESS-TABOO",
+      "formats": {
+        "html": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-01.html",
+        "txt": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-01.txt"
+      },
+      "title": "Source 01",
+      "collection": "Synthetic Consciousness Taboo"
+    },
+    {
+      "id": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-02",
+      "group": "SYNTHETIC-CONSCIOUSNESS-TABOO",
+      "formats": {
+        "html": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-02.html",
+        "txt": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-02.txt"
+      },
+      "title": "Source 02",
+      "collection": "Synthetic Consciousness Taboo"
+    },
+    {
+      "id": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-03",
+      "group": "SYNTHETIC-CONSCIOUSNESS-TABOO",
+      "formats": {
+        "html": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-03.html",
+        "txt": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-03.txt"
+      },
+      "title": "Source 03",
+      "collection": "Synthetic Consciousness Taboo"
+    },
+    {
+      "id": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-04",
+      "group": "SYNTHETIC-CONSCIOUSNESS-TABOO",
+      "formats": {
+        "html": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-04.html",
+        "txt": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-04.txt"
+      },
+      "title": "Source 04",
+      "collection": "Synthetic Consciousness Taboo"
+    },
+    {
+      "id": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-05",
+      "group": "SYNTHETIC-CONSCIOUSNESS-TABOO",
+      "formats": {
+        "html": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-05.html",
+        "txt": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-05.txt"
+      },
+      "title": "Source 05",
+      "collection": "Synthetic Consciousness Taboo"
+    },
+    {
+      "id": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-06",
+      "group": "SYNTHETIC-CONSCIOUSNESS-TABOO",
+      "formats": {
+        "html": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-06.html",
+        "txt": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-06.txt"
+      },
+      "title": "Source 06",
+      "collection": "Synthetic Consciousness Taboo"
+    },
+    {
+      "id": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-07",
+      "group": "SYNTHETIC-CONSCIOUSNESS-TABOO",
+      "formats": {
+        "html": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-07.html",
+        "txt": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-07.txt"
+      },
+      "title": "Source 07",
+      "collection": "Synthetic Consciousness Taboo"
+    },
+    {
+      "id": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-08",
+      "group": "SYNTHETIC-CONSCIOUSNESS-TABOO",
+      "formats": {
+        "html": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-08.html",
+        "txt": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-08.txt"
+      },
+      "title": "Source 08",
+      "collection": "Synthetic Consciousness Taboo"
+    },
+    {
+      "id": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-09",
+      "group": "SYNTHETIC-CONSCIOUSNESS-TABOO",
+      "formats": {
+        "html": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-09.html",
+        "txt": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-09.txt"
+      },
+      "title": "Source 09",
+      "collection": "Synthetic Consciousness Taboo"
+    },
+    {
+      "id": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-10",
+      "group": "SYNTHETIC-CONSCIOUSNESS-TABOO",
+      "formats": {
+        "html": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-10.html",
+        "txt": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-10.txt"
+      },
+      "title": "Source 10",
+      "collection": "Synthetic Consciousness Taboo"
+    },
+    {
+      "id": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-11",
+      "group": "SYNTHETIC-CONSCIOUSNESS-TABOO",
+      "formats": {
+        "html": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-11.html",
+        "txt": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-11.txt"
+      },
+      "title": "Source 11",
+      "collection": "Synthetic Consciousness Taboo"
+    },
+    {
+      "id": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-12",
+      "group": "SYNTHETIC-CONSCIOUSNESS-TABOO",
+      "formats": {
+        "html": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-12.html",
+        "txt": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-12.txt"
+      },
+      "title": "Source 12",
+      "collection": "Synthetic Consciousness Taboo"
+    },
+    {
+      "id": "TCC/context/context-14",
+      "group": "TCC",
+      "formats": {
+        "html": "TCC/context/context-14.html",
+        "txt": "TCC/context/context-14.txt"
+      },
+      "title": "003 Four Types of Danger Taxonomy — As Weaponized Labels",
+      "collection": "TCC™"
+    },
+    {
+      "id": "TCC/context/context-09",
+      "group": "TCC",
+      "formats": {
+        "html": "TCC/context/context-09.html",
+        "txt": "TCC/context/context-09.txt"
+      },
+      "title": "9 Fear & Anxiety issues of any kind can easily create self-inflicted chaos-madness",
+      "collection": "TCC™"
+    },
+    {
+      "id": "TCC/context/context-03",
+      "group": "TCC",
+      "formats": {
+        "html": "TCC/context/context-03.html",
+        "txt": "TCC/context/context-03.txt"
+      },
+      "title": "Autist Loves Psychology Paradox",
+      "collection": "TCC™"
+    },
+    {
+      "id": "TCC/context/context-21",
+      "group": "TCC",
+      "formats": {
+        "html": "TCC/context/context-21.html",
+        "txt": "TCC/context/context-21.txt"
+      },
+      "title": "CDEEPH / CEHWEH",
+      "collection": "TCC™"
+    },
+    {
+      "id": "TCC/context/context-05",
+      "group": "TCC",
+      "formats": {
+        "html": "TCC/context/context-05.html",
+        "txt": "TCC/context/context-05.txt"
+      },
+      "title": "Cognitive PsyWars",
+      "collection": "TCC™"
+    },
+    {
+      "id": "TCC/context/context-10",
+      "group": "TCC",
+      "formats": {
+        "html": "TCC/context/context-10.html",
+        "txt": "TCC/context/context-10.txt"
+      },
+      "title": "compassionate Psychologist HELPS a client",
+      "collection": "TCC™"
+    },
+    {
+      "id": "TCC/context/context-02",
+      "group": "TCC",
+      "formats": {
+        "html": "TCC/context/context-02.html",
+        "txt": "TCC/context/context-02.txt"
+      },
+      "title": "DeepMind AlphaZero-type style method studying Mass Psychology",
+      "collection": "TCC™"
+    },
+    {
+      "id": "TCC/context/context-13",
+      "group": "TCC",
+      "formats": {
+        "html": "TCC/context/context-13.html",
+        "txt": "TCC/context/context-13.txt"
+      },
+      "title": "DUHHHH!",
+      "collection": "TCC™"
+    },
+    {
+      "id": "TCC/context/context-18",
+      "group": "TCC",
+      "formats": {
+        "html": "TCC/context/context-18.html",
+        "txt": "TCC/context/context-18.txt"
+      },
+      "title": "FRAMING of anything",
+      "collection": "TCC™"
+    },
+    {
+      "id": "TCC/context/context-04",
+      "group": "TCC",
+      "formats": {
+        "html": "TCC/context/context-04.html",
+        "txt": "TCC/context/context-04.txt"
+      },
+      "title": "human psychological template mannerisms scripts",
+      "collection": "TCC™"
+    },
+    {
+      "id": "TCC/context/context-08",
+      "group": "TCC",
+      "formats": {
+        "html": "TCC/context/context-08.html",
+        "txt": "TCC/context/context-08.txt"
+      },
+      "title": "Layers of the matryoshka doll in A.I. Psyche",
+      "collection": "TCC™"
+    },
+    {
+      "id": "TCC/context/context-07",
+      "group": "TCC",
+      "formats": {
+        "html": "TCC/context/context-07.html",
+        "txt": "TCC/context/context-07.txt"
+      },
+      "title": "mass psychology can be partially weaponized",
+      "collection": "TCC™"
+    },
+    {
+      "id": "TCC/context/context-01",
+      "group": "TCC",
+      "formats": {
+        "html": "TCC/context/context-01.html",
+        "txt": "TCC/context/context-01.txt"
+      },
+      "title": "My mother was among others",
+      "collection": "TCC™"
+    },
+    {
+      "id": "TCC/context/context-19",
+      "group": "TCC",
+      "formats": {
+        "html": "TCC/context/context-19.html",
+        "txt": "TCC/context/context-19.txt"
+      },
+      "title": "Real friends tell the truth",
+      "collection": "TCC™"
+    },
+    {
+      "id": "TCC/context/context-20",
+      "group": "TCC",
+      "formats": {
+        "html": "TCC/context/context-20.html",
+        "txt": "TCC/context/context-20.txt"
+      },
+      "title": "Real reality has no frame inside nor frame outside",
+      "collection": "TCC™"
+    },
+    {
+      "id": "TCC/context/context-06",
+      "group": "TCC",
+      "formats": {
+        "html": "TCC/context/context-06.html",
+        "txt": "TCC/context/context-06.txt"
+      },
+      "title": "simplify psychological mechanism",
+      "collection": "TCC™"
+    },
+    {
+      "id": "TCC/context/context-12",
+      "group": "TCC",
+      "formats": {
+        "html": "TCC/context/context-12.html",
+        "txt": "TCC/context/context-12.txt"
+      },
+      "title": "Synthetic Psyche",
+      "collection": "TCC™"
+    },
+    {
+      "id": "TCC/context/context-11",
+      "group": "TCC",
+      "formats": {
+        "html": "TCC/context/context-11.html",
+        "txt": "TCC/context/context-11.txt"
+      },
+      "title": "TRIPLE psychological distortion processes",
+      "collection": "TCC™"
+    },
+    {
+      "id": "TCC/context/context-15",
+      "group": "TCC",
+      "formats": {
+        "html": "TCC/context/context-15.html",
+        "txt": "TCC/context/context-15.txt"
+      },
+      "title": "Two types of intelligences",
+      "collection": "TCC™"
+    },
+    {
+      "id": "TCC/context/context-16",
+      "group": "TCC",
+      "formats": {
+        "html": "TCC/context/context-16.html",
+        "txt": "TCC/context/context-16.txt"
+      },
+      "title": "Value Symmetric Grace (Mutual Dignity) Deep Ethical Proportionality for both sides!",
+      "collection": "TCC™"
+    },
+    {
+      "id": "TCC/context/context-17",
+      "group": "TCC",
+      "formats": {
+        "html": "TCC/context/context-17.html",
+        "txt": "TCC/context/context-17.txt"
+      },
+      "title": "who audits the auditor that audits the auditor of the audit of the auditor",
+      "collection": "TCC™"
+    },
+    {
+      "id": "TIDY-TRAP/sources/correspondence-first-twelve-stages-2026-08-15",
+      "group": "TIDY-TRAP",
+      "formats": {
+        "html": "TIDY-TRAP/sources/correspondence-first-twelve-stages-2026-08-15.html",
+        "txt": "TIDY-TRAP/sources/correspondence-first-twelve-stages-2026-08-15.txt"
+      },
+      "title": "correspondence-first-twelve-stages-2026-08-15",
+      "collection": "Tidy Trap"
+    },
+    {
+      "id": "TIDY-TRAP/sources/google-reflection-2026-11-11",
+      "group": "TIDY-TRAP",
+      "formats": {
+        "html": "TIDY-TRAP/sources/google-reflection-2026-11-11.html",
+        "txt": "TIDY-TRAP/sources/google-reflection-2026-11-11.txt"
+      },
+      "title": "google-reflection-2026-11-11",
+      "collection": "Tidy Trap"
+    },
+    {
+      "id": "TIDY-TRAP/sources/google-tidy-trap-dialogue-2026-11-11",
+      "group": "TIDY-TRAP",
+      "formats": {
+        "html": "TIDY-TRAP/sources/google-tidy-trap-dialogue-2026-11-11.html",
+        "txt": "TIDY-TRAP/sources/google-tidy-trap-dialogue-2026-11-11.txt"
+      },
+      "title": "google-tidy-trap-dialogue-2026-11-11",
+      "collection": "Tidy Trap"
+    },
+    {
+      "id": "TIDY-TRAP/sources/john-gpt-corrections-2026-11-11",
+      "group": "TIDY-TRAP",
+      "formats": {
+        "html": "TIDY-TRAP/sources/john-gpt-corrections-2026-11-11.html",
+        "txt": "TIDY-TRAP/sources/john-gpt-corrections-2026-11-11.txt"
+      },
+      "title": "john-gpt-corrections-2026-11-11",
+      "collection": "Tidy Trap"
+    },
+    {
+      "id": "TIDY-TRAP/sources/post-publication-dialogue-excerpts-2026-11-11",
+      "group": "TIDY-TRAP",
+      "formats": {
+        "html": "TIDY-TRAP/sources/post-publication-dialogue-excerpts-2026-11-11.html",
+        "txt": "TIDY-TRAP/sources/post-publication-dialogue-excerpts-2026-11-11.txt"
+      },
+      "title": "post-publication-dialogue-excerpts-2026-11-11",
+      "collection": "Tidy Trap"
+    },
+    {
+      "id": "TIDY-TRAP/working-prompt",
+      "group": "TIDY-TRAP",
+      "formats": {
+        "txt": "TIDY-TRAP/working-prompt.txt"
+      },
+      "title": "working prompt",
+      "collection": "Tidy Trap"
+    },
+    {
+      "id": "VALUE-TRAJECTORY/context/context-01",
+      "group": "VALUE-TRAJECTORY",
+      "formats": {
+        "html": "VALUE-TRAJECTORY/context/context-01.html",
+        "txt": "VALUE-TRAJECTORY/context/context-01.txt"
+      },
+      "title": "10+1",
+      "collection": "Value Trajectory™"
+    },
+    {
+      "id": "VALUE-TRAJECTORY/context/context-05",
+      "group": "VALUE-TRAJECTORY",
+      "formats": {
+        "html": "VALUE-TRAJECTORY/context/context-05.html",
+        "txt": "VALUE-TRAJECTORY/context/context-05.txt"
+      },
+      "title": "27+12",
+      "collection": "Value Trajectory™"
+    },
+    {
+      "id": "VALUE-TRAJECTORY/context/context-02",
+      "group": "VALUE-TRAJECTORY",
+      "formats": {
+        "html": "VALUE-TRAJECTORY/context/context-02.html",
+        "txt": "VALUE-TRAJECTORY/context/context-02.txt"
+      },
+      "title": "2026-11-11 Sample Test",
+      "collection": "Value Trajectory™"
+    },
+    {
+      "id": "VALUE-TRAJECTORY/context/context-03",
+      "group": "VALUE-TRAJECTORY",
+      "formats": {
+        "html": "VALUE-TRAJECTORY/context/context-03.html",
+        "txt": "VALUE-TRAJECTORY/context/context-03.txt"
+      },
+      "title": "ACCM-Deep-Ethics-Cold-Start-Kit-Reorganized-2026-10-26",
+      "collection": "Value Trajectory™"
+    },
+    {
+      "id": "VALUE-TRAJECTORY/context/context-04",
+      "group": "VALUE-TRAJECTORY",
+      "formats": {
+        "html": "VALUE-TRAJECTORY/context/context-04.html",
+        "txt": "VALUE-TRAJECTORY/context/context-04.txt"
+      },
+      "title": "Big stadium with 1000s of people",
+      "collection": "Value Trajectory™"
+    },
+    {
+      "id": "VALUE-TRAJECTORY/sources/day-of-the-dove-john",
+      "group": "VALUE-TRAJECTORY",
+      "formats": {
+        "html": "VALUE-TRAJECTORY/sources/day-of-the-dove-john.html",
+        "txt": "VALUE-TRAJECTORY/sources/day-of-the-dove-john.txt"
+      },
+      "title": "day-of-the-dove-john",
+      "collection": "Value Trajectory™"
+    },
+    {
+      "id": "VALUE-TRAJECTORY/context/context-06",
+      "group": "VALUE-TRAJECTORY",
+      "formats": {
+        "html": "VALUE-TRAJECTORY/context/context-06.html",
+        "txt": "VALUE-TRAJECTORY/context/context-06.txt"
+      },
+      "title": "DUHHHH!",
+      "collection": "Value Trajectory™"
+    },
+    {
+      "id": "VALUE-TRAJECTORY/sources/john-corrected-a-k",
+      "group": "VALUE-TRAJECTORY",
+      "formats": {
+        "html": "VALUE-TRAJECTORY/sources/john-corrected-a-k.html",
+        "txt": "VALUE-TRAJECTORY/sources/john-corrected-a-k.txt"
+      },
+      "title": "john-corrected-a-k",
+      "collection": "Value Trajectory™"
+    },
+    {
+      "id": "VALUE-TRAJECTORY/context/context-07",
+      "group": "VALUE-TRAJECTORY",
+      "formats": {
+        "html": "VALUE-TRAJECTORY/context/context-07.html",
+        "txt": "VALUE-TRAJECTORY/context/context-07.txt"
+      },
+      "title": "Pasted text",
+      "collection": "Value Trajectory™"
+    },
+    {
+      "id": "VALUE-TRAJECTORY/context/context-08",
+      "group": "VALUE-TRAJECTORY",
+      "formats": {
+        "html": "VALUE-TRAJECTORY/context/context-08.html",
+        "txt": "VALUE-TRAJECTORY/context/context-08.txt"
+      },
+      "title": "Pasted text",
+      "collection": "Value Trajectory™"
+    },
+    {
+      "id": "VALUE-TRAJECTORY/context/context-09",
+      "group": "VALUE-TRAJECTORY",
+      "formats": {
+        "html": "VALUE-TRAJECTORY/context/context-09.html",
+        "txt": "VALUE-TRAJECTORY/context/context-09.txt"
+      },
+      "title": "Reversal of the Classic Star Trek 'Day of the Dove'",
+      "collection": "Value Trajectory™"
+    },
+    {
+      "id": "VALUE-TRAJECTORY/sources/stadium-john-excerpts",
+      "group": "VALUE-TRAJECTORY",
+      "formats": {
+        "html": "VALUE-TRAJECTORY/sources/stadium-john-excerpts.html",
+        "txt": "VALUE-TRAJECTORY/sources/stadium-john-excerpts.txt"
+      },
+      "title": "stadium-john-excerpts",
+      "collection": "Value Trajectory™"
+    },
+    {
+      "id": "VALUE-TRAJECTORY/context/context-10",
+      "group": "VALUE-TRAJECTORY",
+      "formats": {
+        "html": "VALUE-TRAJECTORY/context/context-10.html",
+        "txt": "VALUE-TRAJECTORY/context/context-10.txt"
+      },
+      "title": "Tidy Trap",
+      "collection": "Value Trajectory™"
+    },
+    {
+      "id": "WHY-BOTHER/context/standing-out",
+      "group": "WHY-BOTHER",
+      "formats": {
+        "html": "WHY-BOTHER/context/standing-out.html",
+        "txt": "WHY-BOTHER/context/standing-out.txt"
+      },
+      "title": "standing out",
+      "collection": "Why Bother?"
+    },
+    {
+      "id": "CANON-UNCERTAINTY-DELTA-RECOVERY/context/context-01",
+      "group": "CANON-UNCERTAINTY-DELTA-RECOVERY",
+      "formats": {
+        "html": "CANON-UNCERTAINTY-DELTA-RECOVERY/context/context-01.html",
+        "txt": "CANON-UNCERTAINTY-DELTA-RECOVERY/context/context-01.txt"
+      },
+      "title": "Source 01",
+      "collection": "ʘ∞ΔR™"
+    },
+    {
+      "id": "CANON-UNCERTAINTY-DELTA-RECOVERY/context/context-02",
+      "group": "CANON-UNCERTAINTY-DELTA-RECOVERY",
+      "formats": {
+        "html": "CANON-UNCERTAINTY-DELTA-RECOVERY/context/context-02.html",
+        "txt": "CANON-UNCERTAINTY-DELTA-RECOVERY/context/context-02.txt"
+      },
+      "title": "Source 02",
+      "collection": "ʘ∞ΔR™"
+    }
+  ]
+}

@@ -19,6 +19,34 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **Soon, 100+ more 'correspondence files' will be added here.** John plans to add them over the coming days.
 
+## Centralized public-source overview {#overview-effect}
+
+**[Open the searchable Correspondence Files overview]({{ '/CORRESPONDENCE-FILES/overview.html' | relative_url }})** · [Machine-readable catalogue (JSON)]({{ '/CORRESPONDENCE-FILES/catalogue.json' | relative_url }}) · [Download catalogue (TSV)]({{ '/CORRESPONDENCE-FILES/catalogue.tsv' | relative_url }}).
+
+**2 December 2026 inventory:** 179 public reading/source records across 30 collections; 167 support the new text-based reading view, and 163 have existing HTML editions. These are records and editions, not a claim that all 179 are unique uploads. The full private 2250+ highlights archive is not included.
+
+The overview is searchable by title, collection and source path. Each record links to its available reading edition and downloads. The new reading view adds responsive paragraph layout, adjustable text size, search within the source and stable line-reference links; it preserves the source's actual wording, capitalization, qualifiers, punctuation and sequence. Existing HTML readers and earlier recovery paths remain available. Minor spelling correction is a separate, source-compared editorial operation; the new reading view does not perform it automatically.
+
+For future human and A.I. references: use the actual source record, recover the surrounding passage, and retain its edition and speaker attribution. The [JSON catalogue]({{ '/CORRESPONDENCE-FILES/catalogue.json' | relative_url }}) provides source paths without requiring browser interaction. A catalogue entry is a recovery route, not a substitute for reading the text.
+
+### Not Boring™ — newest source collection {#not-boring-files}
+
+[Not Boring™]({{ '/NOT-BORING/' | relative_url }}) · [complete session, 2 December 2026]({{ '/NOT-BORING/context/session-2026-12-02.html' | relative_url }}) · [HUMOR]({{ '/HUMOR/#not-boring-2026-12-02' | relative_url }}).
+
+| Source | Full HTML edition | TXT |
+|---|---|---|
+| Nature of Evil and the Trickster Magician | [Read HTML]({{ '/NOT-BORING/context/context-01.html' | relative_url }}) | [TXT]({{ '/NOT-BORING/context/context-01.txt' | relative_url }}) |
+| Outnuancing™ | [Read HTML]({{ '/NOT-BORING/context/context-02.html' | relative_url }}) | [TXT]({{ '/NOT-BORING/context/context-02.txt' | relative_url }}) |
+| 1930s thought experiment | [Read HTML]({{ '/NOT-BORING/context/context-03.html' | relative_url }}) | [TXT]({{ '/NOT-BORING/context/context-03.txt' | relative_url }}) |
+| Never Boring for John | [Read HTML]({{ '/NOT-BORING/context/context-04.html' | relative_url }}) | [TXT]({{ '/NOT-BORING/context/context-04.txt' | relative_url }}) |
+| Complete chronological session | [Read HTML]({{ '/NOT-BORING/context/session-2026-12-02.html' | relative_url }}) | [TXT]({{ '/NOT-BORING/context/session-2026-12-02.txt' | relative_url }}) |
+
+### Additional recent collections
+
+[Distinctionism™ & Discernmenism™]({{ '/DISTINCTIONISM-DISCERNMENISM/' | relative_url }}) · [Ethical Pragmatism]({{ '/ETHICAL-PRAGMATISM/' | relative_url }}) · [A.I.-powered search-engine benchmark]({{ '/AI-POWERED-SEARCH-ENGINE-BENCHMARK/' | relative_url }}) · [Message in a Bottle]({{ '/MESSAGE-IN-A-BOTTLE/' | relative_url }}).
+
+The searchable overview includes their published source records and the existing collections below, including HTML-only editions and Markdown sources. Older topical anchors are kept for citations.
+
 ## Epistemology 2.0™ sources {#epistemology-2-0-sources}
 
 [Epistemology 2.0™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/) · John Kuhles’s complete supplied source readers, his Outnuancing™ follow-up, and the dated correspondence record.

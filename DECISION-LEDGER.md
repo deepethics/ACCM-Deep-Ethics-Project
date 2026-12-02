@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-02 — Correspondence Files centralized overview
+
+John requested a centralized recovery route and better source presentation with qualifiers intact. GPT indexed 179 public records across 30 collections against the current tree, preserved earlier topic anchors and preferred-edition routes, added static searchable HTML and JSON/TSV inventory, and provided a source-preserving adjustable reading view for 167 text-based records. Four Not Boring source readers now use paragraph layout without rewriting their source text. The archive is a public subset; the source files and raw originals were retained. [Overview]({{ '/CORRESPONDENCE-FILES/overview.html' | relative_url }}) · [Correspondence Files]({{ '/CORRESPONDENCE-FILES/' | relative_url }}).
+
 ## 2026-12-02 — Not Boring™
 
 John Kuhles proposed the title and clarified the neutral 1888 property field, externally guided direction, the conceptual distortion-free intelligence scenario, and value-trajectory discernment. GPT preserved the visible 37-turn progression, the shotgun metaphor and the recurring precaution specimen; four complete text reading editions accompany the page. Humor, Biography and Psy Pioneer supply the formative and methodological relationships. The candidate cold comparison remains unexecuted. [Not Boring™]({{ '/NOT-BORING/' | relative_url }}).
