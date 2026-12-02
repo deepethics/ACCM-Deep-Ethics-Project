@@ -591,3 +591,10 @@ The connection to red and blue teaming is at the level of the **selection frame*
 <!-- ACCM_PDF_OMIT_END -->
 
 [Watch the supplied video on YouTube](https://www.youtube.com/watch?v=zE7PKRjrid4).
+
+
+## Anticipatory rebuttal and discovery orientation — 2 December 2026
+
+The TRIAD records an initial rebuttal of an anticipated allegation followed by recovery of a wider inquiry about statistical mechanisms. This supplies a bounded specimen for examining shared framing premises and the balance between preventive risk processing and constructive discovery. The comparison conditions were unequal and the subsequent relay was context-enriched.
+
+[Statistics & Ethics Washing — post-publication TRIAD reading](https://deepethics.github.io/ACCM-Deep-Ethics-Project/STATISTICS-ETHICS-WASHING/#post-publication-triad-2026-12-02) preserves both dated contributions and the detailed base analysis.
