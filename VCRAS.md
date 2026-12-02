@@ -1402,3 +1402,10 @@ For each event distinguish the earlier risk assessment, the information then ava
 [Interactive matrix and time slider](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/context/topology-matrix.html) · [Topology Flux Scores research extension]({{ '/NETWORK/deep-ethical-topology-flux/#latent-space-trajectory-signature-2026-11-28' | relative_url }}) · [Ethical Pragmatism]({{ '/ETHICAL-PRAGMATISM/#visible-deep-ethical-trajectory-signature' | relative_url }}).
 
 The visible signature can suggest a research question about outcome accountability. A behavioral graph may be constructed even without access to model internals. A claim about actual latent-space structure requires a separate internal measurement pathway. Preserve both evidential boundaries.
+
+
+## Statistical fallibility and longitudinal restoration — 2 December 2026
+
+The 2 December TRIAD distinguishes improving a statistical result from correcting the architecture that classified competing assessments. A longitudinal record can track original assumptions, contemporaneous alternatives, imposition, later evidence, restoration of erroneous classifications and recurrence separately. The candidate sequence is investigable even when private motive remains unresolved.
+
+[Statistics & Ethics Washing — post-publication TRIAD reading](https://deepethics.github.io/ACCM-Deep-Ethics-Project/STATISTICS-ETHICS-WASHING/#post-publication-triad-2026-12-02) preserves both dated contributions and the detailed base analysis.
