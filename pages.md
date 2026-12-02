@@ -277,6 +277,7 @@ John’s own records. The public pages above are not a substitute for these.
 
 - **[School Systems]({{ '/SCHOOL-SYSTEMS/' | relative_url }})** — John’s education inquiry with Google and GPT, Leo’s Elm Street case, student choice, correction and the A.I.–mass psychology feedback loop. Includes a turn-indexed transcript and downloads.
 - **[Ethical Pragmatism]({{ '/ETHICAL-PRAGMATISM/' | relative_url }})** — scripts, impulses, ethical jurisdiction, reciprocal correction and generative value; complete dated correspondence.
+- **[Statistics & Ethics Washing]({{ '/STATISTICS-ETHICS-WASHING/' | relative_url }})** — probability paradoxes, statistical authority, predictive framing, reciprocal scrutiny and longitudinal correction; TRIAD record and supplied transcript.
 - **[Distinctionism™ & Discernmenism™]({{ '/DISTINCTIONISM-DISCERNMENISM/' | relative_url }})** — a source-linked inquiry into choice, obligation, binary framing, apparent consensus, and correction, with a chronological HTML session reader.
 
 - **[Grokipedia Ethics Taxonomy]({{ '/GROKIPEDIA-ETHICS-TAXONOMY/' | relative_url }})** — twenty ranked Grokipedia entries mapped to project methods, four ways to combine them, and a worked example that keeps the detour fixed while examining who can change the destination.
