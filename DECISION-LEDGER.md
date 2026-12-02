@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-02 — Extended contextual contrast calibration
+
+Connected the authorial clarification to Biography, DEDDA™, Phase Change Snap, Dutch Directness, Future LLMs & Mass Psychology, I Love DE Corrections, Superintelligence, Emergent, 11+1, Ego Police, Value Trajectory™, Tidy Trap, 10+1, Deep, and the three Flagging System source readers. Original quotations and taxonomy definitions remain intact. [Not X but Y — why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}).
+
 ## 2026-12-02 — Contextual contrast calibration across worked specimens
 
 Added source-specific links and controls to Plot Twist, PR Psychology, Flagging System, Intent Resonator, Temporary Deep Ethical Phase Change, Beyond Dualism, 12-Part Topological Emergence, Human Insecurity, Mutual Fate's interview analysis, DEPCM™, School Systems and Herdr. The original source quotations and definitions are retained; the newly dated notes identify the actual object of each comparison. [Not X but Y — contextual distinction and why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}).

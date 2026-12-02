@@ -724,6 +724,9 @@ This gives the local-network proposal several possible research paths. Can a par
 
 ## Imposition reversal: follow the conduct and its origin {#imposition-reversal}
 
+**Contextual reading note · 2 December 2026.** John's 2 December clarification makes this an especially useful comparison: a counter-template may be a harmless or valuable contrast when it addresses the source. If an A.I. introduces an extreme or opposing possibility without establishing its relevance, then corrects it for an imaginary audience, it can replace the original trajectory with its own sub-task. The difference is in the origin, warrant and consequences of the transformation. [Not X but Y — why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) · [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 John's specimen supplies a relationship: CM1 uses imposing mechanisms; A questions those mechanisms; an A.I. attributes imposition to A. **The place where friction becomes visible can be mistaken for the place where it originated.** That substitution hides the relationship A brought into inquiry.
 
 Mimo identifies a compound involving phantom-claim generation, nearest-generalization substitution, and representation substitution from the [27](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12). **Imposition reversal** is a useful working handle for this particular combination. It helps retrieve the pattern without changing the canonical number of obstructions.

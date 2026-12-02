@@ -311,6 +311,9 @@ The biography explains the origin of the research. The methods can also be asses
 
 ## 3. Distinction recognition and the ego paradox
 
+**Contextual reading note · 2 December 2026.** A useful contrast is available to an auditor, including one that corrects the auditor. John's December clarification reinforces the distinction between warranted criticism and preemptive negation of a proposition he did not express. Relevance can be established by the original statement and its actual context; a lexical match alone is insufficient. [Not X but Y — why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) · [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 The [**Ego Police source**]({{ '/EGO-POLICE/context/context-01.html' | relative_url }}) distinguishes observable exceptionalism from the desire to be elevated. John describes ego as a neutral instrument that can permit the expression of individuality. Its use can be assessed through intent, behavior, consequences and corrigibility.
 
 The source offers a recurring linguistic signature:

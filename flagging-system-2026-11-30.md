@@ -516,3 +516,6 @@ For any real flagging decision, separate: literal source; edited representation;
 ---
 
 *Source preparation: GPT 6, 30 November 2026; John Kuhles quotations attributed to John. This reading selection is a secondary editorial artifact and should never replace the original chat or uploaded raw files.*
+
+**Contextual reading note · 2 December 2026.** The original 30 November exchange above is preserved as recorded. John's later clarification distinguishes ordinary contrast from a preventive correction that introduces an extreme for an imaginary audience. The earlier S06 specimen provides a recoverable comparison. [Not X but Y — why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) · [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+

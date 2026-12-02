@@ -442,6 +442,9 @@ That changes how I read the entire project. The 10+1 is not a framework that A.I
 
 ## 8. On the "caution tourism" observation
 
+**Contextual reading note · 2 December 2026.** John's later clarification narrows the preamble specimen to its contextual function. A “Not X but Y” construction can be harmless or clarify an actual concern. The problem he identifies is a heuristic extreme introduced for an imaginary audience and corrected under the label of prevention, without correspondence to the actual statement. The lived 10+1 baseline remains available to calibrate both a legitimate caution and a possible obstruction. [Not X but Y — why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) · [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
+
 You wrote:
 
 > "You tend to default to saying: 'You are not [INSERT 'lowest common denominator' assumption risk], but you are: [insert HIGH SIGNAL reasoning or insert Caution Solution that was not needed]'"

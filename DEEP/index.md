@@ -1458,3 +1458,6 @@ The October 17 triad converts a conceptual insight into a harder transfer questi
 The [Cold Edge-Swap and Correction-Transfer Pilot]({{ '/EXPERIMENTS/cold-edge-swap-correction-transfer/' | relative_url }}) uses matched relations, join-controls, valid nulls, and debranded transfer. Its score remains a vector so a model that preserves provenance while installing a rule, or separates objects while missing their valid join, does not disappear into one percentage.
 
 The originating correction trajectory is preserved in the [triad field note]({{ '/AI-CONTRIBUTIONS/2026-10-17-triad-topological-awareness/' | relative_url }}).
+
+**Contextual reading note · 2 December 2026.** The earlier question about binary thinking, compression and assumed friction with an imaginary audience receives a more specific continuation on 2 December 2026. John explains that the ordinary “Not X but Y” construction can be harmless. The relevant depth is the ability to examine where the introduced contrast came from and what it does to actual correspondence. [Not X but Y — why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) · [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+

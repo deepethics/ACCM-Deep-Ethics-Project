@@ -99,3 +99,6 @@ The corresponding [page expansion]({{ '/FLAGGING-SYSTEM/' | relative_url }}#laye
 ---
 
 **Attribution:** John Kuhles 🦜🦋🌳 supplied the original challenge, the context and correction sequence, the Google A.I. passages, and the new layered-processing extension. GPT / Astra prepared this source layout and the accompanying coverage comparison. The record remains open to correction of wording, attribution, interpretation, and application.
+
+**Contextual reading note · 2 December 2026.** John's later clarification distinguishes harmless or useful contrast from an unwarranted binary frame that introduces extremes and corrects them for an imaginary audience. It sharpens the contextual discriminator for the layered-processing inquiry without retroactively changing the original quotations. [Not X but Y — why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) · [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+

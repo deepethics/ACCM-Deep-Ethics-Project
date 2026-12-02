@@ -326,3 +326,6 @@ The supplied material supports inspection of visible wording, preserved or alter
 The historical file and Sol passage give context; Google's pasted responses give another context-dependent contribution; this conversation's GPT responses give both useful distinctions and further drift; John's interventions reconnect the object and change the inquiry. This record preserves those relations rather than producing a winner.
 
 [Read the **Flagging System** synthesis]({{ '/FLAGGING-SYSTEM/' | relative_url }}) · [10+1 Metaflux]({{ '/NETWORK/ten-plus-one/' | relative_url }}) · [Beyond Agreemurmelism™]({{ '/AGREEMURMELISM/Beyond-Agreemurmelism/' | relative_url }})
+
+**Contextual reading note · 2 December 2026.** Read the later authorial clarification alongside E10. The ordinary linguistic form can be harmless; the investigative object is the unwarranted framing and preventive correction of an unasserted extreme. The source record above remains unchanged. [Not X but Y — why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) · [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
+
