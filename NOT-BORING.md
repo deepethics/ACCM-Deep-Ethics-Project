@@ -52,7 +52,7 @@ The record preserves 37 visible turns, from the first update request through the
 
 <div class="accm-rounded-quote" markdown="1">
 
-Not Boring™ is 100% connected to this page as well: [https://deepethics.github.io/ACCM-Deep-Ethics-Project/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL) :D
+Not Boring™ is 100% connected to this page as well: [Crowdsourcing Deep Ethical Potential via Swarm Intelligence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL) :D
 
 — John Kuhles 🦜🦋🌳, 2 December 2026
 

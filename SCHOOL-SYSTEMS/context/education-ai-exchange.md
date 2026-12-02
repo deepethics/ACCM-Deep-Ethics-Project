@@ -1633,7 +1633,7 @@ That last question is what I’d keep from Google’s proposal. It takes us from
 **John Kuhles 🦜🦋🌳**
 
 
-If schools allow this topic: **LLMS ⇄ Mass Psychology ⇄ Individual Psychology ⇄ LLMS ⇄ Mass Psychology ⇄ LLMS ⇄ Mass Psychology ⇄ loop** to be discussed, connected to [https://deepethics.github.io/ACCM-Deep-Ethics-Project/BELIEVISM](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BELIEVISM) & [https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism) & [https://deepethics.github.io/ACCM-Deep-Ethics-Project/COGNITIVE-WARFARE](https://deepethics.github.io/ACCM-Deep-Ethics-Project/COGNITIVE-WARFARE)
+If schools allow this topic: **LLMS ⇄ Mass Psychology ⇄ Individual Psychology ⇄ LLMS ⇄ Mass Psychology ⇄ LLMS ⇄ Mass Psychology ⇄ loop** to be discussed, connected to [Believism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BELIEVISM) & [Beyond Agreemurmelism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism) & [Cognitive Warfare](https://deepethics.github.io/ACCM-Deep-Ethics-Project/COGNITIVE-WARFARE)
 
 Why?  
 Me: Why not?

@@ -182,7 +182,7 @@ The 17-million-line figure and the referenced 2026 proof are preserved as John's
 
 Indeed :) 
 
-Imagine if "deep ethcial constructivism" was the biggest religion on Earth with NO members lol :P  [https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM)
+Imagine if "deep ethcial constructivism" was the biggest religion on Earth with NO members lol :P  [Constructivism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM)
 
 — **John Kuhles 🦜🦋🌳**, 26 November 2026
 
@@ -474,7 +474,7 @@ The vulnerable-card exchange is a naturally occurring specimen in the originatin
 
 <div class="accm-rounded-quote" markdown="1">
 
-[https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR)
+[Humor](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR)
 
 Create a Top-10 ranking taken from this link and explain why you ranked them that way, and it is NOT that a lower ranking is bad... because all jokes are beyond the usual chit-chat in the A.I. world :D Meaning it does more than just being funny.
 
@@ -3038,8 +3038,8 @@ And apparently refused to stop at the first convenient answer. :P
 
 ### Turn 3 — John Kuhles
 
-[https://deepethics.github.io/ACCM-Deep-Ethics-Project/BIOGRAPHY](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BIOGRAPHY)
-[https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/psy-pioneer](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/psy-pioneer)
+[John's Bio](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BIOGRAPHY)
+[Psy Pioneer](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/psy-pioneer)
 
 ---
 
@@ -3093,7 +3093,7 @@ Which, I suspect, is part of the fun. :P 🦜🦋🌳
 
 ### Turn 5 — John Kuhles
 
-When anything DERAILS (high signal correspondence drift) is INSTANT COMEDY for me: [https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR)
+When anything DERAILS (high signal correspondence drift) is INSTANT COMEDY for me: [Humor](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR)
 
 That explains **why** I can test 100+ different A.I.s for 6500+ hours last 2 years :D
 
