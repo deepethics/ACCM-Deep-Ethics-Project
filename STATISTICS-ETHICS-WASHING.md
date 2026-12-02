@@ -396,3 +396,10 @@ A rigorous study can randomize source attribution and order, use fresh sessions,
 <details><summary>Correction and provenance</summary><p><a href="#post-publication-triad-2026-12-02">Dated post-publication reading</a> · <a href="context/triad.html">Earlier chronological record</a> · <a href="context/probability-paradoxes.html">Complete supplied video transcript</a></p></details>
 
 The purpose of reversal is to discover whether the logic travels with the declared principle, including when its originator becomes the object of inspection.
+
+
+## From statistical classification to protocol recognition
+
+The later TRIAD develops a test of compressed naming: an unfamiliar intelligence may classify an abbreviation before recovering its original qualifiers. The proposed visible asterisk in the humanoid greeting provides a contextual recovery route. Compare its actual retrieval and subsequent handling with unmarked and full-title conditions; this extends the inquiry into predictive framing without presupposing a defect.
+
+[Do you speak ACCM*? — inter-intelligence correspondence]({{ '/HUMANOID-AI-ROBOTICS/#do-you-speak-accm' | relative_url }}) preserves John's originating analogy and correction, the attributed model contribution and the candidate research instrument.
