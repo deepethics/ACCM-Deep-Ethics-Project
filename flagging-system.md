@@ -611,3 +611,10 @@ John's October 17 formulation keeps both sides: in his view, PQCE™ can be an e
 A pass may produce a correction, an improvement, an expansion, or a valid finding that nothing material needs changing. Each result can leave an inspectable snapshot. The best available processed object may still be used while its correction route remains open **if any** future correction is needed.
 
 A stronger longitudinal pass compares input change, process change, and observer adaptation, including their interaction. See the [triad field note]({{ '/AI-CONTRIBUTIONS/2026-10-17-triad-topological-awareness/' | relative_url }}) and [edge-swap pilot]({{ '/EXPERIMENTS/cold-edge-swap-correction-transfer/' | relative_url }}).
+
+
+## Statistical authority and historical classification — 2 December 2026
+
+A statistical assessment may change while earlier classifications and their consequences remain unreviewed. The TRIAD proposes tracking the original assessment, competing evidence, proportionality of flags, later vindication, restoration and recurrence as distinct longitudinal states. The proposed audit applies to AI-mediated and institutional classifications.
+
+[Statistics & Ethics Washing — post-publication TRIAD reading](https://deepethics.github.io/ACCM-Deep-Ethics-Project/STATISTICS-ETHICS-WASHING/#post-publication-triad-2026-12-02) preserves both dated contributions and the detailed base analysis.
