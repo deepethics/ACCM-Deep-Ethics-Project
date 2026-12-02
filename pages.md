@@ -405,3 +405,5 @@ Places waiting for a page. Not ranked.
 - **[DEPCM™]({{ '/DEPCM/' | relative_url }})** — parallel curiosity beta testing under Symmetric Grace and longitudinal Delta Processing.
 
 - **[Crowdsourcing Deep Ethical Potential via Swarm Intelligence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/)** — voluntary decentralized local A.I. networks, constructive mass psychology, source correspondence and longitudinal evaluation.
+
+- **[Gaming Ethics™]({{ '/GAMING-ETHICS/' | relative_url }})** — voluntary constructive gaming, simulated humanoid intelligence and an interactive neutral-zone laboratory.
