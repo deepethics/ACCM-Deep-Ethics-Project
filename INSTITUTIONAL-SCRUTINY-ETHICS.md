@@ -165,3 +165,10 @@ John Kuhles originated the title, process-first orientation, WEF sample, archive
 The same scrutiny applies to the ACCM Deep Ethics Project, this page, its author and its A.I. contributors.
 
 **The institution is the variable. Deep ethical scrutiny is the transferable instrument.**
+
+
+## Statistical fallibility and institutional accountability — 2 December 2026
+
+The TRIAD proposes examining how statistical uncertainty is handled before imposition, during competing assessments, and after later correction. Compare evidence quality and scrutiny proportionality independently of source status, then follow whether restoration and architectural repair occurred. Specific institutional histories require their own records.
+
+[Statistics & Ethics Washing — post-publication TRIAD reading](https://deepethics.github.io/ACCM-Deep-Ethics-Project/STATISTICS-ETHICS-WASHING/#post-publication-triad-2026-12-02) preserves both dated contributions and the detailed base analysis.
