@@ -615,3 +615,10 @@ John's broad statements about institutions, experts, media, and current systems 
 
 The page's editorial comparisons can also be corrected. A repair should preserve its source, change the dependent account, and help the next move. **What becomes possible when the missing relationship stays available?**
 
+
+
+## Statistical generalization and premature binary closure — 2 December 2026
+
+The TRIAD shows how an anticipated allegation can become the organizing frame for a question whose significance remained open. The later contextual recovery separates awareness, competence, application, intention and ethical orientation, and restores the potential abuse of statistical mechanisms as the research object. Population association may guide attention while individual correspondence remains separately inspectable.
+
+[Statistics & Ethics Washing — post-publication TRIAD reading](https://deepethics.github.io/ACCM-Deep-Ethics-Project/STATISTICS-ETHICS-WASHING/#post-publication-triad-2026-12-02) preserves both dated contributions and the detailed base analysis.
