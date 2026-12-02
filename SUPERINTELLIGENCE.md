@@ -434,3 +434,10 @@ It would have to accept the possibility that they freely choose a future differe
 In the explicitly speculative future-intelligence scenario, non-imposition means recipients can reject the proposed instrument or choose a different destination. The practical criterion can be examined independently of the temporal hypothesis.
 
 [Complete Sensemaking Trajectory correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SENSEMAKING-TRAJECTORY/) · [Source exchange](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SENSEMAKING-TRAJECTORY/context/sensemaking-trajectory.html#turn-61).
+
+
+## Predictive capacity and discovery intelligence — 2 December 2026
+
+Greater predictive capacity could amplify constructive discovery or existing epistemic distortions, depending on operational properties and correction architecture. Statistical prevalence, predictive confidence, institutional acceptance, correction persistence and independent corroboration are distinguishable evaluation dimensions. The TRIAD proposes comparing preventive and discovery orientations without treating them as mutually exclusive.
+
+[Statistics & Ethics Washing — post-publication TRIAD reading](https://deepethics.github.io/ACCM-Deep-Ethics-Project/STATISTICS-ETHICS-WASHING/#post-publication-triad-2026-12-02) preserves both dated contributions and the detailed base analysis.
