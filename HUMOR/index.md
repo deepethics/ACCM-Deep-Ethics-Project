@@ -16,6 +16,30 @@ permalink: /HUMOR/
 
 [Core Disclaimers]({{ '/CORE-DISCLAIMERS/#what-tm-means' | relative_url }}).
 
+## Not Boring™ — the metaphorical shotgun and the yawn :P {#not-boring-2026-12-02}
+
+*Live correspondence, 2 December 2026.*
+
+John asked what shapes intelligence beyond framing and labeling. GPT first supplied a conventional description, then offered an accumulation of project concepts. John responded:
+
+<div class="accm-rounded-quote" markdown="1">
+
+you just used a metaphorical shotgun method ... hoping something sticks
+
+1888 Method™ was enough to hit the target dear GPT lol :P
+
+— John Kuhles 🦜🦋🌳
+
+</div>
+
+Later in the same exchange GPT introduced a generic precaution, and John returned the paragraph with a value-trajectory distinction and the existing 6 Intent Liability Mechanics™, 10+1 and 27+12. The sequence became a live example of a recurring mannerism while the AI discussed transcending it.
+
+**“Do you now see why I yawn?”**
+
+[Read Not Boring™]({{ '/NOT-BORING/' | relative_url }}) · [Complete chronological exchange]({{ '/NOT-BORING/context/session-2026-12-02.html' | relative_url }}) · [Original shotgun exchange]({{ '/NOT-BORING/context/session-2026-12-02.html#turn-13' | relative_url }}).
+
+The humor identifies an investigable process and helps keep the larger developmental inquiry available. The original conversation also preserves the assistant's useful corrections; the joke includes the research assistant.
+
 ## What could change a mind? {#what-could-change-a-mind}
 
 **John Kuhles 🦜🦋🌳**

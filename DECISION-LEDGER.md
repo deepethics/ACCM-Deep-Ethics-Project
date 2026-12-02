@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-02 — Not Boring™
+
+John Kuhles proposed the title and clarified the neutral 1888 property field, externally guided direction, the conceptual distortion-free intelligence scenario, and value-trajectory discernment. GPT preserved the visible 37-turn progression, the shotgun metaphor and the recurring precaution specimen; four complete text reading editions accompany the page. Humor, Biography and Psy Pioneer supply the formative and methodological relationships. The candidate cold comparison remains unexecuted. [Not Boring™]({{ '/NOT-BORING/' | relative_url }}).
+
 ## 2026-12-01 — Prediction Signature, SyRI and the WGS follow-up
 
 John Kuhles connected qualifiers, non-imposition, and the authority to classify an objection. The Epistemology 2.0™ update links all seven original vectors to their proposed inquiries and adds a hypothetical Prediction Signature. VCRAS™ adds the 15-field SyRI case and follows notice and correction through the WGS implementation record. Cognitive Warfare identifies the separate question of who determines whether a challenge is heard. The court finding, official response, later legal safeguards, implementation evidence and open questions retain distinct statuses. [Epistemology 2.0™]({{ '/EPISTEMOLOGY-2-0/#prediction-signature' | relative_url }}) · [VCRAS™]({{ '/VCRAS/#syri-wgs-case' | relative_url }}) · [Cognitive Warfare]({{ '/COGNITIVE-WARFARE/#classification-and-the-right-to-challenge' | relative_url }}).

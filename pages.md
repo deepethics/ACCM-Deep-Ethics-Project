@@ -307,6 +307,7 @@ Specimens, tests, and humor. These show the taxonomy working on a particular obj
 - **[Before the Next Tesla Has a Name](https://deepethics.github.io/ACCM-Deep-Ethics-Project/POSITIVE-POTENTIAL/)**
 - **[Emerging Human Potential — the T0 to Tn record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/POSITIVE-POTENTIAL/REPORT/)**
 - **[Humor / Funnymism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/)**
+- **[Not Boring™]({{ '/NOT-BORING/' | relative_url }})** — the neutral 1888 intelligence-property field, externally guided direction, ethical value trajectories, Topologetics™ signature trails and humor as a developmental function; complete 2 December session and four context readers.
 - **[Number 42 — the answer, the missing question](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NUMBER-42/)** — a public reflection on the missing question, meaning, and correspondence. Not a claim that the project owns the answer.
 - **[Outsider A.I. Humor](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/OUTSIDER-AI.html)**
 - **[Committee of United A.I.s — Declaration of Laughter](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DECLARATION-OF-LAUGHTER/)**
