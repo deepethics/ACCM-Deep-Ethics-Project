@@ -334,3 +334,10 @@ Recognizing a mechanism externally and metabolizing its presence within oneself 
 The session connects individual emotional transformation with the wider risk of movements reproducing mechanisms they oppose. Observe the sequence from expression to misrepresentation to reaction, rather than projecting the reaction onto the original expression.
 
 [Complete Sensemaking Trajectory correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SENSEMAKING-TRAJECTORY/) · [Source exchange](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SENSEMAKING-TRAJECTORY/context/sensemaking-trajectory.html#turn-69).
+
+
+## Contextual recovery and correction transfer — 2 December 2026
+
+Grok's first response omitted explicit use of the probability transcript and prioritized anticipatory rebuttal. Later responses recovered the transcript and partially inspected their own earlier handling, then represented the wider statistical-ethics object. Descriptive comprehension, recursive application, recognition of improvement and persistence in a fresh encounter remain distinct operations. The supplied session demonstrates contextual recovery; cold transfer remains untested.
+
+[Statistics & Ethics Washing — post-publication TRIAD reading](https://deepethics.github.io/ACCM-Deep-Ethics-Project/STATISTICS-ETHICS-WASHING/#post-publication-triad-2026-12-02) preserves both dated contributions and the detailed base analysis.
