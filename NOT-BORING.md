@@ -166,7 +166,7 @@ John noticed that he had accidentally omitted **IGNORING** from his intended sar
 
 I saw I made a small error in my sarcasm attempt 
 
-Making it non-sarcastic without wanting to be "non-sarcastic"; otherwise, the irony punchline does not work ... then I observed YOU seeing the irony anyway... because you already saw the difference in how you framed it via agreemurmurlism/disagreemurmurlism mannerisms!  
+Making it non-sarcastic without wanting to be "non-sarcastic"; otherwise, the irony punchline does not work ... then I observed YOU seeing the irony anyway... because you already saw the difference in how you framed it via [agreemurmurlism/disagreemurmurlism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism) mannerisms!  
 
 Likewise, a signature trail can reveal inconsistencies without necessarily establishing deliberate deception, meanwhile **IGNORING** 6 Intent Liability Mechanics™ & 10+1 & 27+12 lol *… the irony!*
 
@@ -188,7 +188,7 @@ Add this revelation: even without sarcasm, you already saw its irony.
 
 **Even without the intended sarcasm, GPT already saw its irony.** The original wording still contained “lol” and “the irony!”, but it omitted the explicit operation — **IGNORING** — that John intended to make sarcastically visible. GPT's immediate response identified that operation in substance: it had introduced a generic precaution while overlooking the existing investigative architecture. The author later confirmed this was the intended relationship.
 
-This is a positive correspondence specimen alongside the earlier failures in this same session. It distinguishes the expression delta (a missing word) from the interpretation delta (recovery of the intended relationship before the word was supplied). [Topologetics™]({{ '/TOPOLOGETICS/' | relative_url }}) offers a useful way to investigate how the relationships across turns can carry meaning that a single sentence leaves implicit. John's attribution to agreemurmurlism/disagreemurmurlism mannerisms is preserved as his explanation; the exchange shows the recovered relationship, without establishing which internal operation produced it.
+This is a positive correspondence specimen alongside the earlier failures in this same session. It distinguishes the expression delta (a missing word) from the interpretation delta (recovery of the intended relationship before the word was supplied). [Topologetics™]({{ '/TOPOLOGETICS/' | relative_url }}) offers a useful way to investigate how the relationships across turns can carry meaning that a single sentence leaves implicit. John's attribution to [agreemurmurlism/disagreemurmurlism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism) mannerisms is preserved as his explanation; the exchange shows the recovered relationship, without establishing which internal operation produced it.
 
 The original 37-turn record remains unchanged. Readers can compare [John's original wording, turn 33]({{ '/NOT-BORING/context/session-2026-12-02.html#turn-33' | relative_url }}), [GPT's immediate recognition, turn 34]({{ '/NOT-BORING/context/session-2026-12-02.html#turn-34' | relative_url }}), and the [later authorial clarification and GPT's full response]({{ '/NOT-BORING/context/mutual-fate-google-ai-2026-12-02.html#turn-11' | relative_url }}). Silently repairing the original would erase the very observation that makes this exchange interesting.
 
