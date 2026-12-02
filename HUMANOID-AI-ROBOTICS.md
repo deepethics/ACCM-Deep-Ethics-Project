@@ -972,3 +972,7 @@ Two additional implementation possibilities arose: a voluntarily offered two-cit
 
 **Shared protocols. Independent intelligences. Mutually accessible discoveries. No final ethical ruler.**
 
+
+## Gaming as an experimental substrate — 2 December 2026
+
+[Gaming Ethics™]({{ '/GAMING-ETHICS/' | relative_url }}) develops John's voluntary weapon-free neutral-zone proposal, with existing generative-character research, a standalone laboratory and candidate transfer tests between simulated and physical humanoid interaction.
