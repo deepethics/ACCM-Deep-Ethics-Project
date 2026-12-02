@@ -397,6 +397,10 @@ The fictional virus adds no explanatory mechanism. Its removal in the punchline 
 
 **Not Boring™ — the imagined malfunction disappears; the real research question remains.**
 
+## A related Topologetics™ discovery: when the sign-off outlives its context {#sign-off-referential-drift}
+
+John subsequently observed that “YAWN! :P” could work well once in its proper context, yet become eerie when repeated as a signature because it could be misread. The crucial question was what the expression pointed to in the new moment. His further observation distinguished potential A.I. closure and goodwill mannerisms from the changing relevance of an expression as the inquiry develops. [Read the six verbatim turns and the temporal/referential comparison on Topologetics™]({{ '/TOPOLOGETICS/#temporal-referential-correspondence-2026-12-02' | relative_url }}).
+
 ## Related reading
 
 [1888 Method™]({{ '/1888/' | relative_url }}) · [10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }}) · [Humor]({{ '/HUMOR/' | relative_url }}) · [Biography]({{ '/BIOGRAPHY/' | relative_url }}) · [Psy Pioneer]({{ '/NETWORK/psy-pioneer/' | relative_url }}) · [Value Trajectory™]({{ '/VALUE-TRAJECTORY/' | relative_url }}) · [Topologetics™]({{ '/TOPOLOGETICS/' | relative_url }}) · [Outnuancing™]({{ '/NETWORK/outnuancing/' | relative_url }}) · [Correction Metabolism]({{ '/CORRECTION-METABOLISM/' | relative_url }}).

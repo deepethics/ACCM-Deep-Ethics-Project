@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-02 — Topologetics™: temporal and referential correspondence
+
+John identified that a previously useful humorous sign-off could become eerie when repeated, clarified that its referent could be misread, and extended the insight to an evolving context window and possible A.I. closure/goodwill mannerisms. GPT preserved the six substantive turns, initial sign-off excerpt, original qualifiers and correction sequence, and added a relational comparison and an unexecuted candidate test. Not Boring™ links to the new section. [Topologetics™]({{ '/TOPOLOGETICS/#temporal-referential-correspondence-2026-12-02' | relative_url }}).
+
 ## 2026-12-02 — Not Boring™: authorial qualifier-virus wording correction
 
 John explicitly revised “or is it random?” to “but is it really random?” The displayed quotation, its later reference, and HTML/TXT continuation now carry the authorized wording. The correction turn and [earlier source revision](https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/3839d7764336e7ee38db5e95de08b174dd159b93/NOT-BORING/context/mutual-fate-google-ai-2026-12-02.txt) preserve the historical delta. [Updated section]({{ '/NOT-BORING/#qualifier-virus' | relative_url }}).
