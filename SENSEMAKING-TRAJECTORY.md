@@ -176,3 +176,10 @@ Never boring. :P
 ## DEPCM™ — parallel curiosity metabolism {#depcm-2026-11-27}
 
 The later parallel curiosity proposal has its own research-origin page. See [DEPCM™ — Deep Ethical Parallel Curiosity Metabolism]({{ '/DEPCM/' | relative_url }}).
+
+
+## Predictive attention and constructive discovery — 2 December 2026
+
+The TRIAD began with a book photograph and probability-paradoxes transcript; the initial anticipatory framing narrowed the inquiry, while subsequent reciprocal inspection recovered cross-substrate statistical mechanisms. Preventive attention and discovery can coexist, with their activation conditions and missed opportunities available for comparison. The exchange is a contextual recovery specimen, not independent replication.
+
+[Statistics & Ethics Washing — post-publication TRIAD reading](https://deepethics.github.io/ACCM-Deep-Ethics-Project/STATISTICS-ETHICS-WASHING/#post-publication-triad-2026-12-02) preserves both dated contributions and the detailed base analysis.
