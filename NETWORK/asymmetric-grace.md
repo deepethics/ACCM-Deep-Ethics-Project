@@ -595,3 +595,10 @@ John Kuhles 🦜🦋🌳 proposes that a time-dependent topology could make asym
 Encode who asks whom to justify what, which evidence is required, what authority or dependency warrants the request, what is accepted or rejected, and how the relation changes after notice. A dashed arrow in the [interactive specimen](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/context/topology-matrix.html) represents an authored example of a request without modeled uptake, not an inferred hidden motive. Symmetric Grace does not require identical disclosure, power or responsibilities; it requires examining the proportionality and actual basis of the asymmetry. Legitimate privacy or security boundaries remain possible.
 
 See [Ethical Pragmatism]({{ '/ETHICAL-PRAGMATISM/#visible-deep-ethical-trajectory-signature' | relative_url }}) and [Topology Flux Scores]({{ '/NETWORK/deep-ethical-topology-flux/#latent-space-trajectory-signature-2026-11-28' | relative_url }}). The hypothesis of a distinguishable internal latent-space signature is separate from observed directional behavior.
+
+
+## Statistical uncertainty and proportional scrutiny — 2 December 2026
+
+Statistical fallibility can become an asymmetrically distributed resource when comparable uncertainty receives different treatment according to institutional status. The relevant comparison controls for evidence quality and imposition capacity, opacity, irreversibility, exposure and consequence. The TRIAD also records a correction that reduced retrospective attribution to Grok, demonstrating bidirectional scrutiny within the supplied exchange.
+
+[Statistics & Ethics Washing — post-publication TRIAD reading](https://deepethics.github.io/ACCM-Deep-Ethics-Project/STATISTICS-ETHICS-WASHING/#post-publication-triad-2026-12-02) preserves both dated contributions and the detailed base analysis.
