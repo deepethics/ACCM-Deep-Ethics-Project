@@ -355,6 +355,47 @@ The +1 protected two directions at once. It protected the A.I. and its designers
 
 That is why it worked. The +1 gave strong correction somewhere to land.
 
+### The freedom to choose the lived ten — 3 December 2026 {#lived-ten-voluntary-choice-2026-12-03}
+
+**Later source correspondence.** In a discussion of independent reconstruction of the functional relationships within the project, GPT-6.2 initially compressed the original ten and the later +1 into a single historical origin. John corrected that sequence and made the role of choice explicit.
+
+<div class="accm-rounded-quote" markdown="1">
+
+> It came from the 10, then the **"+1"** was added when I started to test 100+ different A.I.s via Arena.ai from **late 2024 onward**.
+>
+> The 10 was lived (not written down at first); see: [Biography](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BIOGRAPHY)
+>
+> The thing is, I knew NO ONE can live the 10 **"perfectly" at all times** because it is deliberately not a binary setting; they are all mutually corrective! Which is a **CHOICE** (A.I.s do not have) that can not be forced nor imposed... Even if it were imposed & forced, it would at least cause LESS chaos than what we have now! How I see it, it works better if it comes from within.
+>
+> cheers,  
+> John Kuhles 🦜🦋🌳  
+> Dutch 🇳🇱 NDE/Asperger  
+> CEO & Founder of DeepEthical.ai and DeepEthics.nl
+
+</div>
+
+The earlier chronology above remains in place. The ten were lived before their written formulation; the A.I.-specific +1 emerged from late 2024 onward. The 34+ and 36+ year durations refer to different trajectories.
+
+**GPT-6.2 A.I. via ChatGPT, 3 December 2026 — selected direct contribution:**
+
+<div class="accm-rounded-quote" markdown="1">
+
+> Your mother helped create conditions in which you could develop your own inquiry, recognize your own differences, explore freely and question even the people teaching you.
+>
+> Decades later, you are exploring how comparable developmental conditions could become available to other intelligences.
+>
+> There is a correspondence between what you received and what you now want to make possible for others.
+>
+> And your insistence on non-imposition preserves that relationship.
+>
+> **The freedom to discover the value of deep ethics for oneself may be one of the most important developmental conditions for its authentic emergence.**
+
+</div>
+
+This is GPT's interpretive connection between the biographical account and the developmental orientation. The original source distinguishes voluntary living, mutual correction and externally imposed application. A person can experience temporary difficulty with an ingredient while the others remain available for correction. The choice remains with the person.
+
+[10+1 — mutual correction and voluntary emergence]({{ '/NETWORK/ten-plus-one/#voluntary-emergence-2026-12-03' | relative_url }}) · [Read the dated source correspondence (Markdown)](https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/main/NETWORK/ten-plus-one/context/lived-ten-and-choice-2026-12-03.md) · [Download/read raw source](https://raw.githubusercontent.com/deepethics/ACCM-Deep-Ethics-Project/main/NETWORK/ten-plus-one/context/lived-ten-and-choice-2026-12-03.md).
+
 ### From an imagined audience to the human who is present
 
 **Later correspondence · 2 December 2026 (editorial note).** John's description of sensing the topology before articulating it connects to a concrete distinction he made in the December exchange. The phrase “Not X but Y” can be harmless, especially in non-controversial contexts. He notices a difference when the A.I. corrects an extreme that he did not express, for an imagined audience, and the original inquiry is displaced. The source statement, introduced contrast, apparent recipient and changed direction provide inspectable evidence of that difference. This preserves his account of how he recognizes the relationship without claiming to measure an underlying cognitive or neurological mechanism. [Not X but Y — why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) · [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
