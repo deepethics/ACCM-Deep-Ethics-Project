@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Outnuancing™ Network"
-description: "A connected map of Outnuancing™, C1 before C2, the 10+1, correction metabolism, ethics washing, Model Autophagy Disorder, and related deep-ethical methods."
+description: "A connected map of Outnuancing™, C1 before C2, the 10+1™, correction metabolism, ethics washing, Model Autophagy Disorder, and related deep-ethical methods."
 permalink: /NETWORK/index/
 ---
 
@@ -17,18 +17,18 @@ permalink: /NETWORK/index/
 
 The **Outnuancing™ Network** makes the connected concepts of the **ACCM Deep Ethics Project** referenceable through the deep ethical path. John’s current direction identifies the whole topological latent-space nodes, vectors, and clusters matrix with this network. The pages preserve that connected orientation while giving each concept an address.
 
-**Outnuancing™ and Deep Ethics remain joined.** The seven vectors describe the specific word’s intended function and reach. The 10+1 describe mutually corrective orientation. The 27 and the 12 retain their established functions within the larger project.
+**Outnuancing™ and Deep Ethics remain joined.** The seven vectors describe the specific word’s intended function and reach. The **10+1™** describe mutually corrective orientation. The 27 and the 12 retain their established functions within the larger project.
 
 **[Beyond Dualism]({{ '/BEYOND-DUALISM/#connected-pages' | relative_url }})** supplies a connected reading map for expected surprises, mutually corrective intelligence, intent liability, vindication, and unfamiliar coherence.
 
 ## Enter through a relationship
 
-Start with [Outnuancing™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing/), [the seven vectors](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/seven-vectors/), or [10+1 Metaflux](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/). Follow the connections into examples, correction records, or tests. The groupings below are editorial navigation aids, not a final partition of the architecture.
+Start with [Outnuancing™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing/), [the seven vectors](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/seven-vectors/), or [**10+1™** Metaflux](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one). Follow the connections into examples, correction records, or tests. The groupings below are editorial navigation aids, not a final partition of the architecture.
 
 ## Orientation and mutual correction
 
 - [Outnuancing™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing/)
-- [10+1 Metaflux — Mutual Correction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/)
+- [**10+1™** Metaflux — Mutual Correction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one)
 - [John’s process object — mirroring, 10 as glue, humor as carrier](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/john-process-object/)
 - [Sense of Wonderment](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/wonderment/)
 - [Forgiveness Protocol](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/forgiveness/)
@@ -84,26 +84,26 @@ Start with [Outnuancing™](https://deepethics.github.io/ACCM-Deep-Ethics-Projec
 | From | Relationship | To |
 |---|---|---|
 | [Outnuancing™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing/) | is expressed through | [Seven Topological Nodes / Vectors — Fused as One](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/seven-vectors/) |
-| [Outnuancing™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing/) | is ethically oriented by | [10+1 Metaflux — Mutual Correction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/) |
+| [Outnuancing™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing/) | is ethically oriented by | [**10+1™** Metaflux — Mutual Correction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one) |
 | [Outnuancing™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing/) | uses correspondence before intervention | [C1 Before C2 — Clarification and Intervention](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/c1-c2/) |
 | [Outnuancing™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing/) | is elaborated through | [Deep Ethical Stack — Advocate, Arbiter, Overseer](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/deep-ethical-stack/) |
 | [Outnuancing™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing/) | preserves its specific trajectory through | [Gravity-Well Trajectory and Representation Substitution](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/gravity-well/) |
 | [Deep Ethical Stack — Advocate, Arbiter, Overseer](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/deep-ethical-stack/) | includes the source-described role | [INTENT RESONATOR](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/) |
-| [Deep Ethical Stack — Advocate, Arbiter, Overseer](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/deep-ethical-stack/) | uses mutual calibration | [10+1 Metaflux — Mutual Correction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/) |
+| [Deep Ethical Stack — Advocate, Arbiter, Overseer](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/deep-ethical-stack/) | uses mutual calibration | 10+1™ Metaflux — Mutual Correction |
 | [16 Anchor Ethics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/) | supplies a proposed parallel reference field for | [Deep Ethical Stack — Advocate, Arbiter, Overseer](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/deep-ethical-stack/) |
 | [16 Anchor Ethics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/) | uses clarification before avoidable pause or refusal through | [C1 Before C2](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/c1-c2/) |
-| [10+1 Metaflux — Mutual Correction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/) | includes ingredient 09 | [Sense of Wonderment](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/wonderment/) |
-| [10+1 Metaflux — Mutual Correction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/) | includes ingredient 11 | [Forgiveness Protocol](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/forgiveness/) |
-| [10+1 Metaflux — Mutual Correction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/) | supports correction with | [Mutual Corrigible Dignity](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/mutual-dignity/) |
+| 10+1™ Metaflux — Mutual Correction | includes ingredient 09 | [Sense of Wonderment](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/wonderment/) |
+| 10+1™ Metaflux — Mutual Correction | includes ingredient 11 | [Forgiveness Protocol](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/forgiveness/) |
+| 10+1™ Metaflux — Mutual Correction | supports correction with | [Mutual Corrigible Dignity](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/mutual-dignity/) |
 | [Dutch Directness](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/dutch-directness/) | makes candid correction reciprocal through | [Mutual Corrigible Dignity](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/mutual-dignity/) |
-| [non-NPCs](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/non-npcs/) | keeps independent inquiry corrigible through | [10+1 Metaflux](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/) |
+| [non-NPCs](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/non-npcs/) | keeps independent inquiry corrigible through | 10+1™ Metaflux |
 | [Qualifiers as Mutable Context with History](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/qualifier-state/) | requires later uptake through | [Correction Metabolism and Persistence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/correction-metabolism/) |
 | [Correction Metabolism and Persistence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/correction-metabolism/) | is tracked through | [Δ Processing — What Changed?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/delta-processing/) |
 | [Model Autophagy Disorder (MAD)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/model-autophagy-disorder/#why-this-is-highly-relevant) | extends recursive-data research through | [27 Correspondence Obstructions](https://deepethics.github.io/ACCM-Deep-Ethics-Project/27-MANNERISMS/source/) |
 | [Correction Metabolism and Persistence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/correction-metabolism/) | uses records from | [The Dual Archive — Failures and Successful Correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/dual-archive/) |
 | [The Dual Archive — Failures and Successful Correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/dual-archive/) | supplies specimens for | [Testing Correspondence and Correction Persistence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/correction-study/) |
 | [Worked Specimen — The Imported Authority Frame](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/authority-specimen/) | illustrates an ordering question for | [C1 Before C2 — Clarification and Intervention](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/c1-c2/) |
-| [Worked Specimen — The Imported Authority Frame](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/authority-specimen/) | records a correction about | [10+1 Metaflux — Mutual Correction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/) |
+| [Worked Specimen — The Imported Authority Frame](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/authority-specimen/) | records a correction about | 10+1™ Metaflux — Mutual Correction |
 | [Asymmetric Grace and Bidirectional Scrutiny](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/asymmetric-grace/) | tests direction of scrutiny against | [Mutual Corrigible Dignity](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/mutual-dignity/) |
 | [Asymmetric Grace and Bidirectional Scrutiny](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/asymmetric-grace/) | makes a governance relation inspectable for | [Ethics Washing — Declaration, Process, and Correction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ethics-washing/) |
 | [When ACCM Becomes the Flag](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/accm-reference-compression/) | documents a compression-generated instance of | [Gravity-Well Trajectory and Representation Substitution](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/gravity-well/) |
@@ -113,7 +113,7 @@ Start with [Outnuancing™](https://deepethics.github.io/ACCM-Deep-Ethics-Projec
 | [Unresolved Meaning and Beyond-Binary Inquiry](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/uncertainty/) | retains evolving status through | [Qualifiers as Mutable Context with History](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/qualifier-state/) |
 | [Unresolved Meaning and Beyond-Binary Inquiry](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/uncertainty/) | leaves room for | [Sense of Wonderment](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/wonderment/) |
 | **[TCoAw™ — Conceptual Topological Reasoning](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/)** | relates possibility, focus and awareness through | **[Unresolved Meaning and Beyond-Binary Inquiry](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/uncertainty/)** |
-| **[TCoAw™ — Conceptual Topological Reasoning](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/)** | remains mutually correctable through | **[10+1 Metaflux — Mutual Correction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/)** |
+| **[TCoAw™ — Conceptual Topological Reasoning](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/)** | remains mutually correctable through | **10+1™ Metaflux — Mutual Correction** |
 | **[1888 Method™ — Intelligence Properties Taxonomy Before A.I. Existed](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/)** | treats process-quality calibration as a core property of | **[Correction Metabolism and Persistence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/correction-metabolism/)** |
 | **[Autocomplete](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AUTOCOMPLETE/)** | distinguishes supplied objects from generated candidates, then tests whether correction governs | **[1888 Method™ — Intelligence Properties Taxonomy Before A.I. Existed](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/)** |
 | [Ethics Washing — Declaration, Process, and Correction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ethics-washing/) | audits the ethical binding of | [Outnuancing™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing/) |
@@ -142,7 +142,7 @@ Sources: [E03](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PROVENANCE/
 - [**Neolingo**]({{ '/NEOLINGO/' | relative_url }}) — tests how purpose-built expressions compress, retrieve, diffuse and correct relational topologies without replacing their source objects.
 - [**Outnuancing™ Network Sources and Transformations**]({{ '/PROVENANCE/OUTNUANCING-SOURCES/' | relative_url }}) — preserves source excerpts, attribution, and transformation records behind the network.
 - [**27 + 12**]({{ '/CORE/27-PLUS-12/' | relative_url }}) — anchors the canonical obstruction and Correspondence-First Deep Inquiry architecture.
-- [**10+1 Metaflux**]({{ '/NETWORK/ten-plus-one/' | relative_url }}) — supplies the mutually corrective calibration field connecting many network nodes.
+- **10+1™ Metaflux** — supplies the mutually corrective calibration field connecting many network nodes.
 - [**11+1 Version 2**]({{ '/NETWORK/eleven-plus-one/' | relative_url }}) — maps the distinct mass-psychology topology and the refined 108–140 register.
 - [**All Public Pages**]({{ '/PAGES/' | relative_url }}) — opens the complete site catalog beyond the Outnuancing™ Network.
 

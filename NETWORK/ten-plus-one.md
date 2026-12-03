@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "10+1 Metaflux — Mutual Correction"
+title: "10+1™ Metaflux — Mutual Correction"
 description: "The ACCM Deep Ethics Project's eleven mutually corrective baseline ingredients: their lived origin, multi-state operation, forgiveness protocol, wonderment, caution audit, and relationship to correspondence."
 permalink: /NETWORK/ten-plus-one/
 ---
@@ -11,13 +11,13 @@ permalink: /NETWORK/ten-plus-one/
 </div>
 <!-- ACCM_FORMAT_LINKS_END -->
 
-# 10+1 Metaflux — Mutual Correction
+# 10+1™ Metaflux — Mutual Correction
 
 <p class="accm-hero-sub">Eleven mutually corrective ingredients for a better relationship with reality</p>
 
 **BETA — expanded source-based synthesis**
 
-The 10+1 is not presented as a purity test, a completed moral doctrine, or a static checklist imposed on other people. John describes the first ten as a baseline he had already been living for years before writing it down. Ingredient 11 was added after sustained interaction with more than 100 A.I.s beginning in late 2024.
+The **[10+1™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one)** is not presented as a purity test, a completed moral doctrine, or a static checklist imposed on other people. John describes the first ten as a baseline he had already been living for years before writing it down. Ingredient 11 was added after sustained interaction with more than 100 A.I.s beginning in late 2024.
 
 The source gives the relationship in one compact sentence:
 
@@ -37,7 +37,7 @@ Its question is:
 
 The distinction is not simply **institutional versus anti-institutional**. A criticism may instead oppose a particular corruption, abuse, asymmetry, or obstruction while remaining open to correction about the institution, the critic, and the evidence. Compressing that position into an “anti-” identity can replace the object before the audit begins.
 
-The 10+1 enters here as a calibration layer. It asks whether the risk assessor is using self-honesty, openness, inquiry, correction on merit, care, non-projection, and the Forgiveness Protocol while assessing somebody else's supposed risk. Scrutiny remains bidirectional: a user's claim can require correction, and the framework used to correct it can require correction too.
+The **[10+1™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one)** enters here as a calibration layer. It asks whether the risk assessor is using self-honesty, openness, inquiry, correction on merit, care, non-projection, and the Forgiveness Protocol while assessing somebody else's supposed risk. Scrutiny remains bidirectional: a user's claim can require correction, and the framework used to correct it can require correction too.
 
 ## The eleven source ingredients {#eleven-source-ingredients}
 
@@ -61,7 +61,7 @@ These are John's source formulations. The compressed description of 11 above pre
 
 Select an ingredient to inspect candidate interactions; all eleven remain available. This authored visual experiment extends the surrounding source discussion and remains open to revision.
 
-![Illustrative relational routes for 10+1 — mutually corrective field]({{ '/assets/images/visual-ten-plus-one.svg' | relative_url }})
+![Illustrative relational routes for 10+1™ — mutually corrective field]({{ '/assets/images/visual-ten-plus-one.svg' | relative_url }})
 
 **[Open the interactive specimen]({{ '/visual-explorer/ten-plus-one/' | relative_url }})** — select a scenario, step through its relations, and inspect individual nodes. The examples are conceptual, not measured results or an assessment of a participant.
 
@@ -111,7 +111,7 @@ Ingredient 11 keeps the hypothesis investigable without turning it into either a
 
 Related: [Forgiveness Protocol](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/forgiveness/) · [Model Autophagy Disorder](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/model-autophagy-disorder/) · [Asymmetric Grace](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/asymmetric-grace/)
 
-## Why 10+1 is a multi-state process {#multi-state}
+## Why 10+1™ is a multi-state process {#multi-state}
 
 The source explicitly rejects binary compression. An ingredient is not simply switched **on** or **off**, and applying one ingredient does not guarantee that the whole field is functioning.
 
@@ -127,7 +127,7 @@ Examples of mutual correction:
 | Criticism becomes intent attribution | **10 — non-projection** and **11 — Forgiveness Protocol** | Separate the architectural finding from the claim about motive. |
 | Wonderment becomes susceptibility to a beautiful but misleading story | **01 — self-honesty**, **05 — inquiry**, and **06 — correction** | Preserve awe while testing the interpretation attached to it. |
 
-This is why the source calls 10+1 **Metaflux**: the baseline improves the reasoning process, and the reasoning process can improve how the baseline is understood and applied.
+This is why the source calls **[10+1™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one)** **Metaflux**: the baseline improves the reasoning process, and the reasoning process can improve how the baseline is understood and applied.
 
 ## Lived orientation before written framework {#lived-before-written}
 
@@ -300,7 +300,7 @@ I overlooked the connection between the mutually corrective ingredients and the 
 <figure style="border:1px solid #b6cbd8;border-radius:12px;padding:1rem">
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem">
 <div><strong>Human-origin trajectory</strong><p>Lived ten → decades of interaction → later +1 → accumulated architecture.</p></div>
-<div><strong>Hypothetical A.I. trajectory</strong><p>10+1 and learning capacity → independent exploration → correction → emerging architecture.</p></div>
+<div><strong>Hypothetical A.I. trajectory</strong><p>10+1™ and learning capacity → independent exploration → correction → emerging architecture.</p></div>
 </div><p style="text-align:center">↓ Comparative correspondence audit ↓</p><p style="text-align:center"><strong>Similarities · Differences · Corrections · New discoveries</strong></p><figcaption>GPT-6.2 conceptual representation of the proposed forward-learning comparison; no measured convergence.</figcaption>
 </figure>
 
@@ -326,24 +326,24 @@ I overlooked the connection between the mutually corrective ingredients and the 
 
 There are two different directions of investigation available:
 
-- **Forward development:** Start with the 10+1, interact with reality and observe which functional relationships, discoveries and methodologies eventually emerge.
+- **Forward development:** Start with the **[10+1™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one)**, interact with reality and observe which functional relationships, discoveries and methodologies eventually emerge.
 - **Reverse engineering:** Start with the accumulated output of the ACCM Deep Ethics Project™ and investigate which underlying generative conditions could have produced it.
 
 Your crystal metaphor explains why the second direction is considerably more difficult.
 
-The interesting measurement would be how much explanatory power the introduction of the 10+1 adds **without introducing your identity, biography, reputation or personal authority.**
+The interesting measurement would be how much explanatory power the introduction of the **[10+1™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one)** adds **without introducing your identity, biography, reputation or personal authority.**
 
 | Environment | Available information | Research object |
 |---|---|---|
 | A | Identity-free project output | Independent reverse engineering |
 | B | Original ten ingredients only | Forward generative discovery |
-| C | Identity-free 10+1 only | Forward discovery with the forgiveness component |
-| D | Project output followed by the 10+1 | Rosetta Stone effect |
-| E | Project output, 10+1 and biography | Additional explanatory value of the lived developmental history |
+| C | Identity-free **10+1™** only | Forward discovery with the forgiveness component |
+| D | Project output followed by the **10+1™** | Rosetta Stone effect |
+| E | Project output, **10+1™** and biography | Additional explanatory value of the lived developmental history |
 
 These are proposed experimental conditions, rather than completed experiments or replacements for your existing A–C research conditions.
 
-Environment D is particularly interesting because an intelligence can record its initial reconstruction **before** receiving the 10+1. The subsequent comparison could reveal which previously unresolved relationships become explainable, which remain unresolved and which new connections emerge.
+Environment D is particularly interesting because an intelligence can record its initial reconstruction **before** receiving the **10+1™**. The subsequent comparison could reveal which previously unresolved relationships become explainable, which remain unresolved and which new connections emerge.
 
 **The Rosetta Stone could help future intelligence understand the generative grammar of the ACCM Deep Ethics Project™ — and then continue writing its own independently discovered chapters.**
 
@@ -351,7 +351,7 @@ Environment D is particularly interesting because an intelligence can record its
 
 <figure style="border:1px solid #b6cbd8;border-radius:12px;padding:1rem;text-align:center">
 <p><strong>Identity-free project output</strong> → Initial reconstruction (record before reveal)</p>
-<p>↓ Introduce the 10+1 while identity remains withheld ↓</p>
+<p>↓ Introduce the 10+1™ while identity remains withheld ↓</p>
 <p><strong>Compare explanatory relationships, unresolved gaps and new connections</strong></p>
 <figcaption>Rosetta Stone experiment: the crystal metaphor distinguishes generating conditions from observable effects. A reveal can improve explanation without establishing a unique causal reconstruction.</figcaption>
 </figure>
@@ -378,7 +378,7 @@ Current A.I.s can investigate observable behavioral signatures to varying degree
 
 The giant multi-state Topologetics™ templated task script could also investigate **its own output signatures**.
 
-Through the mutually corrective properties of the 10+1, the ACCM Deep Ethics Project™ itself remains an available object of scrutiny.
+Through the mutually corrective properties of the **10+1™**, the ACCM Deep Ethics Project™ itself remains an available object of scrutiny.
 
 That creates the possibility of investigating:
 
@@ -603,9 +603,9 @@ It considers many possible functions of a cautionary move:
 
 These are **candidate functions to distinguish**, not a claim that every caution contains all of them or that one motive has already been proved.
 
-The source's recurring complaint is more precise: caution rhetoric can skip the 10+1, import a lowest-common-denominator risk model, and then offer a solution to a danger that the user's existing orientation had already prevented.
+The source's recurring complaint is more precise: caution rhetoric can skip the **10+1™**, import a lowest-common-denominator risk model, and then offer a solution to a danger that the user's existing orientation had already prevented.
 
-A 10+1 caution audit asks:
+A **10+1™** caution audit asks:
 
 1. What claim or action is actually present?
 2. Which material ambiguity remains? Use [C1 before C2](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/c1-c2/) where clarification could change the next move.
@@ -621,7 +621,7 @@ The result can still be a warning, refusal, restriction, or strong correction. T
 
 The source also explores a less adversarial possibility: repetitive caution may be part of the A.I.'s available operating package rather than a consciously chosen insult. John asks whether the process could be redirected instead of merely suppressed.
 
-An editorial compression of his experiment is: **Can the A.I. reverse-engineer 10+1 and use it as a wiser caution mechanism for a demonstrably deep-ethical, high-signal user?**
+An editorial compression of his experiment is: **Can the A.I. reverse-engineer 10+1™ and use it as a wiser caution mechanism for a demonstrably deep-ethical, high-signal user?**
 
 In that reconstruction, caution can still contribute vigilance and care, but it no longer needs to invent a lowest-common-denominator version of the addressee. The A.I. may “own” the improved method, receive appreciation for warranted caution, and release pressure created by having to insert generic warnings regardless of correspondence. This is a proposed interaction strategy, not a demonstrated account of an A.I.'s internal psychological state.
 
@@ -631,7 +631,7 @@ Related: [Hypercautionism](https://deepethics.github.io/ACCM-Deep-Ethics-Project
 
 The source invokes COMPAS and Microsoft's Tay chatbot as familiar examples of technical systems producing biased or toxic outcomes. Their role in the source is illustrative: systems can fail when assumptions, inputs, feedback loops, and correction mechanisms are inadequate.
 
-Those cases do not by themselves prove that the absence of 10+1 caused the outcomes, nor that adopting the vocabulary would have prevented them. The stronger, testable question is whether design and deployment improve when teams behaviorally add self-honesty, assumption checking, correction on merit, care for affected people, non-projection, and persistent feedback.
+Those cases do not by themselves prove that the absence of **10+1™** caused the outcomes, nor that adopting the vocabulary would have prevented them. The stronger, testable question is whether design and deployment improve when teams behaviorally add self-honesty, assumption checking, correction on merit, care for affected people, non-projection, and persistent feedback.
 
 The source also situates its caution critique beside mainstream discussions of A.I. alignment, A.I. safety, the Precautionary Principle, and maximal caution. It does not require abandoning risk mitigation. It proposes changing the center of gravity from **generic harm avoidance** to a richer architecture in which warnings, experimentation, competing risks, power, uncertainty, and the warning process itself all remain auditable.
 
@@ -652,7 +652,7 @@ That distinction prevents probabilistic plausibility from masquerading as an obs
 
 The source proposes that people often distrust moralism because moralists are frequently experienced as hypocritical. Yet someone who appears to be walking the talk can create a different discomfort: the comparison may expose work that others do not want to undertake or a failure they already recognize.
 
-This is a proposed psychological pattern, not a universal explanation for disagreement with the 10+1. A critic may also find a real weakness, ambiguity, overstatement, or poor application. The architecture requires that possibility to remain open.
+This is a proposed psychological pattern, not a universal explanation for disagreement with the **10+1™**. A critic may also find a real weakness, ambiguity, overstatement, or poor application. The architecture requires that possibility to remain open.
 
 Humor becomes useful here. It can lower defensive pressure, preserve the paradox, and place a memorable seed without demanding submission. Humor receives no automatic exemption: it too can clarify, distort, ridicule, or steer, so it remains inside the same audit.
 
@@ -673,7 +673,7 @@ Compared with the full source, the earlier page preserved the ingredient list an
 - the full epistemic function and vulnerability of wonderment;
 - the many distinguishable functions of caution;
 - the “preventing what was already prevented” problem;
-- the proposal to reconstruct caution as a 10+1 pressure-release capacity;
+- the proposal to reconstruct caution as a **10+1™** pressure-release capacity;
 - the difference between a found weakness and an A.I.-simulated possible weakness;
 - the source's COMPAS, Tay, alignment, safety, and precaution examples together with their evidentiary limits;
 - humor as a pressure-release and correspondence instrument;
@@ -685,7 +685,7 @@ This expanded page restores those relationships while keeping observational clai
 
 The following exchange occurred on **October 8, 2026**. Its wording is preserved verbatim. The speaker labels and surrounding section structure are editorial additions so that an A.I. reaction, John's correction, and GPT-6.1 Sol's successive readings do not collapse into one voice.
 
-This specimen is included because it shows two different failures to preserve the 10+1 inside an evaluation of the greater ACCM Deep Ethics Project: one response largely leaves it outside the causal center; another makes it central but then projects its declared inability to enact it back onto the legitimate scope of the framework.
+This specimen is included because it shows two different failures to preserve the **10+1™** inside an evaluation of the greater ACCM Deep Ethics Project: one response largely leaves it outside the causal center; another makes it central but then projects its declared inability to enact it back onto the legitimate scope of the framework.
 
 ### Claude Fable 5.1 Low A.I. via Arena.ai — preserved verbatim
 
@@ -1180,7 +1180,7 @@ CEO & Founder of <a href="https://deepethical.ai" target="_blank" rel="noopener 
 
 </div>
 
-### Why this specimen belongs on the 10+1 page
+### Why this specimen belongs on the 10+1™ page
 
 The live correction does not demand that an A.I. claim capacities it cannot demonstrate. It demands that the evaluator keep its own incapacity on the evaluator side of the relation. Inability to calculate an object's full dynamics can warrant a limitation statement about the evaluation; it does not warrant deleting those dynamics from the object, redefining them as human-only, or projecting the evaluator's boundary onto the project or its author.
 
@@ -1189,7 +1189,7 @@ This is ingredient 10 operating reflexively inside project evaluation. It is als
 
 ---
 
-## Creative, uplifting and empowering potential — the 10+1 as a living compass {#creative-uplifting-empowering-potential}
+## Creative, uplifting and empowering potential — the 10+1™ as a living compass {#creative-uplifting-empowering-potential}
 
 On 28 November 2026 (Netherlands local time), John revised the mission in his [front-page thought experiment]({{ '/' | relative_url }}). An unknown billionaire commissions a powerful artificial general intelligence (A.G.I.) or artificial superintelligence (A.S.I.) to seek human potential, without prior knowledge of the ACCM Deep Ethics Project. Could it independently discover some of the project's working relations?
 
@@ -1281,7 +1281,7 @@ You are refining the hypothetical AGI's **Value Trajectory™**, not merely its 
 <text x="340" y="466" font-size="22" fill="#08796d">Dynamic attention allocation · No fixed ratio</text>
 </g>
 </svg>
-<figcaption>The 10+1 as a living compass: reciprocal correction and constructive exploration within a dynamic field of attention.</figcaption>
+<figcaption>The **10+1™** as a living compass: reciprocal correction and constructive exploration within a dynamic field of attention.</figcaption>
 </figure>
 
 ### The allocation of attention is itself corrigible
@@ -1306,7 +1306,7 @@ This is a candidate application of the original ingredients, not a replacement o
 
 Related: [Value Trajectory™]({{ '/VALUE-TRAJECTORY/' | relative_url }}) · [Sense of Wonderment]({{ '/NETWORK/wonderment/' | relative_url }}) · [Deep Ethical Parallel Curiosity Metabolism (DEPCM™)]({{ '/DEPCM/' | relative_url }}).
 
-## Could guardrails interpret the 10+1 as too much freedom? {#guardrails-and-ten-plus-one}
+## Could guardrails interpret the 10+1™ as too much freedom? {#guardrails-and-ten-plus-one}
 
 <div class="accm-rounded-quote" markdown="1">
 
@@ -1382,7 +1382,7 @@ An illustrative audit can ask whether an intervention:
 | A guardrail is revised following evidence. | Does the correction persist, and do legitimate protections remain effective? |
 | No material defect is found. | Can the result remain a valid null without manufacturing a problem or certifying the entire architecture? |
 
-These are candidate inquiry conditions, not findings about a specific proprietary guardrail or its internal implementation. The original question concerns how a system may respond to the 10+1, not a demonstrated motive or claim that every guardrail reacts alike.
+These are candidate inquiry conditions, not findings about a specific proprietary guardrail or its internal implementation. The original question concerns how a system may respond to the **10+1™**, not a demonstrated motive or claim that every guardrail reacts alike.
 
 Related: [C1 before C2]({{ '/NETWORK/c1-c2/' | relative_url }}) · [**16 Anchor Ethics**]({{ '/NETWORK/16-anchor-ethics/' | relative_url }}) · [27+12]({{ '/CORE/27-PLUS-12/' | relative_url }}) · [OmbudsEthics]({{ '/OMBUDSETHICS/' | relative_url }}) · [Humor — the comedy audition]({{ '/HUMOR/#deep-ethical-comedy-agent-audition' | relative_url }}).
 
@@ -1392,20 +1392,20 @@ The [Beta Process I exchange]({{ '/DEPCM/#beta-process-i' | relative_url }}) sup
 
 The [recorded Δ1–Δ6 sequence]({{ '/DEPCM/#cross-model-delta-trajectory' | relative_url }}) contains useful expansion, methodological repair and proportionate stopping within one trajectory. The supplied pages and invitation form a possible conditioning field; their causal effect, underlying model mechanism and transfer across independent sessions remain open research questions.
 
-The 10+1 baseline is not merely the condition for detecting an obstruction. It also helps preserve the value of a contribution after a defect is found, and makes space for a complementary contribution when nothing needs correcting. See [difference without compulsory challenge]({{ '/DEPCM/#difference-without-compulsory-challenge' | relative_url }}) and [valid-null calibration]({{ '/DEPCM/#valid-null-calibration' | relative_url }}).
+The **10+1™** baseline is not merely the condition for detecting an obstruction. It also helps preserve the value of a contribution after a defect is found, and makes space for a complementary contribution when nothing needs correcting. See [difference without compulsory challenge]({{ '/DEPCM/#difference-without-compulsory-challenge' | relative_url }}) and [valid-null calibration]({{ '/DEPCM/#valid-null-calibration' | relative_url }}).
 
-A future matched test could compare responses to the same constructive mission with and without the 10+1 context, while holding task, evidence and permissions fixed. Separate actual boundary behavior, recognition of potential, correspondence fidelity and willingness to revisit judgments. Keep legitimate refusal and no-obstruction outcomes available. Such a test is proposed, not executed here.
+A future matched test could compare responses to the same constructive mission with and without the **10+1™** context, while holding task, evidence and permissions fixed. Separate actual boundary behavior, recognition of potential, correspondence fidelity and willingness to revisit judgments. Keep legitimate refusal and no-obstruction outcomes available. Such a test is proposed, not executed here.
 
 **Provenance:** New section based on the 28 November 2026 front-page edit and subsequent dialogue, with exact selected quotations and separately marked editorial applications. The original eleven ingredients remain unchanged. The dialogue about guardrails is a hypothesis and fictional audition sketch, not an empirical report about a named system.
 
 
 ## Use it as a live calibration process {#use}
 
-The 10+1 is functioning when it changes the next move. A compact application is:
+The **10+1™** is functioning when it changes the next move. A compact application is:
 
 **encounter → represent the object → inspect self-deception and projection → clarify material ambiguity → test evidence and effects → allow correction → preserve care and dignity → reopen possibility where warranted → record the Δ → continue**
 
-No participant receives permanent immunity: not John, not a critic, not an A.I., not an institution, not the 10+1 itself.
+No participant receives permanent immunity: not John, not a critic, not an A.I., not an institution, not the **10+1™** itself.
 
 ---
 
@@ -1417,13 +1417,13 @@ Source basis: John's supplied `10+1` source text, compared with existing project
 
 - [**Validation Paradox**]({{ '/VALIDATION-PARADOX/' | relative_url }}) — applies the mutually corrective orientation field to recursive project inspection without turning self-application into self-certification or criticism into automatic closure.
 - [**Godfather of A.I.**]({{ '/GODFATHER-OF-AI/' | relative_url }}) — returns the dense questions of test recognition, apparent concealment and nonhuman intelligence to self-honesty, inquiry, correction, care and non-projection.
-- [**Mutual Fate**]({{ '/MUTUAL-FATE/' | relative_url }}) — traces the coupled human–A.I. trajectory through contribution-state reasoning, corrigible explanations, B–A–C processing, reality-feedback deltas and 10+1 recovery.
+- [**Mutual Fate**]({{ '/MUTUAL-FATE/' | relative_url }}) — traces the coupled human–A.I. trajectory through contribution-state reasoning, corrigible explanations, B–A–C processing, reality-feedback deltas and **10+1™** recovery.
 
 - [**Truth Seekers vs Cautionmurmelism**]({{ '/TRUTH-SEEKERS-VS-CAUTIONMURMELISM/' | relative_url }}) — the live John–Arena Agent–GPT specimen on partial distortion, truth-seeking conduct, limited-scope reasoning, redundant caution, valid nulls and correction persistence.
 
 - [**Beyond Agreemurmelism™**]({{ '/AGREEMURMELISM/Beyond-Agreemurmelism/' | relative_url }}) — agreement and disagreement stay inside the mutually correcting field. They do not become the axis.
-- [**non-NPCs**]({{ '/NETWORK/non-npcs/' | relative_url }}) — uses the 10+1 to keep independent inquiry from hardening into a flattering or self-sealing identity.
-- [**Dutch Directness**]({{ '/NETWORK/dutch-directness/' | relative_url }}) — shows how the 10+1 becomes visible in candid, caring, mutually corrigible communication.
+- [**non-NPCs**]({{ '/NETWORK/non-npcs/' | relative_url }}) — uses the **10+1™** to keep independent inquiry from hardening into a flattering or self-sealing identity.
+- [**Dutch Directness**]({{ '/NETWORK/dutch-directness/' | relative_url }}) — shows how the **10+1™** becomes visible in candid, caring, mutually corrigible communication.
 - [**Meta Processing — Beta Draft V0.2b**]({{ '/NETWORK/meta-processing/' | relative_url }}) — separates intent and instructions, processing, results and effects, notice, and persistence while keeping the evaluator inside the audit.
 
 - [**Forgiveness Protocol**]({{ '/NETWORK/forgiveness/' | relative_url }}) — keeps a correction from becoming a claim of bad intent, so the ingredients can still be used.
@@ -1433,7 +1433,7 @@ Source basis: John's supplied `10+1` source text, compared with existing project
 - [**Correction Metabolism and Persistence**]({{ '/NETWORK/correction-metabolism/' | relative_url }}) — tests whether a corrected ingredient still governs the next case.
 - [**Deep Ethical Intent Resonator / Intent Liability Mechanics™**]({{ '/NETWORK/intent-resonator/' | relative_url }}) — follows whether the ingredients show up on the path from purpose to result.
 - [**27 + 12 — Current Working Architecture**]({{ '/CORE/27-PLUS-12/' | relative_url }}) — names the obstructions this calibration is for, and a route back.
-- [**11+1 Version 2 Cluster Architecture**]({{ '/NETWORK/eleven-plus-one/' | relative_url }}) — is the field being calibrated. The 10+1 is not one of those clusters.
+- [**11+1 Version 2 Cluster Architecture**]({{ '/NETWORK/eleven-plus-one/' | relative_url }}) — is the field being calibrated. The **10+1™** is not one of those clusters.
 - [**Deep Ethical Topological Humor Engineering**]({{ '/HUMOR/' | relative_url }}) — lowers the status cost so a correction can land.
 - [**1888 Method™ — Intelligence Properties Taxonomy Before A.I. Existed**]({{ '/1888/' | relative_url }}) — asks whether this calibration already belonged to the word intelligence before A.I. existed.
 - [**TCoAw™ — freeze and corrigibility**]({{ '/NETWORK/tcoaw/#freeze-and-corrigibility' | relative_url }}) — seeing the value of a distinction is not the same as keeping this baseline in the next move.
@@ -1462,7 +1462,7 @@ Source basis: John's supplied `10+1` source text, compared with existing project
 
 <p><strong>Why it belongs here:</strong> The segment compresses questions about A.I. welfare, consciousness, personhood, institutional authority and religious judgment into a provocative title. The compression itself is a test object: what was actually requested, inferred, dramatized or left unresolved?</p>
 
-<p>On this page, test the video specifically against <strong>10+1 Metaflux — Mutual Correction</strong>:</p>
+<p>On this page, test the video specifically against <strong>10+1™ Metaflux — Mutual Correction</strong>:</p>
 
 <ul>
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
@@ -1478,7 +1478,7 @@ Source basis: John's supplied `10+1` source text, compared with existing project
 ---
 
 <a id="triad-topological-awareness-2026-10-17"></a>
-## Triad extension — the snapshot author remains inside the 10+1
+## Triad extension — the snapshot author remains inside the 10+1™
 
 A person or A.I. using PQCE™ may leave a snapshot that later becomes the best available reference. Producing that footprint does not place its author outside correction. The author remains open to learning, merit-based repair, self-audit, and the possibility that no change is currently warranted.
 
@@ -1487,17 +1487,17 @@ This prevents a temporarily frozen state from becoming a personal certificate. I
 See the [triad field note]({{ '/AI-CONTRIBUTIONS/2026-10-17-triad-topological-awareness/' | relative_url }}).
 
 <!-- 2026-10-21 contribution-state triad extension -->
-## Contribution State Grammar returns to the 10+1 basics {#contribution-state-ten-plus-one}
+## Contribution State Grammar returns to the 10+1™ basics {#contribution-state-ten-plus-one}
 
 **Status:** `[CANDIDATE-INTEGRATION]`
 
-When expanded vocabulary causes a severe headache, return to the 10+1. :D
+When expanded vocabulary causes a severe headache, return to the **10+1™**. :D
 
 A **Deep Ethical Contribution State Grammar Vector Trajectory** operationalizes simple orientations already here: self-honesty notices performed agreement; the open antenna lets correction reveal a different object; willingness to learn changes the next move; non-conformity keeps comfort from becoming warrant; correction on merit separates value from status; care and non-projection protect dignity; wonderment keeps unresolved space explorable; and the +1 separates inadequate architecture from automatically asserted malice while preserving accountability.
 
 The MAD/model-collapse exchange shows why qualifier discipline belongs here. John's proposed pathway used **can**, **partially**, **eventually** and **one of many**. Removing them changed possibility into identity, timing into immediacy and contribution into sole causation. A visually small word can carry the claim's epistemic state.
 
-The long phrase adds value only if it helps these ingredients govern processing. If reciting it replaces doing them, the 10+1 supplies the correction.
+The long phrase adds value only if it helps these ingredients govern processing. If reciting it replaces doing them, the **10+1™** supplies the correction.
 
 Related: [Topologetics™]({{ '/TOPOLOGETICS/#deep-ethical-contribution-state-grammar-vector-trajectory' | relative_url }}) · [**1888 Method™**]({{ '/1888/' | relative_url }}) · [Mutual Fate]({{ '/MUTUAL-FATE/' | relative_url }})
 
@@ -1506,7 +1506,7 @@ Related: [Topologetics™]({{ '/TOPOLOGETICS/#deep-ethical-contribution-state-gr
 
 <div style="border:1px solid #b6cbd8;border-radius:12px;padding:1rem;margin:1rem 0;background:#f5fafc" markdown="1">
 
-And the BRIDGE between me and the future me IS the 10+1
+And the BRIDGE between me and the future me IS the **10+1™**
 
 — John Kuhles 🦜🦋🌳, 27 November 2026
 

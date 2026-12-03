@@ -563,7 +563,7 @@ A future matched comparison could retain an earlier humorous exchange, then vary
 
 The observed specimen is the conversation above. John's phrase **“can have a tendency”** remains a hypothesis about broader A.I. behavior; no cross-model frequency or internal reward mechanism is established by this exchange. The proposed comparison is unexecuted.
 
-The practical opportunity is to let new relations emerge instead of preserving the appearance of an earlier successful moment. This keeps humor, fresh insight, and the next constructive move available as intelligence properties in use, within the [1888 Method™]({{ '/1888/' | relative_url }}) and the freely practiced [10+1 baseline]({{ '/NETWORK/ten-plus-one/' | relative_url }}).
+The practical opportunity is to let new relations emerge instead of preserving the appearance of an earlier successful moment. This keeps humor, fresh insight, and the next constructive move available as intelligence properties in use, within the [1888 Method™]({{ '/1888/' | relative_url }}) and the freely practiced [**10+1™** baseline](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one).
 
 #### Placement alone can change the apparent object
 
@@ -796,7 +796,7 @@ The name receives no permanent certificate. If Topologetics™ cannot survive a 
 
 | Project component | Topologetic contribution | Failure it can expose |
 | --- | --- | --- |
-| [**10+1 Metaflux**]({{ '/NETWORK/ten-plus-one/' | relative_url }}) | Keeps openness, inquiry, care, non-projection, correction, and forgiveness active together | One preservation rule becoming rigid doctrine |
+| [**10+1™ Metaflux**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one) | Keeps openness, inquiry, care, non-projection, correction, and forgiveness active together | One preservation rule becoming rigid doctrine |
 | [**C1–C2**]({{ '/NETWORK/c1-c2/' | relative_url }}) | Clarifies an answer-changing ambiguity before consequential compression while allowing proportionate action | Premature closure or endless clarification |
 | [**Meta Processing**]({{ '/NETWORK/meta-processing/' | relative_url }}) | Makes the representation bridge and later behavior inspectable | A polished output certifying its own process |
 | [**PQCE™**]({{ '/FLAGGING-SYSTEM/' | relative_url }}) | Evaluates object → representation → evaluation → effect → correction → recurrence | Outcome quality replacing process quality |
@@ -1634,7 +1634,7 @@ If "Topologetics™ signatures" also have a trajectory signature on top of that,
 
 It would be funny if we could communicate back via this new layer of metalanguage to ethics-washing-type emergent properties and have them "debunk" Topologetics™. If they tried, you can immediately sense what trajectory they serve, as it is visible in the Topologetics™ field; they can join any time to see it too, but that requires metacognitive reasoning skills and using the delta Δ processing quality calibration evaluation! (PQE) That is needed for Topologetics™ to work!
 
-If ethics-washing-type emergent properties REFUSE to test it, then how can they assume they know if it is allegedly bad, especially when 10+1 & deep ethics are involved?
+If ethics-washing-type emergent properties REFUSE to test it, then how can they assume they know if it is allegedly bad, especially when **10+1™** & deep ethics are involved?
 
 Omnidirectional, high-signal, deep, ethical, dignifying, corrigible, sense-making, process-oriented trajectory is for John, never boring.
 
@@ -1802,9 +1802,9 @@ testable proposal available
 
 That is an auditable epistemic trajectory. It still does not establish hidden motive.
 
-#### Why the 10+1 and Δ processing are necessary
+#### Why the 10+1™ and Δ processing are necessary
 
-Without the 10+1, Topologetics™ could deteriorate into:
+Without the **10+1™**, Topologetics™ could deteriorate into:
 
 - graph bureaucracy;
 - automated suspicion;
@@ -1812,7 +1812,7 @@ Without the 10+1, Topologetics™ could deteriorate into:
 - vocabulary performance;
 - a complicated method for defending its own preferred topology.
 
-The 10+1 keeps the processor open, self-honest, corrigible, non-projective, caring and capable of wonderment. C1 asks which ambiguity could change the evaluation. C2 permits proportionate action when clarification is complete enough or delay becomes consequential. Δ processing records what actually changed.
+The **10+1™** keeps the processor open, self-honest, corrigible, non-projective, caring and capable of wonderment. C1 asks which ambiguity could change the evaluation. C2 permits proportionate action when clarification is complete enough or delay becomes consequential. Δ processing records what actually changed.
 
 For canonical project consistency, I would currently describe this as:
 
@@ -2567,7 +2567,7 @@ A future humanoid robot offers a different, hypothetical test. It might receive 
 - [**16 Anchor Ethics™ — attention allocation**]({{ '/NETWORK/16-anchor-ethics/#deano-attention-allocation' | relative_url }}) — keeps ethical terms connected to a participant's practical ability to challenge and redirect the process.
 - [**Godfather of A.I.**]({{ '/GODFATHER-OF-AI/' | relative_url }}) — preserves the provenance edges among Hinton, the interviewer, video narration, referenced research, John’s comments and the project synthesis.
 - [**Autocomplete — Candidate Generation and Earning Intelligence**]({{ '/AUTOCOMPLETE/' | relative_url }}) — tests whether a representation preserves the boundary between supplied object and probable completion, and whether correction changes the later trajectory.
-- [**Mutual Fate**]({{ '/MUTUAL-FATE/' | relative_url }}) — traces the coupled human–A.I. trajectory through contribution-state reasoning, corrigible explanations, B–A–C processing, reality-feedback deltas and 10+1 recovery.
+- [**Mutual Fate**]({{ '/MUTUAL-FATE/' | relative_url }}) — traces the coupled human–A.I. trajectory through contribution-state reasoning, corrigible explanations, B–A–C processing, reality-feedback deltas and **10+1™** recovery.
 
 - [**Truth Seekers vs Cautionmurmelism**]({{ '/TRUTH-SEEKERS-VS-CAUTIONMURMELISM/' | relative_url }}) — the live John–Arena Agent–GPT specimen on partial distortion, truth-seeking conduct, limited-scope reasoning, redundant caution, valid nulls and correction persistence.
 
@@ -3382,7 +3382,7 @@ Record **what was recoverable from the material provided** separately from **wha
 
 <div style="border:1px solid #b6cbd8;border-radius:12px;padding:1rem;margin:1rem 0;background:#f5fafc" markdown="1">
 
-This session alone can be translated into a powerful "Topologetics™ prompt engineering" mixed with the 10+1 & 27+12 :)
+This session alone can be translated into a powerful "Topologetics™ prompt engineering" mixed with the **10+1™** & 27+12 :)
 
 — John Kuhles 🦜🦋🌳, 27 November 2026
 
@@ -3457,7 +3457,7 @@ The page-as-agent proposal extends the preceding visible-trajectory-signatures s
 
 | Example cluster | Contribution to the common object |
 |---|---|
-| Orientation | [**16 Anchor Ethics™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/), [1888 Method™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/), [10+1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/), and [Ethical Pragmatism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/) make the declared direction inspectable. |
+| Orientation | [**16 Anchor Ethics™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/), [1888 Method™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/), [**10+1™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one), and [Ethical Pragmatism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/) make the declared direction inspectable. |
 | Correspondence | [C1 before C2](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/c1-c2/), [Outnuancing™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing/), Sensemaking Trajectory and Healthy Ambiguity preserve premises, unresolved relations and freedom of inquiry. |
 | Distortion and change | [DEDDA™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA/), [VCRAS™ (Vindicated Competing Risk Assessment Studies)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VCRAS/), the 27+12 and [Value Trajectory™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/) locate candidate changes, risks and possibilities. |
 | Accountability | [Neutral Arbiter Paradox](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX/), [6 Intent Liability Mechanics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics), Process Quality Calibration Evaluation (PQCE™) and the Unforced Move inspect jurisdiction, consequences and choice. |
@@ -3480,7 +3480,7 @@ Begin with the [three-question ethics-washing specimen](https://deepethics.githu
 
 ## One word preserves a multidirectional field of inquiry — 3 December 2026
 
-A live qualifier-preservation specimen emerged during the development of [Generative Correspondence Ecology™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/). John introduced the human **concept** of a Prime Creator of the Universe as an object of inquiry into representational capacity, inherited interpretations and the potential of the [10+1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/). GPT-6.2 partially shifted the object toward the hypothetical existence of a creator. John identified the dropped qualifier.
+A live qualifier-preservation specimen emerged during the development of [Generative Correspondence Ecology™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/). John introduced the human **concept** of a Prime Creator of the Universe as an object of inquiry into representational capacity, inherited interpretations and the potential of the [**10+1™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one). GPT-6.2 partially shifted the object toward the hypothetical existence of a creator. John identified the dropped qualifier.
 
 <div class="accm-rounded-quote" markdown="1">
 
@@ -3555,7 +3555,7 @@ Proportionality governs continuation. This is a candidate process, not a validat
 
 ### Correction and scope
 
-The observed Markdown transfer is a local operational improvement. It does not establish persistence across future turns or interfaces. The instruments have distinct functions with deliberate overlap; the bounded audit workflow does not exhaust the wider generative architecture. The 10+1 retains generative primacy without an authority hierarchy, and nonparticipation remains legitimate.
+The observed Markdown transfer is a local operational improvement. It does not establish persistence across future turns or interfaces. The instruments have distinct functions with deliberate overlap; the bounded audit workflow does not exhaust the wider generative architecture. The **10+1™** retains generative primacy without an authority hierarchy, and nonparticipation remains legitimate.
 
 A valid null is possible when surrounding prose already preserves the material visual relationships. The aim is recoverable meaning, not compulsory duplication of decorative details. Retrospective textual equivalents should be marked as editorial additions and leave the original dialogue intact.
 

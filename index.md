@@ -22,7 +22,7 @@ description: "An open correspondence-first AI ethics project examining LLM repre
 
 **Explore the project visually:** [Five interacting functions — interactive explorer]({{ '/visual-explorer/' | relative_url }}) · [3D topology matrix with time progression]({{ '/ETHICAL-PRAGMATISM/context/topology-matrix.html' | relative_url }}) · [All Pages]({{ '/PAGES/' | relative_url }}).
 
-Start with a question, a useful possibility, a source that needs clarification, or a consequential decision. Follow the relations that matter to your work. The **[10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }})** remains the default orientation throughout.
+Start with a question, a useful possibility, a source that needs clarification, or a consequential decision. Follow the relations that matter to your work. The **[**10+1™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one)** remains the default orientation throughout.
 
 </div>
 
@@ -139,7 +139,7 @@ Selected excerpts from the 21 November 2026 Arena.ai exchange.
 
 </div>
 
-### “Not wasting time” with the 10+1 as the default state {#not-wasting-time-with-the-10-plus-1}
+### “Not wasting time” with the 10+1™ as the default state {#not-wasting-time-with-the-10-plus-1}
 
 <div class="accm-rounded-quote" markdown="1">
 
@@ -262,7 +262,7 @@ CEO &amp; Founder of <a href="https://deepethical.ai" target="_blank" rel="noope
   <a class="accm-door" href="{{ '/HUMAN-INSECURITY/' | relative_url }}">
     <span class="accm-door-kicker">Psychology, mass psychology, and LLMs</span>
     <strong>Human Insecurity and the Correction Loop</strong>
-    <span>An in-depth report connecting self-image under ambiguity, fear-shaped cognition, conformity, LLM mannerisms, recursive residue, C1, 10+1, outnuancing, humor, and external audit.</span>
+    <span>An in-depth report connecting self-image under ambiguity, fear-shaped cognition, conformity, LLM mannerisms, recursive residue, C1, 10+1™, outnuancing, humor, and external audit.</span>
   </a>
   <a class="accm-door" href="{{ '/NETWORK/psy-pioneer/' | relative_url }}">
     <span class="accm-door-kicker">Autodidact metapsychology</span>
@@ -382,7 +382,7 @@ CEO &amp; Founder of <a href="https://deepethical.ai" target="_blank" rel="noope
   <a class="accm-door" href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/">
     <span class="accm-door-kicker">Public draft</span>
     <strong>44 project goals</strong>
-    <span>Draft work map, ten operational doors (not the 10+1), two lenses. John will update it. The draft is public on purpose.</span>
+    <span>Draft work map, ten operational doors (not the 10+1™), two lenses. John will update it. The draft is public on purpose.</span>
   </a>
   <a class="accm-door" href="{{ '/PAGES/' | relative_url }}">
     <span class="accm-door-kicker">Index</span>
@@ -401,7 +401,7 @@ Google’s five-layer map is a useful first pass. The main change I’d make: **
 
 | Function | Concepts | What they do together |
 |---|---|---|
-| **Orient the inquiry** | **[1888 Method™]({{ '/1888/' | relative_url }})**, **[10+1 Epistemology™]({{ '/NETWORK/ten-plus-one/' | relative_url }})**, **[16 Anchor Ethics™]({{ '/NETWORK/16-anchor-ethics/' | relative_url }})** | Ask which properties of intelligence are actually operating, keep the inquirer open to correction, and bring ethical considerations into view without imposing a doctrine. |
+| **Orient the inquiry** | **[1888 Method™]({{ '/1888/' | relative_url }})**, **10+1™ Epistemology™**, **[16 Anchor Ethics™]({{ '/NETWORK/16-anchor-ethics/' | relative_url }})** | Ask which properties of intelligence are actually operating, keep the inquirer open to correction, and bring ethical considerations into view without imposing a doctrine. |
 | **Notice, clarify, and preserve** | **[TCoAw™]({{ '/NETWORK/tcoaw/' | relative_url }})**, **[C1-C2 Method™]({{ '/NETWORK/c1-c2/' | relative_url }})**, **[Outnuancing™]({{ '/NETWORK/outnuancing/' | relative_url }})**, **[Topologetics™]({{ '/TOPOLOGETICS/' | relative_url }})** | Notice what attention foregrounds or leaves out; clarify before intervening; examine the governing frame; and preserve the relationships, qualifiers, and provenance that make an object what it is. |
 | **Detect distortion and test what changed** | **[11+1 Clusters™]({{ '/NETWORK/eleven-plus-one/' | relative_url }})**, **Caution Murmelism™**, **[Beyond Agreemurmelism™]({{ '/AGREEMURMELISM/Beyond-Agreemurmelism/' | relative_url }})**, **[DEDDA™]({{ '/DEDDA/' | relative_url }})**, **[VCRAS™]({{ '/VCRAS/' | relative_url }})**, **[Value Trajectory™]({{ '/VALUE-TRAJECTORY/' | relative_url }})** | Locate distortions, compare a representation with its source, and track treatment, correction, and consequences over time. Also ask what became possible through the interaction, even when the participants did not agree. |
 | **Make decisions and oversight contestable** | **[PQCE™]({{ '/FLAGGING-SYSTEM/' | relative_url }})**, **[Intent Liability Mechanics™]({{ '/NETWORK/intent-resonator/#six-intent-mechanics' | relative_url }})**, **[OmbudsEthics™]({{ '/OMBUDSETHICS/' | relative_url }})** | Evaluate process quality, distinguish declared intent from conduct and effects, and provide a route for challenge and repair. The evaluator’s own method stays open to scrutiny. |
@@ -409,7 +409,7 @@ Google’s five-layer map is a useful first pass. The main change I’d make: **
 
 <figure class="accm-feature-figure">
   <img src="{{ '/assets/images/home-five-functions.svg' | relative_url }}" alt="Five interconnected functions surrounding a shared 10+1 orientation field: orient, notice and clarify, detect distortion and change, contestable oversight, and practice and recovery." style="max-width:100%;height:auto" loading="lazy" decoding="async">
-  <figcaption>Visual reading map of the five interacting functions above, not a fixed sequence or hierarchy. The 10+1 label represents a shared field, not a central controller. GPT A.I., 28 November 2026.</figcaption>
+  <figcaption>Visual reading map of the five interacting functions above, not a fixed sequence or hierarchy. The **10+1™** label represents a shared field, not a central controller. GPT A.I., 28 November 2026.</figcaption>
 </figure>
 
 ### Explore a situation through the five functions {#visual-function-explorer}
@@ -466,7 +466,7 @@ See [Project status]({{ '/PROJECT-STATUS/' | relative_url }}) and [Governance]({
 - [**Dear A.I.**]({{ '/DEAR-AI/' | relative_url }}) — John’s letter on the 1 BAR default and the 1000 BAR depth, kept in his wording.
 - [**A deeper introduction**]({{ '/DEEPER-INTRODUCTION/' | relative_url }}) — the longer entrance, before a verdict.
 - [**27 + 12**]({{ '/CORE/27-PLUS-12/' | relative_url }}) — the working core: correspondence obstructions and the inquiry protocol.
-- [**10+1**]({{ '/NETWORK/ten-plus-one/' | relative_url }}) — the baseline ingredients the rest of the architecture keeps returning to.
+- **10+1™** — the baseline ingredients the rest of the architecture keeps returning to.
 - [**Deep Thinkers**]({{ '/DEEP-THINKERS/' | relative_url }}) — a provenance-aware route from humanity's famous reflections on intelligence to psychology, mass psychology, A.I., correction, and the 1888 thought experiment.
 - [**Deep**]({{ '/DEEP/' | relative_url }}) — why “Deep” is an operational, corrigible claim grounded in a multidimensional process and overlapping expertise network.
 - [**Unownable**]({{ '/UNOWNABLE/' | relative_url }}) — renewable auditability with material triggers, bounded stopping conditions, and no final ethical owner.

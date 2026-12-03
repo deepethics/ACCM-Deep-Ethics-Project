@@ -155,7 +155,7 @@ Five moves. None of them requires you to agree with the project.
 4. Apply the same check to your own side.
 5. If nothing is wrong, say so. A manufactured caution is not rigor.
 
-The longer instruments include the **[27 correspondence obstructions and 12 inquiry stages]({{ '/CORE/27-PLUS-12/' | relative_url }})**, the **[10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }})**, and the proposed **[16 Anchor Ethics™]({{ '/NETWORK/16-anchor-ethics/' | relative_url }})**. These BETA instruments are available to explore at your own pace.
+The longer instruments include the **[27 correspondence obstructions and 12 inquiry stages]({{ '/CORE/27-PLUS-12/' | relative_url }})**, the **[**10+1™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one)**, and the proposed **[16 Anchor Ethics™]({{ '/NETWORK/16-anchor-ethics/' | relative_url }})**. These BETA instruments are available to explore at your own pace.
 
 ## What this page will not do
 

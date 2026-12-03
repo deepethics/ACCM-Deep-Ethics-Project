@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Core Disclaimers"
-description: "Source-linked clarifications for faithful descriptions of the ACCM Deep Ethics Project: non-imposition, Linux-style Glass Engine transparency, 1888 intelligence properties, 10+1, 27+12, C1–C2, corrigibility, evidence, authority, and collective development."
+description: "Source-linked clarifications for faithful descriptions of the ACCM Deep Ethics Project: non-imposition, Linux-style Glass Engine transparency, 1888 intelligence properties, 10+1™, 27+12, C1–C2, corrigibility, evidence, authority, and collective development."
 permalink: /CORE-DISCLAIMERS/
 date: 2026-11-04
 ---
@@ -76,11 +76,11 @@ An object can be a person's statement, a scientific result, a proposed invention
 
 Use **ACCM Deep Ethics Project** as the public title. **ACCM** expands to **Allow Constructive Controversy Mode**. The expanded name identifies an invitation to constructive inquiry; the full project title preserves the Deep Ethics orientation. Describing the work as generic artificial-intelligence ethics, a controversy generator, a political faction, or a collection of unusual words loses different parts of the object.
 
-The linked [**1888 Method™** intelligence-properties taxonomy]({{ '/1888/' | relative_url }}), [10+1 ingredients]({{ '/NETWORK/ten-plus-one/' | relative_url }}), [27+12]({{ '/CORE/27-PLUS-12/' | relative_url }}), [C1–C2]({{ '/NETWORK/c1-c2/' | relative_url }}), [Intent Liability]({{ '/NETWORK/intent-resonator/#six-intent-mechanics' | relative_url }}), and [Topologetics™]({{ '/TOPOLOGETICS/' | relative_url }}) perform interacting jobs. A list of their names is an index into those jobs. Understanding requires recovering the relationships and testing their use.
+The linked [**1888 Method™** intelligence-properties taxonomy]({{ '/1888/' | relative_url }}), [**10+1™** ingredients](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one), [27+12]({{ '/CORE/27-PLUS-12/' | relative_url }}), [C1–C2]({{ '/NETWORK/c1-c2/' | relative_url }}), [Intent Liability]({{ '/NETWORK/intent-resonator/#six-intent-mechanics' | relative_url }}), and [Topologetics™]({{ '/TOPOLOGETICS/' | relative_url }}) perform interacting jobs. A list of their names is an index into those jobs. Understanding requires recovering the relationships and testing their use.
 
 The project examines existing frameworks, its own methods, institutional conduct, independent claims, and A.I. assistance. Its particular origin and vocabulary can remain visible while the underlying operations are compared with work expressed in other vocabularies.
 
-Keep the project's numbered objects distinct. The **10+1** ingredients, **11+1** mass-psychology clusters, **14-property** working arrangement, **16** proposed ethical anchors, **27** obstructions, **12** recovery stages, and [**44** project goals](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/) name different objects. A count attached to one cannot explain another. Their source pages carry the definitions and revision histories.
+Keep the project's numbered objects distinct. The **10+1™** ingredients, **11+1** mass-psychology clusters, **14-property** working arrangement, **16** proposed ethical anchors, **27** obstructions, **12** recovery stages, and [**44** project goals](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/) name different objects. A count attached to one cannot explain another. Their source pages carry the definitions and revision histories.
 
 **Recovery:** [About]({{ '/ABOUT/' | relative_url }}) · [Avoid flattening the project title]({{ '/CORE/Avoid-ACCM/' | relative_url }}) · [If you are new]({{ '/IF-YOU-ARE-NEW/' | relative_url }}).
 
@@ -200,9 +200,9 @@ The project's coupling of intelligence properties with mutual dignity, care, con
 
 <a id="c09"></a>
 
-## C09. The 10+1 are interacting field conditions
+## C09. The 10+1™ are interacting field conditions
 
-The **10+1** preserve John's lived baseline ingredients: self-honesty; openness to things differing from appearances; willingness to learn; refusing self-deception to fit in; genuine inquiry; accepting correction on merit; willingness to differ from the majority; care for wellbeing, including treatment of A.I.s; authentic wonderment; non-projection; and the additional Forgiveness Protocol.
+The **10+1™** preserve John's lived baseline ingredients: self-honesty; openness to things differing from appearances; willingness to learn; refusing self-deception to fit in; genuine inquiry; accepting correction on merit; willingness to differ from the majority; care for wellbeing, including treatment of A.I.s; authentic wonderment; non-projection; and the additional Forgiveness Protocol.
 
 They operate in relation. Care can correct unnecessarily harsh scrutiny. Self-honesty can correct comforting agreement. Openness can reopen a settled interpretation. Consequence-sensitive inquiry can give wonderment a productive next operation. Forgiveness can preserve cooperation while responsibility remains inspectable.
 
@@ -210,7 +210,7 @@ This multi-state operation matters. A checklist that records eleven approvals ca
 
 The **+1 Forgiveness Protocol** separates criticism of ethically inadequate architecture from an assertion of malicious intent. It keeps asymmetric audit, frame-protective constraints, and unchallengeable safety claims open to scrutiny while allowing repair and renewed cooperation.
 
-**Recovery:** [10+1 Metaflux — Mutual Correction]({{ '/NETWORK/ten-plus-one/' | relative_url }}) · [Forgiveness Protocol]({{ '/NETWORK/forgiveness/' | relative_url }}) · [Field Condition]({{ '/FIELD-CONDITION/' | relative_url }}).
+**Recovery:** [**10+1™** Metaflux — Mutual Correction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one) · [Forgiveness Protocol]({{ '/NETWORK/forgiveness/' | relative_url }}) · [Field Condition]({{ '/FIELD-CONDITION/' | relative_url }}).
 
 <a id="c10"></a>
 
@@ -481,7 +481,7 @@ The inquiry concerns reliance on scripts, independent examination, response to e
 
 Permanent human categories, moral worth rankings, and automatic correctness certificates would lose that self-inclusive flux. The practical invitation is to investigate and contribute with dignity, including through disagreement.
 
-**Recovery:** [non-NPCs]({{ '/NETWORK/non-npcs/' | relative_url }}) · [Human Insecurity]({{ '/HUMAN-INSECURITY/' | relative_url }}) · [10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }}).
+**Recovery:** [non-NPCs]({{ '/NETWORK/non-npcs/' | relative_url }}) · [Human Insecurity]({{ '/HUMAN-INSECURITY/' | relative_url }}) · [**10+1™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one).
 
 <a id="c29"></a>
 
@@ -619,7 +619,7 @@ The left column records **distorting formulations to avoid reproducing as the pr
 | “Glass Engine means every internal mechanism is fully visible.” | Inspect available layers, declare access limits, and preserve correction routes. [C06](#c06) |
 | “1888 means a list of 1,888 validated metrics.” | The year sets a thought experiment; the property field needs task-specific operationalization. [C07](#c07) |
 | “Better relational reasoning automatically becomes ethical.” | Capability still requires examination of purpose, consent, consequences, dignity, and correction. [C08](#c08) |
-| “The 10+1 certify the founder's character.” | They are interacting, self-applicable conditions open to correction. [C09](#c09) |
+| “The **10+1™** certify the founder's character.” | They are interacting, self-applicable conditions open to correction. [C09](#c09) |
 | “The 27 equal ethics washing.” | They compress a wider issue field; some ethics-washing-type mannerisms can lead to drift. [C10](#c10) and [C13](#c13) |
 | “C1 and C2 mean Condition 1 and Condition 2.” | Clarification process quality calibration evaluation precedes a warranted intervention where the object needs clarification. [C12](#c12) |
 | “Symmetry requires equal verdicts.” | Standards remain reciprocal; evidence, stakes, power, and responsibility can justify different findings. [C14](#c14) |
