@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" color="#243247"  viewBox="0 0 140 85" width="140" height="85">
+ <path d="M10 72 H130 M20 72 V34 H43 V72 M49 72 V15 H78 V72 M84 72 V40 H119 V72" fill="#657181" stroke="#9ba6b3"/>
+ 
+ <rect x="24" y="49" width="5" height="8" fill="#d3ae6d"/>
+ 
+ <rect x="36" y="49" width="5" height="8" fill="#d3ae6d"/>
+ 
+ <rect x="55" y="49" width="5" height="8" fill="#d3ae6d"/>
+ 
+ <rect x="67" y="49" width="5" height="8" fill="#d3ae6d"/>
+ 
+ <rect x="90" y="49" width="5" height="8" fill="#d3ae6d"/>
+ 
+ <rect x="104" y="49" width="5" height="8" fill="#d3ae6d"/>
+ 
+ <path d="M35 10 Q70 -8 105 10 Q70 28 35 10Z" fill="none" stroke="#d3ae6d"/>
+ <circle cx="70" cy="10" r="5" fill="#d3ae6d"/>
+ </svg>

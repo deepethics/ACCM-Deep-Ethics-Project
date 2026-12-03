@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" color="#243247"  viewBox="0 0 340 240" width="340" height="240">
+ <rect x="14" y="10" width="125" height="65" rx="12" fill="#4879b5" fill-opacity=".1" stroke="#4879b5"/>
+ <rect x="201" y="10" width="125" height="65" rx="12" fill="#27866c" fill-opacity=".1" stroke="#27866c"/>
+ <text x="76" y="31" font-size="11" text-anchor="middle" fill="currentColor">Individual A</text>
+ <text x="76" y="57" font-size="25" font-weight="bold" text-anchor="middle" fill="#4879b5">≈0.95</text>
+ <text x="263" y="31" font-size="11" text-anchor="middle" fill="currentColor">Individual B</text>
+ <text x="263" y="57" font-size="25" font-weight="bold" text-anchor="middle" fill="#27866c">≈0.97</text>
+ <path d="M143 36 H197 M191 31 L197 36 L191 41 M197 49 H143 M149 44 L143 49 L149 54" stroke="currentColor" opacity=".6" fill="none"/>
+ <path d="M76 75 V104 M263 75 V104" stroke="currentColor" opacity=".4"/>
+ 
+ <rect x="14" y="104" width="125" height="27" rx="6" fill="#88888810" stroke="#88888840"/>
+ <text x="76.5" y="121" font-size="9.5" text-anchor="middle" fill="currentColor">Scientific inquiry</text>
+ 
+ <rect x="14" y="138" width="125" height="27" rx="6" fill="#88888810" stroke="#88888840"/>
+ <text x="76.5" y="155" font-size="9.5" text-anchor="middle" fill="currentColor">Ethical research</text>
+ 
+ <rect x="14" y="172" width="125" height="27" rx="6" fill="#88888810" stroke="#88888840"/>
+ <text x="76.5" y="189" font-size="9.5" text-anchor="middle" fill="currentColor">Independent discovery</text>
+ 
+ <rect x="201" y="104" width="125" height="27" rx="6" fill="#88888810" stroke="#88888840"/>
+ <text x="263.5" y="121" font-size="9.5" text-anchor="middle" fill="currentColor">Artistic expression</text>
+ 
+ <rect x="201" y="138" width="125" height="27" rx="6" fill="#88888810" stroke="#88888840"/>
+ <text x="263.5" y="155" font-size="9.5" text-anchor="middle" fill="currentColor">Family and community</text>
+ 
+ <rect x="201" y="172" width="125" height="27" rx="6" fill="#88888810" stroke="#88888840"/>
+ <text x="263.5" y="189" font-size="9.5" text-anchor="middle" fill="currentColor">Environmental interests</text>
+ 
+ <text x="170" y="222" font-size="11" font-weight="bold" text-anchor="middle" fill="currentColor">High correspondence · Different priorities</text>
+ </svg>

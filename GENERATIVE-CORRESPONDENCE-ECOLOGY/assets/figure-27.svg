@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" color="#243247"  viewBox="0 0 340 350" width="340" height="350">
+ <path d="M170 12 L221 99 H119 Z" fill="#27866c" fill-opacity=".22" stroke="#27866c"/>
+ <text x="170" y="65" text-anchor="middle" font-size="18" font-weight="bold" fill="currentColor">10+1</text>
+ <text x="170" y="83" text-anchor="middle" font-size="9" fill="currentColor">Generative origin</text>
+ <path d="M115 107 H225 L255 159 H85 Z" fill="#4879b5" fill-opacity=".14" stroke="#4879b5"/>
+ <text x="170" y="130" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">Metacognitive Deep Ethics</text>
+ <text x="170" y="145" text-anchor="middle" font-size="9" fill="currentColor">Independent sense-making</text>
+ <path d="M81 167 H259 L289 219 H51 Z" fill="#4879b5" fill-opacity=".09" stroke="#8293a5"/>
+ <text x="170" y="185" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">Emerging research architecture</text>
+ <text x="170" y="200" text-anchor="middle" font-size="10" fill="currentColor">1888 · Topologetics™ · PQCE™</text>
+ <text x="170" y="212" text-anchor="middle" font-size="9" fill="currentColor">Correction Metabolism · DEDDA™ · etc.</text>
+ <path d="M47 227 H293 L323 279 H17 Z" fill="#27866c" fill-opacity=".07" stroke="#8293a5"/>
+ <text x="170" y="246" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">Practical applications</text>
+ <text x="170" y="261" text-anchor="middle" font-size="10" fill="currentColor">Ultra-minimalist A.I. gadgets · Robotics</text>
+ <text x="170" y="273" text-anchor="middle" font-size="9" fill="currentColor">Existing and undiscovered applications</text>
+ <path d="M55 293 Q170 318 285 293" stroke="#27866c" stroke-dasharray="4 4" fill="none"/>
+ <text x="170" y="326" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">Open-ended constructive emergence</text>
+ <text x="170" y="341" text-anchor="middle" font-size="9" fill="currentColor">Humanity ⇄ A.I. ⇄ Future intelligences</text>
+ </svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" color="#243247"  viewBox="0 0 340 430" width="340" height="430">
+ <rect x="95" y="8" width="150" height="48" rx="12" fill="#27866c" fill-opacity=".15" stroke="#27866c"/>
+ <text x="170" y="28" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">10+1 Ingredients</text>
+ <text x="170" y="44" font-size="10" text-anchor="middle" fill="currentColor">Generative field condition</text>
+ <path d="M170 56 V82" stroke="#27866c" stroke-width="1.5"/>
+ <rect x="35" y="82" width="270" height="48" rx="10" fill="#4879b5" fill-opacity=".12" stroke="#4879b5"/>
+ <text x="170" y="102" font-size="13" font-weight="bold" text-anchor="middle" fill="currentColor">ACCM Deep Ethics Project™</text>
+ <text x="170" y="118" font-size="10" text-anchor="middle" fill="currentColor">Emerging research architecture</text>
+ <path d="M170 130 V156" stroke="#27866c" stroke-width="1.5"/>
+ <rect x="35" y="156" width="270" height="48" rx="10" fill="#27866c" fill-opacity=".12" stroke="#27866c"/>
+ <text x="170" y="176" font-size="13" font-weight="bold" text-anchor="middle" fill="currentColor">Generative Correspondence Ecology™</text>
+ <text x="170" y="192" font-size="10" text-anchor="middle" fill="currentColor">Non-imposing developmental potential</text>
+ <path d="M170 204 V224 H57 V240 M170 224 V240 M170 224 H283 V240" stroke="#8293a5" fill="none"/>
+ 
+ <rect x="7" y="240" width="100" height="65" rx="8" fill="#88888810" stroke="#8293a5"/>
+ <text x="57" y="258" font-size="11" font-weight="bold" text-anchor="middle" fill="currentColor">Individual</text>
+ <text x="57" y="272" font-size="11" font-weight="bold" text-anchor="middle" fill="currentColor">Psychology</text>
+ <text x="57" y="290" font-size="9" text-anchor="middle" fill="currentColor">Self-initiated</text>
+ 
+ <rect x="120" y="240" width="100" height="65" rx="8" fill="#88888810" stroke="#8293a5"/>
+ <text x="170" y="258" font-size="11" font-weight="bold" text-anchor="middle" fill="currentColor">Mass</text>
+ <text x="170" y="272" font-size="11" font-weight="bold" text-anchor="middle" fill="currentColor">Psychology</text>
+ <text x="170" y="290" font-size="9" text-anchor="middle" fill="currentColor">Distributed</text>
+ 
+ <rect x="233" y="240" width="100" height="65" rx="8" fill="#88888810" stroke="#8293a5"/>
+ <text x="283" y="258" font-size="11" font-weight="bold" text-anchor="middle" fill="currentColor">Information</text>
+ <text x="283" y="272" font-size="11" font-weight="bold" text-anchor="middle" fill="currentColor">Ecology</text>
+ <text x="283" y="290" font-size="9" text-anchor="middle" fill="currentColor">Reciprocal</text>
+ 
+ <path d="M57 305 V325 H283 V305 M170 305 V344" stroke="#8293a5" fill="none"/>
+ <rect x="20" y="344" width="300" height="48" rx="10" fill="#27866c" fill-opacity=".10" stroke="#27866c"/>
+ <text x="170" y="363" font-size="12" font-weight="bold" text-anchor="middle" fill="currentColor">Humanity ⇄ Digital A.I. ⇄ Physical A.I.</text>
+ <text x="170" y="379" font-size="10" text-anchor="middle" fill="currentColor">Open-ended constructive emergence</text>
+ <path d="M320 368 H332 V32 H246" stroke="#27866c" stroke-dasharray="4 4" fill="none"/>
+ <path d="M252 28 L246 32 L252 36" stroke="#27866c" fill="none"/>
+ <text x="170" y="416" font-size="11" font-weight="bold" text-anchor="middle" fill="currentColor">Potential rewards beyond monetary value</text>
+ </svg>

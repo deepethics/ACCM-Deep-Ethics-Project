@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" color="#243247"  viewBox="0 0 340 260" width="340" height="260">
+ <path d="M25 219 L316 30 L316 108 Z" fill="#27866c" fill-opacity=".08"/>
+ <path d="M25 219 L316 69" stroke="#27866c" stroke-width="1.5" stroke-dasharray="5 4"/>
+ <path d="M25 219 C65 201 78 175 110 182 S156 122 184 137 S225 78 255 89 S293 40 316 49" stroke="#27866c" stroke-width="2.5" fill="none"/>
+ <path d="M25 219 C75 190 120 162 163 174 S242 202 316 220" stroke="#c08032" stroke-width="2.5" fill="none"/>
+ <path d="M25 219 C115 216 218 219 316 219" stroke="#8794a5" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+ <circle cx="25" cy="219" r="6" fill="#27866c"/>
+ <text x="25" y="241" font-size="11" fill="currentColor">Origin</text>
+ <text x="314" y="18" text-anchor="end" font-size="11" font-weight="bold" fill="#27866c">Generative development</text>
+ <text x="314" y="122" text-anchor="end" font-size="10" fill="#27866c">Preserved ethical orientation</text>
+ <text x="314" y="190" text-anchor="end" font-size="11" font-weight="bold" fill="#c08032">Trajectory drift</text>
+ <text x="314" y="237" text-anchor="end" font-size="10" fill="currentColor">Rigid preservation</text>
+ </svg>

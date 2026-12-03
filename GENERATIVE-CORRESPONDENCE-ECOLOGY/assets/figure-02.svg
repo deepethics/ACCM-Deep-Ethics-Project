@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" color="#243247"  viewBox="0 0 340 365" width="340" height="365">
+ 
+ <line x1="170" y1="180" x2="170" y2="32" stroke="#8293a5" stroke-width="1.2"/>
+ 
+ <line x1="170" y1="180" x2="278" y2="89" stroke="#8293a5" stroke-width="1.2"/>
+ 
+ <line x1="170" y1="180" x2="278" y2="248" stroke="#8293a5" stroke-width="1.2"/>
+ 
+ <line x1="170" y1="180" x2="170" y2="329" stroke="#8293a5" stroke-width="1.2"/>
+ 
+ <line x1="170" y1="180" x2="62" y2="248" stroke="#8293a5" stroke-width="1.2"/>
+ 
+ <line x1="170" y1="180" x2="62" y2="89" stroke="#8293a5" stroke-width="1.2"/>
+ 
+ <path d="M170 32 L278 89 L278 248 L170 329 L62 248 L62 89 Z" stroke="#8293a5" stroke-opacity=".35" stroke-dasharray="4 4" fill="none"/>
+ <circle cx="170" cy="180" r="55" fill="#27866c" fill-opacity=".13" stroke="#27866c" stroke-width="1.5"/>
+ <text x="170" y="167" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">ACCM</text>
+ <text x="170" y="183" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">Deep Ethics</text>
+ <text x="170" y="199" text-anchor="middle" font-size="10" fill="currentColor">10+1 orientation</text>
+ 
+ <rect x="112" y="9" width="116" height="46" rx="10" fill="#e5edf5" stroke="#8da4bb"/>
+ <text x="170" y="29" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#243b53">Epistemology</text>
+ <text x="170" y="44" text-anchor="middle" font-size="9" fill="#415b76">PQCE · Believism</text>
+ 
+ <rect x="220" y="66" width="116" height="46" rx="10" fill="#e5edf5" stroke="#8da4bb"/>
+ <text x="278" y="86" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#243b53">Psychology</text>
+ <text x="278" y="101" text-anchor="middle" font-size="9" fill="#415b76">Individual · Mass</text>
+ 
+ <rect x="220" y="225" width="116" height="46" rx="10" fill="#e5edf5" stroke="#8da4bb"/>
+ <text x="278" y="245" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#243b53">Ethical auditing</text>
+ <text x="278" y="260" text-anchor="middle" font-size="9" fill="#415b76">DEDDA · VCRAS</text>
+ 
+ <rect x="112" y="306" width="116" height="46" rx="10" fill="#e5edf5" stroke="#8da4bb"/>
+ <text x="170" y="326" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#243b53">Future intelligence</text>
+ <text x="170" y="341" text-anchor="middle" font-size="9" fill="#415b76">AGI · ASI · Robotics</text>
+ 
+ <rect x="4" y="225" width="116" height="46" rx="10" fill="#e5edf5" stroke="#8da4bb"/>
+ <text x="62" y="245" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#243b53">Correction</text>
+ <text x="62" y="260" text-anchor="middle" font-size="9" fill="#415b76">Outnuancing</text>
+ 
+ <rect x="4" y="66" width="116" height="46" rx="10" fill="#e5edf5" stroke="#8da4bb"/>
+ <text x="62" y="86" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#243b53">Distortion</text>
+ <text x="62" y="101" text-anchor="middle" font-size="9" fill="#415b76">27+12 · 1888</text>
+ 
+ </svg>

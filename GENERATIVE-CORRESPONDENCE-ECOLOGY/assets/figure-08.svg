@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" color="#243247"  viewBox="0 0 340 275" width="340" height="275">
+ 
+ <rect x="105" y="11" width="130" height="42" rx="8" fill="#6486a5" fill-opacity=".12" stroke="#8293a5"/>
+ <text x="170" y="36" font-size="10.5" text-anchor="middle" fill="currentColor">Public recognition</text>
+ 
+ <rect x="204" y="109" width="130" height="42" rx="8" fill="#6486a5" fill-opacity=".12" stroke="#8293a5"/>
+ <text x="269" y="134" font-size="10.5" text-anchor="middle" fill="currentColor">Search prominence</text>
+ 
+ <rect x="105" y="207" width="130" height="42" rx="8" fill="#6486a5" fill-opacity=".12" stroke="#8293a5"/>
+ <text x="170" y="232" font-size="10.5" text-anchor="middle" fill="currentColor">A.I. recommendations</text>
+ 
+ <rect x="6" y="109" width="130" height="42" rx="8" fill="#6486a5" fill-opacity=".12" stroke="#8293a5"/>
+ <text x="71" y="134" font-size="10.5" text-anchor="middle" fill="currentColor">Further exposure</text>
+ 
+ <path d="M235 32 Q269 32 269 102 M264 95 L269 103 L274 95 M269 151 Q269 228 242 228 M250 223 L242 228 L250 233 M105 228 Q71 228 71 158 M66 165 L71 157 L76 165 M71 109 Q71 32 98 32 M90 27 L98 32 L90 37" stroke="#6486a5" stroke-width="1.7" fill="none"/>
+ <text x="170" y="122" font-size="11" font-weight="bold" text-anchor="middle" fill="currentColor">Potential</text>
+ <text x="170" y="137" font-size="11" font-weight="bold" text-anchor="middle" fill="currentColor">reinforcement</text>
+ <text x="170" y="152" font-size="11" font-weight="bold" text-anchor="middle" fill="currentColor">loop</text>
+ </svg>

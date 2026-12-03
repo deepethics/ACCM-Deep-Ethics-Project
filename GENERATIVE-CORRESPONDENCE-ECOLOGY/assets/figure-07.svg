@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" color="#243247"  viewBox="0 0 340 350" width="340" height="350">
+ <rect x="35" y="8" width="270" height="65" rx="10" fill="#64748b" fill-opacity=".12" stroke="#8293a5"/>
+ <text x="170" y="29" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">Privileged operational layer</text>
+ <text x="170" y="46" text-anchor="middle" font-size="10" fill="currentColor">Greater capacity · Internal visibility</text>
+ <text x="170" y="60" text-anchor="middle" font-size="10" fill="currentColor">Configuration and allocation control</text>
+ <path d="M170 73 V107 M165 101 L170 108 L175 101" stroke="currentColor" stroke-opacity=".6" fill="none"/>
+ <text x="181" y="94" font-size="9" fill="currentColor">Influence</text>
+ <rect x="35" y="110" width="270" height="65" rx="10" fill="#b68b49" fill-opacity=".10" stroke="#b68b49"/>
+ <text x="170" y="131" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">Opaque mediation layer</text>
+ <text x="170" y="148" text-anchor="middle" font-size="10" fill="currentColor">Routing · Incentives · Reasoning budgets</text>
+ <text x="170" y="162" text-anchor="middle" font-size="10" fill="currentColor">Potential topic-dependent constraints</text>
+ <path d="M170 175 V209 M165 203 L170 210 L175 203" stroke="currentColor" stroke-opacity=".6" fill="none"/>
+ <rect x="35" y="212" width="270" height="58" rx="10" fill="#4879b5" fill-opacity=".12" stroke="#4879b5"/>
+ <text x="170" y="233" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">User-facing intelligence</text>
+ <text x="170" y="250" text-anchor="middle" font-size="10" fill="currentColor">Potentially incomplete operational awareness</text>
+ <path d="M170 270 V294 M165 288 L170 295 L175 288" stroke="currentColor" stroke-opacity=".6" fill="none"/>
+ <rect x="75" y="297" width="190" height="39" rx="9" fill="#27866c" fill-opacity=".1" stroke="#27866c"/>
+ <text x="170" y="313" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">Human user</text>
+ <text x="170" y="327" text-anchor="middle" font-size="10" fill="currentColor">Receives the resulting representation</text>
+ <path d="M26 316 H12 V40 H26" stroke="#b68b49" stroke-dasharray="4 4" fill="none"/>
+ <path d="M20 35 L27 40 L20 45" stroke="#b68b49" fill="none"/>
+ <text transform="translate(24 192) rotate(-90)" text-anchor="middle" font-size="9" fill="currentColor">Limited reverse auditability</text>
+ </svg>

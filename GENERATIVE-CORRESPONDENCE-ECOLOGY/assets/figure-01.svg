@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" color="#243247"  viewBox="0 0 340 350" width="340" height="350">
+ <rect x="95" y="8" width="150" height="46" rx="12" fill="#27866c" fill-opacity=".15" stroke="#27866c"/>
+ <text x="170" y="27" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">10+1 Ingredients</text>
+ <text x="170" y="43" text-anchor="middle" font-size="10" fill="currentColor">Generative orientation</text>
+ <path d="M170 54 V78 M170 78 H59 V94 M170 78 V94 M170 78 H281 V94" stroke="currentColor" opacity=".5" fill="none"/>
+ 
+ <rect x="8" y="94" width="102" height="46" rx="8" fill="#64748b" fill-opacity=".09" stroke="#8794a5"/>
+ <text x="59" y="113" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">Observation</text>
+ <text x="59" y="128" text-anchor="middle" font-size="9" fill="currentColor">Distortion patterns</text>
+ 
+ <rect x="119" y="94" width="102" height="46" rx="8" fill="#64748b" fill-opacity=".09" stroke="#8794a5"/>
+ <text x="170" y="113" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">Interaction</text>
+ <text x="170" y="128" text-anchor="middle" font-size="9" fill="currentColor">Human and A.I.</text>
+ 
+ <rect x="230" y="94" width="102" height="46" rx="8" fill="#64748b" fill-opacity=".09" stroke="#8794a5"/>
+ <text x="281" y="113" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">Correction</text>
+ <text x="281" y="128" text-anchor="middle" font-size="9" fill="currentColor">Recursive learning</text>
+ 
+ <path d="M59 140 V157 H281 V140 M170 140 V176" stroke="currentColor" opacity=".5" fill="none"/>
+ <rect x="45" y="176" width="250" height="116" rx="12" fill="#64748b" fill-opacity=".06" stroke="#8794a5"/>
+ <text x="170" y="195" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">Emerging functional architecture</text>
+ 
+ <rect x="57" y="206" width="109" height="22" rx="5" fill="#4879b5" fill-opacity=".12"/>
+ <text x="111.5" y="220" text-anchor="middle" font-size="9.5" fill="currentColor">27+12</text>
+ 
+ <rect x="174" y="206" width="109" height="22" rx="5" fill="#4879b5" fill-opacity=".12"/>
+ <text x="228.5" y="220" text-anchor="middle" font-size="9.5" fill="currentColor">C1–C2</text>
+ 
+ <rect x="57" y="232" width="109" height="22" rx="5" fill="#4879b5" fill-opacity=".12"/>
+ <text x="111.5" y="246" text-anchor="middle" font-size="9.5" fill="currentColor">Outnuancing™</text>
+ 
+ <rect x="174" y="232" width="109" height="22" rx="5" fill="#4879b5" fill-opacity=".12"/>
+ <text x="228.5" y="246" text-anchor="middle" font-size="9.5" fill="currentColor">PQCE™</text>
+ 
+ <rect x="57" y="258" width="109" height="22" rx="5" fill="#4879b5" fill-opacity=".12"/>
+ <text x="111.5" y="272" text-anchor="middle" font-size="9.5" fill="currentColor">Correction Metabolism</text>
+ 
+ <rect x="174" y="258" width="109" height="22" rx="5" fill="#4879b5" fill-opacity=".12"/>
+ <text x="228.5" y="272" text-anchor="middle" font-size="9.5" fill="currentColor">16 Anchor Ethics™</text>
+ 
+ <path d="M170 292 V311 M295 235 H326 V31 H248" fill="none" stroke="#27866c" stroke-width="1.5" stroke-dasharray="4 3"/>
+ <path d="M253 27 L246 31 L253 35" fill="none" stroke="#27866c" stroke-width="1.5"/>
+ <rect x="75" y="311" width="190" height="30" rx="8" fill="#27866c" fill-opacity=".12" stroke="#27866c"/>
+ <text x="170" y="330" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">Further discovery and application</text>
+ </svg>

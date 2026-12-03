@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-03 — Generative Correspondence Ecology™
+
+John Kuhles requested preservation of the full developmental exchange, including the pre-development stage, unsuccessful guesses and later corrections. GPT-6.2 constructed the new [canonical page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/), [chronological reader](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/context/session-2026-12-03.html) and byte-exact supplied TXT, with 31 SVGs (30 in the supplied export, one recovered from the visible session), a browser-local version of the economic sensitivity calculator and separate earlier comparison source. Source hashes were checked against the uploaded files; the first interrupted taxonomy remains in chronological position. Navigation and initial-PDF registration are included; the existing bootstrap workflow creates the first PDF. Numerical scores, incentives and societal outcomes remain proposals or illustrative hypotheses. Science-fiction material remains fiction.
+
 ## 2026-12-02 — Extended contextual contrast calibration
 
 Connected the authorial clarification to Biography, DEDDA™, Phase Change Snap, Dutch Directness, Future LLMs & Mass Psychology, I Love DE Corrections, Superintelligence, Emergent, 11+1, Ego Police, Value Trajectory™, Tidy Trap, 10+1, Deep, and the three Flagging System source readers. Original quotations and taxonomy definitions remain intact. [Not X but Y — why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}).

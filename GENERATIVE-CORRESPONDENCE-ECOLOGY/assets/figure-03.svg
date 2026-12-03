@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" color="#243247"  viewBox="0 0 160 205" width="160" height="205">
+ <rect x="15" y="8" width="130" height="42" rx="8" fill="#64748b" fill-opacity=".12" stroke="#8293a5"/>
+ <text x="80" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">10+1</text>
+ <text x="80" y="39" text-anchor="middle" font-size="10" fill="currentColor">Personal foundation</text>
+ <path d="M80 50 V76" stroke="currentColor" opacity=".5"/>
+ <path d="M75 70 L80 77 L85 70" fill="none" stroke="currentColor" opacity=".5"/>
+ <rect x="15" y="78" width="130" height="50" rx="8" fill="#4879b5" fill-opacity=".12" stroke="#4879b5"/>
+ <text x="80" y="98" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">ACCM architecture</text>
+ <text x="80" y="114" text-anchor="middle" font-size="10" fill="currentColor">Interconnected ecology</text>
+ <path d="M80 128 V151" stroke="currentColor" opacity=".5"/>
+ <path d="M75 145 L80 152 L85 145" fill="none" stroke="currentColor" opacity=".5"/>
+ <rect x="15" y="153" width="130" height="42" rx="8" fill="#27866c" fill-opacity=".12" stroke="#27866c"/>
+ <text x="80" y="171" text-anchor="middle" font-size="11" fill="currentColor">Independent</text>
+ <text x="80" y="185" text-anchor="middle" font-size="11" fill="currentColor">development</text>
+ </svg>

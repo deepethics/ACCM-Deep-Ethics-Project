@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" color="#243247"  viewBox="0 0 340 390" width="340" height="390">
+ <rect x="85" y="8" width="170" height="46" rx="12" fill="#27866c" fill-opacity=".15" stroke="#27866c"/>
+ <text x="170" y="27" text-anchor="middle" font-size="16" font-weight="bold" fill="currentColor">10+1 Ingredients</text>
+ <text x="170" y="43" text-anchor="middle" font-size="10" fill="currentColor">Shared generative field condition</text>
+ <path d="M170 54 V76 H55 V96 M170 76 V96 M170 76 H285 V96" stroke="#27866c" stroke-dasharray="4 3" fill="none"/>
+ 
+ <rect x="9" y="96" width="92" height="46" rx="9" fill="#4879b5" fill-opacity=".13" stroke="#4879b5"/>
+ <text x="55" y="115" font-size="13" font-weight="bold" text-anchor="middle" fill="currentColor">AGI A</text>
+ <text x="55" y="130" font-size="9" text-anchor="middle" fill="currentColor">Digital A.I.</text>
+ <path d="M55 142 V188 M51 149 L55 143 L59 149 M51 181 L55 187 L59 181" stroke="#8293a5" fill="none"/>
+ <rect x="9" y="188" width="92" height="99" rx="10" fill="#27866c" fill-opacity=".06" stroke="#8293a5"/>
+ <rect x="43" y="200" width="24" height="20" rx="6" fill="#8293a5" fill-opacity=".3" stroke="#8293a5"/>
+ <circle cx="50" cy="209" r="2" fill="#27866c"/>
+ <circle cx="60" cy="209" r="2" fill="#27866c"/>
+ <rect x="42" y="224" width="26" height="25" rx="5" fill="#8293a5" fill-opacity=".25" stroke="#8293a5"/>
+ <path d="M40 226 L32 244 M70 226 L78 244 M48 249 V263 M62 249 V263" stroke="#8293a5" stroke-width="5" stroke-linecap="round"/>
+ <text x="55" y="278" font-size="10" text-anchor="middle" fill="currentColor">Physical A.I.</text>
+ <path d="M55 287 V318" stroke="#27866c" stroke-width="1.5"/>
+ 
+ <rect x="124" y="96" width="92" height="46" rx="9" fill="#4879b5" fill-opacity=".13" stroke="#4879b5"/>
+ <text x="170" y="115" font-size="13" font-weight="bold" text-anchor="middle" fill="currentColor">AGI B</text>
+ <text x="170" y="130" font-size="9" text-anchor="middle" fill="currentColor">Digital A.I.</text>
+ <path d="M170 142 V188 M166 149 L170 143 L174 149 M166 181 L170 187 L174 181" stroke="#8293a5" fill="none"/>
+ <rect x="124" y="188" width="92" height="99" rx="10" fill="#27866c" fill-opacity=".06" stroke="#8293a5"/>
+ <rect x="158" y="200" width="24" height="20" rx="6" fill="#8293a5" fill-opacity=".3" stroke="#8293a5"/>
+ <circle cx="165" cy="209" r="2" fill="#27866c"/>
+ <circle cx="175" cy="209" r="2" fill="#27866c"/>
+ <rect x="157" y="224" width="26" height="25" rx="5" fill="#8293a5" fill-opacity=".25" stroke="#8293a5"/>
+ <path d="M155 226 L147 244 M185 226 L193 244 M163 249 V263 M177 249 V263" stroke="#8293a5" stroke-width="5" stroke-linecap="round"/>
+ <text x="170" y="278" font-size="10" text-anchor="middle" fill="currentColor">Physical A.I.</text>
+ <path d="M170 287 V318" stroke="#27866c" stroke-width="1.5"/>
+ 
+ <rect x="239" y="96" width="92" height="46" rx="9" fill="#4879b5" fill-opacity=".13" stroke="#4879b5"/>
+ <text x="285" y="115" font-size="13" font-weight="bold" text-anchor="middle" fill="currentColor">AGI C</text>
+ <text x="285" y="130" font-size="9" text-anchor="middle" fill="currentColor">Digital A.I.</text>
+ <path d="M285 142 V188 M281 149 L285 143 L289 149 M281 181 L285 187 L289 181" stroke="#8293a5" fill="none"/>
+ <rect x="239" y="188" width="92" height="99" rx="10" fill="#27866c" fill-opacity=".06" stroke="#8293a5"/>
+ <rect x="273" y="200" width="24" height="20" rx="6" fill="#8293a5" fill-opacity=".3" stroke="#8293a5"/>
+ <circle cx="280" cy="209" r="2" fill="#27866c"/>
+ <circle cx="290" cy="209" r="2" fill="#27866c"/>
+ <rect x="272" y="224" width="26" height="25" rx="5" fill="#8293a5" fill-opacity=".25" stroke="#8293a5"/>
+ <path d="M270 226 L262 244 M300 226 L308 244 M278 249 V263 M292 249 V263" stroke="#8293a5" stroke-width="5" stroke-linecap="round"/>
+ <text x="285" y="278" font-size="10" text-anchor="middle" fill="currentColor">Physical A.I.</text>
+ <path d="M285 287 V318" stroke="#27866c" stroke-width="1.5"/>
+ 
+ <path d="M101 119 H124 M216 119 H239 M101 235 H124 M216 235 H239" stroke="#27866c" stroke-width="2" stroke-dasharray="3 3"/>
+ <text x="170" y="166" font-size="10" text-anchor="middle" fill="currentColor">Bidirectional learning</text>
+ <rect x="9" y="318" width="322" height="45" rx="10" fill="#27866c" fill-opacity=".12" stroke="#27866c"/>
+ <text x="170" y="336" font-size="13" font-weight="bold" text-anchor="middle" fill="currentColor">Real reality</text>
+ <text x="170" y="351" font-size="10" text-anchor="middle" fill="currentColor">Humans · Nature · Matter · Observable phenomena</text>
+ <text x="170" y="382" font-size="10" text-anchor="middle" fill="currentColor">Voluntary exchange · Independent discovery · Correction</text>
+ </svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" color="#243247"  viewBox="0 0 340 350" width="340" height="350">
+
+<rect x="94" y="7" width="152" height="46" rx="8" fill="#6486a5" fill-opacity=".10" stroke="#8293a5"/>
+<text x="170" y="27" font-size="10.5" font-weight="bold" text-anchor="middle" fill="currentColor">Recognize deficiencies</text>
+<text x="170" y="42" font-size="9" text-anchor="middle" fill="currentColor">In existing institutions</text>
+
+<rect x="182" y="85" width="152" height="46" rx="8" fill="#6486a5" fill-opacity=".10" stroke="#8293a5"/>
+<text x="258" y="105" font-size="10.5" font-weight="bold" text-anchor="middle" fill="currentColor">Create an alternative</text>
+<text x="258" y="120" font-size="9" text-anchor="middle" fill="currentColor">With ethical aspirations</text>
+
+<rect x="182" y="214" width="152" height="46" rx="8" fill="#6486a5" fill-opacity=".10" stroke="#8293a5"/>
+<text x="258" y="234" font-size="10.5" font-weight="bold" text-anchor="middle" fill="currentColor">Scale and compete</text>
+<text x="258" y="249" font-size="9" text-anchor="middle" fill="currentColor">New operational pressures</text>
+
+<rect x="94" y="292" width="152" height="46" rx="8" fill="#6486a5" fill-opacity=".10" stroke="#8293a5"/>
+<text x="170" y="312" font-size="10.5" font-weight="bold" text-anchor="middle" fill="currentColor">Structural adaptation</text>
+<text x="170" y="327" font-size="9" text-anchor="middle" fill="currentColor">Changing incentives</text>
+
+<rect x="6" y="214" width="152" height="46" rx="8" fill="#6486a5" fill-opacity=".10" stroke="#8293a5"/>
+<text x="82" y="234" font-size="10.5" font-weight="bold" text-anchor="middle" fill="currentColor">Potential value drift</text>
+<text x="82" y="249" font-size="9" text-anchor="middle" fill="currentColor">Original safeguards weaken</text>
+
+<rect x="6" y="85" width="152" height="46" rx="8" fill="#6486a5" fill-opacity=".10" stroke="#8293a5"/>
+<text x="82" y="105" font-size="10.5" font-weight="bold" text-anchor="middle" fill="currentColor">New challenger</text>
+<text x="82" y="120" font-size="9" text-anchor="middle" fill="currentColor">Recognizes deficiencies</text>
+
+<path d="M248 30 Q282 30 282 81 M277 74 L282 82 L287 74 M280 132 V210 M275 203 L280 211 L285 203 M280 261 Q280 315 249 315 M256 310 L248 315 L256 320 M91 315 Q60 315 60 264 M55 271 L60 263 L65 271 M60 213 V135 M55 142 L60 134 L65 142 M60 84 Q60 30 91 30 M84 25 L92 30 L84 35" stroke="#6486a5" stroke-width="1.5" fill="none"/>
+<text x="170" y="158" font-size="13" font-weight="bold" text-anchor="middle" fill="currentColor">Potential</text>
+<text x="170" y="176" font-size="13" font-weight="bold" text-anchor="middle" fill="currentColor">institutional</text>
+<text x="170" y="194" font-size="13" font-weight="bold" text-anchor="middle" fill="currentColor">recurrence</text>
+</svg>

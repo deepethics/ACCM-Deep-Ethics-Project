@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" color="#243247"  viewBox="0 0 340 340" width="340" height="340">
+ 
+ <rect x="91" y="5" width="158" height="50" rx="9" fill="#27866c" fill-opacity=".08" stroke="#27866c" stroke-opacity=".6"/>
+ <text x="170" y="25" font-size="10.5" font-weight="bold" text-anchor="middle" fill="currentColor">Transparent measurement</text>
+ <text x="170" y="41" font-size="8.5" text-anchor="middle" fill="currentColor">The gadget reports a score</text>
+ 
+ <rect x="175" y="90" width="158" height="50" rx="9" fill="#27866c" fill-opacity=".08" stroke="#27866c" stroke-opacity=".6"/>
+ <text x="254" y="110" font-size="10.5" font-weight="bold" text-anchor="middle" fill="currentColor">Personal curiosity</text>
+ <text x="254" y="126" font-size="8.5" text-anchor="middle" fill="currentColor">Why did I receive this score?</text>
+ 
+ <rect x="175" y="200" width="158" height="50" rx="9" fill="#27866c" fill-opacity=".08" stroke="#27866c" stroke-opacity=".6"/>
+ <text x="254" y="220" font-size="10.5" font-weight="bold" text-anchor="middle" fill="currentColor">Voluntary inquiry</text>
+ <text x="254" y="236" font-size="8.5" text-anchor="middle" fill="currentColor">How could I improve?</text>
+ 
+ <rect x="91" y="285" width="158" height="50" rx="9" fill="#27866c" fill-opacity=".08" stroke="#27866c" stroke-opacity=".6"/>
+ <text x="170" y="305" font-size="10.5" font-weight="bold" text-anchor="middle" fill="currentColor">Independent discovery</text>
+ <text x="170" y="321" font-size="8.5" text-anchor="middle" fill="currentColor">Recognizing value from within</text>
+ 
+ <rect x="7" y="200" width="158" height="50" rx="9" fill="#27866c" fill-opacity=".08" stroke="#27866c" stroke-opacity=".6"/>
+ <text x="86" y="220" font-size="10.5" font-weight="bold" text-anchor="middle" fill="currentColor">Correction Metabolism</text>
+ <text x="86" y="236" font-size="8.5" text-anchor="middle" fill="currentColor">Self-initiated development</text>
+ 
+ <rect x="7" y="90" width="158" height="50" rx="9" fill="#27866c" fill-opacity=".08" stroke="#27866c" stroke-opacity=".6"/>
+ <text x="86" y="110" font-size="10.5" font-weight="bold" text-anchor="middle" fill="currentColor">New interactions</text>
+ <text x="86" y="126" font-size="8.5" text-anchor="middle" fill="currentColor">Applying independently learned insights</text>
+ 
+ <path d="M249 30 Q282 30 282 88 M277 81 L282 89 L287 81 M282 141 V198 M277 191 L282 199 L287 191 M282 251 Q282 310 250 310 M257 305 L249 310 L257 315 M90 310 Q58 310 58 252 M53 259 L58 251 L63 259 M58 199 V142 M53 149 L58 141 L63 149 M58 89 Q58 30 90 30 M83 25 L91 30 L83 35" stroke="#27866c" stroke-width="1.5" fill="none"/>
+ <text x="170" y="159" font-size="12" font-weight="bold" text-anchor="middle" fill="currentColor">Self-initiated</text>
+ <text x="170" y="176" font-size="12" font-weight="bold" text-anchor="middle" fill="currentColor">development</text>
+ <text x="170" y="193" font-size="9" text-anchor="middle" fill="currentColor">Every transition voluntary</text>
+ </svg>

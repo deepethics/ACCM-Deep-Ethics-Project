@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" color="#243247"  viewBox="0 0 160 205" width="160" height="205">
+ <ellipse cx="80" cy="89" rx="70" ry="76" stroke="#27866c" stroke-dasharray="4 4" fill="#27866c" fill-opacity=".035"/>
+ 
+ <path d="M80 89 L80 28" stroke="#27866c" stroke-opacity=".6"/>
+ <circle cx="80" cy="28" r="12" fill="#4879b5" fill-opacity=".18" stroke="#4879b5"/>
+ 
+ <path d="M80 89 L133 63" stroke="#27866c" stroke-opacity=".6"/>
+ <circle cx="133" cy="63" r="12" fill="#4879b5" fill-opacity=".18" stroke="#4879b5"/>
+ 
+ <path d="M80 89 L126 126" stroke="#27866c" stroke-opacity=".6"/>
+ <circle cx="126" cy="126" r="12" fill="#4879b5" fill-opacity=".18" stroke="#4879b5"/>
+ 
+ <path d="M80 89 L80 151" stroke="#27866c" stroke-opacity=".6"/>
+ <circle cx="80" cy="151" r="12" fill="#4879b5" fill-opacity=".18" stroke="#4879b5"/>
+ 
+ <path d="M80 89 L32 126" stroke="#27866c" stroke-opacity=".6"/>
+ <circle cx="32" cy="126" r="12" fill="#4879b5" fill-opacity=".18" stroke="#4879b5"/>
+ 
+ <path d="M80 89 L27 63" stroke="#27866c" stroke-opacity=".6"/>
+ <circle cx="27" cy="63" r="12" fill="#4879b5" fill-opacity=".18" stroke="#4879b5"/>
+ 
+ <circle cx="80" cy="89" r="31" fill="#27866c" fill-opacity=".2" stroke="#27866c"/>
+ <text x="80" y="86" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">10+1</text>
+ <text x="80" y="100" text-anchor="middle" font-size="9" fill="currentColor">Generative</text>
+ <path d="M80 166 V180" stroke="#27866c"/>
+ <text x="80" y="191" text-anchor="middle" font-size="10" font-weight="bold" fill="currentColor">Open-ended emergence</text>
+ <text x="80" y="202" text-anchor="middle" font-size="8.5" fill="currentColor">Recursive development</text>
+ </svg>
