@@ -45,11 +45,15 @@ John's ultra-minimalist, non-imposing A.I. gadget is proposed as one application
 
 **[Prime Creator, representational capacity and Synthetic Consciousness Taboo](#prime-creator-2026-12-03)** · subsequent complete exchange with two diagrams.
 
+**[The dropped concept qualifier — live correspondence correction](#concept-qualifier-2026-12-03)** · complete correction sequence, preserving the preceding response unchanged.
+
 {% include_relative GENERATIVE-CORRESPONDENCE-ECOLOGY/context/session-2026-12-03.md %}
 
 {% include_relative GENERATIVE-CORRESPONDENCE-ECOLOGY/context/retrospective-2026-12-03.md %}
 
 {% include_relative GENERATIVE-CORRESPONDENCE-ECOLOGY/context/prime-creator-2026-12-03.md %}
+
+{% include_relative GENERATIVE-CORRESPONDENCE-ECOLOGY/context/concept-qualifier-2026-12-03.md %}
 
 ---
 
