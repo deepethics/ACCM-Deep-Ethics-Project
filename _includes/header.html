@@ -2,6 +2,11 @@
   <div class="wrapper accm-header-inner">
     <a class="site-title" rel="author" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
     <p class="accm-header-tag">Allow Constructive Controversy Mode</p>
+    <form role="search" action="{{ '/SEARCH/' | relative_url }}" method="get" style="display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin:.7rem 0">
+      <label for="accm-header-search" style="font-weight:600">Search project</label>
+      <input id="accm-header-search" name="q" type="search" placeholder="Keywords or exact phrase" required style="font:inherit;padding:.45rem;flex:1 1 200px;max-width:480px;border:1px solid #8da7b7;border-radius:6px">
+      <button type="submit" style="font:inherit;padding:.45rem .8rem;background:#174f85;color:white;border:0;border-radius:6px;cursor:pointer">Search</button>
+    </form>
 
     <nav class="site-nav" aria-label="Primary">
       <input type="checkbox" id="nav-trigger" class="nav-trigger" />

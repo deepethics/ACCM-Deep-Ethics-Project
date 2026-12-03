@@ -59,8 +59,12 @@ jobs:
         with:
           source: ./
           destination: ./_site
+      - name: Make generated site writable by runner
+        run: sudo chown -R "$(id -u):$(id -g)" _site
       - name: Tag published project page and text links
         run: python .github/scripts/tag_project_links.py _site
+      - name: Build first-party public search index
+        run: python .github/scripts/build_project_search.py _site
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

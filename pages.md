@@ -35,6 +35,8 @@ Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Current development
 
 ## Current development routes {#current-development-routes}
 
+**[Search the public project archive]({{ '/SEARCH/' | relative_url }})** — browser-local full-text search across public HTML and TXT, exact phrases, source excerpts, format filters and inspectable index coverage. No external search provider.
+
 ### New practical and developmental routes — 3 December 2026
 
 | What would you like to explore? | Source-linked route |
