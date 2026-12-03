@@ -6,6 +6,7 @@ permalink: /SEARCH/
 <style>
 .accm-search{max-width:980px;margin:0 auto}.accm-search h1{font-size:clamp(1.7rem,4vw,2.4rem)}.accm-search label{display:block;font-weight:600;margin:.55rem 0 .25rem}.accm-search input,.accm-search select,.accm-search button{font:inherit;box-sizing:border-box;padding:.55rem .7rem;border:1px solid #8da7b7;border-radius:6px}.accm-search input[type=search]{width:100%;font-size:1.15rem}.accm-search button{cursor:pointer;background:#174f85;color:white}.accm-search .filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.75rem;margin:.75rem 0}.accm-search .filters input,.accm-search .filters select{width:100%}.search-result{border-top:1px solid #b8cad5;padding:1rem 0}.search-result h3{margin:0 0 .3rem}.search-meta{font-size:.85rem;overflow-wrap:anywhere;color:#536879}.search-excerpt{background:#f1f6f8;border-left:3px solid #729ba9;padding:.65rem .8rem;white-space:pre-wrap;overflow-wrap:anywhere}.search-excerpt mark{background:#ffdf80;color:#142635}.accm-search pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:28rem;overflow:auto}.accm-search summary{cursor:pointer}.accm-search [hidden]{display:none!important}.accm-search button:focus-visible,.accm-search input:focus-visible,.accm-search select:focus-visible{outline:3px solid #c4872b;outline-offset:3px}
 .search-intro{margin:1.5rem 0;padding:clamp(.9rem,3vw,1.6rem);border:1px solid #b8cad5;border-radius:10px;background:#f8fbfc}.search-intro-credit,.search-origin-flow figcaption{font-size:.84rem;color:#536879}.search-origin-flow{max-width:560px;margin:1.2rem auto;text-align:center}.search-origin-flow div{border:1px solid #b8cad5;border-radius:8px;padding:.65rem;background:white}.search-origin-flow small{display:block;color:#536879}.search-origin-flow span{display:block;color:#376b80;font-size:1.2rem}.search-origin-flow figcaption{margin-top:.5rem}.search-intro table{font-size:.9rem}
+.search-share{border:1px solid #b8cad5;border-radius:8px;padding:1rem;margin:1rem 0;background:#f8fbfc}.search-share h2{font-size:1.15rem;margin:0 0 .45rem}.search-share-controls{display:flex;flex-wrap:wrap;gap:.45rem}.search-share-controls input{flex:1 1 240px;min-width:0;width:100%}.search-share-controls button{flex:0 0 auto}
 </style>
 <section class="accm-search">
 <h1>ACCM Deep Ethics Project™ Search</h1>
@@ -60,6 +61,14 @@ permalink: /SEARCH/
 <p><strong>Some sarcasm has a provenance trail.</strong></p>
 <p>Now we have an additional instrument for recovering it.</p>
 <p>ffs :P</p>
+</section>
+<section id="search-share" class="search-share" aria-labelledby="search-share-title" hidden>
+<h2 id="search-share-title">Share these search results</h2>
+<p>Anyone opening this link can repeat your search with the same settings against the latest published index. Results may change as the archive grows.</p>
+<label for="search-share-url">Shareable search URL</label>
+<div class="search-share-controls"><input id="search-share-url" type="url" readonly spellcheck="false"><button id="search-copy-link" type="button">Copy link</button></div>
+<p><a id="search-open-link" href="{{ '/SEARCH/' | relative_url }}">Open this search link</a> · <span id="search-copy-status" role="status" aria-live="polite"></span></p>
+<p class="search-meta">The URL contains your search terms and filters. Share it only if you want recipients to see them. This is a repeatable query, not a frozen results snapshot.</p>
 </section>
 <div id="search-results"></div><button id="search-more" type="button" hidden>Show next 25 documents</button>
 <hr><h2>Search transparency</h2><p>Case-insensitive literal matching with whitespace normalized. Exact phrase mode preserves punctuation; all-words mode requires every term in the same document. No inferred speaker labels: a mention of Grok is not proof Grok authored the surrounding words. HTML and TXT versions may both match. Results are not deduplicated; each source is recoverable. All matching documents are available in batches of 25; each has up to three excerpts initially, with remaining locations expandable. Occurrence counts are literal term counts, not measures of truth, relevance or independent evidence.</p>
