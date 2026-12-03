@@ -494,17 +494,17 @@ The browser prototype below implements the four original questions and fourteen 
 
 </div>
 
-### The older 3×3 connection
+### The older [3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) connection
 
-John's uploaded 3 times 3 deep ethical questions source contains three pillars (key information, carrier, receiver's verification capacity), three practical questions (what does it bring me, what does it do to me, where does it all lead), and a three-step inquiry about rigging, self-inclusion and reference conditions. His earlier thought experiment asks:
+John's uploaded [3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) deep ethical questions source contains three pillars (key information, carrier, receiver's verification capacity), three practical questions (what does it bring me, what does it do to me, where does it all lead), and a three-step inquiry about rigging, self-inclusion and reference conditions. His earlier thought experiment asks:
 
 > What would happen if these 3 basic questions were visible on large billboards at all schools, colleges, & universities worldwide?
 
-— **John Kuhles**, earlier uploaded 3×3 source; exact original date not established here.
+— **John Kuhles**, earlier uploaded [3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) source; exact original date not established here.
 
 The button is also a potential **vehicle for transferring deep ethical inquiry habits from human–A.I. interaction into society itself.**
 
-I see the direct correspondence with your uploaded **3×3 Deep Ethical Questions** file, particularly your earlier thought experiment:
+I see the direct correspondence with your uploaded **[3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) Deep Ethical Questions** file, particularly your earlier thought experiment:
 
 > What would happen if these 3 basic questions were visible on large billboards at all schools, colleges, & universities worldwide?
 

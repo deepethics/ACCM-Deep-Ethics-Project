@@ -323,7 +323,7 @@ Humor can suspend closure, hold multiple perspectives, reveal a governing relati
 
 Educators, critical-pedagogy researchers, mediators, facilitators, deliberative-democracy practitioners, adversarial-collaboration designers, negotiators, community organizers, and cross-partisan bridge builders.
 
-They can make C1–C2, 3×3 questioning, 10+1, and outnuancing usable without requiring everyone to master the complete vocabulary first.
+They can make C1–C2, [3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) questioning, 10+1, and outnuancing usable without requiring everyone to master the complete vocabulary first.
 
 ### 4.15 Domain investigators and difficult real-world cases
 

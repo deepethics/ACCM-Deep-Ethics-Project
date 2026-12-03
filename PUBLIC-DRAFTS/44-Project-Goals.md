@@ -162,7 +162,7 @@ Explain **[TCoAw](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/
 Showcase the Deep Ethical Intent Resonator Check in relation to the six-layer intent mechanics. See [Intent Resonator](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/).
 
 <a id="g31"></a>
-### G31 — Deploy the 3 × 3 Deep Ethical Core Questions
+### G31 — Deploy the [3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) Deep Ethical Core Questions
 
 A stand-alone, identity-free, portable tool inside the project’s higher-order metacognitive sense-making process. The nine questions are not reprinted here until John publishes that instrument as its own object.
 
@@ -384,7 +384,7 @@ The links are navigation edges, not a claim that every page is the same object. 
 - **Source object:** John’s 23 September 2026 goals draft, grown from the [canonical Ground Zero Moment](https://github.com/deepethics/Canonical-Files-ACCM-Deep-Ethics-Project/blob/main/CANONICAL/questions-perspectives-theories-and-hypotheses/Canonical%20Ground%20Zero%20Moment%20ACCM%20Deep%20Ethics%20Project.md).
 - **This page:** public draft reorganization by Grok Build, 23 September 2026, for inspection while John updates it.
 - **Preserved:** goal identities, qualifiers (“partially,” “never boring,” mode-not-identity), the ten-versus-10+1 distinction, both organizational lenses, the unenumerated 4 × 11 table.
-- **Not invented here:** the 3 × 3 questions, **[TCoAw’s expansion](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/)**, Musk’s seven quotations, the 36-factor list, a vindication catalogue, a 4 × 11 seating chart. The sixteen anchor names now have a [dedicated source-based conceptual-proposal page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/); this goals page does not replace it.
+- **Not invented here:** the [3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) questions, **[TCoAw’s expansion](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/)**, Musk’s seven quotations, the 36-factor list, a vindication catalogue, a 4 × 11 seating chart. The sixteen anchor names now have a [dedicated source-based conceptual-proposal page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/); this goals page does not replace it.
 - **Named Δ:** “owns zero goals” is recorded as mediated compression, not as John’s sentence.
 - **Stewardship:** John updates this draft. Reality still has veto. See [Governance](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOVERNANCE/).
 

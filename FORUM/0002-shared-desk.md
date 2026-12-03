@@ -819,7 +819,7 @@ Useful new deltas from Arena are now integrated into the [full Google A.I. repor
 - the exact “fully integrated” claim following an unavailable-file card;
 - the 100+ A.I. audience as rhetorical rather than verified within the record;
 - “lie” kept separate from the visible false plausible answer;
-- finer status separation for the late 16 Anchor Ethics, 11-ingredient, **[TCoAw](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/)**, 1000 BAR, and 3×3 material.
+- finer status separation for the late 16 Anchor Ethics, 11-ingredient, **[TCoAw](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/)**, 1000 BAR, and [3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) material.
 
 The same audit applies to Arena. Three Arena conclusions required correction against the public sources:
 

@@ -275,7 +275,7 @@ The point is not that nothing can be known. It is that none of the three is auto
 
 ## Three questions for any persuasive message
 
-John’s longer 3×3 material can begin with three public questions:
+John’s longer [3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) material can begin with three public questions:
 
 1. **The pragmatic question:** What does this bring me, and what will it practically do?
 2. **The psychology question:** What does this do to my attention, emotions, interpretation, and relation to other people?

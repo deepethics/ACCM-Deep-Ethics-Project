@@ -90,11 +90,11 @@ but also:
 
 > **“What kind of distortion might be present, where did it enter, what did it alter, and what conclusion—if any—is actually warranted?”**
 
-This is where the 3×3 Deep Ethical core questions become important.
+This is where the [3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) Deep Ethical core questions become important.
 
-## The 3×3 as calibration architecture
+## The [3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) as calibration architecture
 
-The 3×3 can be understood as three connected inquiry layers rather than nine isolated “good questions.”
+The [3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) can be understood as three connected inquiry layers rather than nine isolated “good questions.”
 
 ### Layer 1 — Information → Carrier → Receiver
 
@@ -599,7 +599,7 @@ This is where the larger ACCM architecture becomes useful:
 
 **36 expands the distortion field**
 
-→ **3×3 asks where inquiry should look**
+→ **[3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) asks where inquiry should look**
 
 → **12 regulates the temporal order of representation and evaluation**
 
@@ -668,7 +668,7 @@ This turns the 36 from a static inventory into a moving field without replacing 
 
 ## A deeper recursive topology
 
-Putting the 36, the 3×3, and the trickster-magician material together suggests the following working topology:
+Putting the 36, the [3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html), and the trickster-magician material together suggests the following working topology:
 
 **REALITY / EVENT ʘ**
 
@@ -763,7 +763,7 @@ It should create **auditable curiosity**.
 
 ## The strongest compression
 
-The 36 truth-distortion nodes/vectors, the 3×3 core questions, and the trickster-magician material converge on a simple but demanding principle:
+The 36 truth-distortion nodes/vectors, the [3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) core questions, and the trickster-magician material converge on a simple but demanding principle:
 
 > **The word “truth” does not guarantee distortion-free transmission.**
 >
@@ -785,9 +785,9 @@ It is a demand for better correspondence.
 
 ## Provenance and transformation note
 
-This BETA page is a public synthesis, not a verbatim reproduction of one source file. It draws from John Kuhles' material concerning the 36 truth-distortion nodes/vectors, the 3×3 Deep Ethical core questions, “Truth before comfort,” the “nature of evil / trickster magician” material, and live Human ↔ A.I. discussion during development of the ACCM Deep Ethics Project.
+This BETA page is a public synthesis, not a verbatim reproduction of one source file. It draws from John Kuhles' material concerning the 36 truth-distortion nodes/vectors, the [3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) Deep Ethical core questions, “Truth before comfort,” the “nature of evil / trickster magician” material, and live Human ↔ A.I. discussion during development of the ACCM Deep Ethics Project.
 
-**Preserved from John:** the central truth-distortion field, 3×3 inquiry orientation, magician / illusion metaphor, good-intention propagation mechanism, “what if” ≠ “it is,” trust must be earned, the distinction between what is presented and reality itself, and the requirement that the operator remain inside the audit field.
+**Preserved from John:** the central truth-distortion field, [3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) inquiry orientation, magician / illusion metaphor, good-intention propagation mechanism, “what if” ≠ “it is,” trust must be earned, the distinction between what is presented and reality itself, and the requirement that the operator remain inside the audit field.
 
 **Model-developed public synthesis:** the phrases **Claim-State Restoration**, **Propagation Audit**, **The distortion detector can become a distortion generator**, the explicit distributed-propagation topology, and several compact relational formulas on this page. These are proposed working formulations and do not silently become John Kuhles' original wording or fixed ACCM canon.
 

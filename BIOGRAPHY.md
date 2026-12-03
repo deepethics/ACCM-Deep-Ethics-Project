@@ -462,7 +462,7 @@ The older crystal analogy compares observable effects with their partly hidden g
 
 </div>
 
-The biographical relevance is the continuity between John's earlier public lectures, the 3×3 Deep Ethical Questions, and the proposed everyday self-audit interface. The questions can travel independently of their originator and become useful in human-to-human inquiry, including reciprocal scrutiny of institutions.
+The biographical relevance is the continuity between John's earlier public lectures, the [3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) Deep Ethical Questions, and the proposed everyday self-audit interface. The questions can travel independently of their originator and become useful in human-to-human inquiry, including reciprocal scrutiny of institutions.
 
 [Try the self-audit question generator and read the functional architecture]({{ '/NETWORK/ten-plus-one/#self-audit-button-2026-12-03' | relative_url }}) · [Dated correspondence — all eight John turns and selected GPT responses](https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/main/NETWORK/ten-plus-one/context/rosetta-stone-and-question-transfer-2026-12-03.md).
 

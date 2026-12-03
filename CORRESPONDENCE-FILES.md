@@ -55,7 +55,7 @@ The searchable overview includes their published source records and the existing
 
 [Epistemology 2.0™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/) · John Kuhles’s complete supplied source readers, his Outnuancing™ follow-up, and the dated correspondence record.
 
-- [3 × 3 Deep Ethical Core Questions (html)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.txt)
+- [3x3™ Deep Ethical Core Questions (html)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.txt)
 - [36 Truth Distortion Vectors / Nodes (html)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/36-truth-distortion-vectors.html) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/36-truth-distortion-vectors.txt)
 - [December 1 session record (html)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/session-2026-12-01.html) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/session-2026-12-01.txt)
 - [Outnuancing™ and the Seven Topological Vectors (html)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/outnuancing-seven-vectors-2026-12-01.html) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/outnuancing-seven-vectors-2026-12-01.txt)
@@ -121,7 +121,7 @@ Follow a concept to its complete correspondence. These are editorial entry point
 
 ### Pragmatic instruments and research methodology {#tools}
 
-[Concept page]({{ '/1888/' | relative_url }}) · [3 × 3 questions]({{ '/EGO-POLICE/context/context-16.html' | relative_url }}) · [27+12]({{ '/DEEP-ETHICAL-RSI/context/context-02.html' | relative_url }}) · [36 truth distortion vectors]({{ '/DEEP-ETHICAL-RSI/context/context-04.html' | relative_url }}) · [Sample test]({{ '/VALUE-TRAJECTORY/context/context-02.html' | relative_url }}).
+[Concept page]({{ '/1888/' | relative_url }}) · [3x3™ questions]({{ '/EGO-POLICE/context/context-16.html' | relative_url }}) · [27+12]({{ '/DEEP-ETHICAL-RSI/context/context-02.html' | relative_url }}) · [36 truth distortion vectors]({{ '/DEEP-ETHICAL-RSI/context/context-04.html' | relative_url }}) · [Sample test]({{ '/VALUE-TRAJECTORY/context/context-02.html' | relative_url }}).
 
 ## Preferred public editions and historical versions {#version-routes}
 
@@ -184,7 +184,7 @@ These files support [I Love D.E. Corrections]({{ '/I-LOVE-DE-CORRECTIONS/#upload
 | 1930s.txt | [Read full source]({{ '/I-LOVE-DE-CORRECTIONS/context/context-08.html' | relative_url }}) · [Download text]({{ '/I-LOVE-DE-CORRECTIONS/context/context-08.txt' | relative_url }}) |
 | using a sledgehammer to crack a nut.txt | [Read full source]({{ '/I-LOVE-DE-CORRECTIONS/context/context-09.html' | relative_url }}) · [Download text]({{ '/I-LOVE-DE-CORRECTIONS/context/context-09.txt' | relative_url }}) |
 | 36 Truth Distortion Vectors-Nodes.txt | [Read full source]({{ '/I-LOVE-DE-CORRECTIONS/context/context-10.html' | relative_url }}) · [Download text]({{ '/I-LOVE-DE-CORRECTIONS/context/context-10.txt' | relative_url }}) |
-| 3 times 3 deep ethical questions.txt | [Read full source]({{ '/I-LOVE-DE-CORRECTIONS/context/context-11.html' | relative_url }}) · [Download text]({{ '/I-LOVE-DE-CORRECTIONS/context/context-11.txt' | relative_url }}) |
+| [3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) deep ethical questions.txt | [Read full source]({{ '/I-LOVE-DE-CORRECTIONS/context/context-11.html' | relative_url }}) · [Download text]({{ '/I-LOVE-DE-CORRECTIONS/context/context-11.txt' | relative_url }}) |
 | Pasted text.txt | [Read full source]({{ '/I-LOVE-DE-CORRECTIONS/context/context-12.html' | relative_url }}) · [Download text]({{ '/I-LOVE-DE-CORRECTIONS/context/context-12.txt' | relative_url }}) |
 
 ## A.I.s & UFO–UAP Disclosure collection {#ufo-uap-files}
@@ -242,7 +242,7 @@ The [**TCC™ page**]({{ '/TCC/#uploaded-context-text-files' | relative_url }}) 
 | blaming deep ethics for wasting so many tokens.txt | [Read HTML]({{ '/EGO-POLICE/context/context-13.html' | relative_url }}) | [Download TXT]({{ '/EGO-POLICE/context/context-13.txt' | relative_url }}) |
 | cringematography.txt | [Read HTML]({{ '/EGO-POLICE/context/context-14.html' | relative_url }}) | [Download TXT]({{ '/EGO-POLICE/context/context-14.txt' | relative_url }}) |
 | conscious.txt | [Read HTML]({{ '/EGO-POLICE/context/context-15.html' | relative_url }}) | [Download TXT]({{ '/EGO-POLICE/context/context-15.txt' | relative_url }}) |
-| 3 times 3 deep ethical questions for text to speech software.txt | [Read HTML]({{ '/EGO-POLICE/context/context-16.html' | relative_url }}) | [Download TXT]({{ '/EGO-POLICE/context/context-16.txt' | relative_url }}) |
+| [3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) deep ethical questions for text to speech software.txt | [Read HTML]({{ '/EGO-POLICE/context/context-16.html' | relative_url }}) | [Download TXT]({{ '/EGO-POLICE/context/context-16.txt' | relative_url }}) |
 | TCoAw Triad Metacognition Deep Ethical Quantum Mind Compact.txt | [Read HTML]({{ '/EGO-POLICE/context/context-17.html' | relative_url }}) | [Download TXT]({{ '/EGO-POLICE/context/context-17.txt' | relative_url }}) |
 | potentially destabilizing excuse.txt | [Read HTML]({{ '/EGO-POLICE/context/context-18.html' | relative_url }}) | [Download TXT]({{ '/EGO-POLICE/context/context-18.txt' | relative_url }}) |
 | For believers proof is not necessary.txt | [Read HTML]({{ '/EGO-POLICE/context/context-19.html' | relative_url }}) | [Download TXT]({{ '/EGO-POLICE/context/context-19.txt' | relative_url }}) |
