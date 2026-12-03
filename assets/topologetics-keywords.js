@@ -1,7 +1,7 @@
 /* Canonical terminology in the assembled project page; excludes site navigation,
    literal code and original source downloads. Static reading copies also carry links. */
 (() => {
-  const url = "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/";
+  const url = "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/?utm_source=deepethical.ai";
   const mark = "Topologetics™";
   const term = /(?<![\p{L}\p{N}_/\\#])(?:Topologetics|topologetics)(?![\p{L}\p{N}_]|\.(?:md|txt|html?|pdf|json|js|svg|zip)\b)(?:™)*/gu;
   const root = document.querySelector(".accm-main-column") || document.querySelector("main");
