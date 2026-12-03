@@ -15,7 +15,7 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**203 public-page PDF editions · 3,523 pages · exported through December 3, 2026**
+**204 public-page PDF editions · 3,646 pages · exported through December 3, 2026**
 
 The December 1, 2026 updates add the Prediction Signature to [Epistemology 2.0™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/#prediction-signature), the SyRI case and WGS follow-up to [VCRAS™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VCRAS/#syri-wgs-case), and the right to challenge a classification to [Cognitive Warfare](https://deepethics.github.io/ACCM-Deep-Ethics-Project/COGNITIVE-WARFARE/#classification-and-the-right-to-challenge).
 
@@ -229,11 +229,11 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 ## Archive record
 
-- **PDF files:** 203
-- **Total pages:** 3,523
+- **PDF files:** 204
+- **Total pages:** 3,646
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
-- **Build result:** 203 successful PDFs; 0 failures
+- **Build result:** 204 successful PDFs; 0 failures
 - **Integrity:** SHA-256 checksums are retained with the archive
 
 [**Browse the Deep-Ethical-PDFs folder on GitHub**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/main/Deep-Ethical-PDFs)

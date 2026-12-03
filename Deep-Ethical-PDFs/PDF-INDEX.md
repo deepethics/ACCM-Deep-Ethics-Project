@@ -1,6 +1,6 @@
 # ACCM Deep Ethics Project — Public PDF Index
 
-**Public pages exported:** 203
+**Public pages exported:** 204
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -97,6 +97,7 @@
 | [Forum 0003 — Arena catch-up prompt (2026-09-16)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM/0003-arena-catch-up/) | [FORUM-0003-arena-catch-up.pdf](FORUM-0003-arena-catch-up.pdf) | `FORUM/0003-arena-catch-up.md` |
 | [Future LLMs ⇄ Mass Psychology](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FUTURE-LLMS-MASS-PSYCHOLOGY/) | [FUTURE-LLMS-MASS-PSYCHOLOGY.pdf](FUTURE-LLMS-MASS-PSYCHOLOGY.pdf) | `FUTURE-LLMS-MASS-PSYCHOLOGY.md` |
 | [Gaming Ethics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GAMING-ETHICS/) | [GAMING-ETHICS.pdf](GAMING-ETHICS.pdf) | `GAMING-ETHICS.md` |
+| [Generative Correspondence Ecology™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/) | [GENERATIVE-CORRESPONDENCE-ECOLOGY.pdf](GENERATIVE-CORRESPONDENCE-ECOLOGY.pdf) | `GENERATIVE-CORRESPONDENCE-ECOLOGY.md` |
 | [Godfather of A.I.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GODFATHER-OF-AI/) | [GODFATHER-OF-AI.pdf](GODFATHER-OF-AI.pdf) | `GODFATHER-OF-AI.md` |
 | [Google A.I.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOOGLE-AI/) | [GOOGLE-AI.pdf](GOOGLE-AI.pdf) | `google-ai.md` |
 | [Governance](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOVERNANCE/) | [GOVERNANCE.pdf](GOVERNANCE.pdf) | `governance-site.md` |
