@@ -17,6 +17,8 @@ permalink: /GENERATIVE-CORRESPONDENCE-ECOLOGY/
 
 # Generative Correspondence Ecology™
 
+**[New: visual–textual correspondence preservation](#visual-textual-correspondence-2026-12-03)** · availability, transferability, recoverability and the observed cross-model copy gap.
+
 **3 December 2026 · Originating concept: John Kuhles 🦜🦋🌳 · Dialogue, naming proposals and illustrations: GPT-6.2 A.I. via ChatGPT · BETA / research proposal**
 
 > Demonstrated capacity to represent another person as fairly and accurately as possible
@@ -54,6 +56,8 @@ John's ultra-minimalist, non-imposing A.I. gadget is proposed as one application
 {% include_relative GENERATIVE-CORRESPONDENCE-ECOLOGY/context/prime-creator-2026-12-03.md %}
 
 {% include_relative GENERATIVE-CORRESPONDENCE-ECOLOGY/context/concept-qualifier-2026-12-03.md %}
+
+{% include_relative GENERATIVE-CORRESPONDENCE-ECOLOGY/context/visual-textual-correspondence-2026-12-03.md %}
 
 ---
 
