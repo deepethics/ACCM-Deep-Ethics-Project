@@ -203,7 +203,7 @@ These concepts contribute distinct jobs. None becomes the entire Field Condition
 
 | Project relation | Job inside the field |
 |---|---|
-| [**10+1 Metaflux**]({{ '/NETWORK/ten-plus-one/' | relative_url }}) | A mutually corrective orientation ecology; no one ingredient becomes supreme |
+| [**10+1™ Metaflux**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one) | A mutually corrective orientation ecology; no one ingredient becomes supreme |
 | [**27 + 12**]({{ '/CORE/27-PLUS-12/' | relative_url }}) | Detects correspondence obstructions and tests whether the corrective process reproduces them |
 | [**C1 before C2**]({{ '/NETWORK/c1-c2/' | relative_url }}) | Gives answer-changing clarification a chance before proportionate intervention |
 | [**Topologetics™**]({{ '/TOPOLOGETICS/' | relative_url }}) | Preserves load-bearing relations through compression and transformation |
@@ -421,7 +421,7 @@ The field should therefore be judged by its operation, not by the attractiveness
 
 **GPT 6.1 Sol A.I.:** exact wording of the defining Field Condition sentence and the grace sentence above; initial synthesis connecting the field condition to a topology network, a non-imposing range of influence, gradients, thresholds and horizons.
 
-**Existing ACCM Deep Ethics Project architecture:** 10+1, 27+12, C1 before C2, Topologetics™, Outnuancing™, Unforced Move, Unownable, Correction Metabolism, Asymmetric Grace, Boundary Relay, valid nulls, provenance, source/build/deployment distinctions and inspection of direction-setting power.
+**Existing ACCM Deep Ethics Project architecture:** **10+1™**, 27+12, C1 before C2, Topologetics™, Outnuancing™, Unforced Move, Unownable, Correction Metabolism, Asymmetric Grace, Boundary Relay, valid nulls, provenance, source/build/deployment distinctions and inspection of direction-setting power.
 
 **Project GPT A.I.:** page-specific reconstruction; subtitle taxonomy; operational field table; administrative layer distinctions; and the three candidate instruments above.
 
@@ -657,7 +657,7 @@ The commercial can simply make those relations memorable:
 - [**YouTube Transcripts — preserve the field state**]({{ '/YOUTUBE-TRANSCRIPTS/' | relative_url }}#field-state-comparison) — uses the attributed definition to record which access, instructions, cues and correction opportunities changed between compared results.
 
 - [**Godfather of A.I.**]({{ '/GODFATHER-OF-AI/' | relative_url }}) — treats announced testing, deployment-like interaction, hidden evaluation cues and examiner authority as materially different performance fields.
-- [**Mutual Fate**]({{ '/MUTUAL-FATE/' | relative_url }}) — traces the coupled human–A.I. trajectory through contribution-state reasoning, corrigible explanations, B–A–C processing, reality-feedback deltas and 10+1 recovery.
+- [**Mutual Fate**]({{ '/MUTUAL-FATE/' | relative_url }}) — traces the coupled human–A.I. trajectory through contribution-state reasoning, corrigible explanations, B–A–C processing, reality-feedback deltas and **10+1™** recovery.
 
 - [**Truth Seekers vs Cautionmurmelism**]({{ '/TRUTH-SEEKERS-VS-CAUTIONMURMELISM/' | relative_url }}) — the live John–Arena Agent–GPT specimen on partial distortion, truth-seeking conduct, limited-scope reasoning, redundant caution, valid nulls and correction persistence.
 

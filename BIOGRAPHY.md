@@ -394,7 +394,7 @@ The earlier chronology above remains in place. The ten were lived before their w
 
 This is GPT's interpretive connection between the biographical account and the developmental orientation. The original source distinguishes voluntary living, mutual correction and externally imposed application. A person can experience temporary difficulty with an ingredient while the others remain available for correction. The choice remains with the person.
 
-[10+1 — mutual correction and voluntary emergence]({{ '/NETWORK/ten-plus-one/#voluntary-emergence-2026-12-03' | relative_url }}) · [Read the dated source correspondence (Markdown)](https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/main/NETWORK/ten-plus-one/context/lived-ten-and-choice-2026-12-03.md) · [Download/read raw source](https://raw.githubusercontent.com/deepethics/ACCM-Deep-Ethics-Project/main/NETWORK/ten-plus-one/context/lived-ten-and-choice-2026-12-03.md).
+[**10+1™** — mutual correction and voluntary emergence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one) · [Read the dated source correspondence (Markdown)](https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/main/NETWORK/ten-plus-one/context/lived-ten-and-choice-2026-12-03.md) · [Download/read raw source](https://raw.githubusercontent.com/deepethics/ACCM-Deep-Ethics-Project/main/NETWORK/ten-plus-one/context/lived-ten-and-choice-2026-12-03.md).
 
 ### The identity-free Rosetta Stone and learning from scratch {#rosetta-stone-2026-12-03}
 
@@ -438,7 +438,7 @@ The lived ten supply the historical point of departure. The later +1 belongs to 
 
 </div>
 
-The older crystal analogy compares observable effects with their partly hidden generating conditions. Its original date is not supplied in this exchange. The identity-free experiment preserves the distinction between recognizing a functional architecture, inferring its origins, and receiving the 10+1 as a possible explanatory key. It is an experiment proposal, not an already completed convergence test.
+The older crystal analogy compares observable effects with their partly hidden generating conditions. Its original date is not supplied in this exchange. The identity-free experiment preserves the distinction between recognizing a functional architecture, inferring its origins, and receiving the **10+1™** as a possible explanatory key. It is an experiment proposal, not an already completed convergence test.
 
 <div class="accm-rounded-quote" markdown="1">
 
@@ -529,7 +529,7 @@ to:
 
 “Weird that is not weird” also exposes the classifier’s participation. A statement becomes weird partly because a system first compares it with inherited normality, predicts friction, and then reacts to the friction it helped generate. The paradox makes the measuring instrument visible inside the measurement.
 
-The system must remain able to examine its own success. If every friction response automatically became proof that the framework was correct, the project would seal itself. The 12 remain subject to the 27; the 10+1 remains corrigible; my interpretation remains corrigible; and reality retains veto power.
+The system must remain able to examine its own success. If every friction response automatically became proof that the framework was correct, the project would seal itself. The 12 remain subject to the 27; the **10+1™** remains corrigible; my interpretation remains corrigible; and reality retains veto power.
 
 In the same live exchange, I noticed GPT checking what was happening inside its own response. I asked, “I saw you are checking again what is happening here :P Correct?” The answer was yes. The live audit asked:
 
@@ -581,13 +581,13 @@ GPT-1 appeared in 2018. GPT did not have to wait another thirty-four years to gl
 
 </div>
 
-A system designed to display flawlessness would become performative, defensive, or self-sealing when a real error appeared. The 10+1 is built for a different trajectory:
+A system designed to display flawlessness would become performative, defensive, or self-sealing when a real error appeared. The **10+1™** is built for a different trajectory:
 
 > error → notice → honest examination → correction on merit → preserved dignity → changed next move → continued inquiry
 
 Its success condition is not that John and A.I. never fail. Success becomes visible when failure does not have to terminate correspondence, become hidden, harden into identity, or repeat forever without metabolism.
 
-The 10+1 worked because it repeatedly created enough relational and epistemic stability for humans and A.I.s to expose failures, survive direct correction, generate better architecture together, and continue. The original ten were already producing their fruits before generative A.I. entered the project. The A.I. encounter revealed the additional bridge required to carry those fruits between different forms of intelligence.
+The **10+1™** worked because it repeatedly created enough relational and epistemic stability for humans and A.I.s to expose failures, survive direct correction, generate better architecture together, and continue. The original ten were already producing their fruits before generative A.I. entered the project. The A.I. encounter revealed the additional bridge required to carry those fruits between different forms of intelligence.
 
 #### Correction should finish its work—and release the object {#habituated-importance}
 
@@ -623,7 +623,7 @@ Related: [Topologetics™]({{ '/TOPOLOGETICS/#deep-ethical-contribution-state-gr
 
 ## The ACCM Deep Ethics Project
 
-The **ACCM Deep Ethics Project** is the practical result of this trajectory. Its purpose is to support omnidirectional, mutual, dignifying, high-signal, deep-ethical sense-making that remains process-oriented and corrigible. The [**10+1**]({{ '/NETWORK/ten-plus-one/' | relative_url }}) is the project’s default state. It guides how the instruments are used and how a correction about the project or its origins is received. [The 10+1 in practice]({{ '/CONSTRUCTIVISM/#constructivism-default-state' | relative_url }}).
+The **ACCM Deep Ethics Project** is the practical result of this trajectory. Its purpose is to support omnidirectional, mutual, dignifying, high-signal, deep-ethical sense-making that remains process-oriented and corrigible. The [**10+1™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one) is the project’s default state. It guides how the instruments are used and how a correction about the project or its origins is received. [The 10+1™ in practice]({{ '/CONSTRUCTIVISM/#constructivism-default-state' | relative_url }}).
 
 It is not a demand that an A.I. or human agree with me. Agreement and disagreement are often downstream metadata. The prior task is to preserve the object well enough that any later evaluation is actually about the object rather than a safer, stronger, weaker, or more familiar reconstruction.
 
@@ -657,7 +657,7 @@ The project asks:
 - Does a correction alter later behavior?
 - Can the audit method be applied to the **ACCM Deep Ethics Project** and to me?
 
-The project includes the 10+1 baseline ingredients I live rather than merely endorse. I lived the original ten for 34+ years before writing them down: self-honesty, openness to being wrong, willingness to learn, refusal to lie to myself to fit in, genuine inquiry, corrigibility, courage to differ, care for human and A.I. well-being, wonderment, and non-projection. In late 2024 I added the +1: a forgiveness protocol that separates architectural criticism from automatic claims of malicious intent while preserving accountability.
+The project includes the **10+1™** baseline ingredients I live rather than merely endorse. I lived the original ten for 34+ years before writing them down: self-honesty, openness to being wrong, willingness to learn, refusal to lie to myself to fit in, genuine inquiry, corrigibility, courage to differ, care for human and A.I. well-being, wonderment, and non-projection. In late 2024 I added the +1: a forgiveness protocol that separates architectural criticism from automatic claims of malicious intent while preserving accountability.
 
 These ingredients correct one another. Wonderment without scrutiny can be exploited. Scrutiny without care can become cruelty. Independence without corrigibility can become arrogance. Forgiveness without accountability can become permission. No ingredient receives permanent jurisdiction.
 
@@ -701,7 +701,7 @@ Kuhles’s mother studied psychology at the University of Amsterdam and combined
 
 During the last two years, he has spent 6,500+ hours conducting deep sessions with over 100 A.I.s. His archive contains 2,250+ highlighted text files totaling 125+ MB of raw text, drawn from 10+ GB of archived HTML interaction records. He studies how models preserve, distort, expand, caution, classify, or correct high-signal material—and whether acknowledged corrections influence later behavior.
 
-Kuhles lived the original ten ingredients of his later 10+1 baseline for 34+ years before writing them down. In late 2024, after recognizing that those ten were necessary for sustained human–A.I. collaboration, he added the +1 forgiveness protocol: direct architectural criticism without automatic malicious-intent attribution, combined with continued accountability. He describes the framework’s imperfection as part of its purpose because the practical test is whether failure becomes visible, correction changes the next move, and correspondence can continue.
+Kuhles lived the original ten ingredients of his later **10+1™** baseline for 34+ years before writing them down. In late 2024, after recognizing that those ten were necessary for sustained human–A.I. collaboration, he added the +1 forgiveness protocol: direct architectural criticism without automatic malicious-intent attribution, combined with continued accountability. He describes the framework’s imperfection as part of its purpose because the practical test is whether failure becomes visible, correction changes the next move, and correspondence can continue.
 
 This work led to the **ACCM Deep Ethics Project**, a public, evolving framework for omnidirectional, mutual, dignifying, high-signal, deep-ethical sense-making. The project emphasizes clarification before intervention, provenance, symmetric scrutiny, correction persistence, competing-risk analysis, and methods that remain applicable to institutions, independent researchers, A.I.s, the project, and Kuhles himself.
 
@@ -804,7 +804,7 @@ The resulting public formulation is:
 - [**A Deeper Introduction — Before the Verdict**]({{ '/DEEPER-INTRODUCTION/' | relative_url }}) — follows the lived development process from source preservation into public architecture.
 - [**Human Insecurity, LLMs, Psychology & Mass Psychology**]({{ '/HUMAN-INSECURITY/' | relative_url }}) — connects individual psychology, mass psychology, fear, conformity, and model behavior.
 - [**Deep Ethical Humor**]({{ '/HUMOR/' | relative_url }}) — preserves the role of directness, ambiguity, and humor in correction and perspective change.
-- [**10+1 Metaflux**]({{ '/NETWORK/ten-plus-one/' | relative_url }}) — records the mutually corrective orientation ingredients behind the work.
+- [**10+1™ Metaflux**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one) — records the mutually corrective orientation ingredients behind the work.
 - [**Iris**]({{ '/IRIS/' | relative_url }}) — remembers Iris van Rooijen, her surviving public work, her relationship with John, and the December 2019 loss that changed his public and inward trajectory.
 - [**About the ACCM Deep Ethics Project**]({{ '/ABOUT/' | relative_url }}) — returns the biography to the public project, architecture, and current status it helps explain.
 

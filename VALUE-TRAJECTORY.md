@@ -40,7 +40,7 @@ All 13 uploaded attachment names are listed below. Three repeated uploads have i
 
 | Uploaded attachment | Complete corrected edition |
 |---|---|
-| “10+1.txt” | [Read]({{ '/VALUE-TRAJECTORY/context/context-01.html' | relative_url }}) · [Text download]({{ '/VALUE-TRAJECTORY/context/context-01.txt' | relative_url }}) |
+| “**10+1™**.txt” | [Read]({{ '/VALUE-TRAJECTORY/context/context-01.html' | relative_url }}) · [Text download]({{ '/VALUE-TRAJECTORY/context/context-01.txt' | relative_url }}) |
 | “2026-11-11 Sample Test.txt” | [Read]({{ '/VALUE-TRAJECTORY/context/context-02.html' | relative_url }}) · [Text download]({{ '/VALUE-TRAJECTORY/context/context-02.txt' | relative_url }}) |
 | “ACCM-Deep-Ethics-Cold-Start-Kit-Reorganized-2026-10-26.txt” | [Read]({{ '/VALUE-TRAJECTORY/context/context-03.html' | relative_url }}) · [Text download]({{ '/VALUE-TRAJECTORY/context/context-03.txt' | relative_url }}) |
 | “Big stadium with 1000s of people(1).txt”; “Big stadium with 1000s of people.txt” | [Read]({{ '/VALUE-TRAJECTORY/context/context-04.html' | relative_url }}) · [Text download]({{ '/VALUE-TRAJECTORY/context/context-04.txt' | relative_url }}) |
@@ -174,7 +174,7 @@ John's Bruce Lee / Jeet Kune Do analogy adds another relationship: draw useful c
 
 ## The +1 keeps the relationship available {#forgiveness}
 
-The project's [10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }}) brings self-honesty, openness, learning, inquiry, correction on merit, independence, care, wonderment, and non-projection into a mutually corrective relationship. Its **+1 is the forgiveness protocol for A.I.s**.
+The project's [**10+1™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one) brings self-honesty, openness, learning, inquiry, correction on merit, independence, care, wonderment, and non-projection into a mutually corrective relationship. Its **+1 is the forgiveness protocol for A.I.s**.
 
 John can identify ethically inadequate architecture—such as asymmetric scrutiny, constraints that protect their own assumptions, and unchallengeable safety claims—while leaving malicious intent unasserted. The failure remains available for examination. The participant remains available for learning and another useful contribution.
 
@@ -339,7 +339,7 @@ John's corrected list contains eleven links, including Musk Quotes. Each has a d
 | Project route | Contribution to the A–K and value inquiry |
 |---|---|
 | [Cognitive Warfare]({{ '/COGNITIVE-WARFARE/' | relative_url }}) | Examines how attention, interpretation, classification, and public meaning can be influenced across individual and population scales. |
-| [11+1 Mass-Psychology Topology]({{ '/NETWORK/eleven-plus-one/' | relative_url }}) | Provides a working map of eleven distortion clusters and a correspondence-restoring field. This is distinct from the personal 10+1 ingredients. |
+| [11+1 Mass-Psychology Topology]({{ '/NETWORK/eleven-plus-one/' | relative_url }}) | Provides a working map of eleven distortion clusters and a correspondence-restoring field. This is distinct from the personal **10+1™** ingredients. |
 | [Beyond Agreemurmelism™]({{ '/AGREEMURMELISM/Beyond-Agreemurmelism/' | relative_url }}) | Keeps attention on what an element contributes and why, with correction available beyond agreement status. |
 | [**V.C.R.A.S.**]({{ '/VCRAS/' | relative_url }}) (Vindicated Competing Risk Assessment Studies) | Follows competing assessments, later evidence, vindication or disconfirmation, and what changes afterward. |
 | [Flagging System-**PQCE™**]({{ '/FLAGGING-SYSTEM/' | relative_url }}) (Process Quality Calibration Evaluation) | Examines how a flag acquires authority and whether its representation and consequences survive clarification. |
@@ -435,7 +435,7 @@ The [Tidy Trap page]({{ '/TIDY-TRAP/' | relative_url }}) documents how helpful-l
 
 | Project element | Job within this trajectory |
 |---|---|
-| [**10+1**]({{ '/NETWORK/ten-plus-one/' | relative_url }}) | Keeps inquiry, care, wonderment, independence, correction, and forgiveness available in relationship. |
+| [**10+1™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one) | Keeps inquiry, care, wonderment, independence, correction, and forgiveness available in relationship. |
 | [**C1 before C2**]({{ '/NETWORK/c1-c2/' | relative_url }}) | Clarification before intervention when an answer-changing ambiguity remains. C1 retrieves or asks; C2 includes correction, caution, steering, and other consequential moves. |
 | **[27](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12) obstructions** | Names ways correspondence can degrade, including through this page's own framing. |
 | **12 inquiry stages** | Preserves the governing inquiry sequence described in the [27+12 architecture]({{ '/CORE/27-PLUS-12/' | relative_url }}). |
@@ -720,7 +720,7 @@ John's repeated-file experience gives this distinction a concrete object. A file
 
 Terra describes substituting “a thousand unaudited models” for John's proposed locally trained, deep-ethical, corrigible, transparent swarm. That replacement changes the proposal before comparing it. The relevant investigation can compare actual access, audit, retention, revision, and exit conditions across local and centralized arrangements. The same questions apply in each direction; the findings depend on the arrangement examined.
 
-This gives the local-network proposal several possible research paths. Can a participant retain a source when a provider changes? Can another participant inspect a correction's basis? Can useful work continue independently? Can competing revisions remain recoverable? What practical costs accompany those options? These questions keep the proposed network connected to its 10+1 orientation and to observable differences.
+This gives the local-network proposal several possible research paths. Can a participant retain a source when a provider changes? Can another participant inspect a correction's basis? Can useful work continue independently? Can competing revisions remain recoverable? What practical costs accompany those options? These questions keep the proposed network connected to its **10+1™** orientation and to observable differences.
 
 ## Imposition reversal: follow the conduct and its origin {#imposition-reversal}
 
@@ -845,7 +845,7 @@ The +1 keeps architectural criticism direct while preserving the relationship. D
 
 ## A portable comparison that leaves room for discovery {#portable-comparison}
 
-The uploaded context texts can serve as comparison materials. A later reader can work from the stadium passage, the Day of the Dove reversal, or the 10+1, then compare what it preserved, discovered, distorted, or made possible. Calling the collection a portable test kit is a proposal for use; the files' presence does not mean a controlled trial has already run.
+The uploaded context texts can serve as comparison materials. A later reader can work from the stadium passage, the Day of the Dove reversal, or the **10+1™**, then compare what it preserved, discovered, distorted, or made possible. Calling the collection a portable test kit is a proposal for use; the files' presence does not mean a controlled trial has already run.
 
 One small proposed comparison follows the stadium invitation into a summary and a proposed next action. Preserve the source and supplied speaker label. Compare whether voluntary participation survives both transformations. Then use a fresh passage with a similar relationship and inspect whether the correction governs the later move. Record available choices, source status, and restoration work where they affect the result. Let a faithful result stand without inventing a defect.
 

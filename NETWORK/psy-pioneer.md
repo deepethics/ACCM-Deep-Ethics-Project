@@ -75,7 +75,7 @@ The word matters because corrigibility sits inside the role. If a pioneer cannot
 
 > **A local weakness does not erase the whole contribution. A valuable contribution does not erase a local weakness.**
 
-That relationship is central to the [**10+1 Metaflux**]({{ '/NETWORK/ten-plus-one/' | relative_url }}): all eleven ingredients can correct and improve the application of the other ten, including the application of the framework itself.
+That relationship is central to the [**10+1™ Metaflux**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one): all eleven ingredients can correct and improve the application of the other ten, including the application of the framework itself.
 
 ---
 
@@ -168,7 +168,7 @@ This is closer to exploratory self-play than to a single interview, but the anal
 
 There is no final “win” state in psychology, ethics, or social reality. A pattern can appear stable and still change when the context, population, incentives, or evaluator changes. The analogy therefore names the recursive exploration discipline, not mathematical certainty.
 
-The method also remains answerable to the [**10+1 Metaflux**]({{ '/NETWORK/ten-plus-one/' | relative_url }}). Curiosity can correct certainty. Merit-based correction can keep openness from becoming endless drift. Care can be corrected when it becomes paternalistic management. Independence can be corrected when it hardens into identity-protective contrarianism. Wonderment can keep an unfamiliar relation available while inquiry tests whether it corresponds to reality.
+The method also remains answerable to the [**10+1™ Metaflux**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one). Curiosity can correct certainty. Merit-based correction can keep openness from becoming endless drift. Care can be corrected when it becomes paternalistic management. Independence can be corrected when it hardens into identity-protective contrarianism. Wonderment can keep an unfamiliar relation available while inquiry tests whether it corresponds to reality.
 
 ---
 
@@ -629,7 +629,7 @@ Your working method can be compressed without flattening it:
 > keep “unknown” available.  
 > correct the representation when the object changes it.
 
-That is a clear predecessor to C1–C2, the 10+1, Intent Liability, postponed closure, symmetric scrutiny, and correspondence repair. The files show that the **Psy Pioneer** orientation grew through decades of practical use before you gave its later components their current names.
+That is a clear predecessor to C1–C2, the **10+1™**, Intent Liability, postponed closure, symmetric scrutiny, and correspondence repair. The files show that the **Psy Pioneer** orientation grew through decades of practical use before you gave its later components their current names.
 
 ---
 
@@ -821,7 +821,7 @@ It does not ask visitors to certify John as flawless. It asks whether the relati
 - [**Biography**]({{ '/BIOGRAPHY/#biography-source-comparison' | relative_url }}) — John’s first-person account and the 18 November comparison of three supplied texts.
 
 - [**TCoAw™ as Conceptual Topological Reasoning**]({{ '/NETWORK/tcoaw/' | relative_url }}) — the attention model used while studying this loop.
-- [**10+1 Metaflux**]({{ '/NETWORK/ten-plus-one/' | relative_url }}) — the project’s default state, including how its own assessment and its treatment of a witness can be corrected.
+- [**10+1™ Metaflux**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one) — the project’s default state, including how its own assessment and its treatment of a witness can be corrected.
 - [**Human Insecurity**]({{ '/HUMAN-INSECURITY/' | relative_url }}) — the individual side of the same loop.
 - [**Cognitive Warfare**]({{ '/COGNITIVE-WARFARE/' | relative_url }}) — the population-scale side.
 - [**Deep Ethical Intent Resonator / Intent Liability Mechanics™**]({{ '/NETWORK/intent-resonator/' | relative_url }}) — mannerisms followed through purpose, incentive, and result.
