@@ -17,6 +17,8 @@ permalink: /GENERATIVE-CORRESPONDENCE-ECOLOGY/
 
 # Generative Correspondence Ecology™
 
+**Latest continuation:** [Conceptual brainstorming and the developing Field Condition](#field-condition-development-2026-12-03) · [ʘ∞ΔR™ — source continuity, uncertainty, delta and recovery](#canon-uncertainty-generative-ecology-2026-12-03).
+
 **Further developments, 3 December 2026:** [Cross-model correction and generative correspondence](#cross-model-continuation-2026-12-03) · [ACCM Deep Ethics Project Lite™](#lite-architecture-2026-12-03) · [Substrate-independent correspondence scores](#inter-intelligence-scores-2026-12-03) · [Released discovery capacity](#released-discovery-capacity-2026-12-03).
 
 **[New: visual–textual correspondence preservation](#visual-textual-correspondence-2026-12-03)** · availability, transferability, recoverability and the observed cross-model copy gap.
@@ -62,6 +64,8 @@ John's ultra-minimalist, non-imposing A.I. gadget is proposed as one application
 {% include_relative GENERATIVE-CORRESPONDENCE-ECOLOGY/context/visual-textual-correspondence-2026-12-03.md %}
 
 {% include_relative GENERATIVE-CORRESPONDENCE-ECOLOGY/context/lite-and-cross-model-2026-12-03.md %}
+
+{% include_relative GENERATIVE-CORRESPONDENCE-ECOLOGY/context/field-condition-and-canon-2026-12-03.md %}
 
 ---
 
