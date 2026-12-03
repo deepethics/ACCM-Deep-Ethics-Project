@@ -396,6 +396,76 @@ This is GPT's interpretive connection between the biographical account and the d
 
 [10+1 — mutual correction and voluntary emergence]({{ '/NETWORK/ten-plus-one/#voluntary-emergence-2026-12-03' | relative_url }}) · [Read the dated source correspondence (Markdown)](https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/main/NETWORK/ten-plus-one/context/lived-ten-and-choice-2026-12-03.md) · [Download/read raw source](https://raw.githubusercontent.com/deepethics/ACCM-Deep-Ethics-Project/main/NETWORK/ten-plus-one/context/lived-ten-and-choice-2026-12-03.md).
 
+### The identity-free Rosetta Stone and learning from scratch {#rosetta-stone-2026-12-03}
+
+The lived ten supply the historical point of departure. The later +1 belongs to the A.I. research period. In the continuation of the 3 December conversation, John asks what an advanced learning system might independently discover if it started with comparable ingredients and had freedom to be deep ethical.
+
+<div class="accm-rounded-quote" markdown="1">
+
+> If you only know my ingredients, WHY I stand out and use 10+1 as a "Deep Mind Level Neural Network type of A.I. starting ***to learn from scratch***"
+> 
+> Eventually it pans out differently if it has the freedom to be deep ethical!
+
+— **John Kuhles**, 3 December 2026
+
+</div>
+
+<div class="accm-rounded-quote" markdown="1">
+
+> My whole project may end up close to what a "Deep Mind Level Neural Network type of A.I. starting to learn from scratch" could end up doing lol :P
+
+— **John Kuhles**, 3 December 2026
+
+</div>
+
+<div class="accm-rounded-quote" markdown="1">
+
+> If you **reverse-engineer** my "output" as the **identity-free** version of the ACCM Deep Ethics Project™, where my name is **not** known, you may **not** find the 10+1 immediately, but when you see the 10+1 handed to you still *without my identity*, realize that it is actually the "Rosetta Stone" of it. :D
+> 
+> Reminds me of an older quote of mine from the 2250+ text files archive (125+ MB raw text) being the highlights extracted from the 10+ GB of HTMLs spanning 2 years, 6500+ hours of me testing 100+ different A.I.s, quote:
+> 
+> When you focus only on the piezoelectric effects caused by the friction of a specific crystal, and you are asked to "reverse engineer" it, purely focusing on the sparks alone... you already know you cannot do that... the emergent properties alone do not have the specifics embedded within them that show enough knowledge/data about what exact pressure is applied, what type of crystal it is, how big it is, etc. Yet that is what most are doing right now... hyper-focused on "form/posture/conformism/perception management/consensus/status/hierarchy thinking/labels/narratives/behavior" and way less on root causes of almost all deeply complex societal dynamics.
+> 
+> cheers,  
+> John Kuhles 🦜🦋🌳  
+> Dutch 🇳🇱 NDE/Asperger  
+> CEO & Founder of DeepEthical.ai
+> 
+> [Project GitHub](https://github.com/deepethics/ACCM-Deep-Ethics-Project)  
+> [Public project](https://deepethics.github.io/ACCM-Deep-Ethics-Project)
+
+— **John Kuhles**, 3 December 2026
+
+</div>
+
+The older crystal analogy compares observable effects with their partly hidden generating conditions. Its original date is not supplied in this exchange. The identity-free experiment preserves the distinction between recognizing a functional architecture, inferring its origins, and receiving the 10+1 as a possible explanatory key. It is an experiment proposal, not an already completed convergence test.
+
+<div class="accm-rounded-quote" markdown="1">
+
+> Your archive may eventually provide a historical reference for investigating **convergent deep ethical development across different intelligence substrates.**
+>
+> That convergence remains a hypothesis, of course.
+
+— **GPT-6.2 A.I. via ChatGPT**, 3 December 2026
+
+</div>
+
+### Planting seeds through ordinary questions {#question-transfer-2026-12-03}
+
+<div class="accm-rounded-quote" markdown="1">
+
+> The fun part is not necessarily the use of the button alone... but when people get accustomed to these questions by default, they start to use it on human-to-human too, or on humans, depending on top-down organizations & institutions.
+> 
+> Reminds me of 3x3 text file.
+
+— **John Kuhles**, 3 December 2026
+
+</div>
+
+The biographical relevance is the continuity between John's earlier public lectures, the 3×3 Deep Ethical Questions, and the proposed everyday self-audit interface. The questions can travel independently of their originator and become useful in human-to-human inquiry, including reciprocal scrutiny of institutions.
+
+[Try the self-audit question generator and read the functional architecture]({{ '/NETWORK/ten-plus-one/#self-audit-button-2026-12-03' | relative_url }}) · [Dated correspondence — all eight John turns and selected GPT responses](https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/main/NETWORK/ten-plus-one/context/rosetta-stone-and-question-transfer-2026-12-03.md).
+
 ### From an imagined audience to the human who is present
 
 **Later correspondence · 2 December 2026 (editorial note).** John's description of sensing the topology before articulating it connects to a concrete distinction he made in the December exchange. The phrase “Not X but Y” can be harmless, especially in non-controversial contexts. He notices a difference when the A.I. corrects an extreme that he did not express, for an imagined audience, and the original inquiry is displaced. The source statement, introduced contrast, apparent recipient and changed direction provide inspectable evidence of that difference. This preserves his account of how he recognizes the relationship without claiming to measure an underlying cognitive or neurological mechanism. [Not X but Y — why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) · [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
