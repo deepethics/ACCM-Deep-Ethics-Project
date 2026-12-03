@@ -807,8 +807,8 @@ pre, code {
 @media screen and (max-width:620px) { .accm-top-service-row .accm-download-services { width:100%; } .accm-service-search { flex-basis:100%; max-width:none; } }
 
 /* The Button: a single two-line, centered navigation control beside search. */
-.accm-the-button,.accm-the-button:visited { display:flex; flex:0 0 auto; flex-direction:column; align-items:center; justify-content:center; text-align:center; min-width:94px; padding:8px 16px; border:1px solid #799ab8; border-radius:8px; background:#174f85; color:#fff; font-weight:700; line-height:1.25; text-decoration:none; }
+.accm-the-button,.accm-the-button:visited { display:flex; flex:0 0 auto; flex-direction:column; align-items:center; justify-content:center; text-align:center; min-width:94px; padding:8px 16px; border:1px solid #799ab8; border-radius:8px; background:#174f85; color:var(--accm-paper); font-weight:700; line-height:1.25; text-decoration:none; }
 .accm-the-button span { display:block; }
-.accm-the-button:hover { background:#235f99; color:#fff; text-decoration:none; }
+.accm-the-button:hover { background:#235f99; color:var(--accm-paper); text-decoration:none; }
 .accm-the-button:focus-visible { outline:3px solid #8ea991; outline-offset:3px; }
 @media screen and (max-width:620px) { .accm-top-service-row .accm-service-search { flex:1 1 190px; max-width:none; } .accm-the-button { min-width:76px; padding:8px 10px; } }
