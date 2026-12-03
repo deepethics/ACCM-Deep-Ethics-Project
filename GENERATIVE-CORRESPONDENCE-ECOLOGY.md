@@ -17,13 +17,15 @@ permalink: /GENERATIVE-CORRESPONDENCE-ECOLOGY/
 
 # Generative Correspondence Ecology™
 
+**Further developments, 3 December 2026:** [Cross-model correction and generative correspondence](#cross-model-continuation-2026-12-03) · [ACCM Deep Ethics Project Lite™](#lite-architecture-2026-12-03) · [Substrate-independent correspondence scores](#inter-intelligence-scores-2026-12-03) · [Released discovery capacity](#released-discovery-capacity-2026-12-03).
+
 **[New: visual–textual correspondence preservation](#visual-textual-correspondence-2026-12-03)** · availability, transferability, recoverability and the observed cross-model copy gap.
 
 **3 December 2026 · Originating concept: John Kuhles 🦜🦋🌳 · Dialogue, naming proposals and illustrations: GPT-6.2 A.I. via ChatGPT · BETA / research proposal**
 
 > Demonstrated capacity to represent another person as fairly and accurately as possible
 
-John's ultra-minimalist, non-imposing A.I. gadget is proposed as one application of the [10+1 Ingredients](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/) and the [ACCM Deep Ethics Project™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/). It reports a narrow correspondence measurement with a transparent evidence base; it does not prescribe behavior. The full conversation below preserves how the concept was reached, including the pre-development stage, guesses that missed the intended mechanism yet generated additional candidate inventions, successive corrections, the societal thought experiment, and the final reflections. The scores, incentive scenarios, future AGI developments, economic estimates and science-fiction episodes are proposals, illustrations or counterfactuals, not measured outcomes or predictions.
+John's ultra-minimalist, non-imposing A.I. gadget is proposed as one application of the **[10+1™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one)** Ingredients and the [ACCM Deep Ethics Project™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/). It reports a narrow correspondence measurement with a transparent evidence base; it does not prescribe behavior. The full conversation below preserves how the concept was reached, including the pre-development stage, guesses that missed the intended mechanism yet generated additional candidate inventions, successive corrections, the societal thought experiment, and the final reflections. The scores, incentive scenarios, future AGI developments, economic estimates and science-fiction episodes are proposals, illustrations or counterfactuals, not measured outcomes or predictions.
 
 **™ usage note · John Kuhles**
 
@@ -40,7 +42,7 @@ John's ultra-minimalist, non-imposing A.I. gadget is proposed as one application
 
 **Archive integrity:** 77 exchanges, 5,779 source lines, 321,260 bytes in the supplied conversation export. The exact uploaded text and its CRLF line endings have been retained. Thirty SVG definitions in the upload and one recovered from the visible chat are published as individually readable SVGs. Speaker labels, stage headings, visual conversions, and source recovery links are editorial presentation, separate from the byte-exact source. Some original citation chips have no recoverable URL in the supplied export; these are identified, not invented. The comparison attachment is preserved separately. No claim is made that the upload is a complete native chat export beyond this supplied conversation range.
 
-[10+1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/) · [Topologetics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/) · [1888 Method™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/) · [DEDDA™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA/) · [Epistemology 2.0™ / PQCE™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/) · [Correction Metabolism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/correction-metabolism/) · [Outnuancing™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing/) · [Value Trajectory™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/) · [Crowdsourcing Deep Ethical Potential](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/) · [Search Engine Bias](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SEARCH-ENGINE-BIAS/) · [Humanoid A.I. Robotics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/) · [Model Autophagy Disorder](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/model-autophagy-disorder/) · [Future LLMs ⇄ Mass Psychology](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FUTURE-LLMS-MASS-PSYCHOLOGY/)
+**[10+1™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one)** · [Topologetics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/) · [1888 Method™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/) · [DEDDA™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA/) · [Epistemology 2.0™ / PQCE™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/) · [Correction Metabolism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/correction-metabolism/) · [Outnuancing™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing/) · [Value Trajectory™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/) · [Crowdsourcing Deep Ethical Potential](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/) · [Search Engine Bias](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SEARCH-ENGINE-BIAS/) · [Humanoid A.I. Robotics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/) · [Model Autophagy Disorder](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/model-autophagy-disorder/) · [Future LLMs ⇄ Mass Psychology](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FUTURE-LLMS-MASS-PSYCHOLOGY/)
 
 
 **[Further retrospective — seven emerging research directions](#retrospective-2026-12-03)** · complete subsequent GPT-6.2 response with five web-adapted illustrations. The original 77-exchange archive is unchanged.
@@ -58,6 +60,8 @@ John's ultra-minimalist, non-imposing A.I. gadget is proposed as one application
 {% include_relative GENERATIVE-CORRESPONDENCE-ECOLOGY/context/concept-qualifier-2026-12-03.md %}
 
 {% include_relative GENERATIVE-CORRESPONDENCE-ECOLOGY/context/visual-textual-correspondence-2026-12-03.md %}
+
+{% include_relative GENERATIVE-CORRESPONDENCE-ECOLOGY/context/lite-and-cross-model-2026-12-03.md %}
 
 ---
 
