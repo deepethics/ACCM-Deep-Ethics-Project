@@ -794,3 +794,14 @@ pre, code {
     width: 100%;
   }
 }
+
+/* Search beside the existing top page-service cards; wraps naturally on narrow screens. */
+.accm-top-service-row { display:flex; flex-wrap:wrap; align-items:stretch; gap:10px; margin:16px 0 0; }
+.accm-top-service-row .accm-download-services { margin:0; }
+.accm-service-search { display:flex; flex:1 1 270px; max-width:440px; min-width:0; flex-direction:column; justify-content:center; gap:4px; padding:8px 12px; border:1px solid #465249; border-radius:14px; background:#202620; }
+.accm-service-search label { color:#f4efe6; font-size:.96rem; font-weight:600; line-height:1.25; }
+.accm-service-search-controls { display:flex; gap:6px; align-items:center; }
+.accm-service-search input { font:inherit; font-size:.85rem; flex:1 1 0; min-width:0; width:100%; padding:.38rem .5rem; border:1px solid #8da7b7; border-radius:6px; background:#fff; color:#172e43; }
+.accm-service-search button { font:inherit; font-size:.85rem; padding:.38rem .65rem; background:#174f85; color:white; border:1px solid #799ab8; border-radius:6px; cursor:pointer; }
+.accm-service-search input:focus-visible,.accm-service-search button:focus-visible { outline:3px solid #8ea991; outline-offset:2px; }
+@media screen and (max-width:620px) { .accm-top-service-row .accm-download-services { width:100%; } .accm-service-search { flex-basis:100%; max-width:none; } }
