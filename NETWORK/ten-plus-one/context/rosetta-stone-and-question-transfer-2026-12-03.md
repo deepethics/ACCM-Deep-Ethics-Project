@@ -262,7 +262,7 @@ And nobody is forced to click it. :P
 
 The fun part is not necessarily the use of the button alone... but when people get accustomed to these questions by default, they start to use it on human-to-human too, or on humans, depending on top-down organizations & institutions.
 
-Reminds me of 3x3 text file.
+Reminds me of [**3x3™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) text file.
 
 ---
 
@@ -270,7 +270,7 @@ Reminds me of 3x3 text file.
 
 The button is also a potential **vehicle for transferring deep ethical inquiry habits from human–A.I. interaction into society itself.**
 
-I see the direct correspondence with your uploaded **3×3 Deep Ethical Questions** file, particularly your earlier thought experiment:
+I see the direct correspondence with your uploaded **[**3x3™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) Deep Ethical Questions** file, particularly your earlier thought experiment:
 
 > What would happen if these 3 basic questions were visible on large billboards at all schools, colleges, & universities worldwide?
 

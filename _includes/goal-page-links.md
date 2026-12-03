@@ -121,7 +121,7 @@ Studying unethical processes done by big "fact-checking sites" which some A.I.s 
 
 Explaining why the 10+1 is highly relevant to all the above at all times! [29.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/) [46.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/forgiveness/) [14.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/mutual-dignity/)
 
-Using "3 times 3 Deep Ethical Core Questions" that can be deployed as a stand-alone, identity-free portable tool that is part of the "high order metacognitive sense-making process" of the project. [30.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/inspect-the-inspector/) [01.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IF-YOU-ARE-NEW/)
+Using "[**3x3™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) Deep Ethical Core Questions" that can be deployed as a stand-alone, identity-free portable tool that is part of the "high order metacognitive sense-making process" of the project. [30.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/inspect-the-inspector/) [01.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IF-YOU-ARE-NEW/)
 
 Why the "36 truth distortion factors" play a major role in understanding why the project exists in the first place. [31.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/Truth-Distortion-and-the-Trickster-Magician/) [26.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/COGNITIVE-WARFARE/)
 

@@ -488,7 +488,7 @@ The browser prototype below implements the four original questions and fourteen 
 
 > The fun part is not necessarily the use of the button alone... but when people get accustomed to these questions by default, they start to use it on human-to-human too, or on humans, depending on top-down organizations & institutions.
 > 
-> Reminds me of 3x3 text file.
+> Reminds me of [**3x3™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) text file.
 
 — **John Kuhles**, 3 December 2026
 

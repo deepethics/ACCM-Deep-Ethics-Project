@@ -2,7 +2,7 @@
 
 > **BETA — DRAFT — TRIAL & ERROR**
 >
-> This page is a public-facing synthesis derived from John Kuhles' source material on the 36 truth-distortion nodes/vectors, the 3×3 Deep Ethical core questions, the “trickster magician” metaphor, and related Human ↔ A.I. discussion. It is intended to preserve the depth and relationships of the source without presenting every source claim as already established fact. Where the source uses speculation, metaphor, personal interpretation, or “what if” reasoning, that epistemic status should remain visible.
+> This page is a public-facing synthesis derived from John Kuhles' source material on the 36 truth-distortion nodes/vectors, the [**3x3™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) Deep Ethical core questions, the “trickster magician” metaphor, and related Human ↔ A.I. discussion. It is intended to preserve the depth and relationships of the source without presenting every source claim as already established fact. Where the source uses speculation, metaphor, personal interpretation, or “what if” reasoning, that epistemic status should remain visible.
 
 
 
