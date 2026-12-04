@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 204
+**Public pages exported:** 205
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -30,6 +30,7 @@
 | [AI Trend Watch — Reusable Report Template](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-TREND-WATCH/report-template/) | [AI-TREND-WATCH-report-template.pdf](AI-TREND-WATCH-report-template.pdf) | `AI-TREND-WATCH/report-template.md` |
 | [AI Trend Watch — Published Reports](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-TREND-WATCH/REPORTS/) | [AI-TREND-WATCH-REPORTS.pdf](AI-TREND-WATCH-REPORTS.pdf) | `AI-TREND-WATCH/REPORTS/index.md` |
 | [Arena A.I.s](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ARENA-AIS/) | [ARENA-AIS.pdf](ARENA-AIS.pdf) | `arena-ais.md` |
+| [ACCM D.E. Project Attributes Taxonomy™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ATTRIBUTES-TAXONOMY/) | [ATTRIBUTES-TAXONOMY.pdf](ATTRIBUTES-TAXONOMY.pdf) | `ATTRIBUTES-TAXONOMY.md` |
 | [Autocomplete](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AUTOCOMPLETE/) | [AUTOCOMPLETE.pdf](AUTOCOMPLETE.pdf) | `AUTOCOMPLETE.md` |
 | [Before Summarizing](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BEFORE-SUMMARIZING/) | [BEFORE-SUMMARIZING.pdf](BEFORE-SUMMARIZING.pdf) | `before-summarizing.md` |
 | [Believism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BELIEVISM/) | [BELIEVISM.pdf](BELIEVISM.pdf) | `BELIEVISM.md` |
