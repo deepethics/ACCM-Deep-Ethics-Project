@@ -99,7 +99,7 @@
   "/SENSEMAKING-TRAJECTORY/": "November 27, 2026",
   "/TCC/": "November 27, 2026",
   "/WHY-BOTHER/": "November 27, 2026",
-  "/HUMOR/": "December 2, 2026",
+  "/HUMOR/": "December 4, 2026",
   "/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/": "November 28, 2026",
   "/ETHICAL-PRAGMATISM/": "November 28, 2026",
   "/HUMANOID-AI-ROBOTICS/": "November 28, 2026",
