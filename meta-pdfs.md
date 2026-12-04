@@ -15,7 +15,7 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**205 public-page PDF editions · 3,692 pages · exported through December 4, 2026**
+**206 public-page PDF editions · 3,753 pages · exported through December 4, 2026**
 
 The December 1, 2026 updates add the Prediction Signature to [Epistemology 2.0™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/#prediction-signature), the SyRI case and WGS follow-up to [VCRAS™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VCRAS/#syri-wgs-case), and the right to challenge a classification to [Cognitive Warfare](https://deepethics.github.io/ACCM-Deep-Ethics-Project/COGNITIVE-WARFARE/#classification-and-the-right-to-challenge).
 
@@ -91,6 +91,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | **AI Trend Watch — Published Reports** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/AI-TREND-WATCH-REPORTS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-TREND-WATCH/REPORTS/) |
 | **Arena A.I.s** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/ARENA-AIS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ARENA-AIS/) |
 | **ACCM D.E. Project Attributes Taxonomy™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/ATTRIBUTES-TAXONOMY.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ATTRIBUTES-TAXONOMY/) |
+| **ACCM D.E. Project Candidate Clusters** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/CANDIDATE-CLUSTERS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CANDIDATE-CLUSTERS/) |
 | **Before Summarizing** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/BEFORE-SUMMARIZING.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BEFORE-SUMMARIZING/) |
 | **Believism** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/BELIEVISM.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BELIEVISM/) |
 | **Potential Science Paper Candidate Draft — V03b** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/Beta-Paper-V03b.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BETA-PAPER-V3B/) |
@@ -230,11 +231,11 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 ## Archive record
 
-- **PDF files:** 205
-- **Total pages:** 3,692
+- **PDF files:** 206
+- **Total pages:** 3,753
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
-- **Build result:** 205 successful PDFs; 0 failures
+- **Build result:** 206 successful PDFs; 0 failures
 - **Integrity:** SHA-256 checksums are retained with the archive
 
 [**Browse the Deep-Ethical-PDFs folder on GitHub**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/main/Deep-Ethical-PDFs)

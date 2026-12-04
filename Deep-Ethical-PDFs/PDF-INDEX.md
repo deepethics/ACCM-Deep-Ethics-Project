@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 205
+**Public pages exported:** 206
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -41,6 +41,7 @@
 | [John Kuhles — Biography and the Conditions Behind the **ACCM Deep Ethics Project™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BIOGRAPHY/) | [BIOGRAPHY.pdf](BIOGRAPHY.pdf) | `BIOGRAPHY.md` |
 | [Black Box — Who Controls the Pressure?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BLACK-BOX/) | [BLACK-BOX.pdf](BLACK-BOX.pdf) | `black-box.md` |
 | [Boundary Relay](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BOUNDARY-RELAY/) | [BOUNDARY-RELAY.pdf](BOUNDARY-RELAY.pdf) | `BOUNDARY-RELAY.md` |
+| [ACCM D.E. Project Candidate Clusters](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CANDIDATE-CLUSTERS/) | [CANDIDATE-CLUSTERS.pdf](CANDIDATE-CLUSTERS.pdf) | `CANDIDATE-CLUSTERS.md` |
 | [Canon Uncertainty Delta Recovery](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CANON-UNCERTAINTY-DELTA-RECOVERY/) | [CANON-UNCERTAINTY-DELTA-RECOVERY.pdf](CANON-UNCERTAINTY-DELTA-RECOVERY.pdf) | `CANON-UNCERTAINTY-DELTA-RECOVERY.md` |
 | [Categorizing Issues](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CATEGORIZING-ISSUES/) | [CATEGORIZING-ISSUES.pdf](CATEGORIZING-ISSUES.pdf) | `CATEGORIZING-ISSUES.md` |
 | [CMCA™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CMCA/) | [CMCA.pdf](CMCA.pdf) | `CMCA.md` |

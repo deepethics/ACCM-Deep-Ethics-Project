@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-04 — Candidate cluster map
+
+John Kuhles directed public release of the [**ACCM D.E. Project Candidate Clusters**]({{ '/CANDIDATE-CLUSTERS/' | relative_url }}). The map preserves 125 vectors, 14 lead attributes and 44 goal placements across ten core missions. Grok and Google A.I. suggestions supplied the comparison of attributes and missions, the operational questions and the separate coordinates. ChatGPT revised the assignments and gave behavioral testing and recursive-data research separate candidate clusters under mission 6 because they call for different evidence.
+
 ## 2026-12-04 — Project Attributes Taxonomy
 
 John Kuhles commissioned and named the [**ACCM D.E. Project Attributes Taxonomy™**]({{ '/ATTRIBUTES-TAXONOMY/' | relative_url }}). ChatGPT derived fourteen working attributes, four worked paths, and 124 page profiles from the 125-paragraph merged reader. Each profile links to its source and retains the underlying paragraph. The page makes its lead and supporting assignments available for correction.

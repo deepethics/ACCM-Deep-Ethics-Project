@@ -23,6 +23,7 @@ permalink: /ATTRIBUTES-TAXONOMY/
 <p class="kicker">ACCM Deep Ethics Project™</p>
 <h1>ACCM D.E. Project Attributes Taxonomy™</h1>
 <p class="intro">Fourteen working attributes derived from the merged reader’s 125 paragraphs across 124 distinct project pages. Each attribute describes a function a page helps an investigator perform.</p>
+<p class="intro"><a href="{{ '/CANDIDATE-CLUSTERS/' | relative_url }}">ACCM D.E. Project Candidate Clusters</a> traces these attributes into 125 vectors across the ten core missions and all 44 project goals.</p>
 <p class="intro taxonomy-provenance"><strong>Origin and status.</strong> John Kuhles commissioned and named this taxonomy. ChatGPT drafted the attributes, profiles and worked examples from the merged page reader. The supporting paragraphs combine recovered Grok and GPT entries with later source-based GPT drafts. The page assignments remain open to correction against those sources.</p><nav class="top-nav" aria-label="Taxonomy sections"><a href="#attributes">Attributes</a><a href="#worked-paths">Worked paths</a><a href="#profiles">Page profiles</a></nav>
 </div>
 </div>

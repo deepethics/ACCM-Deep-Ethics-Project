@@ -1,0 +1,63 @@
+
+.candidate-clusters {color-scheme:light;--text:#19302a;--muted:#435a51;--paper:#f6f3eb;--surface:#fffdf9;--line:#c8d3c9;--green:#145345;--tint:#e5efe8}
+.candidate-clusters * {box-sizing:border-box}
+.candidate-clusters [hidden] {display:none!important}
+.candidate-clusters {margin:0;color:var(--text);background:var(--paper);font:1rem/1.63 system-ui,-apple-system,sans-serif}
+.candidate-clusters a {color:var(--green);text-underline-offset:.2em}
+.candidate-clusters a:focus-visible, .candidate-clusters summary:focus-visible, .candidate-clusters button:focus-visible, .candidate-clusters input:focus-visible, .candidate-clusters select:focus-visible {outline:2px solid var(--green);outline-offset:3px}
+.candidate-clusters h1, .candidate-clusters h2, .candidate-clusters h3 {font-family:Georgia,serif;line-height:1.16;overflow-wrap:anywhere}
+.candidate-clusters h1 {font-size:clamp(2rem,5vw,4rem);max-width:22ch;margin:.25em 0}
+.candidate-clusters h2 {font-size:clamp(1.6rem,3vw,2.4rem);margin:.1em 0 .45em}
+.candidate-clusters h3 {font-size:1.32rem;margin:.13em 0 .45em}
+.candidate-clusters p {margin:.55em 0}
+.candidate-clusters .shell {max-width:78rem;margin:auto;padding-inline:clamp(1rem,4vw,3rem)}
+.candidate-clusters .hero {background:var(--tint);border-bottom:1px solid var(--line);padding-block:clamp(1.8rem,5vw,3.8rem) 1.4rem}
+.candidate-clusters .project {color:var(--green);font-weight:650;font-size:.92em}
+.candidate-clusters .intro {max-width:75ch;color:var(--muted)}
+.candidate-clusters .top-nav {display:flex;flex-wrap:wrap;gap:.45rem 1.05rem;margin-top:1rem}
+.candidate-clusters .cluster-body {padding-block:1.4rem 4rem}
+.candidate-clusters section {padding-block:.8rem 1.6rem;scroll-margin-top:1rem}
+.candidate-clusters .notes {border-left:3px solid var(--green);padding-left:1rem;max-width:78ch;margin:.65rem 0 1.2rem}
+.candidate-clusters .cluster-grid, .candidate-clusters .path-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;align-items:start}
+.candidate-clusters .cluster, .candidate-clusters .path, .candidate-clusters .vector {border:1px solid var(--line);background:var(--surface);border-radius:.7rem;padding:1rem 1.15rem;scroll-margin-top:1rem}
+.candidate-clusters .cluster:target, .candidate-clusters .vector:target {outline:2px solid var(--green);outline-offset:2px}
+.candidate-clusters .count, .candidate-clusters .mission, .candidate-clusters .placement, .candidate-clusters .source, .candidate-clusters .anchors, .candidate-clusters .goals, .candidate-clusters .filter-link, .candidate-clusters .attribute-pattern, .candidate-clusters .vector-attribute {font-size:.9rem}
+.candidate-clusters .count {color:var(--muted);font-weight:650}
+.candidate-clusters .boundary {font-size:.95rem;color:var(--muted)}
+.candidate-clusters .operational-question {border-left:2px solid var(--green);padding-left:.65rem}
+.candidate-clusters .anchors, .candidate-clusters .goals {margin-top:.65rem}
+.candidate-clusters .filter-link {display:inline-block;margin-top:.35rem;font-weight:650}
+.candidate-clusters .path ul {list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.2rem .75rem;margin:.55rem 0}
+.candidate-clusters table {border-collapse:collapse;width:100%;margin:.65rem 0;background:var(--surface)}
+.candidate-clusters td, .candidate-clusters th {border-bottom:1px solid var(--line);text-align:left;padding:.45rem .6rem;vertical-align:top}
+.candidate-clusters thead th {background:var(--tint);font-size:.9em}
+.candidate-clusters .table-shell {overflow:auto}
+.candidate-clusters summary {cursor:pointer;font-weight:650}
+.candidate-clusters summary h2 {display:inline;font-size:1.55rem}
+.candidate-clusters #vector-filters {display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) max-content max-content;gap:.6rem;align-items:end;padding:.85rem 1rem;border:1px solid var(--line);background:var(--tint);border-radius:.7rem}
+.candidate-clusters #vector-filters label {display:block;margin-bottom:.13rem;font-size:.86rem;font-weight:650}
+.candidate-clusters #vector-filters .check {display:flex;align-items:center;gap:.25rem;padding-block:.5rem}
+.candidate-clusters input[type="search"], .candidate-clusters select, .candidate-clusters button {border:1px solid #879e90;background:var(--surface);font:inherit;color:var(--text);min-height:2.5rem;padding:.3rem .5rem;border-radius:.35rem}
+.candidate-clusters input[type="search"], .candidate-clusters select {display:block;width:100%}
+.candidate-clusters button {cursor:pointer}
+.candidate-clusters #vector-status {font-size:.92rem;color:var(--muted);margin:.55rem 0}
+.candidate-clusters .vector {margin-bottom:.75rem}
+.candidate-clusters .direction {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1fr);gap:.5rem;align-items:center;margin:.55rem 0}
+.candidate-clusters .node {padding:.45rem .58rem;background:var(--tint);font-weight:630;border-radius:.3rem;overflow-wrap:anywhere}
+.candidate-clusters .relation {font-size:.91rem;text-align:center;color:var(--muted)}
+.candidate-clusters .placement span {margin-left:.5rem}
+.candidate-clusters .vector details {margin-top:.55rem;border-top:1px solid var(--line);padding-top:.45rem}
+.candidate-clusters .vector summary {font-size:.9rem}
+.candidate-clusters .evidence {font-size:.94rem;color:var(--muted);overflow-wrap:anywhere}
+@media(max-width:57rem) {.candidate-clusters #vector-filters {grid-template-columns:1fr 1fr}}
+@media(max-width:41rem) {.candidate-clusters .cluster-grid, .candidate-clusters .path-grid, .candidate-clusters #vector-filters, .candidate-clusters .direction {grid-template-columns:1fr}.candidate-clusters .relation {text-align:left}}
+@media print {.candidate-clusters .hero {background:#fff} .candidate-clusters .shell {max-width:none;padding-inline:0} .candidate-clusters .top-nav, .candidate-clusters #vector-filters, .candidate-clusters #vector-status, .candidate-clusters .filter-link {display:none!important} .candidate-clusters .cluster-grid, .candidate-clusters .path-grid {display:block} .candidate-clusters .cluster, .candidate-clusters .path, .candidate-clusters .vector {break-inside:avoid;margin-bottom:.55rem}}
+
+.candidate-clusters {margin:0;line-height:1.6}
+.candidate-clusters .shell {padding-inline:clamp(.65rem,2vw,1.3rem)}
+.candidate-clusters .hero {border:1px solid var(--line);border-radius:.7rem;padding-block:clamp(1.2rem,4vw,2.4rem) 1rem}
+.candidate-clusters .cluster-body {padding-block:1.2rem 1.5rem}
+.candidate-clusters #vector-filters {grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:41rem) {
+  .candidate-clusters #vector-filters {grid-template-columns:1fr}
+}
