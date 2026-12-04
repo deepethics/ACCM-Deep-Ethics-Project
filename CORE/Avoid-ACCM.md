@@ -203,6 +203,16 @@ The goal is not linguistic rigidity.
 
 The goal is **referential integrity**.
 
+### “Do you speak ACCM?” {#do-you-speak-accm}
+
+When a human or an A.I. asks **“Do you speak ACCM?”**, the shortened form is welcome for efficiency. It opens a voluntary exchange about which practices both sides can use together and where either sees room for correction. Either side can answer “partially,” pause, decline, or question the shared practices.
+
+When the question appears in writing where readers may encounter it on its own, use **“Do you speak ACCM\*?”** with the note below.
+
+\* Here, **ACCM** refers to the [**ACCM Deep Ethics Project™**]({{ '/' | relative_url }}) and its non-imposing approach. The full title keeps the Deep Ethics origins visible.
+
+[Read the original exchange in **Humanoid A.I. Robotics**]({{ '/HUMANOID-AI-ROBOTICS/' | relative_url }}#do-you-speak-accm).
+
 ---
 
 ## 9. Why make an entire page about this?
