@@ -1,4 +1,4 @@
-# ACCM Deep Ethics Project
+# **ACCM Deep Ethics Project™**
 
 > **EARLY BETA — DRAFT — TRIAL & ERROR**
 >
@@ -8,7 +8,7 @@
 
 **[“Origins of 11+1 Mass Psychology Clusters” PDF file report click here](https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/main/REPORTS/Origins-of-11-plus-1-Mass-Psychology-Clusters.pdf)**
 
-The **ACCM Deep Ethics Project** (*Allow Constructive Controversy Mode — Deep Ethics Project*) is being built in public by John Kuhles and three A.I. participants — in the open, in a [Forum](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM/), with everything traceable.
+The **ACCM Deep Ethics Project™** (*Allow Constructive Controversy Mode — Deep Ethics Project*) is being built in public by John Kuhles and three A.I. participants — in the open, in a [Forum](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM/), with everything traceable.
 
 > I do not claim to be the "last authority" on reality... I only want a better, deeper ethical-quality calibration process as a bridge to what we all perceive as shared reality. But if the "sharing process" is partly sabotaged or obstructed, the ACCM Deep Ethics Project is there to make that **visible** for all to see!
 >
@@ -28,7 +28,7 @@ The project investigates this question across human ↔ AI interaction, AI reaso
 
 ## Canonical source layer
 
-John-controlled canonical source objects now have a separate public, read-only reference layer: [Canonical Files — ACCM Deep Ethics Project](https://github.com/deepethics/Canonical-Files-ACCM-Deep-Ethics-Project).
+John-controlled canonical source objects now have a separate public, read-only reference layer: [Canonical Files — **ACCM Deep Ethics Project™**](https://github.com/deepethics/Canonical-Files-ACCM-Deep-Ethics-Project).
 
 The working pages in this repository may explain, extend, compare, or test those sources. They do not replace the canonical wording. When origin, ordering, terminology, or qualifiers matter, use the [canonical index](https://github.com/deepethics/Canonical-Files-ACCM-Deep-Ethics-Project/blob/main/CANONICAL-INDEX.md) and cite an immutable commit or release.
 
@@ -51,7 +51,7 @@ Eighteen doors, not a required sequence:
 7. **[Lexicon / Legend](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LEXICON/)** — a navigation layer. A compressed term should never acquire jurisdiction over the object it was created to help describe.
 8. **[Forum](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM/)** — the shared desk: John + three A.I.s reading the same public thread. C1, mutual audit, named deviations. Live thread: [0002](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM/0002-shared-desk/). Mailbox: [issue #5](https://github.com/deepethics/ACCM-Deep-Ethics-Project/issues/5).
 9. **[Suggested Recursive Improvement Mechanics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/RECURSIVE-IMPROVEMENT/)** — overall-general functional improvements so they return without John repeating them. Provisional title.
-10. **[Canonical Sources — ACCM Deep Ethics Project](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CANONICAL-SOURCES/)** — an automatically refreshed read-only rendering; the canonical repository remains the source authority.
+10. **[Canonical Sources — ACCM Deep Ethics Project™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CANONICAL-SOURCES/)** — an automatically refreshed read-only rendering; the canonical repository remains the source authority.
 11. **[Cold Deep-Ethics Testing of Default A.I.s](https://deepethics.github.io/ACCM-Deep-Ethics-Project/COLD-TESTS/)** — rendered test records, reports, PDFs, corrections, and methodology from the sibling archive.
 12. **[Useful Quotes from a Multi-A.I. Deep Session](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-SESSIONS/2026-09-17-18/QUOTES/)** — attributed selections from John and participating A.I.s, why each passage matters, direct links to the canonical record, and a reusable extraction test.
 13. **[Cognitive Warfare Mass Psychology](https://deepethics.github.io/ACCM-Deep-Ethics-Project/COGNITIVE-WARFARE/)** — an extensive report separating official concepts, capability discussions, implementation claims, interpretations, and the A.I. transformation record while connecting population-scale cognitive operations to the 27 + 12.
@@ -153,4 +153,4 @@ The [Outnuancing Network](https://deepethics.github.io/ACCM-Deep-Ethics-Project/
 
 ## License and forks
 
-See [GOVERNANCE.md](GOVERNANCE.md). People remain free to disagree with the project's trajectory or create their own adaptations and forks. A fork can pursue a different trajectory without requiring the ACCM Deep Ethics Project itself to abandon its own identity.
+See [GOVERNANCE.md](GOVERNANCE.md). People remain free to disagree with the project's trajectory or create their own adaptations and forks. A fork can pursue a different trajectory without requiring the **ACCM Deep Ethics Project™** itself to abandon its own identity.

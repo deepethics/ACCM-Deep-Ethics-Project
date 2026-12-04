@@ -16,7 +16,7 @@ date: 2026-11-26
 
 **How can an intelligence preserve the original object, keep uncertainty open, make transformations visible, recover lost meaning and determine whether intervention is warranted?**
 
-*ACCM Deep Ethics Project · Living BETA research page · 26 November 2026*
+***ACCM Deep Ethics Project™** · Living BETA research page · 26 November 2026*
 
 The four-symbol protocol is an opt-in correspondence instrument. It compares an input with its transformed representation and makes the consequential differences available for inspection. It does not require agreement with the source, and preserving a source claim does not establish that claim as true.
 

@@ -20,7 +20,7 @@ date: 2026-10-22
 
 **Status:** `[PROJECT-PROPOSAL]` `[CANDIDATE IMPLEMENTATION FIELD]` `[COMPARATIVE MAP]`
 
-Herdr matters to the ACCM Deep Ethics Project because it changes the **field conditions in which coding agents operate**. It can keep terminal processes alive, show activity states, place several machines inside one workspace and let agents programmatically create and control terminal panes. That can reduce coordination friction and make a multi-agent process more observable.
+Herdr matters to the **ACCM Deep Ethics Project™** because it changes the **field conditions in which coding agents operate**. It can keep terminal processes alive, show activity states, place several machines inside one workspace and let agents programmatically create and control terminal panes. That can reduce coordination friction and make a multi-agent process more observable.
 
 The central distinction is:
 
@@ -58,7 +58,7 @@ That last restart qualifier is load-bearing. **Persistence across client detachm
 
 ---
 
-## 3. Why this can help the ACCM Deep Ethics Project
+## 3. Why this can help the **ACCM Deep Ethics Project™**
 
 The project contains a large public graph of pages, sources, corrections, experiments, provenance boundaries and partially unresolved relations. A single coding agent can edit that graph, but long and topology-dense work creates predictable failure pressures: narrow retrieval, context loss, premature compression, source mixing, correction isolation and deployment claims made before the live page has been checked.
 
@@ -445,7 +445,7 @@ This is a starting map. Versions, platforms and licensing can change. A real cho
 
 ## 11. A matched ACCM comparison experiment
 
-The ACCM Deep Ethics Project can evaluate the tool choice through a matched, inspectable experiment.
+The **ACCM Deep Ethics Project™** can evaluate the tool choice through a matched, inspectable experiment.
 
 Run one unfamiliar, topology-dense repository task in four environments:
 
@@ -484,7 +484,7 @@ The matched experiment and contribution-profile pilot have specific work to do:
 - Which runtime signals correlate with verified progress, unresolved status and confident work on the wrong frame?
 - Which configurations provide meaningful local control over weights, memory, tools, network exposure, telemetry and orchestration?
 - Does inspectability and forkability improve correction behaviour in practice?
-- Does ACCM Deep Ethics Project vocabulary change processing and later action, or merely decorate the report?
+- Does **ACCM Deep Ethics Project™** vocabulary change processing and later action, or merely decorate the report?
 - At what point does contribution metadata reduce restoration burden, and when does it become an impediment to circulation?
 
 These questions give the experiment its measurement jobs.

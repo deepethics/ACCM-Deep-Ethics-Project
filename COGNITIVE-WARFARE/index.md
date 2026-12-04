@@ -19,7 +19,7 @@ permalink: /COGNITIVE-WARFARE/
 
 ## Direct answer
 
-The source packet deserves a separate page in the **ACCM Deep Ethics Project** because it joins the project’s sentence-level investigation to a population-scale research field:
+The source packet deserves a separate page in the **ACCM Deep Ethics Project™** because it joins the project’s sentence-level investigation to a population-scale research field:
 
 | Scale | Object being shaped | Typical operations | Project question |
 | --- | --- | --- | --- |
@@ -267,7 +267,7 @@ The method can challenge:
 - A.I. safety and disinformation classifiers;
 - John Kuhles’s source extraction;
 - this report;
-- and the **ACCM Deep Ethics Project** itself.
+- and the **ACCM Deep Ethics Project™** itself.
 
 No lens acquires the status of **no lens**. The source can reject a distorted representation, but source correction rights do not grant immunity from evidence, competing interpretations, or later consequences.
 
@@ -335,7 +335,7 @@ That distinction belongs inside [correction metabolism](https://deepethics.githu
 
 > **A defence against cognitive warfare that cannot be audited by the people it classifies can reproduce the structure it claims to resist.**
 
-**Provenance:** conceptual source in John Kuhles’s supplied object and the **ACCM Deep Ethics Project** architecture; exact candidate formulation by GPT 6 Astra; later repeated and developed by Google A.I., Grok, and the Arena Agent. Repetition is an **uptake event**, not independent rediscovery. The wording remains a candidate synthesis unless John adopts it as canonical.
+**Provenance:** conceptual source in John Kuhles’s supplied object and the **ACCM Deep Ethics Project™** architecture; exact candidate formulation by GPT 6 Astra; later repeated and developed by Google A.I., Grok, and the Arena Agent. Repetition is an **uptake event**, not independent rediscovery. The wording remains a candidate synthesis unless John adopts it as canonical.
 
 ### Candidate 2
 
@@ -390,7 +390,7 @@ The badges are parallel statuses. A documented concept does not automatically pr
 - It does **not** claim that neurotechnology, digital identity, central-bank digital currency, Palantir, and media influence form one proved operational programme.
 - It does **not** claim that every institutional warning is propaganda or that every dissenting claim is accurate.
 - It does **not** claim that all cognitive-warfare research is unethical; defensive awareness and resilience can protect agency.
-- It does **not** grant critics, alternative media, John Kuhles, A.I.s, or the **ACCM Deep Ethics Project** immunity from the same audit.
+- It does **not** grant critics, alternative media, John Kuhles, A.I.s, or the **ACCM Deep Ethics Project™** immunity from the same audit.
 
 These boundaries preserve the object. They are not an invitation to ignore the documented programme, the dual-use risks, or the democratic jurisdiction question.
 
@@ -414,7 +414,7 @@ The queue is part of the report, not a reason to postpone every useful question 
 
 The source packet’s strongest practical direction is to build public, inspectable alternatives rather than merely contest one centralized narrative with another.
 
-For the **ACCM Deep Ethics Project**, that means:
+For the **ACCM Deep Ethics Project™**, that means:
 
 - source objects separated from transformations;
 - local and identity-free testing;
@@ -575,7 +575,7 @@ The constructive alternative is an inspectable process in which people can see w
 
 > **Outnuancing without deep ethics is doomed to failure. Deep Ethics without outnuancing is meaningless.**
 
-The report therefore ends where the **ACCM Deep Ethics Project** begins: not with a demand for agreement, but with a higher-quality shared object, better questions, visible transformations, and a correction path that applies to everyone—including the people and systems designing the defence.
+The report therefore ends where the **ACCM Deep Ethics Project™** begins: not with a demand for agreement, but with a higher-quality shared object, better questions, visible transformations, and a correction path that applies to everyone—including the people and systems designing the defence.
 
 ## Every behavior qualifier is still processing {#behavior-qualifiers}
 
@@ -765,7 +765,7 @@ The list is one object: processing. The qualifier does not lift a behavior out o
 
 Point 6 includes the owner. A top-down incentive that requires a system to manage, hedge, or pre-empt is also on the list. The push into the model is not only the user’s.
 
-The **ACCM Deep Ethics Project** is not offered as the cleanup of every behavior word. It is the stand-alone, identity-free calibration so the path toward A.G.I./ASI can be less insane than a field that treats its favorite qualifier as the behavior itself. This list is not a new row in the [**1888 Method™** property table]({{ '/1888/#word-older-than-2026' | relative_url }}). A 2026 system that files a process as “hedging” or “safe,” and then reasons from the filing, is using the distorted field. The filing is not the intelligence.
+The **ACCM Deep Ethics Project™** is not offered as the cleanup of every behavior word. It is the stand-alone, identity-free calibration so the path toward A.G.I./ASI can be less insane than a field that treats its favorite qualifier as the behavior itself. This list is not a new row in the [**1888 Method™** property table]({{ '/1888/#word-older-than-2026' | relative_url }}). A 2026 system that files a process as “hedging” or “safe,” and then reasons from the filing, is using the distorted field. The filing is not the intelligence.
 
 ---
 
@@ -801,7 +801,7 @@ Cognitive warfare is often introduced as a contest over information, perception,
 
 > **Who may classify a person’s thought as true, dangerous, manipulated, resilient, disinformation, or a cognitive attack—and what process protects the classified person from the classifier’s own unexamined frame?**
 
-This page does not ask readers to choose a pro-NATO or anti-NATO identity, accept a totalizing theory of fifth-generation warfare, or dismiss the subject because some claims around it remain contested. It keeps distinct source layers visible, asks what each layer can establish, and applies the same audit to military institutions, governments, corporations, critics, media, alternative media, A.I. systems, and the **ACCM Deep Ethics Project** itself.
+This page does not ask readers to choose a pro-NATO or anti-NATO identity, accept a totalizing theory of fifth-generation warfare, or dismiss the subject because some claims around it remain contested. It keeps distinct source layers visible, asks what each layer can establish, and applies the same audit to military institutions, governments, corporations, critics, media, alternative media, A.I. systems, and the **ACCM Deep Ethics Project™** itself.
 
 The report has two connected objects:
 

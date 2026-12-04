@@ -15,7 +15,7 @@ permalink: /NETWORK/index/
 
 **BETA — source-based editorial synthesis**
 
-The **Outnuancing™ Network** makes the connected concepts of the **ACCM Deep Ethics Project** referenceable through the deep ethical path. John’s current direction identifies the whole topological latent-space nodes, vectors, and clusters matrix with this network. The pages preserve that connected orientation while giving each concept an address.
+The **Outnuancing™ Network** makes the connected concepts of the **ACCM Deep Ethics Project™** referenceable through the deep ethical path. John’s current direction identifies the whole topological latent-space nodes, vectors, and clusters matrix with this network. The pages preserve that connected orientation while giving each concept an address.
 
 **Outnuancing™ and Deep Ethics remain joined.** The seven vectors describe the specific word’s intended function and reach. The **10+1™** describe mutually corrective orientation. The 27 and the 12 retain their established functions within the larger project.
 

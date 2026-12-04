@@ -636,7 +636,7 @@ The quotation layer above was recovered from the newly supplied highlighted-text
 - **John Kuhles:** coined **Believism** for this page; supplied the Japan test, the Iris/love test, the FOIA and public-face/classified-face relation, the critique of belief-framing, the connection to the [**1888 Method™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/) intelligence-properties taxonomy, the direction toward a value–usefulness mechanism beyond belief-system classification, and the source-archive quotations distributed through this page.
 - **Qwen3-Max-Preview and Step-3.5-Flash A.I.s via Arena.ai:** supplied two compact distinctions retained from their responses to John’s frame-recursion test: behavior rather than belief, and a self-auditing operating process rather than a belief system.
 - **GPT 6.1 Sol Pro A.I.:** identified belief language as a possible containment category; developed the burden transfer, institutional-baseline and A.I. narrative-grammar mechanisms; reconstructed the page-specific definition, claim-type table, Believism delta and portable audit.
-- **Existing ACCM Deep Ethics Project architecture:** Beyond Agreemurmelism™, 1888, C1–C2, Meta Processing, Topologetics™, Correction Metabolism, qualifiers, valid nulls, provenance and identity-free portability.
+- **Existing ACCM Deep Ethics Project™ architecture:** Beyond Agreemurmelism™, 1888, C1–C2, Meta Processing, Topologetics™, Correction Metabolism, qualifiers, valid nulls, provenance and identity-free portability.
 
 The definition and audit remain corrigible. Later evidence may separate additional forms of Believism, show that two listed mechanisms need merging, or demonstrate that a particular use of *belief* preserved the object accurately.
 

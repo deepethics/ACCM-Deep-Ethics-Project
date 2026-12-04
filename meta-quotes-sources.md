@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Meta Quotes — Source Record"
-description: "Recoverable source excerpts and attribution records for John Kuhles’s Meta Quotes candidate collection in the ACCM Deep Ethics Project."
+description: "Recoverable source excerpts and attribution records for John Kuhles’s Meta Quotes candidate collection in the ACCM Deep Ethics Project™."
 permalink: /META-QUOTES/SOURCES/
 ---
 

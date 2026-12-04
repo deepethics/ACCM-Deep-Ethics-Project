@@ -8,7 +8,7 @@ The two research records appear in order below. The public edition uses a local 
 
 ## Yahoo Scout longitudinal specimen {#longitudinal-specimen}
 
-**ACCM Deep Ethics Project · Top-10 Search Engine Longitudinal Archive specimen**
+**ACCM Deep Ethics Project™ · Top-10 Search Engine Longitudinal Archive specimen**
 
 **Evidence.** John Kuhles’s exported Yahoo Search and Yahoo A.I. session contains 13 Scout answer blocks. The PDF provides page locators, and the ODT preserves 70 embedded link occurrences, including repeated destinations. T01 is the initial overview and T02–T13 are follow-ups. Google A.I.’s assessment was supplied as a pasted quotation. The share link did not yield a readable copy during this review. [Google A.I. share](https://share.google/aimode/CRSuATPaXTHqumUiK)
 
@@ -61,7 +61,7 @@ Recorded in transcript order from the ODT’s embedded hyperlinks. Anchor text i
 
 #### T01 · 8 links
 
-- [ACCM Deep Ethics Project](<https://github.com/deepethics/ACCM-Deep-Ethics-Project>)
+- [**ACCM Deep Ethics Project™**](<https://github.com/deepethics/ACCM-Deep-Ethics-Project>)
 - [safer path toward AGI](<https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/1>)
 - [AI interaction and related areas](<https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/38>)
 - [answer remains faithful](<https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/79>)
@@ -134,7 +134,7 @@ Recorded in transcript order from the ODT’s embedded hyperlinks. Anchor text i
 - [repository identifies the project](<https://github.com/deepethics/ACCM-Deep-Ethics-Project>)
 - [separates the ACCM mode from the project title](<https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/97>)
 - [exact explanation of the truncation mechanism](<https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/73>)
-- [public archive introduces the ACCM Deep Ethics Project](<https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/82>)
+- [public archive introduces the <strong>ACCM Deep Ethics Project™</strong>](<https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/82>)
 - [specific reason the page gives](<https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/117>)
 
 #### T10 · 7 links
@@ -158,7 +158,7 @@ Recorded in transcript order from the ODT’s embedded hyperlinks. Anchor text i
 
 #### T12 · 3 links
 
-- [ACCM Deep Ethics Project’s “27 + 12”](<https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/1>)
+- [<strong>ACCM Deep Ethics Project™</strong>’s “27 + 12”](<https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/1>)
 - [100 archived LLM issues](<https://deepethics.nl/humor/>)
 - [controversial, high-stakes topic](<https://arxiv.org/pdf/2502.00015>)
 
@@ -170,7 +170,7 @@ Recorded in transcript order from the ODT’s embedded hyperlinks. Anchor text i
 
 ## Correction Metabolism in the Yahoo Scout audit {#correction-metabolism}
 
-**ACCM Deep Ethics Project · 24 November 2026 · O2, E10, G03, G13, G14**
+**<strong>ACCM Deep Ethics Project™</strong> · 24 November 2026 · O2, E10, G03, G13, G14**
 
 This companion follows a correction through three participants. John Kuhles brought a Yahoo Scout transcript and asked what the exchange could teach. Google A.I. audited it. GPT 6.2 Sol Pro A.I. checked the audit against the transcript and public pages. The source ledger, turn numbers, and direct page checks are in the [Yahoo Scout longitudinal specimen](#longitudinal-specimen).
 

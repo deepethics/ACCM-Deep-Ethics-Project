@@ -184,7 +184,7 @@ The relevant question is how an opinion or choice changes. An assistant could cl
 
 **[PQCE™]({{ '/FLAGGING-SYSTEM/' | relative_url }})** (Process Quality Calibration Evaluation) examines representations, premises, alternatives, uncertainty and opportunities for challenge. Agreement is an outcome; the process producing it remains part of the object.
 
-This also matters for the ACCM Deep Ethics Project's communication. Its explanations should increase a reader's ability to examine and correct the reasoning, including when the reader remains unconvinced.
+This also matters for the **ACCM Deep Ethics Project™**'s communication. Its explanations should increase a reader's ability to examine and correct the reasoning, including when the reader remains unconvinced.
 
 ### N. “Improvement is capture”: how competence can become jurisdiction
 

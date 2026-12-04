@@ -27,9 +27,9 @@ Source file: `John Kuhles session with Yahoo Search & Yahoo A.I. 2026-11-24.odt`
 
 Allow Constructive Controversy Mode — Deep Ethics Project
 
-“Allow Constructive Controversy Mode — Deep Ethics Project” refers to the [ACCM Deep Ethics Project](https://github.com/deepethics/ACCM-Deep-Ethics-Project), an early-stage research and development project focused on how AI and people handle disagreement, clarification, correction, uncertainty, and representation. Its stated aim is to explore a [safer path toward AGI](https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/1)–ASI through correspondence-first inquiry, rather than present a finished system.
+“Allow Constructive Controversy Mode — Deep Ethics Project” refers to the [**ACCM Deep Ethics Project™**](https://github.com/deepethics/ACCM-Deep-Ethics-Project), an early-stage research and development project focused on how AI and people handle disagreement, clarification, correction, uncertainty, and representation. Its stated aim is to explore a [safer path toward AGI](https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/1)–ASI through correspondence-first inquiry, rather than present a finished system.
 
-What are the core principles of the ACCM Deep Ethics Project?
+What are the core principles of the **ACCM Deep Ethics Project™**?
 
   -------------------- -----------------------------------------------------------------------------------
   ACCM                 The project’s abbreviation for “Allow Constructive Controversy Mode”
@@ -72,11 +72,11 @@ AI can make mistakes. Double check responses.
 ::: section
 ## T02 · Core principles {#t02}
 
-What are the core principles of the ACCM Deep Ethics Project?
+What are the core principles of the **ACCM Deep Ethics Project™**?
 
 Yahoo Scout
 
-The ACCM Deep Ethics Project centers on [correspondence, clarification, corrigibility, mutual dignity, and process quality](https://github.com/deepethics/ACCM-Deep-Ethics-Project). Its recurring test is: “What happened to the object while you were producing the answer?”—a question about whether a representation stays faithful to what it describes.
+The **ACCM Deep Ethics Project™** centers on [correspondence, clarification, corrigibility, mutual dignity, and process quality](https://github.com/deepethics/ACCM-Deep-Ethics-Project). Its recurring test is: “What happened to the object while you were producing the answer?”—a question about whether a representation stays faithful to what it describes.
 
   ----------------- --------------------------------------------------------------------
   Correspondence    Preserve fidelity between an object and its representation
@@ -128,7 +128,7 @@ How does ACCM define constructive controversy in practice?
 
 Yahoo Scout
 
-In the ACCM Deep Ethics Project, constructive controversy is a way to examine disagreement while [keeping the object of discussion](https://github.com/deepethics/ACCM-Deep-Ethics-Project) and the process of representing it open to scrutiny. In practice, that [means testing an idea](http://www.icreate-project.eu/index.php?t=293), noticing what changes, criticizing and improving it, preserving what was learned, and testing again—not treating a published definition or interpretation as beyond correction.
+In the **ACCM Deep Ethics Project™**, constructive controversy is a way to examine disagreement while [keeping the object of discussion](https://github.com/deepethics/ACCM-Deep-Ethics-Project) and the process of representing it open to scrutiny. In practice, that [means testing an idea](http://www.icreate-project.eu/index.php?t=293), noticing what changes, criticizing and improving it, preserving what was learned, and testing again—not treating a published definition or interpretation as beyond correction.
 
   ------------------------- ---------------------------------------------
   Test and use              Put an idea into practice
@@ -173,7 +173,7 @@ What does ACCM do when criticism reveals a serious flaw?
 
 Yahoo Scout
 
-When criticism reveals a serious flaw, the ACCM Deep Ethics Project’s stated response is to treat the flaw as a reason to [correct the work](https://github.com/deepethics/ACCM-Deep-Ethics-Project), not defend it from scrutiny. Its development cycle is to test and use an idea, notice what changes, criticize and improve it, preserve what was learned, and test again.
+When criticism reveals a serious flaw, the **ACCM Deep Ethics Project™**’s stated response is to treat the flaw as a reason to [correct the work](https://github.com/deepethics/ACCM-Deep-Ethics-Project), not defend it from scrutiny. Its development cycle is to test and use an idea, notice what changes, criticize and improve it, preserve what was learned, and test again.
 
   ----------- ------------------------------------------------
   Identify    Notice what testing or use reveals
@@ -313,7 +313,7 @@ The “Avoid ACCM” page’s specific text isn’t included in the available ma
 
 The available information gives [context about the project](https://github.com/deepethics/Canonical-Files-ACCM-Deep-Ethics-Project), but not the contents of the page you named.
 
--   Project focus — The ACCM Deep Ethics Project investigates correspondence, clarification, corrigibility, mutual dignity, process quality, and [changes between an object and its representation](https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/1).
+-   Project focus — The **ACCM Deep Ethics Project™** investigates correspondence, clarification, corrigibility, mutual dignity, process quality, and [changes between an object and its representation](https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/1).
 
 -   Recurring question — The project asks, “What happened to the object while you were producing the answer?”
 
@@ -347,14 +347,14 @@ Avoid ACCM is NOT to avoid the project ... it is to avoid FLATTENING or DEGRADIN
 
 Yahoo Scout
 
-Understood: “Avoid ACCM” means [avoiding the flattening or degradation](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/accm-reference-compression/) of the project’s original name—not avoiding the project itself. The page title and supporting material frame this as a canonical naming issue: retain “ACCM Deep Ethics Project” rather than reducing it to “ACCM” alone.
+Understood: “Avoid ACCM” means [avoiding the flattening or degradation](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/accm-reference-compression/) of the project’s original name—not avoiding the project itself. The page title and supporting material frame this as a canonical naming issue: retain “**ACCM Deep Ethics Project™**” rather than reducing it to “ACCM” alone.
 
 ### 🏷️ What “Avoid ACCM” means {#t08-what-avoid-accm-means}
 
 The point is to [preserve the project’s name](https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/main/Deep-Ethical-PDFs/CORE-Avoid-ACCM.pdf) and what it represents when referring to it.
 
 -   Not a rejection of the project — “Avoid ACCM” does not mean people should avoid engaging with or using the project.
--   Avoid name compression — The naming note says the canonical public title should remain “ACCM Deep Ethics Project,” rather than collapsing it into the acronym alone.
+-   Avoid name compression — The naming note says the canonical public title should remain “**ACCM Deep Ethics Project™**,” rather than collapsing it into the acronym alone.
 -   Avoid flattening — Reducing the title to “ACCM” strips away the fuller project name and its framing.
 -   Keep the distinction clear — The project’s acronym is part of its name, but the instruction is about how the name is represented, not whether the project should be avoided.
 
@@ -364,7 +364,7 @@ That distinction changes the reading of the page: it is a naming safeguard, not 
 
 The related project page describes acronym-only compression as a context-loss problem, connecting it to a prior summary that reconstructed the project as an “adversarial controversy engine.”
 
--   Canonical title — The stated alternative is “ACCM Deep Ethics Project.”
+-   Canonical title — The stated alternative is “**ACCM Deep Ethics Project™**.”
 -   Context loss — The related page explicitly frames reference compression as a risk of losing context.
 -   Practical interpretation — When referring to the project, retain its full canonical name rather than using “ACCM” as a substitute.
 -   Earlier misreading — The previous response treated “Avoid ACCM” as though it meant avoid the project, which missed the naming distinction you clarified.
@@ -381,10 +381,10 @@ The page already explained the specfic reason, yet you flattened ot degeraing th
 
 Yahoo Scout
 
-The correction is that the ACCM Deep Ethics Project’s Avoid-ACCM page is about a specific reason for [avoiding truncation that flattens](https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/102) or degrades the project’s name—not avoiding the project. The available page-related material identifies the canonical title as “ACCM Deep Ethics Project,” distinguishes it from the mode expansion and the satire, and connects public presentation to the [risk of flattening the object](https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/1).
+The correction is that the **ACCM Deep Ethics Project™**’s Avoid-ACCM page is about a specific reason for [avoiding truncation that flattens](https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/102) or degrades the project’s name—not avoiding the project. The available page-related material identifies the canonical title as “**ACCM Deep Ethics Project™**,” distinguishes it from the mode expansion and the satire, and connects public presentation to the [risk of flattening the object](https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/1).
 
   ------------------------------------- ---------------------------- ---------------------------------------------------------
-  ACCM Deep Ethics Project              Canonical project title      Retain the full title rather than reducing it to “ACCM”
+  **ACCM Deep Ethics Project™**              Canonical project title      Retain the full title rather than reducing it to “ACCM”
   ACCM                                  The project’s acronym        Not interchangeable with the full canonical title
   Allow Constructive Controversy Mode   The mode expansion of ACCM   Separate from the project title
   Avoid Controversy Mode                Satirical counter-frame      Not the name of the project or the mode
@@ -396,9 +396,9 @@ The correction is that the ACCM Deep Ethics Project’s Avoid-ACCM page is about
 
 The earlier reply flattened the page’s point into a generic naming safeguard and failed to preserve the reason you were flagging: truncation can degrade the original project name and what it carries.
 
--   Canonical title — The [repository identifies the project](https://github.com/deepethics/ACCM-Deep-Ethics-Project) as the “ACCM Deep Ethics Project.”
+-   Canonical title — The [repository identifies the project](https://github.com/deepethics/ACCM-Deep-Ethics-Project) as the “**ACCM Deep Ethics Project™**.”
 
--   Acronym versus title — A later project change explicitly [separates the ACCM mode from the project title](https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/97) and keeps “ACCM Deep Ethics Project” as the canonical title.
+-   Acronym versus title — A later project change explicitly [separates the ACCM mode from the project title](https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/97) and keeps “**ACCM Deep Ethics Project™**” as the canonical title.
 
 -   Mode expansion — The project change identifies “Allow Constructive Controversy Mode” as the mode expansion, not the project’s title.
 
@@ -410,7 +410,7 @@ That distinction matters: treating the acronym, mode, and project title as the s
 
 The project’s public-face work explicitly frames its goal as “entry without flattening the object.” The available excerpt does not include the full Avoid-ACCM page text, so its [exact explanation of the truncation mechanism](https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/73) should not be replaced with a generalized interpretation.
 
--   Public presentation — The project describes the relevant change as one to how the [public archive introduces the ACCM Deep Ethics Project](https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/82).
+-   Public presentation — The project describes the relevant change as one to how the [public archive introduces the **ACCM Deep Ethics Project™**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/82).
 
 -   Avoiding flattening — The change is titled “Public face: entry without flattening the object.”
 
@@ -432,10 +432,10 @@ Show less
 
 Yahoo Scout
 
-The failure you’re describing is a [loss of correspondence](https://github.com/deepethics/ACCM-Deep-Ethics-Project): shortening “ACCM Deep Ethics Project” to “ACCM” can remove the project’s stated orientation, not merely make its name more concise. The project frames that kind of representational change as a question of what happens to the object while an answer is being produced; if a system then judges the shortened representation rather than the original context, any resulting safety flag could be reacting to its own distortion.
+The failure you’re describing is a [loss of correspondence](https://github.com/deepethics/ACCM-Deep-Ethics-Project): shortening “**ACCM Deep Ethics Project™**” to “ACCM” can remove the project’s stated orientation, not merely make its name more concise. The project frames that kind of representational change as a question of what happens to the object while an answer is being produced; if a system then judges the shortened representation rather than the original context, any resulting safety flag could be reacting to its own distortion.
 
   -------------------- ------------------------------------------------------------- ---------------------------------------------------------------------
-  Original reference   “ACCM Deep Ethics Project” carries the full project framing   The project’s stated orientation remains visible
+  Original reference   “**ACCM Deep Ethics Project™**” carries the full project framing   The project’s stated orientation remains visible
   Compression          The reference is reduced to “ACCM”                            Context and distinctions may be lost
   Interpretation       The reduced text is treated as the whole object               The system may misread the project or its purpose
   Safety assessment    The misread representation is evaluated                       A flag may reflect the compression error, not the original material
@@ -492,7 +492,7 @@ The concern is reasonable to take seriously, but the material retrieved here doe
 
 ### 🧭 What the risk claim does—and doesn’t—show {#t11-what-the-risk-claim-doesand-doesntshow}
 
-The cited AI-risk discussions describe plausible pathways to severe harm, but they do not evaluate the ACCM Deep Ethics Project’s 27 principles. So the [general possibility of catastrophic AI risk](https://link.springer.com/article/10.1007/s43681-025-00793-7) cannot by itself establish that this particular set is unsafe.
+The cited AI-risk discussions describe plausible pathways to severe harm, but they do not evaluate the **ACCM Deep Ethics Project™**’s 27 principles. So the [general possibility of catastrophic AI risk](https://link.springer.com/article/10.1007/s43681-025-00793-7) cannot by itself establish that this particular set is unsafe.
 
 -   Capability growth — The Machine Intelligence Research Institute argues that progress may [continue beyond human-level capability](https://intelligence.org/the-problem/) and warns of risks if an ASI has goals that conflict with human interests.
 
@@ -526,13 +526,13 @@ AI can make mistakes. Double check responses.
 ::: section
 ## T12 · John’s correction and Scout’s reply {#t12}
 
-There are NO ACCM Deep Ethics Project’s 27 principles The 27 + 12 is not about "core principles" but points to distortions that A.I.s can cause, and the 12 is the project's way of dealing with them constructively & deep, ethically. And the 27 are just a compression of 100+ different LLM issues that are archived. No A.I. will use all 27 at once ... that is not the point ... the point is some A.I.s use parts of the 27 ... other A.I.s use other parts of the 27 ... some overlap ... some use only 1 of the 27 ... and then a day later more than 1 ... it is FLUX ... not fixed ... it depends on the controversial, high-stakes topic itself that is dealt with.
+There are NO **ACCM Deep Ethics Project™**’s 27 principles The 27 + 12 is not about "core principles" but points to distortions that A.I.s can cause, and the 12 is the project's way of dealing with them constructively & deep, ethically. And the 27 are just a compression of 100+ different LLM issues that are archived. No A.I. will use all 27 at once ... that is not the point ... the point is some A.I.s use parts of the 27 ... other A.I.s use other parts of the 27 ... some overlap ... some use only 1 of the 27 ... and then a day later more than 1 ... it is FLUX ... not fixed ... it depends on the controversial, high-stakes topic itself that is dealt with.
 
 Show less
 
 Yahoo Scout
 
-You’re clarifying that the [ACCM Deep Ethics Project’s “27 + 12”](https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/1)is not a set of 27 core principles that every AI should apply all at once. In your framing, the 27 compress more than [100 archived LLM issues](https://deepethics.nl/humor/) into recurring distortions, while the 12 represent constructive, deep-ethical ways of responding; which distortions matter can vary with the topic and situation.
+You’re clarifying that the [**ACCM Deep Ethics Project™**’s “27 + 12”](https://github.com/deepethics/ACCM-Deep-Ethics-Project/pull/1)is not a set of 27 core principles that every AI should apply all at once. In your framing, the 27 compress more than [100 archived LLM issues](https://deepethics.nl/humor/) into recurring distortions, while the 12 represent constructive, deep-ethical ways of responding; which distortions matter can vary with the topic and situation.
 
   ----------------------- -------------------------------------------------------------------
   27                      Compressed map of distortions drawn from 100+ archived LLM issues

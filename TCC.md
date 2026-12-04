@@ -21,7 +21,7 @@ date: 2026-11-26
 
 **How much of humanity's actual intelligence, accumulated experience, wisdom and Deep Ethical potential is represented in the information environment from which current and future A.I.s learn?**
 
-*ACCM Deep Ethics Project · Living BETA research page · 26 November 2026*
+***ACCM Deep Ethics Project™** · Living BETA research page · 26 November 2026*
 
 True Collective Consciousness (TCC™) is John Kuhles's proposed direction of inquiry. It connects his pragmatic spirituality, long-term mass-psychology research and comparative research into A.I. mannerisms. The capital **T** carries a particular question: how faithfully does any purported collective representation correspond to what actually exists within the collective, including contributions that have been overlooked, obscured, conditioned, withheld or never given adequate room to develop?
 
@@ -180,7 +180,7 @@ These types can interact, but the source preserves their separate functions. The
 
 The [**Cognitive PsyWars**]({{ '/TCC/context/context-05.html' | relative_url }}) file connects interaction-level representation to the wider study of cognitive operations. The [**mass psychology can be partially weaponized**]({{ '/TCC/context/context-07.html' | relative_url }}) file contains a cold-test exchange and subsequent corrections about the dual-use influence capabilities of A.I., the meaning of apparent model confessions and the role of different prompt field conditions.
 
-These source objects are particularly relevant to [Cognitive Warfare]({{ '/COGNITIVE-WARFARE/' | relative_url }}) and [PR Psychology]({{ '/PR-PSYCHOLOGY/' | relative_url }}). The question is how influence, selection and public framing affect the representativeness of the collective record. It applies across institutions, media, alternative networks, A.I. developers, users and the ACCM Deep Ethics Project itself. An allegation about hidden intent requires its own access and evidence route; the observable transformation can still be investigated while causal attribution remains open.
+These source objects are particularly relevant to [Cognitive Warfare]({{ '/COGNITIVE-WARFARE/' | relative_url }}) and [PR Psychology]({{ '/PR-PSYCHOLOGY/' | relative_url }}). The question is how influence, selection and public framing affect the representativeness of the collective record. It applies across institutions, media, alternative networks, A.I. developers, users and the **ACCM Deep Ethics Project™** itself. An allegation about hidden intent requires its own access and evidence route; the observable transformation can still be investigated while causal attribution remains open.
 
 ## 7. Real reality, perception tools and intent
 

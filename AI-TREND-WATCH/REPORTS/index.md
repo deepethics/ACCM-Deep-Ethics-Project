@@ -20,7 +20,7 @@ Each entry will preserve:
 
 - its original publication date and source snapshot;
 - the evidence-based video report;
-- the separate ACCM Deep Ethics Project reaction;
+- the separate **ACCM Deep Ethics Project™** reaction;
 - predictions and warnings suitable for later review;
 - corrections, status changes, and later vindication or contradiction.
 

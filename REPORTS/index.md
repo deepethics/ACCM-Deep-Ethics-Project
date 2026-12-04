@@ -13,7 +13,7 @@ permalink: /REPORTS/
 
 # Origins of 11+1 Mass Psychology Clusters
 
-This full report follows the development of the ACCM Deep Ethics Project’s eleven distortion clusters and the +1 correspondence-restoring field. It preserves the distinction between the original 1–107 architecture, the distributed 108–137 refinements, Item 111 as a cross-field guardrail, and Items 138–140 as operators that explicitly operationalize the +1.
+This full report follows the development of the **ACCM Deep Ethics Project™**’s eleven distortion clusters and the +1 correspondence-restoring field. It preserves the distinction between the original 1–107 architecture, the distributed 108–137 refinements, Item 111 as a cross-field guardrail, and Items 138–140 as operators that explicitly operationalize the +1.
 
 The report also examines the correction history around representation drift, A.I. summarization, frame protection, source fidelity, asymmetric grace, outnuancing, correction metabolism, and the proposal for a swarm of mutually auditing Deep Ethical A.I.s. It includes the complete 140-item field, a cross-model correction timeline, a salvage map, proposed PsyBenchmark modules, high-signal passages, and a discussion of the Explorer as an anti-drift instrument.
 
@@ -63,7 +63,7 @@ The PDF is a deep working report, not a replacement for the corrigible project p
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

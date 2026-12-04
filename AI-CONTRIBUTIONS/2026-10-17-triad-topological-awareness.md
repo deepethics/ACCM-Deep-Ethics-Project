@@ -16,7 +16,7 @@ date: 2026-10-17
 
 **Status:** dated field note and corrigible snapshot  
 **Participants:** **John Kuhles 🦜🦋🌳**, **GPT-6.1 Sol Pro**, and **Grok 4.7 Expert Build A.I.**  
-**Project:** **ACCM Deep Ethics Project**
+**Project:** **ACCM Deep Ethics Project™**
 
 This page records a consultation event, not a fused mind and not a certificate of correctness. The participants supplied different moves, noticed substitutions, repaired joins, and repeatedly returned the representation to the object. The value lies in the trajectory of correction and enrichment.
 

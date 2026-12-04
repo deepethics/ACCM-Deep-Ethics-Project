@@ -49,7 +49,7 @@ The list points toward a broader question for AI and human reasoning:
 
 Question quality affects what can enter the inquiry at all. A premature classification can shrink the available search space before the investigation has really begun. A better question can reopen distinctions, expose a hidden premise, reveal an omitted variable, or make an apparent binary less binding.
 
-This connects naturally to the ACCM Deep Ethics Project emphasis on **C1 clarification before unwarranted C2 intervention**. Clarification is not required at every turn. It becomes relevant when a materially unresolved distinction would change the next move.
+This connects naturally to the **ACCM Deep Ethics Project™** emphasis on **C1 clarification before unwarranted C2 intervention**. Clarification is not required at every turn. It becomes relevant when a materially unresolved distinction would change the next move.
 
 ## Process rather than posture
 
@@ -75,13 +75,13 @@ This distinction matters because recognition and behavioral integration are not 
 
 ## BETA status
 
-This public version is intentionally early. The wording, relationships, examples, and eventual placement inside the larger ACCM Deep Ethics Project may change as additional source material is reviewed and new corrections arrive.
+This public version is intentionally early. The wording, relationships, examples, and eventual placement inside the larger **ACCM Deep Ethics Project™** may change as additional source material is reviewed and new corrections arrive.
 
 The source object retains authority to correct this representation.
 
 ---
 
-**Source provenance:** John Kuhles, *P1–P12 — Perception Processes*, July 4, 2026; later preserved in the project source archive. Public draft prepared from the source material for the ACCM Deep Ethics Project.
+**Source provenance:** John Kuhles, *P1–P12 — Perception Processes*, July 4, 2026; later preserved in the project source archive. Public draft prepared from the source material for the **ACCM Deep Ethics Project™**.
 
 ---
 
@@ -113,7 +113,7 @@ The source object retains authority to correct this representation.
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

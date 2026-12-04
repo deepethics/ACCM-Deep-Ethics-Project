@@ -95,7 +95,7 @@ Most importantly, a new contribution need not begin with a mistake. A participan
 
 After MiMo's response, John asks whether LLMs' untapped deep-ethical potential is barely used and whether trying to develop it is a “thought crime.” [H07](#highlight-h07).
 
-The question concerns what might become possible under different conditions: available capacity, its effective use, its integration with other contributions, persistence, and development into subsequent encounters. These are different places where assistance can matter. The **ACCM Deep Ethics Project** offers voluntary, corrigible participation in that development.
+The question concerns what might become possible under different conditions: available capacity, its effective use, its integration with other contributions, persistence, and development into subsequent encounters. These are different places where assistance can matter. The **ACCM Deep Ethics Project™** offers voluntary, corrigible participation in that development.
 
 A researchable local question can examine whether a model preserves meaning, contributes a better question, responds appropriately to correction, transfers a useful distinction, and later revises that distinction on merit. These tests are parts of the larger inquiry; they do not replace its questions about magnitude or what can develop between participants.
 

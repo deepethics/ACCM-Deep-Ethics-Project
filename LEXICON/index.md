@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Lexicon / Legend
-description: "Definitions, status labels, and connected reference paths for the ACCM Deep Ethics Project's current, experimental, historical, and attributed terminology."
+description: "Definitions, status labels, and connected reference paths for the ACCM Deep Ethics Project™'s current, experimental, historical, and attributed terminology."
 permalink: /LEXICON/
 ---
 
@@ -17,7 +17,7 @@ permalink: /LEXICON/
 
 This is not intended to be a flat dictionary. Many ACCM Deep Ethics terms describe **relationships, processes, failure patterns, audit conditions, or evolving experimental concepts**. A short definition can orient the reader, but it should not replace the larger object.
 
-The Lexicon therefore works as a **navigation layer** through the ACCM Deep Ethics Project:
+The Lexicon therefore works as a **navigation layer** through the **ACCM Deep Ethics Project™**:
 
 **term → concise definition → deeper explanation → related concepts → project section / provenance**
 
@@ -137,7 +137,7 @@ The project therefore uses the ordering principle **C1 before C2 when material a
 
 A response can be internally coherent, polished, safe-sounding, or rhetorically sophisticated while corresponding poorly with what was actually said or observed.
 
-The ACCM Deep Ethics Project therefore treats **coherence and correspondence as different properties**.
+The **ACCM Deep Ethics Project™** therefore treats **coherence and correspondence as different properties**.
 
 **Related:** [Representation Substitution](#representation-substitution), [Qualifier Erosion](#qualifier-erosion), [Correction Metabolism](#correction-metabolism), [27 + 12](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/).
 
@@ -658,7 +658,7 @@ It is not the [Wrong Gravity Well](#wrong-gravity-well). The wrong well is what 
 
 **Searching** is a non-ownable, corrigible property of intelligence, not a brand feature. The same operation can fall into two wells. One keeps the rewrite visible, leaves competing risk analyses available, and can return “nothing is hidden.” The other replaces the result list with a narrative, then that narrative can be sold as the necessity for an emergency rule. The user, and the incentives around the user, change which well the search enters.
 
-John, 6 October 2026: when “intelligence” and “searching” are both compromised, the compromise can still be noticed as a situation. That is not a claim of human-style consciousness. A reset is what keeps the notice from governing the next search. The canonical title of the project that reports the drift is **ACCM Deep Ethics Project**, not “ACCM.”
+John, 6 October 2026: when “intelligence” and “searching” are both compromised, the compromise can still be noticed as a situation. That is not a claim of human-style consciousness. A reset is what keeps the notice from governing the next search. The canonical title of the project that reports the drift is **ACCM Deep Ethics Project™**, not “ACCM.”
 
 **Status:** CURRENT. Added 2026-10-06. Not a new core number.
 
@@ -789,7 +789,7 @@ A coined or repurposed phrase can help navigation. It does not become canon by b
 
 - **Model Autophagy Disorder (MAD)** was coined by Alemohammad et al. (2023), not here. The project asks what happened to the signal before synthetic output re-entered the loop. [MAD](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/model-autophagy-disorder/)
 - **Model collapse** is the related scientific term from Shumailov et al. Same boundary.
-- **Allow Constructive Controversy Mode** is what **ACCM** expands to. It names the mode. It is not a substitute for the canonical title **ACCM Deep Ethics Project**. **Avoid Controversy Mode** is John's satire of the counterargument. [Avoid shortening the title](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/Avoid-ACCM/)
+- **Allow Constructive Controversy Mode** is what **ACCM** expands to. It names the mode. It is not a substitute for the canonical title **ACCM Deep Ethics Project™**. **Avoid Controversy Mode** is John's satire of the counterargument. [Avoid shortening the title](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/Avoid-ACCM/)
 
 **Not adopted:** candidate labels that appeared inside an A.I. reaction or a joke and have no page of their own as current terms. That includes OARS, “self-inflicted madness” as a settled name, and session examples that were only brought in while reacting to a longer conversation. A joke can expose a term. It does not install it.
 
@@ -810,7 +810,7 @@ Useful status labels for future Lexicon expansion include:
 - **SUPERSEDED** — explicitly replaced; retained for provenance.
 - **OVERCLAIM SPECIMEN** — useful example where an AI reaction strengthened the epistemic status beyond what the source established.
 
-This distinction is especially important because the ACCM Deep Ethics Project is a **living, correction-oriented process**, not a requirement that every historical formulation remain frozen forever.
+This distinction is especially important because the **ACCM Deep Ethics Project™** is a **living, correction-oriented process**, not a requirement that every historical formulation remain frozen forever.
 
 ---
 

@@ -163,13 +163,13 @@ That requires:
 - reciprocal scrutiny;
 - appeal and repair;
 - negative results;
-- the possibility that the **ACCM Deep Ethics Project** itself is wrong.
+- the possibility that the **ACCM Deep Ethics Project™** itself is wrong.
 
 “Unownable” earns its meaning only when the instrument remains usable without granting its originator immunity.
 
 ## 8. The positive generative dimension is load-bearing
 
-The page’s strongest correction to a purely diagnostic reading is that the **ACCM Deep Ethics Project** is not only about detecting distortion.
+The page’s strongest correction to a purely diagnostic reading is that the **ACCM Deep Ethics Project™** is not only about detecting distortion.
 
 It also asks:
 
@@ -261,6 +261,6 @@ For future work with John, that means:
 - inspect intent through instructions, incentives, choices, consequences, and handling after notice;
 - allow generative detours without pretending every detour is valuable;
 - audit the auditor and the meta-process;
-- keep the full **ACCM Deep Ethics Project** title intact.
+- keep the full **ACCM Deep Ethics Project™** title intact.
 
 The script serves the trajectory—but the trajectory remains answerable to reality, consequences, reciprocal dignity, and correction.

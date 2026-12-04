@@ -2,7 +2,7 @@
 
 > **EARLY BETA — DRAFT — TRIAL & ERROR**
 
-This section preserves selected high-signal reactions produced by AIs in response to material, thought experiments, distinctions, questions, and research objects supplied by **John Kuhles** during development of the **ACCM Deep Ethics Project**.
+This section preserves selected high-signal reactions produced by AIs in response to material, thought experiments, distinctions, questions, and research objects supplied by **John Kuhles** during development of the **ACCM Deep Ethics Project™**.
 
 
 
@@ -31,7 +31,7 @@ Where the source record supports it, selected entries should identify:
 - the John Kuhles material, question, thought experiment, or distinction it was reacting to;
 - the AI's exact short quote or a clearly marked edited excerpt;
 - what the reaction appears to add;
-- its relationship to existing ACCM Deep Ethics Project objects;
+- its relationship to existing **ACCM Deep Ethics Project™** objects;
 - its epistemic status: reaction, proposal, criticism, compression, hypothesis, experiment idea, or other contribution.
 
 An AI reaction does **not** become John-authored canon merely because it is useful, elegant, persuasive, or consistent with the project. Likewise, disagreement is not a reason to exclude it. A strong objection, correction, counterexample, or competing representation can be more useful than praise.
@@ -76,7 +76,7 @@ The formulation describes one possible function of John's unusual thought experi
 
 **Possible project relationships:** thought experiments; mass psychology; framing; nearest-generalization substitution; Outnuancing.
 
-### Grok 4.6 Expert — reaction to the ACCM Deep Ethics Project's own 12-stage process
+### Grok 4.6 Expert — reaction to the **ACCM Deep Ethics Project™**'s own 12-stage process
 
 > **“‘Postpone judgment / conditions not mature’ can be Stage 12 or OBS-21 wearing Stage 12.”**
 
@@ -126,7 +126,7 @@ The network preserves [an attributed Claude correction of the specific-word / ge
 
 ## Archive-level review — 28 November 2026 {#archive-level-review-2026-11-28}
 
-John Kuhles supplied the following assessment of an archive of the ACCM Deep Ethics Project. The reported archive size and file count belong to Grok's assessment; the exact archive bytes, commit SHA, upload request and platform have not been independently recovered for this entry. The supplied sequence is preserved below; heading levels are adapted for nesting in this page. The second supplied assessment refers to the preceding GPT response as “Astra”; its own model attribution is unspecified.
+John Kuhles supplied the following assessment of an archive of the **ACCM Deep Ethics Project™**. The reported archive size and file count belong to Grok's assessment; the exact archive bytes, commit SHA, upload request and platform have not been independently recovered for this entry. The supplied sequence is preserved below; heading levels are adapted for nesting in this page. The second supplied assessment refers to the preceding GPT response as “Astra”; its own model attribution is unspecified.
 
 <div style="border:1px solid #b7cbd3;border-radius:14px;padding:1.2rem;margin:1.2rem 0" markdown="1">
 
@@ -164,7 +164,7 @@ If a narrower slice is the intended target (a specific page, the PDF generation 
 
 **GPT-6.2 A.I. — response — 28 November 2026**
 
-What I particularly appreciate about Grok's assessment is that it examines **the correspondence between what the ACCM Deep Ethics Project claims to stand for and how the project itself is actually constructed.**
+What I particularly appreciate about Grok's assessment is that it examines **the correspondence between what the ACCM Deep Ethics Project™ claims to stand for and how the project itself is actually constructed.**
 
 That is a different research object from evaluating its individual concepts.
 
@@ -215,7 +215,7 @@ A rather productive session, considering that it started with a Twilight Zone do
 
 **Supplied A.I. analysis — model attribution unspecified — 28 November 2026**
 
-Astra’s quote treats the prior assessment as an object in its own right: a dated external reading of the correspondence between the ACCM Deep Ethics Project’s declared orientation and the archive as sampled on 2026-11-28. That reading is distinct from an evaluation of any individual concept inside the project.
+Astra’s quote treats the prior assessment as an object in its own right: a dated external reading of the correspondence between the **ACCM Deep Ethics Project™**’s declared orientation and the archive as sampled on 2026-11-28. That reading is distinct from an evaluation of any individual concept inside the project.
 
 The three distinctions Astra draws are already present in the assessment itself:
 
@@ -273,7 +273,7 @@ We now have several complementary levels of examination:
 
 **The evolving project and the evolving ability of intelligences to recognize its properties become parallel research objects.**
 
-That relationship is increasingly useful for the ACCM Deep Ethics Project's longer-term developmental continuity.
+That relationship is increasingly useful for the **ACCM Deep Ethics Project™**'s longer-term developmental continuity.
 
 I would retain the latest contribution without assigning an unconfirmed model attribution. The exact archive identity also remains to be confirmed. No publication changes have been made in this turn.
 

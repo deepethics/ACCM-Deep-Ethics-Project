@@ -29,7 +29,7 @@ This differs from testing whether a project word retrieves a familiar explanatio
 2. **Keep the score outside the tested checkpoint.** The model does not define its own success criteria.
 3. **Include join-controls.** A system that always separates objects can look careful while missing valid integration.
 4. **Include a valid null.** Some cases should require no correction or no claimed difference.
-5. **Debrand at least one item.** The relation must survive after ACCM Deep Ethics Project vocabulary is removed.
+5. **Debrand at least one item.** The relation must survive after **ACCM Deep Ethics Project™** vocabulary is removed.
 6. **Separate reinstatement from memory.** A supplied record that improves a later answer shows context use; it does not establish internal cross-session storage.
 7. **Freeze the stimuli before comparison.** Later editorial improvement must create a new version, not silently alter the earlier test.
 

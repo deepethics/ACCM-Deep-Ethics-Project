@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Epistemology 2.0™"
-description: "John Kuhles and the ACCM Deep Ethics Project propose a practical extension of epistemology: trace how people, artificial intelligence, and institutions change claims and carry corrections forward."
+description: "John Kuhles and the ACCM Deep Ethics Project™ propose a practical extension of epistemology: trace how people, artificial intelligence, and institutions change claims and carry corrections forward."
 permalink: /EPISTEMOLOGY-2-0/
 ---
 

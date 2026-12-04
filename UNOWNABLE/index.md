@@ -18,7 +18,7 @@ date: 2026-10-14
 
 > **Deeply ethical emergent properties cannot be owned as final authority. They can be enacted or declined. Their operation remains inspectable, their consequences remain auditable, and their continued use remains a choice.**
 
-The ACCM Deep Ethics Project repeatedly uses **un-ownable**, **unownable**, and **non-ownable** to describe a specific relationship: a person, company, institution, model, government, founder, critic, or auditor may use Deep Ethical properties, but cannot possess those properties as an exclusive source of legitimacy or claim permanent exemption from their operation.
+The **ACCM Deep Ethics Project™** repeatedly uses **un-ownable**, **unownable**, and **non-ownable** to describe a specific relationship: a person, company, institution, model, government, founder, critic, or auditor may use Deep Ethical properties, but cannot possess those properties as an exclusive source of legitimacy or claim permanent exemption from their operation.
 
 This may resolve a large part of the familiar auditing regress:
 
@@ -87,7 +87,7 @@ source ↔ representation
 correction ↔ recurrence
 ```
 
-No participant is permanently outside the field. The affected person may challenge the evaluator. The evaluator may test the objection. A critic may inspect both. The ACCM Deep Ethics Project may itself be examined by the same criteria it applies elsewhere.
+No participant is permanently outside the field. The affected person may challenge the evaluator. The evaluator may test the objection. A critic may inspect both. The **ACCM Deep Ethics Project™** may itself be examined by the same criteria it applies elsewhere.
 
 This does **not** mean that everyone must inspect everything forever. It means that no role, title, institution, model, founder, or framework creates permanent ethical immunity.
 
@@ -238,7 +238,7 @@ No component receives automatic supremacy. Their value appears in what they pres
 
 > **“Emergent properties that are deeply ethical cannot be owned; they can be used or not used; that is the choice. That can break the loop!” — John Kuhles**
 
-Non-imposition matters. The ACCM Deep Ethics Project does not need to compel adoption in order to make a choice and its consequences inspectable.
+Non-imposition matters. The **ACCM Deep Ethics Project™** does not need to compel adoption in order to make a choice and its consequences inspectable.
 
 | Junction | Process-quality question |
 |---|---|
@@ -500,7 +500,7 @@ This is a reproducible snapshot of the repository before the publication of this
 - [Inspect the Inspector]({{ site.baseurl }}/EXPERIMENTS/inspect-the-inspector/) — an opt-in test of reciprocal inspection
 - [Intent Resonator]({{ site.baseurl }}/NETWORK/intent-resonator/) — non-ownable properties, refusal, and proposed process-quality explanation
 - [Activism vs A.I.]({{ site.baseurl }}/ACTIVISM-VS-AI/) — why “who controls?” can reproduce the ownership frame
-- [The ACCM Deep Ethics Project Lexicon]({{ site.baseurl }}/LEXICON/) — Searching as a non-ownable, corrigible intelligence property
+- [The **ACCM Deep Ethics Project™** Lexicon]({{ site.baseurl }}/LEXICON/) — Searching as a non-ownable, corrigible intelligence property
 - [OmbudsEthics™]({{ site.baseurl }}/OMBUDSETHICS/) — uses material-delta gates, named interim responsibility, valid nulls, bounded stopping, and evidence-triggered reopening without appointing a final ethical owner.
 
 ---
@@ -598,7 +598,7 @@ A person may originate a formulation. A project may preserve and develop it. A c
 
 What cannot be possessed as **exclusive final authority** is the underlying operation: self-honesty, clarification, reciprocal scrutiny, qualifier preservation, correction on merit, dignity, consequence sensitivity, or correspondence with reality.
 
-If someone else uses the same operation to show that John, an A.I., or the ACCM Deep Ethics Project misunderstood something, the tool is functioning correctly. That is why:
+If someone else uses the same operation to show that John, an A.I., or the **ACCM Deep Ethics Project™** misunderstood something, the tool is functioning correctly. That is why:
 
 > **Corrigibility makes it unownable.**
 
@@ -822,7 +822,7 @@ You also start to see how later-vindicated **Competing Risk Assessments** can pl
 - [Model Autophagy Disorder (MAD)]({{ site.baseurl }}/NETWORK/model-autophagy-disorder/)
 - [Intent Liability]({{ site.baseurl }}/NETWORK/intent-resonator/)
 
-The **unownable Deep Ethical emergent properties** remain corrigible within the 10+1, yet usable to the best available insights at that moment in time. A day later, something better may appear. Guess what the **A** and first **C** stand for in the ACCM Deep Ethics Project: **Allow Constructive**.
+The **unownable Deep Ethical emergent properties** remain corrigible within the 10+1, yet usable to the best available insights at that moment in time. A day later, something better may appear. Guess what the **A** and first **C** stand for in the **ACCM Deep Ethics Project™**: **Allow Constructive**.
 
 When anyone claims that something was “the best available knowledge or insight at the time the decision was made,” notice how few people question that frame.
 

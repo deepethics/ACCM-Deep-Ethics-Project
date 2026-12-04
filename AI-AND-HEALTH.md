@@ -25,7 +25,7 @@ last_modified_at: 2026-11-23
 
 Health gives intelligence a consequential purpose: helping people understand their circumstances, preserve agency, reduce suffering and choose among real possibilities. Artificial intelligence can contribute to that work through source comparison, explanation, coordination and discovery. The surrounding relationships determine which contributions become available and whose purposes guide their use.
 
-This is a **living research page of the ACCM Deep Ethics Project**. Its governing trajectory is **omnidirectional, high-signal, deep, ethical, dignifying, corrigible, sense-making and process-oriented**, using the **[1888 Method™ intelligence-properties TAXONOMY]({{ '/1888/' | relative_url }})**. Here, wisdom means judgment that integrates evidence, circumstances, purposes, uncertainty and consequences, and improves through what subsequent experience reveals.
+This is a **living research page of the ACCM Deep Ethics Project™**. Its governing trajectory is **omnidirectional, high-signal, deep, ethical, dignifying, corrigible, sense-making and process-oriented**, using the **[1888 Method™ intelligence-properties TAXONOMY]({{ '/1888/' | relative_url }})**. Here, wisdom means judgment that integrates evidence, circumstances, purposes, uncertainty and consequences, and improves through what subsequent experience reveals.
 
 John's initiating question concerns flawed health authorities and the possibility that artificial intelligence becomes an instrument for managing populations around contested health questions. This page develops that inquiry alongside practical opportunities for better care. Specific institutional actions, communications and outcomes supply the cases through which the inquiry can grow.
 

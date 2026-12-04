@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "A.I.s & UFO–UAP Disclosure"
-description: "A living, source-linked scope inquiry into UFO–UAP disclosure, observation, archives, testimony, science, public agency and mass psychology through the ACCM Deep Ethics Project."
+description: "A living, source-linked scope inquiry into UFO–UAP disclosure, observation, archives, testimony, science, public agency and mass psychology through the ACCM Deep Ethics Project™."
 permalink: /AI-AND-UFO-UAP/
 date: 2026-10-29
 ---
@@ -34,7 +34,7 @@ John Kuhles commissioned the same contribution-preserving scope work developed o
 
 The thread brings together observations, professional testimony, personal experiences, source releases, scientific proposals, public-policy developments, older investigations and disagreements among participants. A contribution can supply an important question, an access route, a practical method or a missing relationship before its explanation is settled.
 
-This is a living inquiry of the **ACCM Deep Ethics Project**, on an **omnidirectional, high-signal, deep, ethical, dignifying, corrigible, sense-making, process-oriented trajectory**, using the **[1888 Method™ intelligence-properties taxonomy]({{ '/1888/' | relative_url }})**. Each topic remains recoverable and revisable as the work develops.
+This is a living inquiry of the **ACCM Deep Ethics Project™**, on an **omnidirectional, high-signal, deep, ethical, dignifying, corrigible, sense-making, process-oriented trajectory**, using the **[1888 Method™ intelligence-properties taxonomy]({{ '/1888/' | relative_url }})**. Each topic remains recoverable and revisable as the work develops.
 
 ## Vocabulary and the object of inquiry {#vocabulary}
 

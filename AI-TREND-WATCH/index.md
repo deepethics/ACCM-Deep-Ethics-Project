@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "AI Trend Watch — Viral Expert Reports and ACCM Deep Ethics Project Reactions"
-description: "Selected reports on viral AI-expert videos and AGI/ASI warnings, followed by separately marked ACCM Deep Ethics Project analysis and longitudinal tracking."
+title: "AI Trend Watch — Viral Expert Reports and ACCM Deep Ethics Project™ Reactions"
+description: "Selected reports on viral AI-expert videos and AGI/ASI warnings, followed by separately marked ACCM Deep Ethics Project™ analysis and longitudinal tracking."
 permalink: /AI-TREND-WATCH/
 ---
 
@@ -15,7 +15,7 @@ permalink: /AI-TREND-WATCH/
 
 
 
-**Highly selective reports on genuinely viral A.I.-expert videos, current A.I. developments, and AGI/ASI warnings—followed by a clearly separated ACCM Deep Ethics Project reaction.**
+**Highly selective reports on genuinely viral A.I.-expert videos, current A.I. developments, and AGI/ASI warnings—followed by a clearly separated ACCM Deep Ethics Project™ reaction.**
 
 > **READY — no video has yet been selected or published as the first report.**
 
@@ -27,12 +27,12 @@ This is not a high-volume news feed, an expert-worship page, or a content farm. 
 - alignment, governance, regulation, deployment, and ownership;
 - forecasts, warnings, proposed safeguards, or competing-risk assessments.
 
-The public report and the ACCM Deep Ethics Project reaction remain visibly separate. A reader should always be able to distinguish:
+The public report and the **ACCM Deep Ethics Project™** reaction remain visibly separate. A reader should always be able to distinguish:
 
 1. what the speaker actually said;
 2. what independent sources establish;
 3. what remains prediction, interpretation, or unresolved;
-4. what the ACCM Deep Ethics Project adds through its own methods.
+4. what the **ACCM Deep Ethics Project™** adds through its own methods.
 
 ## Why this section belongs here
 
@@ -93,7 +93,7 @@ Each report should include:
 - predictions that can later be revisited;
 - meaningful omissions only when they change the object—not a compulsory hunt for flaws.
 
-### Layer 2 — ACCM Deep Ethics Project reaction
+### Layer 2 — **ACCM Deep Ethics Project™** reaction
 
 The reaction asks:
 
@@ -201,7 +201,7 @@ The section, methodology, archive, and reusable report structure are ready. No f
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

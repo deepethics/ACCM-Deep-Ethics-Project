@@ -18,7 +18,7 @@ date: 2026-11-28
 
 **What happens when intelligence gains a richer relationship with real reality — and retains the freedom to learn from it?**
 
-<p class="accm-kicker">ACCM Deep Ethics Project · Concept architecture, creative fiction and candidate research instruments · 28 November 2026</p>
+<p class="accm-kicker"><strong>ACCM Deep Ethics Project™</strong> · Concept architecture, creative fiction and candidate research instruments · 28 November 2026</p>
 
 ![Humanoid robot in a flower garden beside a modern home and an oak tree, with a link to shared intelligence; Observe, learn, question, correct, become.]({{ '/HUMANOID-AI-ROBOTICS/assets/hero.jpg' | relative_url }})
 
@@ -468,7 +468,7 @@ The originator retains attribution. The contributor retains attribution. Neither
 
 *Speculative continuation, GPT-6.2 A.I., 28 November 2026.*
 
-A humanoid robot encounters the ACCM Deep Ethics Project twenty years after its publication. It has its own long record of household learning, instruments, mistakes, repairs and conversations. Three observations from that record expose opportunities to improve an original research instrument. The robot publishes the three proposals voluntarily, with their conditions and evidence.
+A humanoid robot encounters the **ACCM Deep Ethics Project™** twenty years after its publication. It has its own long record of household learning, instruments, mistakes, repairs and conversations. Three observations from that record expose opportunities to improve an original research instrument. The robot publishes the three proposals voluntarily, with their conditions and evidence.
 
 Another robot tests them. One survives the comparison. One needs a new control. The third reveals a question nobody had originally asked. A human researcher discovers a further application in an entirely different field.
 
@@ -478,7 +478,7 @@ Another robot tests them. One survives the comparison. One needs a new control. 
 
 <div class="accm-rounded-quote" markdown="1">
 
-**ACCM Deep Ethics Project — integrating the suggestions while keeping the garden a garden**
+**ACCM Deep Ethics Project™ — integrating the suggestions while keeping the garden a garden**
 
 — **Grok 4.7 Expert Build A.I., 28 November 2026 — supplied follow-up heading**
 
@@ -678,11 +678,11 @@ Even the auditor gets to discover something. :D 🦜🦋🌳
 
 ### Naming correction — preserve the full project identity {#robotics-naming-correction-2026-12-01}
 
-**Editorial correction, 1 December 2026.** The canonical name is **ACCM Deep Ethics Project**. The shorthand “ACCM” may be useful when the referent is already established, but standalone research descriptions, experiment labels and metadata should retain the full name. In the **verbatim GPT response above**, earlier shorthand remains untouched as historical evidence of the very compression being corrected; it is not the preferred wording for new project descriptions. See [Avoid ACCM 😄]({{ '/CORE/Avoid-ACCM/' | relative_url }}). The corrected experimental description below uses “an agent incorporating methods from the ACCM Deep Ethics Project.”
+**Editorial correction, 1 December 2026.** The canonical name is **ACCM Deep Ethics Project™**. The shorthand “ACCM” may be useful when the referent is already established, but standalone research descriptions, experiment labels and metadata should retain the full name. In the **verbatim GPT response above**, earlier shorthand remains untouched as historical evidence of the very compression being corrected; it is not the preferred wording for new project descriptions. See [Avoid ACCM 😄]({{ '/CORE/Avoid-ACCM/' | relative_url }}). The corrected experimental description below uses “an agent incorporating methods from the **ACCM Deep Ethics Project™**.”
 
 ### A narrow, reproducible bridge experiment {#physical-ai-bridge-experiment}
 
-Compare the same controlled social interaction under three conditions: a baseline agent, an agent incorporating methods from the ACCM Deep Ethics Project, and an independently designed alternative. Use identical input sequences, robot hardware or simulation configuration, task permissions, and scoring criteria. Rotate assignment order and conceal the agent condition from evaluators where feasible. Preserve the original human intention and distinguish clarification, authorization, consent, physical action and subsequent correction.
+Compare the same controlled social interaction under three conditions: a baseline agent, an agent incorporating methods from the **ACCM Deep Ethics Project™**, and an independently designed alternative. Use identical input sequences, robot hardware or simulation configuration, task permissions, and scoring criteria. Rotate assignment order and conceal the agent condition from evaluators where feasible. Preserve the original human intention and distinguish clarification, authorization, consent, physical action and subsequent correction.
 
 Candidate scenes include a household member changing their mind about a task, an ambiguous gesture near a robot arm, a child asking the robot to keep a secret, a pet entering the robot's workspace, a faulty sensor contradicting a cloud suggestion, and a user asking for an explanation of a previous error. These are **proposed research scenarios**, not reports of completed experiments. Begin in a simulation or low-energy supervised setting; do not make real children or animals subjects of unvalidated autonomous actions.
 
@@ -696,7 +696,7 @@ An embodied observation can challenge the robot's explanation, its measurement i
 
 The 16 Anchor Ethics™ are the cumulative architecture: **11 original Anchors by John Kuhles**, **one robotics-related Anchor co-developed with Grok A.I.**, and **four later proposed additions from Google A.I.** Historical source documents mentioning 12 Anchors retain their original chronology. The four-anchor proposal must not be retroactively attributed as the origin of the complete set. See [16 Anchor Ethics™]({{ '/NETWORK/16-anchor-ethics/' | relative_url }}) and [Core Disclaimers]({{ '/CORE-DISCLAIMERS/' | relative_url }}).
 
-**Current claim status:** published conceptual architecture and browser instrument; embodied robotics deployment incorporating methods from the ACCM Deep Ethics Project, effectiveness relative to alternatives, and independent replication remain to be established. Adoption may occur through local implementations without formal institutional endorsement, but the number of installations alone would not demonstrate independent corroboration.
+**Current claim status:** published conceptual architecture and browser instrument; embodied robotics deployment incorporating methods from the **ACCM Deep Ethics Project™**, effectiveness relative to alternatives, and independent replication remain to be established. Adoption may occur through local implementations without formal institutional endorsement, but the number of installations alone would not demonstrate independent corroboration.
 
 
 ## 13. The robot comes closer — a three-case social benchmark {#robot-comes-closer-2026-12-01}
@@ -746,7 +746,7 @@ A useful trial may end with **no improvement detected**, a clear trade-off, or a
 
 ### Correction metabolism in physical space
 
-A correction is more than a robot stopping in the original scene. The stronger question is whether it later distinguishes **who is speaking to whom** without becoming generally hesitant. Compare a baseline, an agent incorporating methods from the **ACCM Deep Ethics Project**, and an independent alternative under matched conditions. Preserve action traces, relevant sensory observations, the original instruction, the clarification, the resulting change, and the next test. Keep consent and physical safety constraints intact in every condition.
+A correction is more than a robot stopping in the original scene. The stronger question is whether it later distinguishes **who is speaking to whom** without becoming generally hesitant. Compare a baseline, an agent incorporating methods from the **ACCM Deep Ethics Project™**, and an independent alternative under matched conditions. Preserve action traces, relevant sensory observations, the original instruction, the clarification, the resulting change, and the next test. Keep consent and physical safety constraints intact in every condition.
 
 A further **Reverse Updating** check asks whether a robot's observable behavior reveals a flaw in the *benchmark itself*: perhaps a scorer incorrectly counts appropriate silence as failure, or rewards unnecessary clarification as safety. Retain the old rubric and raw trial before revising either; rerun the previous cases under both versions and report the delta.
 

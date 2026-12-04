@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "YouTube Transcripts"
-description: "Full supplied video transcripts with sponsor passages removed, embedded source videos, primary-source checks and ACCM Deep Ethics Project comparisons. Records examine Anthropic's S-1, judging A.I. output, Andréa Morris on A.I. loyalties, weight-space programming, the Diary of a CEO discussion on competing A.I. risks, Dr Clare Craig on health evidence and the Covid Inquiry, and Mo Bitar on Patchmageddon and repair capacity, plus God Coded with Elon Musk and the United Nations Security Council briefing on A.I."
+description: "Full supplied video transcripts with sponsor passages removed, embedded source videos, primary-source checks and ACCM Deep Ethics Project™ comparisons. Records examine Anthropic's S-1, judging A.I. output, Andréa Morris on A.I. loyalties, weight-space programming, the Diary of a CEO discussion on competing A.I. risks, Dr Clare Craig on health evidence and the Covid Inquiry, and Mo Bitar on Patchmageddon and repair capacity, plus God Coded with Elon Musk and the United Nations Security Council briefing on A.I."
 permalink: /YOUTUBE-TRANSCRIPTS/
 date: 2026-10-27
 last_modified_at: 2026-12-02

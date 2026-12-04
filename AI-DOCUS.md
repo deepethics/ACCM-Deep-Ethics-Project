@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "A.I. Docus"
-description: "Artificial intelligence documentaries with complete supplied transcripts, sources, and ACCM Deep Ethics Project correspondence."
+description: "Artificial intelligence documentaries with complete supplied transcripts, sources, and ACCM Deep Ethics Project™ correspondence."
 permalink: /AI-DOCUS/
 ---
 

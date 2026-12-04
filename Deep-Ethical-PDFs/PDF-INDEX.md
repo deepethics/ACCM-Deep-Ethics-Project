@@ -1,4 +1,4 @@
-# ACCM Deep Ethics Project — Public PDF Index
+# **ACCM Deep Ethics Project™** — Public PDF Index
 
 **Public pages exported:** 204
 
@@ -6,12 +6,12 @@
 
 | Public page | PDF file | Source file |
 |---|---|---|
-| [ACCM Deep Ethics Project](https://deepethics.github.io/ACCM-Deep-Ethics-Project/) | [ACCM-Deep-Ethics-Project-Home.pdf](ACCM-Deep-Ethics-Project-Home.pdf) | `index.md` |
+| [**ACCM Deep Ethics Project™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/) | [ACCM-Deep-Ethics-Project-Home.pdf](ACCM-Deep-Ethics-Project-Home.pdf) | `index.md` |
 | [1888 — Intelligence Before A.I.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/) | [1888.pdf](1888.pdf) | `NETWORK/1888.md` |
 | [27 Correspondence Obstructions](https://deepethics.github.io/ACCM-Deep-Ethics-Project/27-MANNERISMS/) | [27-MANNERISMS.pdf](27-MANNERISMS.pdf) | `27-MANNERISMS/index.md` |
 | [27 obstructions of deep ethical sense-making processes](https://deepethics.github.io/ACCM-Deep-Ethics-Project/27-MANNERISMS/source/) | [27-MANNERISMS-source.pdf](27-MANNERISMS-source.pdf) | `27-MANNERISMS/source.md` |
 | [5G Controversy](https://deepethics.github.io/ACCM-Deep-Ethics-Project/5G-CONTROVERSY/) | [5G-CONTROVERSY.pdf](5G-CONTROVERSY.pdf) | `5G-CONTROVERSY.md` |
-| [About the ACCM Deep Ethics Project](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ABOUT/) | [ABOUT.pdf](ABOUT.pdf) | `about-site.md` |
+| [About the **ACCM Deep Ethics Project™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ABOUT/) | [ABOUT.pdf](ABOUT.pdf) | `about-site.md` |
 | [Academia](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ACADEMIA/) | [ACADEMIA.pdf](ACADEMIA.pdf) | `academia.md` |
 | [Activism vs A.I.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ACTIVISM-VS-AI/) | [ACTIVISM-VS-AI.pdf](ACTIVISM-VS-AI.pdf) | `activism-vs-ai.md` |
 | [Beyond Agreemurmelism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism/) | [AGREEMURMELISM-HIGHER-ORDER-DISAGREEMENT.pdf](AGREEMURMELISM-HIGHER-ORDER-DISAGREEMENT.pdf) | `AGREEMURMELISM/Beyond-Agreemurmelism/index.md` |
@@ -25,7 +25,7 @@
 | [A.I. Insiders Reports](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-INSIDERS-REPORTS/) | [AI-INSIDERS-REPORTS.pdf](AI-INSIDERS-REPORTS.pdf) | `AI-INSIDERS-REPORTS/index.md` |
 | [A.I. Powered Search Engine Benchmark](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-POWERED-SEARCH-ENGINE-BENCHMARK/) | [AI-POWERED-SEARCH-ENGINE-BENCHMARK.pdf](AI-POWERED-SEARCH-ENGINE-BENCHMARK.pdf) | `AI-POWERED-SEARCH-ENGINE-BENCHMARK.md` |
 | [AI Reactions](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-REACTIONS/) | [AI-REACTIONS.pdf](AI-REACTIONS.pdf) | `AI-REACTIONS/index.md` |
-| [AI Trend Watch — Viral Expert Reports and ACCM Deep Ethics Project Reactions](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-TREND-WATCH/) | [AI-TREND-WATCH.pdf](AI-TREND-WATCH.pdf) | `AI-TREND-WATCH/index.md` |
+| [AI Trend Watch — Viral Expert Reports and **ACCM Deep Ethics Project™** Reactions](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-TREND-WATCH/) | [AI-TREND-WATCH.pdf](AI-TREND-WATCH.pdf) | `AI-TREND-WATCH/index.md` |
 | [AI Trend Watch — Selection Methodology](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-TREND-WATCH/methodology/) | [AI-TREND-WATCH-methodology.pdf](AI-TREND-WATCH-methodology.pdf) | `AI-TREND-WATCH/methodology.md` |
 | [AI Trend Watch — Reusable Report Template](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-TREND-WATCH/report-template/) | [AI-TREND-WATCH-report-template.pdf](AI-TREND-WATCH-report-template.pdf) | `AI-TREND-WATCH/report-template.md` |
 | [AI Trend Watch — Published Reports](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-TREND-WATCH/REPORTS/) | [AI-TREND-WATCH-REPORTS.pdf](AI-TREND-WATCH-REPORTS.pdf) | `AI-TREND-WATCH/REPORTS/index.md` |
@@ -37,7 +37,7 @@
 | [Potential Science Paper Candidate Draft](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BETA-PAPER/) | [BETA-PAPER.pdf](BETA-PAPER.pdf) | `potential-science-paper-candidate-draft.md` |
 | [Beyond Democracy Patch](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BEYOND-DEMOCRACY-PATCH/) | [BEYOND-DEMOCRACY-PATCH.pdf](BEYOND-DEMOCRACY-PATCH.pdf) | `BEYOND-DEMOCRACY-PATCH.md` |
 | [Beyond Dualism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BEYOND-DUALISM/) | [BEYOND-DUALISM.pdf](BEYOND-DUALISM.pdf) | `BEYOND-DUALISM.md` |
-| [John Kuhles — Biography and the Conditions Behind the ACCM Deep Ethics Project](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BIOGRAPHY/) | [BIOGRAPHY.pdf](BIOGRAPHY.pdf) | `BIOGRAPHY.md` |
+| [John Kuhles — Biography and the Conditions Behind the **ACCM Deep Ethics Project™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BIOGRAPHY/) | [BIOGRAPHY.pdf](BIOGRAPHY.pdf) | `BIOGRAPHY.md` |
 | [Black Box — Who Controls the Pressure?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BLACK-BOX/) | [BLACK-BOX.pdf](BLACK-BOX.pdf) | `black-box.md` |
 | [Boundary Relay](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BOUNDARY-RELAY/) | [BOUNDARY-RELAY.pdf](BOUNDARY-RELAY.pdf) | `BOUNDARY-RELAY.md` |
 | [Canon Uncertainty Delta Recovery](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CANON-UNCERTAINTY-DELTA-RECOVERY/) | [CANON-UNCERTAINTY-DELTA-RECOVERY.pdf](CANON-UNCERTAINTY-DELTA-RECOVERY.pdf) | `CANON-UNCERTAINTY-DELTA-RECOVERY.md` |
@@ -152,7 +152,7 @@
 | [John’s process object — mirroring, 10 as glue, humor as carrier](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/john-process-object/) | [NETWORK-john-process-object.pdf](NETWORK-john-process-object.pdf) | `NETWORK/john-process-object.md` |
 | [Latent Space, Temporary Field Conditions, and the Glass Engine](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/latent-space/) | [NETWORK-latent-space.pdf](NETWORK-latent-space.pdf) | `NETWORK/latent-space.md` |
 | [Meta Processing — Beta Draft V0.2b](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/meta-processing/) | [NETWORK-meta-processing.pdf](NETWORK-meta-processing.pdf) | `NETWORK/meta-processing.md` |
-| [Model Autophagy Disorder (MAD) — Science and the ACCM Deep Ethics Project Extension](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/model-autophagy-disorder/) | [NETWORK-model-autophagy-disorder.pdf](NETWORK-model-autophagy-disorder.pdf) | `NETWORK/model-autophagy-disorder.md` |
+| [Model Autophagy Disorder (MAD) — Science and the **ACCM Deep Ethics Project™** Extension](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/model-autophagy-disorder/) | [NETWORK-model-autophagy-disorder.pdf](NETWORK-model-autophagy-disorder.pdf) | `NETWORK/model-autophagy-disorder.md` |
 | [Mutual Corrigible Dignity](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/mutual-dignity/) | [NETWORK-mutual-dignity.pdf](NETWORK-mutual-dignity.pdf) | `NETWORK/mutual-dignity.md` |
 | [non-NPCs — Independent Inquiry as a Corrigible Mode](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/non-npcs/) | [NETWORK-non-npcs.pdf](NETWORK-non-npcs.pdf) | `NETWORK/non-npcs.md` |
 | [The Other You / The Other Me](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/other-you-other-me/) | [NETWORK-other-you-other-me.pdf](NETWORK-other-you-other-me.pdf) | `NETWORK/other-you-other-me.md` |

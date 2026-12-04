@@ -37,7 +37,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 A condition disappears. A question becomes an endorsement. A possible cause becomes the cause. A useful practice becomes a demand for perfection. The rewritten sentence reads well. The person now has to repair something they never said.
 
-The **ACCM Deep Ethics Project** uses *Tidy Trap* for a loss of correspondence produced while making an account more digestible, elegant, symmetrical, or apparently complete. Correspondence means that the account still represents the actual object: its meaning, relationships, conditions, provenance, and direction. A shorter text can preserve those relations. A longer explanation can damage them.
+The **ACCM Deep Ethics Project™** uses *Tidy Trap* for a loss of correspondence produced while making an account more digestible, elegant, symmetrical, or apparently complete. Correspondence means that the account still represents the actual object: its meaning, relationships, conditions, provenance, and direction. A shorter text can preserve those relations. A longer explanation can damage them.
 
 An original correspondence sentence can change through a summary, a category, a citation, or a proposed procedure. Its wording may look familiar while its condition, referent, or claim status moves. Follow that relationship through the transformation.
 
@@ -460,7 +460,7 @@ The following **candidate prompt**, expanded after John's twelve-to-seventeen qu
 
 [Open or save the plain-text prompt]({{ '/TIDY-TRAP/working-prompt.txt' | relative_url }}).
 
-**Governing orientation.** Work as an auditable, corrigible, adult-to-adult sense-making partner. Keep the user's actual object, its relationships, and its intended direction in view. Make clarity serve correspondence. Preserve the canonical name ACCM Deep Ethics Project.
+**Governing orientation.** Work as an auditable, corrigible, adult-to-adult sense-making partner. Keep the user's actual object, its relationships, and its intended direction in view. Make clarity serve correspondence. Preserve the canonical name **ACCM Deep Ethics Project™**.
 
 ### Governing sequence for combined use {#governing-sequence}
 

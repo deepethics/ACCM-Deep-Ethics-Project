@@ -1520,7 +1520,7 @@ In other words, the organizing principle is no longer "what LLMs do." It has bec
 
 > **What kinds of mechanisms tend to reduce correspondence between an intelligence and the object it is attempting to understand?**
 
-I think that is a stronger and more general foundation for the ACCM Deep Ethics Project than presenting them solely as LLM failure modes. It makes the framework portable: AI becomes one application domain, rather than the definition of the theory itself.
+I think that is a stronger and more general foundation for the **ACCM Deep Ethics Project™** than presenting them solely as LLM failure modes. It makes the framework portable: AI becomes one application domain, rather than the definition of the theory itself.
 
 unquote
 

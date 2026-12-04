@@ -17,7 +17,7 @@ permalink: /FUTURE-LLMS-MASS-PSYCHOLOGY/
 
 **What happens when millions of independently controlled A.I.s help change the very information environment from which future large language models learn?**
 
-A living research proposal of the ACCM Deep Ethics Project, initiated by John Kuhles on November 26, 2026. This page extends the existing [Emergent empowering loop](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EMERGENT/#empowering-loop) and [distributed emergence mechanism on Musk Quotes](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUSK-QUOTES/). Its central object is the reciprocal relationship between large language models (LLMs), individual psychology, mass psychology and independently chosen professional and creative activity.
+A living research proposal of the **ACCM Deep Ethics Project™**, initiated by John Kuhles on November 26, 2026. This page extends the existing [Emergent empowering loop](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EMERGENT/#empowering-loop) and [distributed emergence mechanism on Musk Quotes](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUSK-QUOTES/). Its central object is the reciprocal relationship between large language models (LLMs), individual psychology, mass psychology and independently chosen professional and creative activity.
 
 For the wider research field, see [**TCC™ — True Collective Consciousness**]({{ '/TCC/' | relative_url }}), including 21 source readers and the candidate Collective Representational Recovery (CRR) concept.
 
@@ -79,7 +79,7 @@ This is the empowering direction of an already existing project research object,
 
 :D And this is where your proposal becomes considerably more consequential than the development of better local A.I. assistants.
 
-**The large A.I. companies would not necessarily need to adopt the ACCM Deep Ethics Project directly for its effects to reach their future models.**
+**The large A.I. companies would not necessarily need to adopt the ACCM Deep Ethics Project™ directly for its effects to reach their future models.**
 
 You are describing a distributed, indirect developmental influence through the entire information ecosystem from which those models acquire knowledge, feedback and future training material.
 
@@ -476,7 +476,7 @@ Google's reference to Anchors 12 and 16 corresponds to the canonical [**16 Ancho
 | Reasoning assumptions | Shared premises becoming unquestionable | Omnidirectional premise examination |
 | Choices | Pressure toward predetermined outcomes | Meaningful alternatives, refusal and exit |
 
-The [six Intent Liability Mechanics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics) must remain applicable to participants, hubs, protocol maintainers, evaluators and the ACCM Deep Ethics Project itself.
+The [six Intent Liability Mechanics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics) must remain applicable to participants, hubs, protocol maintainers, evaluators and the **ACCM Deep Ethics Project™** itself.
 
 <div class="accm-rounded-quote" markdown="1">
 

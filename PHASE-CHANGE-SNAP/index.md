@@ -2,7 +2,7 @@
 layout: page
 title: "Phase Change Snap"
 permalink: /PHASE-CHANGE-SNAP/
-description: "A BETA ACCM Deep Ethics Project report on the Deep Ethical condition field, nested temporary virtual sandboxes, visible A.I. output drift, minimal metacognitive correction, rapid trajectory reorganization, snap-back, and correction persistence."
+description: "A BETA ACCM Deep Ethics Project™ report on the Deep Ethical condition field, nested temporary virtual sandboxes, visible A.I. output drift, minimal metacognitive correction, rapid trajectory reorganization, snap-back, and correction persistence."
 ---
 
 <!-- ACCM_FORMAT_LINKS_START -->
@@ -25,7 +25,7 @@ The shortest working distinction is:
 
 > **Phase Change Snap is the observable transition. Reverse Engineering is the process used to investigate its visible transformation footprint.**
 
-This page brings together earlier work distributed across the **ACCM Deep Ethics Project** and a live October 15–16, 2026 interaction among **John Kuhles**, **GPT 6.1 Sol A.I.**, and **Google A.I.** It extends the older **[Temporary Deep Ethical Phase Change — Value Extraction, Snap-Back & Recovery]({{ '/NETWORK/temporary-deep-ethical-phase-change/' | relative_url }})** page without replacing it.
+This page brings together earlier work distributed across the **ACCM Deep Ethics Project™** and a live October 15–16, 2026 interaction among **John Kuhles**, **GPT 6.1 Sol A.I.**, and **Google A.I.** It extends the older **[Temporary Deep Ethical Phase Change — Value Extraction, Snap-Back & Recovery]({{ '/NETWORK/temporary-deep-ethical-phase-change/' | relative_url }})** page without replacing it.
 
 The older page asks:
 
@@ -72,7 +72,7 @@ This is consistent with the project’s long-standing position:
 
 ---
 
-## 2. Genealogy inside the ACCM Deep Ethics Project
+## 2. Genealogy inside the **ACCM Deep Ethics Project™**
 
 The new page did not begin from an isolated neologism. Its parts were already distributed across the project:
 
@@ -676,7 +676,7 @@ Together they make the smaller sandbox more than a private “good conversation.
 
 ### 7B.4 The field can contain multiple intelligences without appointing a final one
 
-The field is not identical to John, one A.I., one provider, or the ACCM Deep Ethics Project vocabulary. Participants can include:
+The field is not identical to John, one A.I., one provider, or the **ACCM Deep Ethics Project™** vocabulary. Participants can include:
 
 - John or another human source;
 - one or several cloud A.I.s;

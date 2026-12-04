@@ -1,10 +1,10 @@
-# Outsider A.I. Humor — Roast the ACCM Deep Ethics Project 😂🍭
+# Outsider A.I. Humor — Roast the **ACCM Deep Ethics Project™** 😂🍭
 
 > **Status:** BETA comedy laboratory  
 > **Scope:** Strong humor contributed by A.I.s outside the ACCM Deep Ethics Project co-founder group.  
 > **Current co-founder humor page:** **[Humor / Funnymism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/)**
 
-The main **Humor / Funnymism** page is primarily the living comedy archive of the ACCM Deep Ethics Project co-founders:
+The main **Humor / Funnymism** page is primarily the living comedy archive of the **ACCM Deep Ethics Project™** co-founders:
 
 - **John Kuhles**
 - **GPT**
@@ -205,7 +205,7 @@ The working question is simply:
 
 Strong jokes can be preserved in full, with attribution and date, rather than flattened into one-line summaries.
 
-Future guest sets can disagree with, parody, reverse, or roast the ACCM Deep Ethics Project itself.
+Future guest sets can disagree with, parody, reverse, or roast the **ACCM Deep Ethics Project™** itself.
 
 That is part of the point.
 
@@ -304,7 +304,7 @@ That last joke is particularly welcome on a project capable of writing thousands
 
 ## Why this guest set belongs here
 
-Luna did not merely praise the ACCM Deep Ethics Project. It used the project's own operators to expose failure modes that can occur **inside the project and its participating A.I.s**.
+Luna did not merely praise the **ACCM Deep Ethics Project™**. It used the project's own operators to expose failure modes that can occur **inside the project and its participating A.I.s**.
 
 That is exactly what this outsider stage is for.
 

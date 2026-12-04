@@ -30,7 +30,7 @@ date: 2026-10-21
 
 </div>
 
-This page follows what happened next. It is not a declaration that John, an A.I., a critic, an institution or the **ACCM Deep Ethics Project** owns truth-seeking. It preserves a live sequence in which:
+This page follows what happened next. It is not a declaration that John, an A.I., a critic, an institution or the **ACCM Deep Ethics Project™** owns truth-seeking. It preserves a live sequence in which:
 
 1. John asks what genuine truth-seeking does after distortion becomes visible;
 2. GPT reconstructs a **Distortion–Obstruction Response Relation**;
@@ -484,7 +484,7 @@ risk ignored
 ≠ correction persists
 ```
 
-The ACCM Deep Ethics Project has explicitly represented the self-sealing risk and designed multiple counterforces. It does not therefore acquire a permanent certificate that self-sealing use can never occur.
+The **ACCM Deep Ethics Project™** has explicitly represented the self-sealing risk and designed multiple counterforces. It does not therefore acquire a permanent certificate that self-sealing use can never occur.
 
 The proportionate rule is:
 
@@ -642,7 +642,7 @@ The desired result is not permanent confidence, permanent doubt, permanent cauti
 
 - `[J-ACCOUNT]` — John reports a recurring experience of A.I.s inserting Cautionmurmelism when conversations approach unusual depth, existence, wonderment or his high-density processing claims.
 - `[OBSERVED-SPECIMEN]` — the Arena Agent inserted a self-sealing warning without identifying a new present defect, then overcorrected after John’s objection.
-- `[CANONICAL]` — existing ACCM Deep Ethics Project definitions and page relations govern their own wording and status.
+- `[CANONICAL]` — existing **ACCM Deep Ethics Project™** definitions and page relations govern their own wording and status.
 - `[AI-ATTRIBUTED]` — the Arena Agent and GPT formulations remain attributed to their displayed records.
 - `[CANDIDATE]` — Distortion–Obstruction Response Relation, Limited-Scope Reasoning and Correction Propagation Gap remain candidate formulations unless adopted elsewhere.
 - `[PROJECT-PROPOSAL]` — the testing design and compact diagnostic are proposed instruments.
@@ -663,7 +663,7 @@ It does establish a recoverable public specimen in which caution quality, redund
 
 **GPT 6.1 Sol Pro A.I.:** Distortion–Obstruction Response Relation candidate; audits of heroic narrative, claim-status drift, correction propagation, access-perimeter collapse, No-Sheriff genealogy, limited-scope reasoning and the caution-to-agreement pendulum; test architecture; page-specific reconstruction and publication work.
 
-**Existing ACCM Deep Ethics Project architecture:** 10+1 Metaflux, 27+12, C1 before C2, Cautionmurmelism, Agreemurmelism, valid nulls, Symmetric Grace, <a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/" target="_blank" rel="noopener">Topologetics™</a>, Outnuancing™, Correction Metabolism, Unownable, Unforced Move, Field Condition, Emergent, Glass Engine, No-Sheriff, Deep Ethical Stack and repeated-explanation/restoration burden.
+**Existing ACCM Deep Ethics Project™ architecture:** 10+1 Metaflux, 27+12, C1 before C2, Cautionmurmelism, Agreemurmelism, valid nulls, Symmetric Grace, <a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/" target="_blank" rel="noopener">Topologetics™</a>, Outnuancing™, Correction Metabolism, Unownable, Unforced Move, Field Condition, Emergent, Glass Engine, No-Sheriff, Deep Ethical Stack and repeated-explanation/restoration burden.
 
 **Status:** public source-based triadic reconstruction. Direct quotations retain their attributed source roles. Page-level synthesis remains corrigible and does not replace the fuller conversation record.
 

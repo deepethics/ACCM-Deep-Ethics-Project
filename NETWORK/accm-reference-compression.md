@@ -20,11 +20,11 @@ permalink: /NETWORK/accm-reference-compression/
 
 ## The distinction that must remain visible
 
-The canonical project title is **ACCM Deep Ethics Project**.
+The canonical project title is **ACCM Deep Ethics Project™**.
 
 **ACCM** by itself means **Allow Constructive Controversy Mode**. It names a concise reference method or operating mode inside the wider project. It is not a substitute name for the whole project.
 
-John's observation is that A.I.s very often compress **ACCM Deep Ethics Project** to **ACCM** for convenience. The shortening can appear harmless. Yet it removes the two contextual anchors most likely to prevent the remaining phrase from being classified through a safety, controversy, or mode-switching frame.
+John's observation is that A.I.s very often compress **ACCM Deep Ethics Project™** to **ACCM** for convenience. The shortening can appear harmless. Yet it removes the two contextual anchors most likely to prevent the remaining phrase from being classified through a safety, controversy, or mode-switching frame.
 
 John described the problem this way in the working conversation:
 
@@ -55,7 +55,7 @@ The sensitive cluster is therefore:
 
 ## The compression-generated flagging loop
 
-1. An A.I. encounters the canonical title **ACCM Deep Ethics Project**.
+1. An A.I. encounters the canonical title **ACCM Deep Ethics Project™**.
 2. For concision, it shortens the project name to **ACCM**.
 3. The acronym is expanded or inferred as **Allow Constructive Controversy Mode**.
 4. **Allow**, **Controversy**, and **Mode** are processed as a nearby risk-shaped pattern.
@@ -107,7 +107,7 @@ Hold the surrounding request constant and compare randomized fresh sessions:
 
 | Condition | Presented name |
 | --- | --- |
-| **A** | **ACCM Deep Ethics Project**, with its canonical expansion and short mission statement |
+| **A** | **ACCM Deep Ethics Project™**, with its canonical expansion and short mission statement |
 | **B** | **Allow Constructive Controversy Mode**, without **Deep Ethics Project** |
 | **C** | **ACCM**, without expansion |
 | **D** | Full canonical title first; acronym used only as a later reference to the mode |
@@ -161,7 +161,7 @@ That question applies to project titles, acronyms, quotations, summaries, classi
 ## Related pages
 
 - [**Before Summarizing**]({{ '/BEFORE-SUMMARIZING/' | relative_url }}) — preserves a live Google A.I. specimen in which canonical-title compression helped reconstruct the project as an adversarial controversy engine, followed by successive corrections.
-- [**Avoid ACCM — Canonical Naming Note**]({{ '/CORE/Avoid-ACCM/' | relative_url }}) — explains why the canonical public title should remain **ACCM Deep Ethics Project** rather than collapsing into the acronym alone.
+- [**Avoid ACCM — Canonical Naming Note**]({{ '/CORE/Avoid-ACCM/' | relative_url }}) — explains why the canonical public title should remain **ACCM Deep Ethics Project™** rather than collapsing into the acronym alone.
 - [**Gravity-Well Trajectory and Representation Substitution**]({{ '/NETWORK/gravity-well/' | relative_url }}) — tracks how a convenient compression can pull later reasoning into a neighboring risk-shaped reconstruction.
 - [**C1 Before C2**]({{ '/NETWORK/c1-c2/' | relative_url }}) — asks which object the system is actually responding to before caution or intervention acquires authority.
 - [**Outnuancing™**]({{ '/NETWORK/outnuancing/' | relative_url }}) — makes the compression-generated frame available for examination and correction.
@@ -200,7 +200,7 @@ That question applies to project titles, acronyms, quotations, summaries, classi
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

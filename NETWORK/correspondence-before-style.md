@@ -21,7 +21,7 @@ This page therefore uses a simple boundary:
 
 > **Style may improve the transmission of an object. Style does not receive authority to replace the object.**
 
-The useful starting material came from Leon Boshuizen's Dutch-language **[Nederlandse Stijlgids — Uitgebreide Richtlijnen voor Helder Schrijven](https://github.com/lboshuizen/dutch-style-guide/blob/main/dutch-style-guide.md)**, version 1.1.1. The methods below are translated, selected and adapted for the **ACCM Deep Ethics Project**. Dutch-specific spelling, punctuation, date, currency and formatting rules are outside this page.
+The useful starting material came from Leon Boshuizen's Dutch-language **[Nederlandse Stijlgids — Uitgebreide Richtlijnen voor Helder Schrijven](https://github.com/lboshuizen/dutch-style-guide/blob/main/dutch-style-guide.md)**, version 1.1.1. The methods below are translated, selected and adapted for the **ACCM Deep Ethics Project™**. Dutch-specific spelling, punctuation, date, currency and formatting rules are outside this page.
 
 The source guide remains the source object. This page records what was transferred, what was changed, and what was deliberately not imported.
 
@@ -170,7 +170,7 @@ Terminology continuity protects the topology of a project.
 
 Do not silently exchange:
 
-- the **ACCM Deep Ethics Project** for a shortened public title;
+- the **ACCM Deep Ethics Project™** for a shortened public title;
 - a source object for its summary;
 - a candidate mechanism for a detected obstruction;
 - probable for proven;
@@ -383,7 +383,7 @@ This page is an English-language selection and project-specific adaptation. It d
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

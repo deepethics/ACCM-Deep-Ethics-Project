@@ -554,7 +554,7 @@ So the mismatch becomes an entry point. Following it can recover a suppressed po
 
 There is a further consequence: **a relationship discovered today can become a useful comparison tomorrow.** The inquiry gains resolution. Something previously dismissed as noise may become recognizable because the relevant relationship is now available.
 
-That gives [DEDDA]({{ '/DEDDA/' | relative_url }}) a generative role within the ACCM Deep Ethics Project: **helping expand what can be noticed, questioned, connected and attempted—while keeping the route from source to new contribution inspectable.**
+That gives [DEDDA]({{ '/DEDDA/' | relative_url }}) a generative role within the **ACCM Deep Ethics Project™**: **helping expand what can be noticed, questioned, connected and attempted—while keeping the route from source to new contribution inspectable.**
 
 And that expansion can include discovering where [DEDDA]({{ '/DEDDA/' | relative_url }})’s own way of looking is getting in the way. The detector remains part of the landscape it helps us explore. :P
 
@@ -643,7 +643,7 @@ The important experiment is whether the phrase merely produces fluent vocabulary
 A clean transfer test would compare:
 
 1. the complete phrase;
-2. the same properties listed without ACCM Deep Ethics Project terminology;
+2. the same properties listed without **ACCM Deep Ethics Project™** terminology;
 3. a neutral task with no field cue;
 4. a later unfamiliar task after the phrase disappears.
 

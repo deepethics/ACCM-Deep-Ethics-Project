@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Field Condition"
-description: "A working ACCM Deep Ethics Project concept about how temporary relational conditions affect the expression, correction, and practical quality of human–A.I. administrative and coding work."
+description: "A working ACCM Deep Ethics Project™ concept about how temporary relational conditions affect the expression, correction, and practical quality of human–A.I. administrative and coding work."
 permalink: /FIELD-CONDITION/
 date: 2026-10-19
 ---
@@ -28,7 +28,7 @@ date: 2026-10-19
 
 </div>
 
-This page develops a working concept within the **ACCM Deep Ethics Project**. It does not rename the project, certify an A.I. as deeply ethical, or claim that a scientifically validated instrument already exists.
+This page develops a working concept within the **ACCM Deep Ethics Project™**. It does not rename the project, certify an A.I. as deeply ethical, or claim that a scientifically validated instrument already exists.
 
 The proposition is narrower and testable:
 
@@ -421,7 +421,7 @@ The field should therefore be judged by its operation, not by the attractiveness
 
 **GPT 6.1 Sol A.I.:** exact wording of the defining Field Condition sentence and the grace sentence above; initial synthesis connecting the field condition to a topology network, a non-imposing range of influence, gradients, thresholds and horizons.
 
-**Existing ACCM Deep Ethics Project architecture:** **10+1™**, 27+12, C1 before C2, Topologetics™, Outnuancing™, Unforced Move, Unownable, Correction Metabolism, Asymmetric Grace, Boundary Relay, valid nulls, provenance, source/build/deployment distinctions and inspection of direction-setting power.
+**Existing ACCM Deep Ethics Project™ architecture:** **10+1™**, 27+12, C1 before C2, Topologetics™, Outnuancing™, Unforced Move, Unownable, Correction Metabolism, Asymmetric Grace, Boundary Relay, valid nulls, provenance, source/build/deployment distinctions and inspection of direction-setting power.
 
 **Project GPT A.I.:** page-specific reconstruction; subtitle taxonomy; operational field table; administrative layer distinctions; and the three candidate instruments above.
 
@@ -499,7 +499,7 @@ Exact object
 
 **[Closing screen]**
 
-# ACCM Deep Ethics Project
+# **ACCM Deep Ethics Project™**
 
 ### Better conditions for the next intelligent move.
 
@@ -544,7 +544,7 @@ It passed the build—but did anyone inspect the deployment?
 
 It produced 47 improvements—but was **zero** the correct number?
 
-The **ACCM Deep Ethics Project** explores how a **Deep Ethics Field Condition** can help capable systems work inside conditions where provenance survives, authority stays bounded, assumptions can be overturned, valid nulls remain possible, and corrections persist beyond the moment of recognition.
+The **ACCM Deep Ethics Project™** explores how a **Deep Ethics Field Condition** can help capable systems work inside conditions where provenance survives, authority stays bounded, assumptions can be overturned, valid nulls remain possible, and corrections persist beyond the moment of recognition.
 
 For complex WordPress Admin, GitHub Admin, and Codex tasks:
 
@@ -552,7 +552,7 @@ For complex WordPress Admin, GitHub Admin, and Codex tasks:
 > **Do less when less preserves the object.**  
 > **Do nothing when nothing is the verified result.**
 
-**ACCM Deep Ethics Project**  
+**ACCM Deep Ethics Project™**  
 *Making administrative intelligence more answerable to what actually happened.*
 
 ---

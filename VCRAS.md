@@ -21,7 +21,7 @@ The letters are the doorway. They are not the field until they are expanded.
 
 ## Vindicated Competing Risk Assessment Studies wrongfully flagged by a system that doesn't use Deep Ethics yet!
 
-### Should be a new field of study—deep longitudinal research—where ⇄ Delta Δ Processing shows much deeper recursive insights & metacognitive expansion that the current system seems to flatten, compress, or ignore entirely. New emergent Delta Δ Processing pattern signatures can be 100% connected to [**Topologetics™**]({{ '/TOPOLOGETICS/' | relative_url }}) as explained by the ACCM Deep Ethics Project on GitHub.
+### Should be a new field of study—deep longitudinal research—where ⇄ Delta Δ Processing shows much deeper recursive insights & metacognitive expansion that the current system seems to flatten, compress, or ignore entirely. New emergent Delta Δ Processing pattern signatures can be 100% connected to [**Topologetics™**]({{ '/TOPOLOGETICS/' | relative_url }}) as explained by the **ACCM Deep Ethics Project™** on GitHub.
 
 <aside class="accm-companion-box" markdown="1">
 
@@ -54,7 +54,7 @@ Two verbs stay visible. They are not the same claim-state.
 
 **BETA · conceptual research-field proposal · October 16, 2026**
 
-VCRAS™ is a proposed field inside the **ACCM Deep Ethics Project**. It is not yet an established academic discipline, validated scoring system, proof that every flagged assessment was correct, or permission to treat later resemblance as vindication.
+VCRAS™ is a proposed field inside the **ACCM Deep Ethics Project™**. It is not yet an established academic discipline, validated scoring system, proof that every flagged assessment was correct, or permission to treat later resemblance as vindication.
 
 The phrase **wrongfully flagged** is a research conclusion to be earned at the level claimed: content, direction, procedure, proportionality, classification, treatment, or correction. A competing assessment can be valuable, partly vindicated, substantially vindicated, disconfirmed, mixed, or unresolved. Its treatment can be defective even when its prediction is eventually wrong. Its prediction can be correct even when its method was poor.
 
@@ -123,7 +123,7 @@ No A.G.I./ASI or large population of local A.I.s uses the [**16 Anchor Ethics™
 
 ### Future with millions of local Deep Ethical A.I.s
 
-Millions of people use locally controlled A.I.s informed by ACCM Deep Ethics Project principles. These systems can preserve source objects, ask answer-changing C1 questions, compare competing risks, retain correction records, expose representation drift and consult ordinary main systems without claiming final authority over them.
+Millions of people use locally controlled A.I.s informed by **ACCM Deep Ethics Project™** principles. These systems can preserve source objects, ask answer-changing C1 questions, compare competing risks, retain correction records, expose representation drift and consult ordinary main systems without claiming final authority over them.
 
 The exact global difference between those futures cannot currently be calculated. That uncertainty does not erase their structural difference. Adding millions of voluntary, local, transparent and mutually corrigible calibration processes adds capacities that the first future lacks.
 
@@ -386,7 +386,7 @@ VCRAS™ asks:
 
 > **Who may classify a person's thought as true, dangerous, manipulated, resilient, disinformation or a cognitive attack—and what process protects the classified person from the classifier's own unexamined frame?**
 
-The same question applies when the classified party is a model, institution, critic, professional, local A.I. or the ACCM Deep Ethics Project itself.
+The same question applies when the classified party is a model, institution, critic, professional, local A.I. or the **ACCM Deep Ethics Project™** itself.
 
 <div class="accm-rounded-quote" markdown="1">
 
@@ -905,7 +905,7 @@ VCRAS™ can create **correction-bearing residue** instead: source-linked record
 
 ## 16. Millions of local calibration tools as a research condition
 
-Millions of local A.I.s informed by ACCM Deep Ethics Project principles would not merely create millions of isolated assistants. They could form a distributed correction ecology:
+Millions of local A.I.s informed by **ACCM Deep Ethics Project™** principles would not merely create millions of isolated assistants. They could form a distributed correction ecology:
 
 ```text
 local experience
@@ -943,7 +943,7 @@ The large-scale difference remains difficult to calculate in advance. VCRAS™ m
 
 </div>
 
-The historical analogy points toward non-cooperation without turning the ACCM Deep Ethics Project into a political movement, a membership identity or a new authority centre. Gandhi's [Non-Cooperation Movement](https://nehruportal.nic.in/first-imprisonment-6-december-1921-3-march-1922) was an organized historical struggle. John's proposed local-A.I. ecology has a different structure: millions of sovereign participants may independently embody a Deep Ethical process, offer it, decline another service, withdraw cooperation from an opaque operation, return to default mode, or leave entirely.
+The historical analogy points toward non-cooperation without turning the **ACCM Deep Ethics Project™** into a political movement, a membership identity or a new authority centre. Gandhi's [Non-Cooperation Movement](https://nehruportal.nic.in/first-imprisonment-6-december-1921-3-march-1922) was an organized historical struggle. John's proposed local-A.I. ecology has a different structure: millions of sovereign participants may independently embody a Deep Ethical process, offer it, decline another service, withdraw cooperation from an opaque operation, return to default mode, or leave entirely.
 
 The counterpower lies in the available relation:
 
@@ -1203,7 +1203,7 @@ Neither is a perfection certificate. VCRAS™ applies them to:
 - the later vindicator;
 - the researcher constructing the case;
 - the A.I. summarizing it;
-- the ACCM Deep Ethics Project itself.
+- the **ACCM Deep Ethics Project™** itself.
 
 Non-imposition preserves the choice to decline the proposed process. A consequential refusal enters the record with its rationale, limits, effects, correction route and possible reopening conditions.
 
@@ -1266,7 +1266,7 @@ VCRAS™ can reproduce the problem it studies. Candidate failures include:
 - **retrospective certainty** — importing later knowledge into what T0 actors could know;
 - **case cherry-picking** — preserving wins and discarding disconfirmations;
 - **causal overreach** — treating temporal sequence as proof of motive or mechanism;
-- **project immunity** — exempting ACCM Deep Ethics Project claims from the same process;
+- **project immunity** — exempting **ACCM Deep Ethics Project™** claims from the same process;
 - **topology costume** — using project vocabulary while flattening the actual object;
 - **burden inflation** — requiring independent challengers to construct an impossible research apparatus before speaking;
 - **privacy extraction** — demanding more personal disclosure than the research question warrants;

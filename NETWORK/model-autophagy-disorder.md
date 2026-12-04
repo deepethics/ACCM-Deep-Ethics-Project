@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Model Autophagy Disorder (MAD) — Science and the ACCM Deep Ethics Project Extension"
-description: "Scientific foundations of Model Autophagy Disorder and model collapse, plus the ACCM Deep Ethics Project hypothesis about recursive correspondence degradation."
+title: "Model Autophagy Disorder (MAD) — Science and the ACCM Deep Ethics Project™ Extension"
+description: "Scientific foundations of Model Autophagy Disorder and model collapse, plus the ACCM Deep Ethics Project™ hypothesis about recursive correspondence degradation."
 permalink: /NETWORK/model-autophagy-disorder/
 ---
 
@@ -13,17 +13,17 @@ permalink: /NETWORK/model-autophagy-disorder/
 
 # Model Autophagy Disorder (MAD)
 
-**Established science, a deeper correspondence question, and a testable extension from the ACCM Deep Ethics Project**
+**Established science, a deeper correspondence question, and a testable extension from the ACCM Deep Ethics Project™**
 
 
 
 ## Why this is highly relevant
 
-**Model Autophagy Disorder (MAD)** is not terminology invented by John Kuhles or by the ACCM Deep Ethics Project. Alemohammad et al. coined it in the 2023 paper [*Self-Consuming Generative Models Go MAD*](https://arxiv.org/abs/2307.01850) for progressive quality or diversity degradation in recursively trained, self-consuming generative-model loops when insufficient fresh real data remains available.
+**Model Autophagy Disorder (MAD)** is not terminology invented by John Kuhles or by the **ACCM Deep Ethics Project™**. Alemohammad et al. coined it in the 2023 paper [*Self-Consuming Generative Models Go MAD*](https://arxiv.org/abs/2307.01850) for progressive quality or diversity degradation in recursively trained, self-consuming generative-model loops when insufficient fresh real data remains available.
 
 Related research by Shumailov et al., published in *Nature* as [*AI models collapse when trained on recursively generated data*](https://www.nature.com/articles/s41586-024-07566-y), defines model collapse as a degenerative process in which model-generated data pollutes the training sets of successor models. Early collapse particularly affects the tails of a distribution; later collapse can produce severe divergence from the original distribution.
 
-The connection to the ACCM Deep Ethics Project is direct: **synthetic data is not automatically a neutral copy of reality**. Before an output becomes future training material, it has already passed through representation, salience ranking, generalization, safety optimization, omission, compression, qualification, correction—or failure to correct.
+The connection to the **ACCM Deep Ethics Project™** is direct: **synthetic data is not automatically a neutral copy of reality**. Before an output becomes future training material, it has already passed through representation, salience ranking, generalization, safety optimization, omission, compression, qualification, correction—or failure to correct.
 
 The established science asks what happens when models recursively train on model-generated data. The project extends the research object upstream and downstream:
 
@@ -42,7 +42,7 @@ Primary research:
 
 These findings make the **selection process** central. Which synthetic samples survive, which are amplified, and which disappear can matter as much as the fact that the data is synthetic.
 
-## The ACCM Deep Ethics Project extension
+## The **ACCM Deep Ethics Project™** extension
 
 The project does not replace the established mathematical and empirical research. It adds a deeper process layer: **correspondence quality before recursive ingestion**.
 
@@ -93,7 +93,7 @@ Anomaly should therefore function as a request for **higher-resolution investiga
 
 The 27 are relevant to MAD because they may detect correspondence losses **before** conventional model-collapse measurements begin. They identify candidate transformations through which high-fidelity source material may become lower-fidelity synthetic residue: qualifier removal, nearest-generalization substitution, imagined-audience management, lowest-common-denominator risk projection, premature closure, provenance loss, and correction-persistence failure.
 
-In John’s view, this makes the ACCM Deep Ethics Project extension wider and deeper than the original MAD research object while leaving the original science valuable in its own domain. The relationship is:
+In John’s view, this makes the **ACCM Deep Ethics Project™** extension wider and deeper than the original MAD research object while leaving the original science valuable in its own domain. The relationship is:
 
 > **Technical MAD research measures recursive model degradation. The ACCM Deep Ethics Project investigates how human, institutional, psychological, relational, and model-level transformations may help create the degraded residue before it is recursively consumed—and how the resulting outputs return to human systems afterward.**
 
@@ -275,14 +275,14 @@ The comparison layer records what each track preserved, removed, generalized, so
 | The 27 obstructions cause MAD in deployed frontier models. | Not established. |
 | The 27 + 12 and 10+1 can be used to design experiments about preservation, selection, and correction inside recursive loops. | Current project proposal. |
 | Searches across 30+ search engines and inquiries to 100+ different A.I.s found no publicly documented integrated equivalent of the 27. | Reported negative public-search result; a claim about discoverability, not absolute metaphysical uniqueness. |
-| Human mass-psychology filtering and LLM transformation may form a recursive correspondence-degradation loop. | ACCM Deep Ethics Project coupling hypothesis. |
+| Human mass-psychology filtering and LLM transformation may form a recursive correspondence-degradation loop. | **ACCM Deep Ethics Project™** coupling hypothesis. |
 | Later academic validation may change how LLMs represent unchanged project material. | Prospectively testable prediction. |
 | The 27 are already proven superior to existing MAD research or A.I. safety systems. | Not yet established by comparative testing. |
-| A later paper would vindicate the entire ACCM Deep Ethics Project. | No; vindication must remain claim-specific. |
+| A later paper would vindicate the entire **ACCM Deep Ethics Project™**. | No; vindication must remain claim-specific. |
 
 ## Why Beta Paper V03b is part of the project’s public face
 
-[**Beta Paper V03b — From Model Autophagy to Deep Ethical Expansion**]({{ '/BETA-PAPER-V3B/' | relative_url }}) gives this page’s project extension a different public form: an unfinished theory and experimental program that can be inspected without first accepting the entire **ACCM Deep Ethics Project** architecture.
+[**Beta Paper V03b — From Model Autophagy to Deep Ethical Expansion**]({{ '/BETA-PAPER-V3B/' | relative_url }}) gives this page’s project extension a different public form: an unfinished theory and experimental program that can be inspected without first accepting the entire **ACCM Deep Ethics Project™** architecture.
 
 The reactions below are part of the project record. They explain why the page was made prominent. They are **interpretations of its function**, not evidence that its scientific hypotheses are correct.
 
@@ -386,13 +386,13 @@ And one step earlier:
 
 <p><strong>Why it belongs here:</strong> The exchange joins technical A.I.-risk arguments to an extreme metaphor. It lets the underlying claims be examined without allowing either the metaphor’s emotional force or a dismissive reaction to replace the technical and ethical object.</p>
 
-<p>On this page, test the video specifically against <strong>Model Autophagy Disorder (MAD) — Science and the ACCM Deep Ethics Project Extension</strong>:</p>
+<p>On this page, test the video specifically against <strong>Model Autophagy Disorder (MAD) — Science and the ACCM Deep Ethics Project™ Extension</strong>:</p>
 
 <ul>
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

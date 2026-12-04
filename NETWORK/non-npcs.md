@@ -311,7 +311,7 @@ Do not infer from the page that:
 - the 70/30 or 65 percent figures are measured facts;
 - the Jeffrey Wolf Green account has been presented as peer-reviewed science;
 - an A.I. can infer a person’s inner state from one statement;
-- John or the ACCM Deep Ethics Project is exempt from the same audit.
+- John or the **ACCM Deep Ethics Project™** is exempt from the same audit.
 
 The strongest public formulation is:
 
@@ -321,7 +321,7 @@ The strongest public formulation is:
 
 **Primary working sources:** John Kuhles, `Outnuancing 'NPC-types vs non-NPC-types'(6).txt` and `Pasted text(20261008-232600).txt`, supplied 9 October 2026. The files contain John’s source passages and attributed A.I. reactions.
 
-**This page:** public-facing reconstruction produced with GPT-6.1 Sol in the current session. It selects the temporary-mode definition, political nonexclusivity, consensus pressure, conceptual percentages, LLM hypothesis, Arbiter proposal, testable operations, failure conditions, and connections to the wider ACCM Deep Ethics Project.
+**This page:** public-facing reconstruction produced with GPT-6.1 Sol in the current session. It selects the temporary-mode definition, political nonexclusivity, consensus pressure, conceptual percentages, LLM hypothesis, Arbiter proposal, testable operations, failure conditions, and connections to the wider **ACCM Deep Ethics Project™**.
 
 **Preserved:** John’s self-inclusion; flux rather than fixed identity; care for people described by either mode; left/right/center/independent scope; his nonhierarchical face-to-face experience with professors, PhDs, doctors, high-ranking military officers and pilots; the distinction between visible conformity and concealed independent capacity; anti-corrupt versus anti-institutional distinction; conceptual status of the Jeffrey Wolf Green material; heuristic status of the numerical splits; symmetry requirement; cold testing; correction on merit; full canonical project title.
 
@@ -371,7 +371,7 @@ The strongest public formulation is:
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

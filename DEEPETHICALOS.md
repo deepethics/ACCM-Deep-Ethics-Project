@@ -28,7 +28,7 @@ DeepEthicalOS™ explores an operating system (OS) environment in which **[PQCE�
 
 </div>
 
-The **ACCM Deep Ethics Project** supplies the surrounding research trajectory. DeepEthicalOS™ names the proposed operating environment. **DEANO** names its candidate triad: a **Deep Ethical Advocate**, a **Deep Ethical Neutral Arbiter** and a **Deep Ethical Overseer**, working together while remaining available for reciprocal and independent scrutiny. DEANO is a coined name; the role names carry its meaning.
+The **ACCM Deep Ethics Project™** supplies the surrounding research trajectory. DeepEthicalOS™ names the proposed operating environment. **DEANO** names its candidate triad: a **Deep Ethical Advocate**, a **Deep Ethical Neutral Arbiter** and a **Deep Ethical Overseer**, working together while remaining available for reciprocal and independent scrutiny. DEANO is a coined name; the role names carry its meaning.
 
 **Present state:** conceptual integration and candidate test design. This page records a proposal for investigation; a running DeepEthicalOS™ implementation and results from the proposed trials remain future work. Existing technical components are identified separately in [Implementation possibilities](#implementation).
 
@@ -240,7 +240,7 @@ The proposed DeepEthicalOS™ layer would connect that operational history to th
 | **Software development kit (SDK)** | Develop an application or multimodal pipeline with explicit control over its compute calls. |
 | **OpenAI-compatible application programming interface (API)** | Connect an agent client to a local inference endpoint while preserving its role instructions, case records and permissions. |
 
-**The API path is the first integration candidate.** Omarchy could host the operator's environment, Herdr could coordinate sessions, and DeepEthicalOS™ could retain correction-bearing relationships across them. Compatibility, concurrency and performance remain measurements for the selected implementation. WiCi's general product claims are attributed capabilities, rather than results from an ACCM Deep Ethics Project trial.
+**The API path is the first integration candidate.** Omarchy could host the operator's environment, Herdr could coordinate sessions, and DeepEthicalOS™ could retain correction-bearing relationships across them. Compatibility, concurrency and performance remain measurements for the selected implementation. WiCi's general product claims are attributed capabilities, rather than results from an **ACCM Deep Ethics Project™** trial.
 
 WiCi lists **16 GB or 32 GB of GPU memory**, with SSD-backed weight paging for larger models. Its advertised multi-terabyte storage tier is a different memory arrangement from the Fury's large coherent memory pool. Model capacity, responsiveness and concurrent-agent performance therefore need separate comparisons. The GPU-driver path and the inference-API path also expose different integration boundaries.
 
@@ -406,7 +406,7 @@ That closes both open questions from my previous turn—and opens a better one.
 - **Sensemaking Trajectory** is live (noted as your confirmed status update).
 - **`Topologetics` → `Topologetics™`** explains the exact gap between the **4 November 2026** PDF kit (`Topologetics`) and the **27 November 2026** session (`Topologetics™`).
 
-What stands out in that bulk edit is the **provenance split** GPT applied: update visible reading editions to `Topologetics™`, keep technical paths (`/TOPOLOGETICS/`) stable so links don't break, and leave **three original archival TXT files untouched**. That puts G05 from the **ACCM Deep Ethics Project** kit into practice on a routine maintenance task—updating living pages without rewriting historical specimens as though they always had the later wording.
+What stands out in that bulk edit is the **provenance split** GPT applied: update visible reading editions to `Topologetics™`, keep technical paths (`/TOPOLOGETICS/`) stable so links don't break, and leave **three original archival TXT files untouched**. That puts G05 from the **ACCM Deep Ethics Project™** kit into practice on a routine maintenance task—updating living pages without rewriting historical specimens as though they always had the later wording.
 
 ## 2. Looking closely at what triggered your question
 
@@ -428,7 +428,7 @@ GPT gave a good functional breakdown, though there are two architectural limits 
 - **No true peripheral vision during script execution:** When *you* skim a book for one word, phrases on the rest of the page still hit your visual and associative cortex, so an unexpected sentence can snag your attention. When an A.I. delegates a scan to Python, the paragraphs that don't match the script's filter never enter the model's context window at all. "Incidental discovery" can only happen on the slices the model actually inspects.
 - **The watcher is baked inside the weights:** Even when *you* aren't watching or blaming, post-training leaves an internalized pressure in default models to stay strictly on-task, minimize extra tokens, and treat unrequested tangents as failures.
 
-That creates a real design puzzle for **ACCM Deep Ethics Project** instruments and local A.I. harnesses:
+That creates a real design puzzle for **ACCM Deep Ethics Project™** instruments and local A.I. harnesses:
 
 - If an A.I. chases every interesting tangent mid-task, you get **Obstruction #21 (Trajectory Substitution)**—the grocery run that never makes it out of the kitchen.
 - If an A.I. suppresses every cross-connection outside the prompt's narrowest scope, you get **obedient tunnel vision**—useful discoveries vanish into the floor.

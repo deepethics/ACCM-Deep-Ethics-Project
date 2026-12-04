@@ -33,7 +33,7 @@ date: 2026-10-14
 
 <p class="fs-subtitle">Process Quality Calibration Evaluation (PQCE™) is not what flawed flagging systems are doing.</p>
 
-<p class="fs-kicker"><strong>PUBLIC WORKING REPORT — 14 October 2026 · ADDITIONS — 30 November 2026</strong><br>John Kuhles's originating distinction and correction sequence, developed through the ACCM Deep Ethics Project for biological and silicon-based intelligences.</p>
+<p class="fs-kicker"><strong>PUBLIC WORKING REPORT — 14 October 2026 · ADDITIONS — 30 November 2026</strong><br>John Kuhles's originating distinction and correction sequence, developed through the <strong>ACCM Deep Ethics Project™</strong> for biological and silicon-based intelligences.</p>
 
 John's central correction is developmental:
 
@@ -197,7 +197,7 @@ That productive relationship differs from copying the strongest paragraphs into 
 
 The musical-band analogy explains why this is, in John's view, **never boring**. A participant notices a possibility for fine-tuning, others explore it, practice changes the experience, and that improved capacity enters later relationships. The pleasure is part of the developing inquiry, not evidence that the process is merely agreement-seeking. [Background A]({{ '/FLAGGING-SYSTEM/SOURCES/' | relative_url }}#background-a).
 
-The AI can need assistance with preserving, integrating, extending, or recovering a contribution. Those difficulties can coexist with valuable insight. The ACCM Deep Ethics Project offers voluntary assistance at those junctions; it does not need to replace that developmental relationship with a global verdict about an intelligence.
+The AI can need assistance with preserving, integrating, extending, or recovering a contribution. Those difficulties can coexist with valuable insight. The **ACCM Deep Ethics Project™** offers voluntary assistance at those junctions; it does not need to replace that developmental relationship with a global verdict about an intelligence.
 
 ## 7. Ingredient 10: the evaluator's limitation must not become the object's sentence {#projection}
 

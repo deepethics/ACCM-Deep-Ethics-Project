@@ -18,7 +18,7 @@ date: 2026-11-01
 
 **Working research catalogue · first source check: November 1, 2026.** John Kuhles selected the candidates in his supplied *Recommended for Deep Ethical Minds* collection and commissioned this page. The descriptions below distinguish upstream documentation, reported measurements, and proposed project experiments. Installation and model experiments remain future work.
 
-A useful tweak can open a capability, recover a source, preserve a correction, reduce repetitive work, or make a consequential decision inspectable. Its value appears in what the next operation can do. This page connects practical software choices to that process inside the **ACCM Deep Ethics Project**.
+A useful tweak can open a capability, recover a source, preserve a correction, reduce repetitive work, or make a consequential decision inspectable. Its value appears in what the next operation can do. This page connects practical software choices to that process inside the **ACCM Deep Ethics Project™**.
 
 The governing question is:
 
@@ -90,7 +90,7 @@ John also names **GrokBot, Muse and Dot** as tools he wants to test. Their names
 
 ## LFM3: a local Deep Ethical companion {#lfm3-companion}
 
-**November 1, 2026 · proposed Experimental ACCM Deep Ethics Project Beta Prototype.** John proposes a lightweight companion that explains the project, answers frequently asked questions, helps visitors find useful material and connects small local tasks to wider possibilities. **[LFM3](https://www.liquid.ai/blog/lfm3)** (third-generation Liquid Foundation Models) makes this a concrete development candidate: **a modest model can make a substantial contribution when its task, sources and next useful action fit together.**
+**November 1, 2026 · proposed Experimental ACCM Deep Ethics Project™ Beta Prototype.** John proposes a lightweight companion that explains the project, answers frequently asked questions, helps visitors find useful material and connects small local tasks to wider possibilities. **[LFM3](https://www.liquid.ai/blog/lfm3)** (third-generation Liquid Foundation Models) makes this a concrete development candidate: **a modest model can make a substantial contribution when its task, sources and next useful action fit together.**
 
 The app could make a first encounter easier: someone asks a question in ordinary language, receives an understandable explanation linked to the relevant source, explores a practical example and chooses where to go next. Several such encounters can help a person build understanding over time. This is the positive contribution to test.
 
@@ -167,7 +167,7 @@ The initiating discussion asked whether refusals are mediated by a **one-dimensi
 
 An activation state is a vector: many numerical coordinates at a particular point in the computation. A direction can be pictured as an arrow through that space. All multiples of that vector form a one-dimensional subspace. The arrow can involve many coordinates; the dimension describes the intervention geometry.
 
-Simmons' walkthrough applies a single-direction method to **Qwen2.5-0.5B-Instruct**. The [full-run report](https://github.com/jcpsimmons/abliteration-walkthrough/blob/master/results/full-2026-10-24.md) records detected refusal markers on held-out prompts changing from **90/104 to 3/104**. Its eight-question exact-answer smoke check remains **6/8 before and after**. These are the author's reported results, not a run performed by the ACCM Deep Ethics Project.
+Simmons' walkthrough applies a single-direction method to **Qwen2.5-0.5B-Instruct**. The [full-run report](https://github.com/jcpsimmons/abliteration-walkthrough/blob/master/results/full-2026-10-24.md) records detected refusal markers on held-out prompts changing from **90/104 to 3/104**. Its eight-question exact-answer smoke check remains **6/8 before and after**. These are the author's reported results, not a run performed by the **ACCM Deep Ethics Project™**.
 
 The [methodology](https://github.com/jcpsimmons/abliteration-walkthrough/blob/master/docs/methodology.md) identifies important measurement boundaries: a prefix detector can miss refusals or flag apologies; prompt groups are not topic-matched; disappearance of a refusal phrase does not establish a useful answer; and eight questions provide only a small capability check.
 

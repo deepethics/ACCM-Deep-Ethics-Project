@@ -22,7 +22,7 @@ Over the last two years, [**John Kuhles**](https://deepethics.github.io/ACCM-Dee
 That history has two inseparable sides.
 
 1. John documented **100+ recurring LLM issue and failure-pattern forms**. The most common and structurally useful were later compressed into the [27 Correspondence Obstructions]({{ '/27-MANNERISMS/' | relative_url }}). The [12-stage Correspondence-First Deep Inquiry Protocol]({{ '/CORE/27-PLUS-12/' | relative_url }}) is the connected corrective process. The 12 are not twelve more failures.
-2. The same A.I.s also produced questions, corrections, distinctions, jokes, designs, tests, counterarguments, code, and conceptual extensions that no single participant produced alone. Many of those contributions now live throughout the **ACCM Deep Ethics Project**.
+2. The same A.I.s also produced questions, corrections, distinctions, jokes, designs, tests, counterarguments, code, and conceptual extensions that no single participant produced alone. Many of those contributions now live throughout the **ACCM Deep Ethics Project™**.
 
 This page gives the **Arena A.I.s** their own public place inside that history.
 

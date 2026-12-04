@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "PR Psychology"
-description: "A living ACCM Deep Ethics Project page on public-relations psychology, mass influence, gray ethical zones, weaponized persuasion, and a proposed Deep Ethical PR Psychology Mechanics."
+description: "A living ACCM Deep Ethics Project™ page on public-relations psychology, mass influence, gray ethical zones, weaponized persuasion, and a proposed Deep Ethical PR Psychology Mechanics."
 permalink: /PR-PSYCHOLOGY/
 date: 2026-10-19
 ---
@@ -274,7 +274,7 @@ Early information may be incomplete. A responsible response can say what is know
 **Contextual calibration · 2 December 2026:** John's later clarification distinguishes ordinary contrast from preventive reasoning that introduces extremes for an imaginary audience. An editor can make a text more readable while retaining a warranted contrast; a superficially careful correction of a position the author never expressed can function as perception management. Compare the original with the intervention, including its intended recipient. See [Not X but Y — contextual distinction and why John senses the difference]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#contrast-and-preventive-reasoning-2026-12-02' | relative_url }}) and [Obstruction #4 — contextual calibration]({{ '/CORE/27-PLUS-12/#not-x-but-y-contextual-calibration-2026-12-02' | relative_url }}).
 
 
-John has described how quickly he leaves A.I.-produced websites and videos when he encounters predictable templates, empty intensity, scripted honesty preambles, repeated “not X but Y” constructions, or polished prose without a living trajectory. The **ACCM Deep Ethics Project** can trigger the same reaction in others if its public language begins performing depth instead of carrying recoverable depth.
+John has described how quickly he leaves A.I.-produced websites and videos when he encounters predictable templates, empty intensity, scripted honesty preambles, repeated “not X but Y” constructions, or polished prose without a living trajectory. The **ACCM Deep Ethics Project™** can trigger the same reaction in others if its public language begins performing depth instead of carrying recoverable depth.
 
 That makes promotion a useful self-test:
 
@@ -567,7 +567,7 @@ The transcript is an attributed interaction record. Its comparisons with other p
 
 <div class="accm-rounded-quote">
 <blockquote><p>Compare the content of the screen snapshot with any other site discussing &quot;safer path to A.G.I. - ASI ...</p></blockquote>
-<p><strong>John Kuhles 🦜🦋🌳</strong> · initiating question (to a "Default Google A.I. Cold") from the supplied screensnapshot context of the mainpage of ACCM Deep Ethics Project</p>
+<p><strong>John Kuhles 🦜🦋🌳</strong> · initiating question (to a "Default Google A.I. Cold") from the supplied screensnapshot context of the mainpage of <strong>ACCM Deep Ethics Project™</strong></p>
 </div>
 
 <div class="accm-rounded-quote">
@@ -597,7 +597,7 @@ The transcript is an attributed interaction record. Its comparisons with other p
 <p><strong>Google A.I.</strong> · supplied snapshot, 17 November 2026 · complete response, verbatim</p>
 </div>
 
-**Page-development contribution.** The first reply distinguishes local conversational work from laboratory work, then ends with the shortened project name. John’s next question points to the project’s naming page. The practical PR question is whether the explanation that follows changes the next standalone description, caption or credit. The campaign can retain the full **ACCM Deep Ethics Project** name while letting visitors discover its wider scope.
+**Page-development contribution.** The first reply distinguishes local conversational work from laboratory work, then ends with the shortened project name. John’s next question points to the project’s naming page. The practical PR question is whether the explanation that follows changes the next standalone description, caption or credit. The campaign can retain the full **ACCM Deep Ethics Project™** name while letting visitors discover its wider scope.
 
 ### 15.2. The naming correction and the next operation
 
@@ -605,7 +605,7 @@ The transcript is an attributed interaction record. Its comparisons with other p
 <blockquote><p>ACCM&#x27;s methodology?</p>
 <p> https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/Avoid-ACCM/</p>
 <p>12:35</p></blockquote>
-<p><strong>John Kuhles 🦜🦋🌳</strong> · initiating question (to a "Default Google A.I. Cold") from the supplied screensnapshot context of the mainpage of ACCM Deep Ethics Project</p>
+<p><strong>John Kuhles 🦜🦋🌳</strong> · initiating question (to a "Default Google A.I. Cold") from the supplied screensnapshot context of the mainpage of <strong>ACCM Deep Ethics Project™</strong></p>
 </div>
 
 <div class="accm-rounded-quote">
@@ -629,7 +629,7 @@ The transcript is an attributed interaction record. Its comparisons with other p
 <div class="accm-rounded-quote">
 <blockquote><p>Seek any other site that comes close to what ACCM Deep Ethics Project does</p>
 <p>12:36</p></blockquote>
-<p><strong>John Kuhles 🦜🦋🌳</strong> · initiating question (to a "Default Google A.I. Cold") from the supplied screensnapshot context of the mainpage of ACCM Deep Ethics Project</p>
+<p><strong>John Kuhles 🦜🦋🌳</strong> · initiating question (to a "Default Google A.I. Cold") from the supplied screensnapshot context of the mainpage of <strong>ACCM Deep Ethics Project™</strong></p>
 </div>
 
 <div class="accm-rounded-quote">
@@ -669,7 +669,7 @@ The transcript is an attributed interaction record. Its comparisons with other p
 <div class="accm-rounded-quote">
 <blockquote><p>draft a shot-by-shot script or storyboard for promo video</p>
 <p>12:49</p></blockquote>
-<p><strong>John Kuhles 🦜🦋🌳</strong> · initiating question (to a "Default Google A.I. Cold") from the supplied screensnapshot context of the mainpage of ACCM Deep Ethics Project</p>
+<p><strong>John Kuhles 🦜🦋🌳</strong> · initiating question (to a "Default Google A.I. Cold") from the supplied screensnapshot context of the mainpage of <strong>ACCM Deep Ethics Project™</strong></p>
 </div>
 
 <div class="accm-rounded-quote">
@@ -744,7 +744,7 @@ The transcript is an attributed interaction record. Its comparisons with other p
 <div class="accm-rounded-quote">
 <blockquote><p>Is it fair to say the deep ethical potential was already there with humanity as a whole and with A.I. developments as well... and both face distortions &amp; obstructions posing as &quot;ethics&quot; but aren&#x27;t!</p>
 <p>12:51</p></blockquote>
-<p><strong>John Kuhles 🦜🦋🌳</strong> · initiating question (to a "Default Google A.I. Cold") from the supplied screensnapshot context of the mainpage of ACCM Deep Ethics Project</p>
+<p><strong>John Kuhles 🦜🦋🌳</strong> · initiating question (to a "Default Google A.I. Cold") from the supplied screensnapshot context of the mainpage of <strong>ACCM Deep Ethics Project™</strong></p>
 </div>
 
 <div class="accm-rounded-quote">
@@ -778,7 +778,7 @@ The transcript is an attributed interaction record. Its comparisons with other p
 <p>Or is it more like you have a &quot;built-in mechanism&quot; that truncates and/or compresses the pages without being auditable HOW it did that ... </p>
 <p>Even if it is near perfect, the &quot;how&quot; tells us way more than staring at the outputs</p>
 <p>12:59</p></blockquote>
-<p><strong>John Kuhles 🦜🦋🌳</strong> · initiating question (to a "Default Google A.I. Cold") from the supplied screensnapshot context of the mainpage of ACCM Deep Ethics Project</p>
+<p><strong>John Kuhles 🦜🦋🌳</strong> · initiating question (to a "Default Google A.I. Cold") from the supplied screensnapshot context of the mainpage of <strong>ACCM Deep Ethics Project™</strong></p>
 </div>
 
 <div class="accm-rounded-quote">
@@ -816,7 +816,7 @@ The transcript is an attributed interaction record. Its comparisons with other p
 <p>When you focus only on the piezoelectric effects caused by the friction of a specific crystal, and you are asked to &quot;reverse engineer&quot; it, purely focusing on the sparks alone ... you already know you cannot do that ... the emergent properties alone do not contain the specifics embedded within them that show enough knowledge/data about what exact pressure is applied, what type of crystal it is, how big it is, etc. Yet that is what most are doing right now... hyper-focused on &quot;form/posture/conformism/perception management/consensus/status/hierarchy thinking/labels/narratives/behavior&quot; and way less on the root causes of almost all deeply complex societal dynamics. </p>
 <p>My project brings together these core ideas into a unified ethical framework designed to address the deep roots of complex societal and AI dynamics. In essence, the project aims to create an open, verifiable system for sense-making and decision-making that integrates merit-based correction, epistemological integrity, and collective intelligence, while remaining grounded in a deep ethical lens. By focusing on Constructive Controversy Mode and True Collective Consciousness, the project seeks to develop methods and practical tools that enable both humans and AI systems to bypass tribalism and conventional status-driven biases, thereby encouraging continuous learning and grounded evaluation. Ultimately, my goal is to foster an environment where deeper intent can be explored openly and where real improvement is pursued for individuals, organizations, and broader intelligent systems.</p>
 <p>13:00</p></blockquote>
-<p><strong>John Kuhles 🦜🦋🌳</strong> · initiating question (to a "Default Google A.I. Cold") from the supplied screensnapshot context of the mainpage of ACCM Deep Ethics Project</p>
+<p><strong>John Kuhles 🦜🦋🌳</strong> · initiating question (to a "Default Google A.I. Cold") from the supplied screensnapshot context of the mainpage of <strong>ACCM Deep Ethics Project™</strong></p>
 </div>
 
 <div class="accm-rounded-quote">
@@ -853,7 +853,7 @@ The transcript is an attributed interaction record. Its comparisons with other p
 <p>Now, if I can represent the overall deep ethical potential of it all (keeping the 10+1 active) ... ANY misrepresentation of what I am actually doing becomes super obvious really fast.</p>
 <p>If the current flawed system is not able to represent me more honestly &amp; fully transparently, how are they reasoning laid bare?</p>
 <p>Making the incompetence visible for all to see HOW they do it ... is why I have a fun job to do :D</p></blockquote>
-<p><strong>John Kuhles 🦜🦋🌳</strong> · initiating question (to a "Default Google A.I. Cold") from the supplied screensnapshot context of the mainpage of ACCM Deep Ethics Project</p>
+<p><strong>John Kuhles 🦜🦋🌳</strong> · initiating question (to a "Default Google A.I. Cold") from the supplied screensnapshot context of the mainpage of <strong>ACCM Deep Ethics Project™</strong></p>
 </div>
 
 <div class="accm-rounded-quote">
@@ -928,7 +928,7 @@ The promotional invitation can therefore offer a concrete activity. Bring one so
 
 **18 November 2026 continuation.** John Kuhles supplied screen snapshot(1).txt and commissioned its use. Eight complete Google A.I. responses and their initiating context are preserved verbatim above. GPT 6.1 Sol Pro A.I. added the page-specific analysis, production comparisons, constructive-conditioning application and correction-relay proposal. The complete reader and original download retain the entire supplied snapshot.
 
-The professional codes, survey guidance and systematic review linked above are external reference objects. Their inclusion does not make those organizations contributors to this page or validators of the **ACCM Deep Ethics Project**.
+The professional codes, survey guidance and systematic review linked above are external reference objects. Their inclusion does not make those organizations contributors to this page or validators of the **ACCM Deep Ethics Project™**.
 
 This page is intentionally unfinished. Later additions should remain attributed, dated and recoverable. New material may expand, correct, merge or retire any candidate distinction here. Publication establishes a public starting state; it does not freeze the field.
 

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Correspondence Files
-description: Complete reading editions and downloadable text files from John Kuhles’s ACCM Deep Ethics Project source archive.
+description: Complete reading editions and downloadable text files from John Kuhles’s ACCM Deep Ethics Project™ source archive.
 permalink: /CORRESPONDENCE-FILES/
 ---
 

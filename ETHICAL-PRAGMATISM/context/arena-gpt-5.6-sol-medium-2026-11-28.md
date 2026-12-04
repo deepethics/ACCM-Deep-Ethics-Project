@@ -46,7 +46,7 @@ The strongest sentence in the exchange is:
 
 > **The capacity to participate in the whole does not automatically confer the authority to govern the whole.**
 
-That applies to scripts, impulses, risk mechanisms, evaluators, meta-processors, institutions—and instruments developed by the **ACCM Deep Ethics Project** itself.
+That applies to scripts, impulses, risk mechanisms, evaluators, meta-processors, institutions—and instruments developed by the **ACCM Deep Ethics Project™** itself.
 
 ## 3. No permanent steering wheel does not mean no steering
 

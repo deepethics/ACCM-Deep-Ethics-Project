@@ -27,7 +27,7 @@ permalink: /UNFORCED-MOVE/
 
 </div>
 
-The ACCM Deep Ethics Project already examines what happens before and during processing: representation, hidden premises, C1 clarification, C2 intervention, provenance, asymmetry, drift, correction, persistence, and later reuse.
+The **ACCM Deep Ethics Project™** already examines what happens before and during processing: representation, hidden premises, C1 clarification, C2 intervention, provenance, asymmetry, drift, correction, persistence, and later reuse.
 
 This page begins one moment later.
 
@@ -240,7 +240,7 @@ This creates several inspectable questions:
 
 Graceful irrelevance does not demand compulsory disappearance. Continued assistance may remain useful, wanted, proportionate, and explicitly authorized. Some relationships deepen because participants freely continue them. The test is whether continued involvement serves the object and the participant, or whether the process has begun preserving its own necessity.
 
-This relation also applies to the ACCM Deep Ethics Project and this page. A portable instrument succeeds when people can use, question, modify, leave, or later return to it without being told that departure proves ethical decline. An attributed footprint can remain after active involvement stops. Presence, usefulness, authority, dependency, and permanence remain distinct.
+This relation also applies to the **ACCM Deep Ethics Project™** and this page. A portable instrument succeeds when people can use, question, modify, leave, or later return to it without being told that departure proves ethical decline. An attributed footprint can remain after active involvement stops. Presence, usefulness, authority, dependency, and permanence remain distinct.
 
 ## Candidate experiment
 
@@ -466,7 +466,7 @@ After reading the reaction sequence, John identified the causal relation underne
 
 </div>
 
-The observation changes how the page's origin should be read. John did not provide a subject and ask GPT to elaborate it. He supplied a bounded invitation: choose any page worth creating, provided that it relates to the ACCM Deep Ethics Project.
+The observation changes how the page's origin should be read. John did not provide a subject and ask GPT to elaborate it. He supplied a bounded invitation: choose any page worth creating, provided that it relates to the **ACCM Deep Ethics Project™**.
 
 That shifted the initiating role:
 

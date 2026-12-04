@@ -64,7 +64,7 @@ A person notices something useful. Someone else adds a missing relationship. A c
 
 </div>
 
-This **ACCM Deep Ethics Project** page develops the November 2026 exchange between **John Kuhles** and **GPT 6 Astra Max A.I.** (artificial intelligence; attribution requested by John). It joins his corrected A–K dependency map, the earlier stadium and *Day of the Dove* files, the language–mass-psychology inquiry, and the correction from *demanding* to *recognizing value*. New connecting prose and illustrative comparisons are editorial synthesis. The [source record](#sources) distinguishes those contributions from observations and future proposals.
+This **ACCM Deep Ethics Project™** page develops the November 2026 exchange between **John Kuhles** and **GPT 6 Astra Max A.I.** (artificial intelligence; attribution requested by John). It joins his corrected A–K dependency map, the earlier stadium and *Day of the Dove* files, the language–mass-psychology inquiry, and the correction from *demanding* to *recognizing value*. New connecting prose and illustrative comparisons are editorial synthesis. The [source record](#sources) distinguishes those contributions from observations and future proposals.
 
 **Reading routes:** [Compare the delta](#delta) · [For whom?](#for-whom) · [The stadium](#stadium) · [The +1](#forgiveness) · [Continuity](#continuity) · [John's complete corrected A–K text](#john-a-k) · [Read the dependencies](#dependencies) · [Agema specimen](#agema) · [Language and mass psychology](#language) · [Musk themes](#musk) · [1888 properties](#properties) · [The wider architecture](#architecture) · [Optional comparisons](#comparisons).
 

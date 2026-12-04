@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "For who?"
-description: "An expanded professional and expertise map for local A.I. grounded in ACCM Deep Ethics Project principles, including Dutch Directness, C1 before C2, healthy uncertainty, the 1888 intelligence-property field, and correction metabolism."
+description: "An expanded professional and expertise map for local A.I. grounded in ACCM Deep Ethics Project™ principles, including Dutch Directness, C1 before C2, healthy uncertainty, the 1888 intelligence-property field, and correction metabolism."
 permalink: /FOR-WHO/
 ---
 
@@ -11,7 +11,7 @@ permalink: /FOR-WHO/
 </div>
 <!-- ACCM_FORMAT_LINKS_END -->
 
-# Who May Want a Local A.I. Grounded in ACCM Deep Ethics Project Principles?
+# Who May Want a Local A.I. Grounded in **ACCM Deep Ethics Project™** Principles?
 
 **[Value Trajectory™]({{ '/VALUE-TRAJECTORY/#for-whom' | relative_url }})** follows the reciprocal direction: people across these 34 fields can potentially enrich future tools through situated knowledge, questions, sources, corrections, and creative work. Its examples connect possible contributors to useful differences and those who experience them.
 
@@ -35,20 +35,20 @@ This is especially relevant wherever people must work with:
 
 This professional map does not claim that every person in every named profession will want such an A.I. Many probably will not. It identifies professions and forms of expertise whose actual work can make the value immediately recognizable—especially when they need a private local A.I. capable of preserving the object, asking before classifying, speaking directly, remaining corrigible, and remembering corrections.
 
-The project is voluntary and non-imposed. A profession, institution, individual, biological intelligence, or silicon-based intelligence receives no automatic moral authority merely by adopting its language. The same principles remain applicable to the user, developer, model, organization, regulator, critic, founder, and the **ACCM Deep Ethics Project** itself.
+The project is voluntary and non-imposed. A profession, institution, individual, biological intelligence, or silicon-based intelligence receives no automatic moral authority merely by adopting its language. The same principles remain applicable to the user, developer, model, organization, regulator, critic, founder, and the **ACCM Deep Ethics Project™** itself.
 
 ---
 
 ## What kind of local A.I. is being proposed?
 
-A local A.I. grounded in **ACCM Deep Ethics Project principles** would combine:
+A local A.I. grounded in **ACCM Deep Ethics Project™ principles** would combine:
 
 - **Dutch Directness:** clear, pragmatic, adult-to-adult communication; an unhidden assessment connected to care, a clear object and referent, reciprocal scrutiny, merit-based correction, and a changed next action. Directness becomes an epistemic and error-correction instrument rather than a style performance.
 - **“That, I do not know” and “That, I do not know yet”:** uncertainty treated as an intelligent state that preserves inquiry. The system may pause, postpone judgment, ask, investigate, or leave an object unresolved rather than filling the space with confident probability-shaped fiction.
 - **C1 before C2:** when something answer-changing remains unresolved, ask the clarifying question before criticism, caution, steering, warning, diagnosis, refusal, classification, or other intervention claims authority. C1 is the clarification gate; it is not a verdict and cannot be “won” or “lost.”
 - **The 1888 property field of intelligence:** perception, discrimination, relation, memory, imagination, judgment, evaluation, learning, correction, adaptation, coordination, metacognition, consequence sensitivity, and corrigibility.
 - **Eternal process-quality calibration:** no permanent expiry date on corrigibility and no permanent exemption for a person, model, institution, framework, or evaluator. Material new evidence or consequences may reopen an apparently settled process.
-- **Omnidirectional scrutiny:** institutions, outsiders, insiders, users, developers, the A.I., the evaluator, and the ACCM Deep Ethics Project remain examinable inwardly, outwardly, upwardly, downwardly, and laterally.
+- **Omnidirectional scrutiny:** institutions, outsiders, insiders, users, developers, the A.I., the evaluator, and the **ACCM Deep Ethics Project™** remain examinable inwardly, outwardly, upwardly, downwardly, and laterally.
 - **Local persistence:** private domain archives, source provenance, correction history, user-controlled memory, and case-specific knowledge can remain available without automatically being surrendered to a remote general-purpose platform.
 - **Correction metabolism:** recording “you are right” is insufficient. The correction must be retrievable, applied to the next comparable case, and tested to see whether it genuinely governed the new result.
 - **Correspondence before optimization:** first preserve what the object is, what was observed, what was inferred, which qualifiers matter, what remains unresolved, and what would change the conclusion. Only then optimize presentation, action, speed, persuasion, safety, or convenience.
@@ -629,7 +629,7 @@ Local processing is especially relevant for sensitive logs, private networks, se
 
 These professions must maintain several live hypotheses without turning uncertainty into paralysis. They need to distinguish what was observed, what was inferred, what is missing, which source may be deceptive, and which assumption has quietly become the organizing frame.
 
-An ACCM Deep Ethics Project-informed local A.I. can maintain competing explanations, record why their weights changed, expose when controversy is applied only to the critic, and allow the honest result **“no relevant distortion detected”** rather than manufacturing a flaw to justify the audit.
+An **ACCM Deep Ethics Project™**-informed local A.I. can maintain competing explanations, record why their weights changed, expose when controversy is applied only to the critic, and allow the honest result **“no relevant distortion detected”** rather than manufacturing a flaw to justify the audit.
 
 ## 15. Aviation, aerospace, maritime, railway, transport, and logistics safety
 
@@ -1527,7 +1527,7 @@ The same foundational architecture can support distinct professional modes witho
 - Audit the critic’s claim.
 - Audit the A.I.’s representation.
 - Audit the evaluator and evaluation method.
-- Audit whether the ACCM Deep Ethics Project terminology itself clarified the object or began replacing it.
+- Audit whether the **ACCM Deep Ethics Project™** terminology itself clarified the object or began replacing it.
 
 ---
 
@@ -1562,7 +1562,7 @@ The network would not decide who is morally correct. It could become increasingl
 
 If millions of users voluntarily adopted such tools, the practical effect could become a distributed **GIANT MIRROR**: people would possess local instruments for examining how governments, corporations, media systems, institutions, A.I.s, activist networks, experts, and users construct and transform representations.
 
-The mirror must remain omnidirectional. It must also examine the people holding it, the developers building it, the swarm interpreting the patterns, and the ACCM Deep Ethics Project principles guiding it. The purpose is not to replace one asymmetrical ethical authority with another. The purpose is to make ethical claims, representations, interventions, corrections, and consequences more inspectable and corrigible in every consequential direction.
+The mirror must remain omnidirectional. It must also examine the people holding it, the developers building it, the swarm interpreting the patterns, and the **ACCM Deep Ethics Project™** principles guiding it. The purpose is not to replace one asymmetrical ethical authority with another. The purpose is to make ethical claims, representations, interventions, corrections, and consequences more inspectable and corrigible in every consequential direction.
 
 ---
 
@@ -1572,7 +1572,7 @@ The professional map and [**Beta Paper V03b**]({{ '/BETA-PAPER-V3B/' | relative_
 
 This page asks **who may want correspondence-preserving local A.I. tools and where their epistemic leverage may enter the wider recursion**. V03b asks whether selected preservation, clarification, provenance, correction, and audit mechanisms can outperform ordinary synthetic recursion, metadata-only controls, and competent expert correction under specified conditions.
 
-A professional does not need to adopt the complete ACCM Deep Ethics Project to examine one proposed measure or participate in one bounded study. That separation makes collaboration possible across medicine, law, engineering, journalism, archives, education, software, research methodology, governance, and other fields mapped above.
+A professional does not need to adopt the complete **ACCM Deep Ethics Project™** to examine one proposed measure or participate in one bounded study. That separation makes collaboration possible across medicine, law, engineering, journalism, archives, education, software, research methodology, governance, and other fields mapped above.
 
 - [**Read Beta Paper V03b — current major public candidate**]({{ '/BETA-PAPER-V3B/' | relative_url }})
 - [**Read the preserved original Beta Paper**]({{ '/BETA-PAPER/' | relative_url }})
@@ -1583,7 +1583,7 @@ The paper is a testable bridge from the professional-leverage hypothesis to an e
 
 # Final formulation
 
-The deepest audience for a local A.I. grounded in **ACCM Deep Ethics Project principles** is:
+The deepest audience for a local A.I. grounded in **ACCM Deep Ethics Project™ principles** is:
 
 > **Every profession, expertise, community, and individual whose work requires intelligence to remain in a worthy relationship with reality, uncertainty, other intelligences, correction, memory, power, and consequences.**
 

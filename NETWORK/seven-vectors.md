@@ -91,7 +91,7 @@ Sources: [E11](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PROVENANCE/
 - **[Neolingo]({{ '/NEOLINGO/' | relative_url }})** — places these seven fused vectors inside the wider creation, testing, transfer, genealogy and public-diffusion process without turning them into a license for arbitrary new labels.
 - **[Topologetics™]({{ '/TOPOLOGETICS/' | relative_url }})** — the first project coinage produced after publication of the seven vectors, now used as a prospective test of whether a learned word can retrieve and improve a relation-preserving operation.
 
-These pages are intentionally cross-linked so the **ACCM Deep Ethics Project** can be followed as a connected topological research trajectory rather than as isolated documents:
+These pages are intentionally cross-linked so the **ACCM Deep Ethics Project™** can be followed as a connected topological research trajectory rather than as isolated documents:
 
 - **[Outnuancing™]({{ '/NETWORK/outnuancing/' | relative_url }})** — the deep ethical sense-making process orientation to which the seven fused vectors are directly connected.
 - **[Visible Interactive Deep Ethical Topology Flux Scores](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/deep-ethical-topology-flux/)** — live claim, warrant, provenance, C1, Δ, obstruction and recovery flux; includes the earlier interactive 3D-matrix proof-of-concept lineage.
@@ -138,7 +138,7 @@ The links are navigation edges, not a claim that every page is the same object. 
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

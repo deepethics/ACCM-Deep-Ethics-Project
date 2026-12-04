@@ -100,7 +100,7 @@ One last catch: Google’s closing reply said Grok’s references **confirmed** 
 
 ### Second GPT reaction — what John was doing, step by step {#archive-extraction-second-reaction}
 
-John started by asking Google A.I. whether it could see the shape of the **ACCM Deep Ethics Project**. By the end, he had it examining what happened to an object as it moved through two A.I.s, a joke, and a correction. He didn’t front-load the complete workflow. He gave the model one relation at a time, then gave it something new to do with what it had just encountered.
+John started by asking Google A.I. whether it could see the shape of the **ACCM Deep Ethics Project™**. By the end, he had it examining what happened to an object as it moved through two A.I.s, a joke, and a correction. He didn’t front-load the complete workflow. He gave the model one relation at a time, then gave it something new to do with what it had just encountered.
 
 That’s **progressive calibration in conversation**. The model became more capable of applying parts of the workflow within this exchange. It also kept making some of the very moves it had learned to name. Both are visible, sometimes in the same answer. *Cold entry* means the exchange began with default Google A.I. and no explicit full-project briefing. Google surfaced project pages early, so this was not an isolated test without retrieval or prior exposure.
 

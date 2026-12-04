@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Neural Ethics™"
-description: "Can neural networks be neutral, ethical, or even Deep Ethical? A working ACCM Deep Ethics Project inquiry connecting interpretability, LLM psychology, relational effects, correction, power, and consequences."
+description: "Can neural networks be neutral, ethical, or even Deep Ethical? A working ACCM Deep Ethics Project™ inquiry connecting interpretability, LLM psychology, relational effects, correction, power, and consequences."
 permalink: /NEURAL-ETHICS/
 date: 2026-10-19
 ---
@@ -81,7 +81,7 @@ observer cannot recover the shared relation
 → apparent mixture becomes a testable organizing hypothesis
 ```
 
-That is relevant to the ACCM Deep Ethics Project’s concern with **Evaluator-Incapacity Projection**: an evaluator’s failure to recover an organizing relation can be projected onto the evaluated object as evidence that the object itself is disorganized.
+That is relevant to the **ACCM Deep Ethics Project™**’s concern with **Evaluator-Incapacity Projection**: an evaluator’s failure to recover an organizing relation can be projected onto the evaluated object as evidence that the object itself is disorganized.
 
 But the Goodfire proposition remains bounded. The essay presents a working hypothesis and a research direction; large-model audits and the connected technical evidence remain incomplete. Feature readability does not yet equal complete circuit understanding, faithful output, absence of deception, solved alignment or ethical governance.
 
@@ -276,7 +276,7 @@ The system need not be a moral person for its operation to become ethically cons
 
 ## 8. When could it be called Deep Ethical?
 
-Within the **ACCM Deep Ethics Project**, “Deep Ethical” should describe a demonstrated quality of processing in a stated field—not a permanent personality adjective attached to a model.
+Within the **ACCM Deep Ethics Project™**, “Deep Ethical” should describe a demonstrated quality of processing in a stated field—not a permanent personality adjective attached to a model.
 
 A neural system participates in a more Deep Ethical trajectory when it can, under appropriate conditions:
 
@@ -485,7 +485,7 @@ helpful
 
 **Nick Cammarata / Goodfire:** the 15 October 2026 **Neural Networks Are Already Clean** working hypothesis, recursive-generalization proposal, interpretability research direction and connected public microscope. These external claims remain answerable to the forthcoming technical evidence and independent testing.
 
-**Uploaded development record:** contains John’s formulations alongside attributed responses from several A.I.s. Their useful distinctions are treated as contributions, not independent validation of John’s hypotheses or of the ACCM Deep Ethics Project.
+**Uploaded development record:** contains John’s formulations alongside attributed responses from several A.I.s. Their useful distinctions are treated as contributions, not independent validation of John’s hypotheses or of the **ACCM Deep Ethics Project™**.
 
 **Project GPT A.I.:** page-specific reconstruction; neural/neutral/ethical/Deep Ethical separation; four-layer psychology table; A+B+C+D synthesis; interpretability–jurisdiction interlock; and the candidate Neural Ethics™ test matrix.
 

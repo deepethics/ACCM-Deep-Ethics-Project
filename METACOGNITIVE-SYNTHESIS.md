@@ -506,7 +506,7 @@ The relay identified useful comparisons with Consilience, relevance realization 
 | **Context and factual framing** | Which denominators, selection conditions and limitations survive? | Restore the sampling relation; distinguish correct arithmetic from justified prevalence |
 | **Relevance and resilience** | What did the short synthesis preserve for later checking, repair and changed conditions? | Retain the source link and sampling qualifier while reducing repetitive narration |
 | **Agency and feedback across scales** | How do operators, maintenance teams and fleet management contribute observations and receive corrections? | Identify a missing route for local findings to change fleet decisions |
-| **The ACCM Deep Ethics Project instruments** | Did clarification precede intervention, do corrections propagate, and who can authorize the next move? | Repair the report, update its consumers, preserve the separate shutdown decision and record the next test |
+| **The ACCM Deep Ethics Project™ instruments** | Did clarification precede intervention, do corrections propagate, and who can authorize the next move? | Repair the report, update its consumers, preserve the separate shutdown decision and record the next test |
 
 ### Controls that stop the method from manufacturing a finding
 
@@ -684,7 +684,7 @@ This is temporary closure under inspectable conditions. A future correction rema
 
 ## Related research: usable joints, differences and pressure tests
 
-The following primary sources expand the comparison. Each supplies a particular question or technical possibility. The proposed joints with the ACCM Deep Ethics Project are this page's synthesis. The sources receive the same inspection as the project: their claims, institutions, limits and authority remain distinguishable. Source-selection and dependency details are retained in the [dated record]({{ '/PROVENANCE/metacognitive-synthesis-2026-11-04.json' | relative_url }}).
+The following primary sources expand the comparison. Each supplies a particular question or technical possibility. The proposed joints with the **ACCM Deep Ethics Project™** are this page's synthesis. The sources receive the same inspection as the project: their claims, institutions, limits and authority remain distinguishable. Source-selection and dependency details are retained in the [dated record]({{ '/PROVENANCE/metacognitive-synthesis-2026-11-04.json' | relative_url }}).
 
 ### Relevance realization: preserve the ability to repair
 

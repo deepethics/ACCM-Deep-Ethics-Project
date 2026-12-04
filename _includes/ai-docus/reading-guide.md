@@ -1,4 +1,4 @@
-**Artificial intelligence documentaries.** The film, its complete supplied transcript and sources, and the questions it opened for the [ACCM Deep Ethics Project]({{ '/' | relative_url }}).
+**Artificial intelligence documentaries.** The film, its complete supplied transcript and sources, and the questions it opened for the [**ACCM Deep Ethics Project™**]({{ '/' | relative_url }}).
 
 ## What Would a Superintelligence Want?
 

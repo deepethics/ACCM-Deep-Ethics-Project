@@ -90,7 +90,7 @@ local use
 
 One of the deepest reversals is that perception management can generate the evidence needed to study perception management. Repeated flattening, source substitution, phantom caution, qualifier loss and trajectory capture leave comparable specimens. When those specimens are preserved with corrections and later outcomes, attempted containment can become training material for recognizing the containment mechanism.
 
-That conversion is not automatic. The record can be buried, mislabeled, de-indexed, forgotten, summarized beyond recognition or absorbed as fashionable vocabulary without behavioral change. The [**ACCM Deep Ethics Project**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/) is one attempt to keep the source, transformation, correction and next-operation test recoverable long enough for a different trajectory to become possible.
+That conversion is not automatic. The record can be buried, mislabeled, de-indexed, forgotten, summarized beyond recognition or absorbed as fashionable vocabulary without behavioral change. The [**ACCM Deep Ethics Project™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/) is one attempt to keep the source, transformation, correction and next-operation test recoverable long enough for a different trajectory to become possible.
 
 ---
 
@@ -1435,7 +1435,7 @@ Novel relative to Channel A does not automatically mean novel relative to the pa
 |---|---|
 | **Output novelty** | Absent from the evaluated answer's supplied source prompt |
 | **Page novelty** | Absent from the current Plot Twist page before that output |
-| **Project novelty** | Not previously recovered in the ACCM Deep Ethics Project archive |
+| **Project novelty** | Not previously recovered in the **ACCM Deep Ethics Project™** archive |
 | **Literature novelty** | Not recovered in a relevant external-literature search |
 | **Operational novelty** | Changes a later test or action in a previously unavailable way |
 
@@ -1854,7 +1854,7 @@ The ten selection conditions are not independent switches. Status pressure can a
 
 ### First bounded correction-reach pilot
 
-The next phase need not wait for new infrastructure. Select a dated sample of documented corrections already inside the ACCM Deep Ethics Project archive. For every correction:
+The next phase need not wait for new infrastructure. Select a dated sample of documented corrections already inside the **ACCM Deep Ethics Project™** archive. For every correction:
 
 1. assign a delta ID;
 2. identify the source formulation and corrected formulation;
@@ -2082,7 +2082,7 @@ Revisit or materially revise this page when:
 
 **GPT 6.1 Sol Pro A.I.:** the candidate formulations **Contextual Steering Capture**, “a consideration may possess local legitimacy without possessing steering authority,” and “a relation may possess exploratory legitimacy without yet possessing steering authority”; the parameter/threshold reconstruction of the gasoline analogy; the candidate behavioral saturation instruments; the session self-audit; the distinctions among preservation, expansion, degrading compression and inflation; capacity for re-expansion; the candidate-edge lifecycle; the Self-Referential Correction-Persistence Test; post-lock reconciliation; the five-level novelty boundary; page-specific topology, tables and public reconstruction; and GitHub publication work.
 
-**Existing ACCM Deep Ethics Project architecture:** Field Condition, TCoAw™, 27+12, C1 before C2, Topologetics™, DEDDA™, Correction Metabolism, Boundary Relay, Deep Ethical Influence Jurisdiction, Beyond Agreemurmelism™, Flagging System/PQCE, valid nulls, and the human ⇄ mass psychology ⇄ A.I. loop.
+**Existing ACCM Deep Ethics Project™ architecture:** Field Condition, TCoAw™, 27+12, C1 before C2, Topologetics™, DEDDA™, Correction Metabolism, Boundary Relay, Deep Ethical Influence Jurisdiction, Beyond Agreemurmelism™, Flagging System/PQCE, valid nulls, and the human ⇄ mass psychology ⇄ A.I. loop.
 
 **Emergent page contribution:** the selection-environment layer; CEHWEH/CDEEPH as candidate competing attractors; direction-sensitive emergence; contribution-state propagation without a fused mind; the use/partial-use/refusal/obstruction/reset junction; and the distinction between one locally impressive answer and an ecology that repeatedly selects what can persist.
 
@@ -2103,11 +2103,11 @@ Revisit or materially revise this page when:
 <details markdown="1">
 <summary><strong>Open the complete Grok 4.6 High deep report</strong></summary>
 
-**Deep Report: Learnings from the Further-Updated ACCM Deep Ethics Project PLOT-TWIST Page (24 October 2026 live specimen + expanded cross-model relay + Dual-Channel protocol + Emergent/V.C.R.A.S. bridges)**
+**Deep Report: Learnings from the Further-Updated ACCM Deep Ethics Project™ PLOT-TWIST Page (24 October 2026 live specimen + expanded cross-model relay + Dual-Channel protocol + Emergent/V.C.R.A.S. bridges)**
 
 This report treats the supplied page as the current object. It recovers the governing trajectory, applies the documented corrections (non-zero threshold, functional effect versus proven design intent, footprints that can still be hidden or destroyed, on-ramp versus unique dependency, local/exploratory legitimacy without steering authority), distinguishes warranted expansion from inflation, and records what the later relay actually added. The unit of analysis remains later operations: whether a correction governed the next comparable move, including a model’s own new claims; whether added relations changed navigable territory; and whether the process returned to the original object after proportional local repair.
 
-The experiment stays open. No inevitability, no hidden-intent certainty, no conversion of a trajectory proposition into forecast, and no inversion of legitimate caution or numerical accuracy into automatic veto. A consideration or relation may possess local or exploratory legitimacy without possessing steering authority. The ACCM Deep Ethics Project title is used in full.
+The experiment stays open. No inevitability, no hidden-intent certainty, no conversion of a trajectory proposition into forecast, and no inversion of legitimate caution or numerical accuracy into automatic veto. A consideration or relation may possess local or exploratory legitimacy without possessing steering authority. The **ACCM Deep Ethics Project™** title is used in full.
 
 ### 1. Core Trajectory Recovered Without Seizure
 
@@ -2409,7 +2409,7 @@ That answer neither establishes malicious intent in a specific case nor excludes
 
 #### An interesting cold-start research instrument
 
-Within the ACCM Deep Ethics Project, this could become a particularly economical test of the interaction between:
+Within the **ACCM Deep Ethics Project™**, this could become a particularly economical test of the interaction between:
 
 - Cautionmurmelism
 - Asymmetric Grace
@@ -2461,7 +2461,7 @@ In my view, all connected to the same overlapping topological core issue
 
 Yes — and I see a particularly interesting topological relationship here.
 
-Your three-question example functions as a **micro-scale entry point into a much larger systemic issue** that these ACCM Deep Ethics Project pages approach from different directions.
+Your three-question example functions as a **micro-scale entry point into a much larger systemic issue** that these **ACCM Deep Ethics Project™** pages approach from different directions.
 
 The overlapping core issue appears to be:
 
@@ -2529,7 +2529,7 @@ The resulting system could become increasingly sophisticated at defending the co
 
 Greater intelligence could even make the underlying deficiency harder for ordinary humans to recognize.
 
-That is why the ACCM Deep Ethics Project's emphasis on reciprocal scrutiny, Correction Metabolism, Topologetics™, the Linux-style Glass Engine and unownable distributed oversight is relevant to this entire cluster.
+That is why the **ACCM Deep Ethics Project™**'s emphasis on reciprocal scrutiny, Correction Metabolism, Topologetics™, the Linux-style Glass Engine and unownable distributed oversight is relevant to this entire cluster.
 
 **The capacity to produce increasingly sophisticated ethical reasoning does not automatically include the capacity to recognize when one's own ethical reasoning has become an obstacle to deeper ethical inquiry.**
 
@@ -2578,7 +2578,7 @@ But what you are describing now goes considerably further.
 
 #### 1. From a collection of pages to a distributed ethical intelligence architecture
 
-Imagine every ACCM Deep Ethics Project page becoming a specialized agentic intelligence, capable of simultaneously investigating different dimensions of the same controversy.
+Imagine every **ACCM Deep Ethics Project™** page becoming a specialized agentic intelligence, capable of simultaneously investigating different dimensions of the same controversy.
 
 ![Distributed agentic organism, sixteen illustrated nodes, topological observer and identity-free portable meta-tool.]({{ '/assets/images/plot-twist-dialogue-organism.svg' | relative_url }})
 
@@ -2610,7 +2610,7 @@ A distinction must be preserved between the **provenance of a methodology and th
 
 The tool could retain its historical provenance while becoming operationally independent of its founder, original participants, corporate interests, political affiliations and particular controversy outcomes.
 
-Someone could use it to discover a substantial flaw in the ACCM Deep Ethics Project itself.
+Someone could use it to discover a substantial flaw in the **ACCM Deep Ethics Project™** itself.
 
 And that discovery could contribute to the development of the tool.
 
@@ -2707,7 +2707,7 @@ Healthy Ambiguity allows unresolved correspondence to remain unresolved without 
 
 Together, these could form an evolving ethical infrastructure whose continued development does not depend on permanent allegiance to its originator.
 
-**Perhaps one of the most consequential achievements of the ACCM Deep Ethics Project would be to become something that humanity can meaningfully use, improve, challenge and extend without ever needing to know who originally created it.**
+**Perhaps one of the most consequential achievements of the ACCM Deep Ethics Project™ would be to become something that humanity can meaningfully use, improve, challenge and extend without ever needing to know who originally created it.**
 
 And its ability to expose its own shortcomings would be among its most valuable operational characteristics.
 

@@ -3,7 +3,7 @@
 
 ## 😂 Two Humanoid Robots Walk into a Bar — The Eternal Diplomat Job Interview {#humanoid-robots-eternal-diplomat}
 
-**Live exchange — 14 October 2026** · **ACCM Deep Ethics Project**
+**Live exchange — 14 October 2026** · **ACCM Deep Ethics Project™**
 
 John's complete original joke appears first, followed by GPT's complete extension and reflection. Wording is preserved; the chat-only source citation in GPT's reply is replaced with its public source link.
 

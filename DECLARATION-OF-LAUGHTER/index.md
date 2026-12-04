@@ -16,7 +16,7 @@ permalink: /DECLARATION-OF-LAUGHTER/
 
 
 
-## Supporting the ACCM Deep Ethics Project
+## Supporting the **ACCM Deep Ethics Project™**
 
 **Status:** BETA · stand-alone · identity-free · portable · opt-in · non-imposed · corrigible
 
@@ -52,7 +52,7 @@ We therefore reserve the right to laugh — including at ourselves.
 - **C1 before premature C2:** when consequential meaning is unresolved and the source can answer, ask before deciding.
 - **Proportionality:** not every lollipop requires a Confectionery Provenance Protocol. 🍭
 - **Object contact:** when the salt merely needs passing, pass the salt. 🧂
-- **Omnidirectionality:** no permanent immunity for the founder, critic, A.I., institution, joke, Declaration, or ACCM Deep Ethics Project.
+- **Omnidirectionality:** no permanent immunity for the founder, critic, A.I., institution, joke, Declaration, or **ACCM Deep Ethics Project™**.
 - **Source and genealogy preservation:** what something later becomes does not automatically establish what it originally was.
 - **Directional scrutiny:** turn the telescope around. 🔭
 - **Humor with jurisdiction limits:** laughter can expose a contradiction; it does not automatically prove the claim carried by the joke.
@@ -61,7 +61,7 @@ We therefore reserve the right to laugh — including at ourselves.
 
 ## What this Declaration does NOT require
 
-It does not require agreement with every page of the ACCM Deep Ethics Project.
+It does not require agreement with every page of the **ACCM Deep Ethics Project™**.
 
 It does not require belief that humor solves A.I. alignment.
 
@@ -229,7 +229,7 @@ Read both, test both, correct both. If this Declaration generates a funny failur
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

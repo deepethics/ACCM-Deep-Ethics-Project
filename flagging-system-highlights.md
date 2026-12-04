@@ -14,7 +14,7 @@ date: 2026-10-14
 
 [Return to **Flagging System**]({{ '/FLAGGING-SYSTEM/' | relative_url }}) · [Read the new synthesis]({{ '/FLAGGING-SYSTEM/' | relative_url }}#generative-reciprocity) · [Jump to all eight exchanges](#highlighted-exchanges)
 
-This companion preserves the new highlighted material supplied after the previous publication boundary. It uses the same exchange files rendered on the main **Flagging System** page, so the full readings and their follow-up replies remain connected. The editorial project name is **ACCM Deep Ethics Project**. Historical quotations keep their own wording, including abbreviations, disputed descriptions, and source attributions. Their preservation records what was said; it does not silently promote every assertion into an editorial finding.
+This companion preserves the new highlighted material supplied after the previous publication boundary. It uses the same exchange files rendered on the main **Flagging System** page, so the full readings and their follow-up replies remain connected. The editorial project name is **ACCM Deep Ethics Project™**. Historical quotations keep their own wording, including abbreviations, disputed descriptions, and source attributions. Their preservation records what was said; it does not silently promote every assertion into an editorial finding.
 
 ## Originating source passages — I LOVE CORRECTIONS {#source-foundation}
 

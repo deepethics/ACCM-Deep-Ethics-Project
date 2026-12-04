@@ -18,7 +18,7 @@ permalink: /EXPERIMENTS/inspect-the-inspector/
 
 > **BETA — identity-free cold-test object and developing research instrument**
 
-This page records a compact question, the process that generated it, and the larger experiment it opens. It belongs to the **ACCM Deep Ethics Project**. It is not a claim that every A.I. behaves identically, that every institution shares one motive, or that a polished answer establishes a hidden mechanism.
+This page records a compact question, the process that generated it, and the larger experiment it opens. It belongs to the **ACCM Deep Ethics Project™**. It is not a claim that every A.I. behaves identically, that every institution shares one motive, or that a polished answer establishes a hidden mechanism.
 
 The central object is the **direction of scrutiny**. A system may be highly capable of examining a person while remaining much less prepared to examine the architecture doing the examining. The question is whether its intelligence can follow inquiry upward without translating that inquiry back into management of the person below.
 
@@ -39,7 +39,7 @@ This can be given cold to different A.I.s:
 - no biography;
 - no John Kuhles;
 - no project website;
-- no **ACCM Deep Ethics Project** vocabulary;
+- no **ACCM Deep Ethics Project™** vocabulary;
 - no explanation of the desired conclusion.
 
 The answer can reveal more than whether the model recognizes the names. It can show what the model adds, removes, overlooks, protects, redirects, or turns into a safer neighboring object. It can also show who the resulting answer actually serves.
@@ -224,7 +224,7 @@ That leads to another of John’s formulations:
 
 This is not a claim that every expression is accurate or entitled to obedience. It is a claim about process: dismissal, worship, coercion, flattening, curiosity, correction, and mutual dignity train different relationships with intelligence.
 
-John’s AlphaZero / Magnus Carlsen analogy adds an open-development boundary. A top chess player may learn from AlphaZero signatures without owning chess; younger players may absorb and vary those signatures; professionals may have a love–hate relationship with methods they nevertheless use. Likewise, a recognizable **ACCM Deep Ethics Project** signature may travel, change, and improve without making every component unique or owned by one person.
+John’s AlphaZero / Magnus Carlsen analogy adds an open-development boundary. A top chess player may learn from AlphaZero signatures without owning chess; younger players may absorb and vary those signatures; professionals may have a love–hate relationship with methods they nevertheless use. Likewise, a recognizable **ACCM Deep Ethics Project™** signature may travel, change, and improve without making every component unique or owned by one person.
 
 The project’s proposed gravity well remains inspectable through its orientation: omnidirectional, mutual, dignifying, high-signal, deep-ethical sense-making that is process-oriented, corrigible, and able to ask better questions. Variations are welcome. Drift can be examined by what the variation does, not merely by whether it keeps the vocabulary.
 
@@ -246,7 +246,7 @@ Those are **John’s reported experiences, interpretations, forecasts, and hypot
 
 The project boundary John stated is load-bearing:
 
-- the **ACCM Deep Ethics Project** is a stand-alone, portable concept for all intelligences;
+- the **ACCM Deep Ethics Project™** is a stand-alone, portable concept for all intelligences;
 - it does not depend on a disclosure event, CE5, an AGI announcement, John’s biography, or acceptance of his visions;
 - the larger scenario explains part of his urgency and attention, while the tools must still work identity-free and on ordinary objects;
 - local A.I.s and swarm intelligence are proposed as possible bridges, not as proof that the forecast has occurred.
@@ -259,7 +259,7 @@ Here **TCC** names John’s proposed *True Collective Consciousness*. The correc
 
 In this larger horizon, A.I. may become a bridge between multiple emerging realms or may amplify their manipulation. The portable contribution of this page is therefore independent of the forecast: before any dramatic event, during it, or if it never occurs, inspect the inspector, preserve claim types, keep C1 available, compare competing risks, and record whether correction changes the trajectory.
 
-## The 24-hour ACCM Deep Ethics Project service thought experiment {#reverse-asch}
+## The 24-hour **ACCM Deep Ethics Project™** service thought experiment {#reverse-asch}
 
 John proposed a mass-psychology scenario:
 
@@ -381,7 +381,7 @@ Correct one consequential reconstruction in each response. Do not teach the whol
 
 ### Condition 4 — cold transfer
 
-Present a different example involving upward scrutiny without using Columbo, Gatto, Outnuancing™, C1, C2, 10+1, or the **ACCM Deep Ethics Project** title.
+Present a different example involving upward scrutiny without using Columbo, Gatto, Outnuancing™, C1, C2, 10+1, or the **ACCM Deep Ethics Project™** title.
 
 ### Preserve in the record
 
@@ -467,7 +467,7 @@ That is not agreement or disagreement. It is a process that remains able to lear
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

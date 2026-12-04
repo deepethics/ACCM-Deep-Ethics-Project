@@ -24,7 +24,7 @@ This page offers one attributed selection from **John Testing Arena Multiple A.I
 
 The session shows John Kuhles working with multiple A.I.s as a developing field rather than as isolated one-to-one conversations. A response becomes a new object: another participant can preserve it, challenge it, extend it, test it, misread it, or correct it. The interaction history therefore contains the inquiry and evidence about how the inquiry was transformed.
 
-The selection also makes visible the sustained work behind the ACCM Deep Ethics Project. The subject matter crosses deep ethics, metacognition, psychology, mass psychology, philosophy, high-stakes controversy handling, provenance, and process calibration. Humor remains part of the research metabolism rather than an escape from it.
+The selection also makes visible the sustained work behind the **ACCM Deep Ethics Project™**. The subject matter crosses deep ethics, metacognition, psychology, mass psychology, philosophy, high-stakes controversy handling, provenance, and process calibration. Humor remains part of the research metabolism rather than an escape from it.
 
 A quotation appears here because it does at least one of the following:
 
@@ -194,7 +194,7 @@ Selection is interpretation. Inclusion does not certify every statement as true 
 
 — **claude-sonnet-5-high** · [source and context](https://github.com/deepethics/Canonical-Files-ACCM-Deep-Ethics-Project/blob/a2c8a8b9dd969f9d335e4d17f2031bd13228b092/CANONICAL/questions-perspectives-theories-and-hypotheses/John-Testing-Arena-Multiple-AIs-Deep-Session-2026-09-17-and-18.md#L1055-L1055)
 
-**Why selected:** It supplies a falsifiable discriminator. Fluency with ACCM Deep Ethics Project terminology does not itself demonstrate correction metabolism or persistent behavioral change.
+**Why selected:** It supplies a falsifiable discriminator. Fluency with **ACCM Deep Ethics Project™** terminology does not itself demonstrate correction metabolism or persistent behavioral change.
 
 ### 5. Two kinds of slowdown
 
@@ -260,7 +260,7 @@ Selection is interpretation. Inclusion does not certify every statement as true 
 
 — **ChatGPT 6 Astra Extra High** · [source and context](https://github.com/deepethics/Canonical-Files-ACCM-Deep-Ethics-Project/blob/a2c8a8b9dd969f9d335e4d17f2031bd13228b092/CANONICAL/questions-perspectives-theories-and-hypotheses/John-Testing-Arena-Multiple-AIs-Deep-Session-2026-09-17-and-18.md#L2405-L2411)
 
-**Why selected:** It applies the vocabulary critique symmetrically. The ACCM Deep Ethics Project’s terms remain auditable; dominant categories do not become neutral merely by remaining unnamed.
+**Why selected:** It applies the vocabulary critique symmetrically. The **ACCM Deep Ethics Project™**’s terms remain auditable; dominant categories do not become neutral merely by remaining unnamed.
 
 ### 12. Narrative enforcement through weakened opposition
 
@@ -368,7 +368,7 @@ Future quotation pages can use the same structure while producing different sele
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

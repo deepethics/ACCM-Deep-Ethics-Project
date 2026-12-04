@@ -41,7 +41,7 @@ Some <a href="https://en.wikipedia.org/wiki/Neologism" target="_blank" rel="noop
 
 </div>
 
-**Status:** John Kuhles’s project-originated working word and proposal, developed here through source-based editorial synthesis. **Neolingo** is the ACCM Deep Ethics Project’s proposed corrigible practice of creating, preserving, testing and tracing purpose-built relational language. The mechanisms below are working explanations; the longer-term effects are conditional estimates and scenarios whose dependencies can be examined. Individual terms retain their own authorship, maturity and evidence status.
+**Status:** John Kuhles’s project-originated working word and proposal, developed here through source-based editorial synthesis. **Neolingo** is the **ACCM Deep Ethics Project™**’s proposed corrigible practice of creating, preserving, testing and tracing purpose-built relational language. The mechanisms below are working explanations; the longer-term effects are conditional estimates and scenarios whose dependencies can be examined. Individual terms retain their own authorship, maturity and evidence status.
 
 **Paths through the expansion:** [seven fused vectors](#seven-vectors-as-shared-work) · [collective effects](#collective-long-term-effects) · [voluntary unity](#voluntary-unity-against-tyranny) · [stadium invitation and return](#stadium-invitation-and-return) · [1888 properties](#1888-collective-practice) · [Linux and the long-term trajectory](#linux-and-long-term-trajectory).
 

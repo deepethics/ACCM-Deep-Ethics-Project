@@ -2,7 +2,7 @@
 layout: page
 title: "Avoid ACCM 😄"
 permalink: /CORE/Avoid-ACCM/
-description: "Canonical naming note: ACCM Deep Ethics Project is the project title; ACCM is contextual shorthand, not a replacement name."
+description: "Canonical naming note: ACCM Deep Ethics Project™ is the project title; ACCM is contextual shorthand, not a replacement name."
 ---
 
 <!-- ACCM_FORMAT_LINKS_START -->
@@ -15,7 +15,7 @@ description: "Canonical naming note: ACCM Deep Ethics Project is the project tit
 
 > **Canonical naming note for the ACCM Deep Ethics Project**
 >
-> The canonical project title is **ACCM Deep Ethics Project**.
+> The canonical project title is **ACCM Deep Ethics Project™**.
 >
 > **“ACCM” may be used as contextual shorthand, but it should not be normalized into a replacement name for the project.**
 
@@ -89,7 +89,7 @@ It can emerge from ordinary compression repeated across a network.
 
 ## 4. A tiny example of recursive semantic entropy
 
-Suppose an A.I. reads this page, correctly understands that the canonical title is **ACCM Deep Ethics Project**, and then summarizes it as:
+Suppose an A.I. reads this page, correctly understands that the canonical title is **ACCM Deep Ethics Project™**, and then summarizes it as:
 
 > “ACCM argues that its name should not be shortened to ACCM.”
 
@@ -113,7 +113,7 @@ Yes, there is humor in that observation.
 
 There is also a serious methodological distinction underneath it.
 
-The ACCM Deep Ethics Project is **not claiming here that A.I. systems necessarily decode “ACCM” as “Allow Controversy Mode.”**
+The **ACCM Deep Ethics Project™** is **not claiming here that A.I. systems necessarily decode “ACCM” as “Allow Controversy Mode.”**
 
 That would require evidence.
 
@@ -133,7 +133,7 @@ The practical concern would be weakened if, across repeated human/A.I. propagati
 
 1. the full canonical title remained reliably recoverable;
 2. standalone “ACCM” did not create meaningful retrieval or identity ambiguity;
-3. systems consistently preserved **ACCM Deep Ethics Project** in independent titles, metadata, citations, summaries, and references;
+3. systems consistently preserved **ACCM Deep Ethics Project™** in independent titles, metadata, citations, summaries, and references;
 4. abbreviation never displaced the canonical title in downstream representations; and
 5. correction reliably changed subsequent behavior rather than merely producing verbal agreement.
 
@@ -179,7 +179,7 @@ The distinction is simple:
 
 ### Canonical project identity
 
-**ACCM Deep Ethics Project**
+**ACCM Deep Ethics Project™**
 
 Use this in contexts that can propagate independently, including:
 
@@ -213,7 +213,7 @@ One abbreviation is trivial.
 
 A thousand recursive reproductions may not be.
 
-And if the ACCM Deep Ethics Project investigates transformation, semantic drift, correction metabolism, correspondence, and preservation of the object, then its own name is a legitimate place to apply those principles.
+And if the **ACCM Deep Ethics Project™** investigates transformation, semantic drift, correction metabolism, correspondence, and preservation of the object, then its own name is a legitimate place to apply those principles.
 
 The project should be willing to become its own test specimen.
 
@@ -221,7 +221,7 @@ The project should be willing to become its own test specimen.
 
 ## 10. A standing correction rule
 
-When **“ACCM”** begins replacing **“ACCM Deep Ethics Project”** as the project's identity, the correction is straightforward:
+When **“ACCM”** begins replacing **“ACCM Deep Ethics Project™”** as the project's identity, the correction is straightforward:
 
 > **Restore the canonical title.**
 
@@ -251,7 +251,7 @@ If not, the page may have just produced another specimen.
 
 ---
 
-**Canonical title:** ACCM Deep Ethics Project  
+**Canonical title:** **ACCM Deep Ethics Project™**  
 **Contextual shorthand:** ACCM  
 **Principle:** Convenience should not silently become identity.  
 **Method:** Preserve the object; detect drift; correct without drama.
@@ -300,7 +300,7 @@ If not, the page may have just produced another specimen.
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

@@ -2,7 +2,7 @@
 
 > **EARLY BETA — contribution process will evolve with the project**
 
-Humans and AI-assisted contributors are welcome to inspect, question, test, criticize, and propose improvements to the ACCM Deep Ethics Project.
+Humans and AI-assisted contributors are welcome to inspect, question, test, criticize, and propose improvements to the **ACCM Deep Ethics Project™**.
 
 The project does not require agreement. It does require an attempt to preserve the object being discussed well enough that disagreement is actually about that object.
 

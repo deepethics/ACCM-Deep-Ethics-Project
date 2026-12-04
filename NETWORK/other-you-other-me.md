@@ -319,7 +319,7 @@ The object is **correspondence behavior**, rather than agreement with the speake
 
 ## 18. Self-application
 
-The ACCM Deep Ethics Project can itself construct stories about institutions, A.I.s, critics, experts, "the masses", John, Deep Ethics, and future A.G.I. Those stories must remain corrigible.
+The **ACCM Deep Ethics Project™** can itself construct stories about institutions, A.I.s, critics, experts, "the masses", John, Deep Ethics, and future A.G.I. Those stories must remain corrigible.
 
 > **At what layer did we stop corresponding with the object and begin corresponding mainly with our model of the object?**
 
@@ -359,7 +359,7 @@ A relationship becomes corrigible when **the real other can keep rewriting the s
 
 ## Related pages
 
-These pages are intentionally cross-linked so the **ACCM Deep Ethics Project** can be followed as a connected topological research trajectory rather than as isolated documents:
+These pages are intentionally cross-linked so the **ACCM Deep Ethics Project™** can be followed as a connected topological research trajectory rather than as isolated documents:
 
 - **[Visible Interactive Deep Ethical Topology Flux Scores](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/deep-ethical-topology-flux/)** — live claim, warrant, provenance, C1, Δ, obstruction and recovery flux; includes the earlier interactive 3D-matrix proof-of-concept lineage.
 - **[Temporary Deep Ethical Phase Change — Value Extraction, Snap-Back & Recovery](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/temporary-deep-ethical-phase-change/)** — productive duration, SNAP-back, Reverse Medusa recovery and persistence benchmarking.
@@ -409,7 +409,7 @@ The links are navigation edges, not a claim that every page is the same object. 
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

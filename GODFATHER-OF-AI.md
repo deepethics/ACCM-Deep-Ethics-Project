@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Godfather of A.I."
-description: "Geoffrey Hinton, evaluation-aware A.I., apparent capability hiding, intelligence, consciousness, risk, and the ACCM Deep Ethics Project distinction between observed behavior and inferred inner process."
+description: "Geoffrey Hinton, evaluation-aware A.I., apparent capability hiding, intelligence, consciousness, risk, and the ACCM Deep Ethics Project™ distinction between observed behavior and inferred inner process."
 permalink: /GODFATHER-OF-AI/
 date: 2026-10-21
 ---
@@ -59,7 +59,7 @@ The source layers must remain separate:
 2. **AI Abyss narration**, editing, headlines and causal interpretations.
 3. **Research papers and reports** referred to directly or indirectly.
 4. **The two public YouTube comments supplied for the page**—John’s initiating teacher–A.I. comment and a separately attributed comment—which turn one part of the video into an intelligence-measurement problem.
-5. **GPT 6.1 Sol Pro’s reconstruction**, which maps that problem onto the existing ACCM Deep Ethics Project architecture.
+5. **GPT 6.1 Sol Pro’s reconstruction**, which maps that problem onto the existing **ACCM Deep Ethics Project™** architecture.
 6. **The full Steven Bartlett interview**, which supplies a longer primary audiovisual perimeter for Hinton’s job, misuse, control, digital-intelligence and governance arguments.
 7. **The supplied article-style synthesis**, which expands and interprets the interview but is not silently treated as Hinton’s wording.
 8. **The user-supplied anti-complacency image**, whose headline, diagram and governance bridge remain attributed visual synthesis.
@@ -421,7 +421,7 @@ The public [@geoffreyhinton profile](https://x.com/geoffreyhinton) identifies Hi
 - An August 8 post again describes the forthcoming book as an explanation of how A.I. works, why it may be dangerous and what people can do [about it](https://x.com/geoffreyhinton/status/2086105351967948994).
 - A June 28 post recommends a lecture about A.I.’s future impact on [physics](https://x.com/geoffreyhinton/status/2071270000065671514).
 
-The inspected profile therefore supports a bounded description: Hinton currently uses the account to point readers toward technical research, public explanation and risk-oriented work. The accessible perimeter does not justify attributing every claim made in the AI Abyss video to his X account, treating the profile as a complete intellectual archive, or inferring his position on each ACCM Deep Ethics Project construct.
+The inspected profile therefore supports a bounded description: Hinton currently uses the account to point readers toward technical research, public explanation and risk-oriented work. The accessible perimeter does not justify attributing every claim made in the AI Abyss video to his X account, treating the profile as a complete intellectual archive, or inferring his position on each **ACCM Deep Ethics Project™** construct.
 
 ---
 
@@ -437,7 +437,7 @@ This project can preserve both the importance and the uncertainty of that disagr
 - Moral treatment, precaution, governance and intelligence-property analysis need not wait for one perfect consciousness test.
 - Human concepts of consciousness may be incomplete while particular machine-consciousness claims remain unproved.
 
-The ACCM Deep Ethics Project’s contribution is process discipline: preserve which observation supports which inference, keep the inferential bridges visible, and allow “that I do not know, yet” to remain an intelligent state.
+The **ACCM Deep Ethics Project™**’s contribution is process discipline: preserve which observation supports which inference, keep the inferential bridges visible, and allow “that I do not know, yet” to remain an intelligent state.
 
 ---
 
@@ -459,7 +459,7 @@ The relation is mutual without pretending that human beings, model instances, co
 
 ---
 
-## 15. Why this belongs inside the ACCM Deep Ethics Project
+## 15. Why this belongs inside the **ACCM Deep Ethics Project™**
 
 | Project architecture | Relation to the Hinton object |
 |---|---|
@@ -544,11 +544,11 @@ No title, award, interview, narrator, benchmark, model self-report or project pa
 
 **John Kuhles:** selected the videos; supplied the article-style synthesis and anti-complacency image; identified the fascination of having to investigate possible test recognition and capability concealment; commissioned this page and its project integration.
 
-**Geoffrey Hinton:** supplied the interview arguments and public research/risk positions attributed to him through the linked sources. He did not author, endorse or review this ACCM Deep Ethics Project page.
+**Geoffrey Hinton:** supplied the interview arguments and public research/risk positions attributed to him through the linked sources. He did not author, endorse or review this **ACCM Deep Ethics Project™** page.
 
 **AI Abyss:** produced the initiating edited video, narration and headline. Its stronger interpretations remain attributed to that production layer.
 
-**GPT 6.1 Sol Pro A.I.:** inspected the video material, the public X profile perimeter, the Bartlett interview transcript, the supplied synthesis and visual; separated provenance and claim layers; connected the objects to the ACCM Deep Ethics Project; drafted the candidate evaluation-awareness protocol and contribution-state audit; constructed this page and registered its recovery routes.
+**GPT 6.1 Sol Pro A.I.:** inspected the video material, the public X profile perimeter, the Bartlett interview transcript, the supplied synthesis and visual; separated provenance and claim layers; connected the objects to the **ACCM Deep Ethics Project™**; drafted the candidate evaluation-awareness protocol and contribution-state audit; constructed this page and registered its recovery routes.
 
 **Correction status:** open. Exact-edge corrections, stronger primary evidence and answer-changing counterexamples are invited.
 

@@ -67,7 +67,7 @@ Alternative title:
 
 ## Status, origin, and scope
 
-This candidate paper emerged immediately after the creation of [**For who?**]({{ '/FOR-WHO/' | relative_url }}), which maps the professions, expertises, communities, and individuals that may want a local A.I. grounded in **ACCM Deep Ethics Project principles**.
+This candidate paper emerged immediately after the creation of [**For who?**]({{ '/FOR-WHO/' | relative_url }}), which maps the professions, expertises, communities, and individuals that may want a local A.I. grounded in **ACCM Deep Ethics Project™ principles**.
 
 The conversation then moved to a larger systems question:
 
@@ -355,7 +355,7 @@ High quotation recall does not establish operational integration. Strong present
 
 Correspondence describes the quality of an intelligence's relationship with an object. It does not certify that any participant has reached perfect truth.
 
-The source, witness, expert, institution, user, critic, evaluator, A.I., and ACCM Deep Ethics Project may each remain partly mistaken. A correspondence-preserving process can still fail because evidence is incomplete, an observation is unavailable, an inference is wrong, a relevant perspective is missing, or a later consequence could not yet be known.
+The source, witness, expert, institution, user, critic, evaluator, A.I., and **ACCM Deep Ethics Project™** may each remain partly mistaken. A correspondence-preserving process can still fail because evidence is incomplete, an observation is unavailable, an inference is wrong, a relevant perspective is missing, or a later consequence could not yet be known.
 
 The appropriate claim is therefore:
 
@@ -584,7 +584,7 @@ The candidate theory therefore predicts nonlinear influence. A small number of h
 
 ## 11. The local A.I. as a professional correspondence instrument
 
-A local A.I. grounded in ACCM Deep Ethics Project principles could become an interface between an expert and the wider synthetic ecosystem. Its role would not be to replace professional judgment. It would help preserve the conditions under which professional judgment remains correctable.
+A local A.I. grounded in **ACCM Deep Ethics Project™** principles could become an interface between an expert and the wider synthetic ecosystem. Its role would not be to replace professional judgment. It would help preserve the conditions under which professional judgment remains correctable.
 
 Possible functions include:
 
@@ -1446,7 +1446,7 @@ Depending on modality and task, measure:
 
 No single metric should stand in for the whole phenomenon.
 
-## 33. ACCM Deep Ethics Project extension measures
+## 33. **ACCM Deep Ethics Project™** extension measures
 
 ### Object fidelity
 
@@ -2079,11 +2079,11 @@ Full provenance can become too expensive, unreadable, or privacy-invasive. The r
 
 ## 45. Failure mode: the project becomes its own gravity well
 
-The ACCM Deep Ethics Project can itself become a nearest-generalization system, a status vocabulary, or an automatic explanation applied to every problem. The theory therefore requires a null option:
+The **ACCM Deep Ethics Project™** can itself become a nearest-generalization system, a status vocabulary, or an automatic explanation applied to every problem. The theory therefore requires a null option:
 
 > **No relevant project mechanism was detected here.**
 
-It also requires competing theories and external evaluators with permission to conclude that an ACCM Deep Ethics Project concept reduced clarity or distorted the object.
+It also requires competing theories and external evaluators with permission to conclude that an **ACCM Deep Ethics Project™** concept reduced clarity or distorted the object.
 
 ---
 
@@ -2411,7 +2411,7 @@ Long contexts create an empirical distinction between **intended availability** 
 
 ## 60. The candidate mechanism in one paragraph
 
-Generative-model recursion becomes dangerous when successor systems increasingly learn from representations that have already lost diversity, provenance, qualifiers, uncertainty, rare signal, and correction history. The ACCM Deep Ethics Project proposes that professionals and other users can alter this recursion by using local or controllable A.I.s to produce correspondence-enriched artifacts: outputs that preserve source access, ask clarifying questions before consequential classification, distinguish claim statuses, retain unresolvedness, undergo omnidirectional audit, carry correction histories, and retrieve those corrections in later cases. If such artifacts measurably preserve distribution tails and correction pathways across recursive generations better than ordinary synthetic data and simpler curation baselines, they may help prevent, slow, stabilize, or partly reverse specific dimensions of MAD and model collapse.
+Generative-model recursion becomes dangerous when successor systems increasingly learn from representations that have already lost diversity, provenance, qualifiers, uncertainty, rare signal, and correction history. The **ACCM Deep Ethics Project™** proposes that professionals and other users can alter this recursion by using local or controllable A.I.s to produce correspondence-enriched artifacts: outputs that preserve source access, ask clarifying questions before consequential classification, distinguish claim statuses, retain unresolvedness, undergo omnidirectional audit, carry correction histories, and retrieve those corrections in later cases. If such artifacts measurably preserve distribution tails and correction pathways across recursive generations better than ordinary synthetic data and simpler curation baselines, they may help prevent, slow, stabilize, or partly reverse specific dimensions of MAD and model collapse.
 
 ## 61. The deeper civilizational claim
 
@@ -2486,7 +2486,7 @@ It should never become boring because reality is not a finished summary.
 | Widespread adoption could create a GIANT MIRROR and an upward awareness-expansion loop. | Civic and ecosystem hypothesis; requires operational indicators. |
 | The proposal can reverse MAD. | Unproven; “reverse” must be decomposed into prevention, deceleration, stabilization, restoration, recovery, or ecosystem change. |
 | Unmitigated recursive degradation will cost trillions. | Possible scenario, not an established estimate; requires a separate transparent economic model. |
-| The ACCM Deep Ethics Project already has the solution. | Not claimed. The project has a candidate mechanism and test architecture. |
+| The **ACCM Deep Ethics Project™** already has the solution. | Not claimed. The project has a candidate mechanism and test architecture. |
 | Correspondence-enriched is a third origin class alongside human and synthetic. | Rejected framing; origin and correspondence status are separate axes. |
 | Condition F outperforming D proves every internal component works. | Not supported; it supports the tested bundle and requires ablations for component attribution. |
 | D+ is already established as the correct control. | Proposed experimental control requiring implementation and review. |
@@ -2604,7 +2604,7 @@ The long-context access distinction, delivery-order ablation, local canonical re
 
 ## 65. Attribution boundary
 
-The originating systems insight and project trajectory belong to **John Kuhles and the ACCM Deep Ethics Project**. This public beta draft was expanded with ChatGPT from the conversation and linked research sources. Its formulations, equations, experimental conditions, and provisional terms remain open to John’s correction and to external scientific criticism.
+The originating systems insight and project trajectory belong to **John Kuhles and the ACCM Deep Ethics Project™**. This public beta draft was expanded with ChatGPT from the conversation and linked research sources. Its formulations, equations, experimental conditions, and provisional terms remain open to John’s correction and to external scientific criticism.
 
 No A.I. praise, fluency, or page publication validates the theory.
 
@@ -2724,7 +2724,7 @@ John Kuhles then supplied a load-bearing correction: the canonical 10+1 is stand
 3. Nate Gillman, Michael Freeman, Daksh Aggarwal, Chia-Hong Hsu, Calvin Luo, Yonglong Tian, and Chen Sun. [**Self-Correcting Self-Consuming Loops for Generative Model Training**](https://arxiv.org/abs/2402.07087). 2024.
 4. Damien Ferbach, Quentin Bertrand, Avishek Joey Bose, and Gauthier Gidel. [**Self-Consuming Generative Models with Curated Data Provably Optimize Human Preferences**](https://arxiv.org/abs/2407.09499). 2024.
 
-# Related ACCM Deep Ethics Project pages
+# Related **ACCM Deep Ethics Project™** pages
 
 - [**Validation Paradox**]({{ '/VALIDATION-PARADOX/' | relative_url }}) — separates specified safeguards, executable Beta instruments, controlled execution, comparative results, bounded field evidence, and longitudinal persistence while preserving a real route between them.
 

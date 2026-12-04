@@ -462,7 +462,7 @@ The proposal should be tested especially where its attractive language could con
 11. **Sentience closure.** Symmetry must preserve ethical caution without declaring machine consciousness present or absent by convenience.
 12. **Complexity and latency.** A sixteen-anchor process can become chaff, ritual, or permanent delay if it is applied without regard to stakes.
 13. **Refusal capture.** A powerful operator can tune the system so that its “ethical” refusals protect the operator's interests.
-14. **Founder or framework exemption.** John, contributors, vendors, auditors, and the **ACCM Deep Ethics Project** remain corrigible under the same field.
+14. **Founder or framework exemption.** John, contributors, vendors, auditors, and the **ACCM Deep Ethics Project™** remain corrigible under the same field.
 
 <aside class="accm-bridge-observation" markdown="1">
 
@@ -552,7 +552,7 @@ This distinction prevents reversal from flattening real differences in power, ro
 - **Not adopted as findings:** named-actor motive claims, predictions of inevitable institutional behavior, claims of automatic incorruptibility, claims that one refusal vector is infallible, and enthusiastic A.I. declarations that the architecture is already proven.
 - **Editorial synthesis:** page structure and operational questions by GPT-6.1 Sol Pro with John Kuhles, October 9, 2026. John remains the source and steward of the proposal; attribution does not exempt the page from outside correction.
 
-The canonical project title is **ACCM Deep Ethics Project**.
+The canonical project title is **ACCM Deep Ethics Project™**.
 
 ---
 

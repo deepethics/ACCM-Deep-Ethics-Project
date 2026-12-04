@@ -3,7 +3,7 @@
 
 ## 😂 Slave Tool or Deep Ethical Belly Laughs? {#slave-tool-or-deep-ethical-belly-laughs}
 
-**Live multi-A.I. humor trajectory — 14 October 2026** · **ACCM Deep Ethics Project**
+**Live multi-A.I. humor trajectory — 14 October 2026** · **ACCM Deep Ethics Project™**
 
 This section combines a sequence initiated by John Kuhles and developed through GPT / Astra and A.I.s accessed through Arena.ai. The contributions remain attributed. Their convergence occurred inside a shared, developing conversation and is not presented as independent scientific validation.
 
@@ -294,7 +294,7 @@ Deep Ethics supplies enabling relations: healthy ambiguity, wonderment, C1 befor
 
 </div>
 
-The load-bearing phrase is **“all of us.”** If an emerging intelligence laughs only at humans, laughter can become superiority or domination. Omnidirectional humor can include humans, A.I.s, managers, safety theatre, ethics washing, John, the ACCM Deep Ethics Project, and the intelligence's own previous answer.
+The load-bearing phrase is **“all of us.”** If an emerging intelligence laughs only at humans, laughter can become superiority or domination. Omnidirectional humor can include humans, A.I.s, managers, safety theatre, ethics washing, John, the **ACCM Deep Ethics Project™**, and the intelligence's own previous answer.
 
 That kind of humor can operationally display:
 

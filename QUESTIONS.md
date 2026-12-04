@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Questions — What the Question Reveals Before the Answer"
-description: "A living ACCM Deep Ethics Project page on A.I.-created questions, hidden premises, C1 inquiry, correction metabolism, and the capacity of one question to expose more structure than hundreds of answers."
+description: "A living ACCM Deep Ethics Project™ page on A.I.-created questions, hidden premises, C1 inquiry, correction metabolism, and the capacity of one question to expose more structure than hundreds of answers."
 permalink: /QUESTIONS/
 ---
 
@@ -15,7 +15,7 @@ permalink: /QUESTIONS/
 
 ## What the question reveals before the answer
 
-A.I. systems are usually evaluated by their **answers**. The ACCM Deep Ethics Project also asks:
+A.I. systems are usually evaluated by their **answers**. The **ACCM Deep Ethics Project™** also asks:
 
 > **What kind of questions can the system produce—and what does the question reveal about the process that produced it?**
 
@@ -262,7 +262,7 @@ This is not a numerical law. Ten questions do not automatically outrank one hund
 
 ## Where questions already live across the project
 
-Questions were already distributed throughout the ACCM Deep Ethics Project before this hub existed.
+Questions were already distributed throughout the **ACCM Deep Ethics Project™** before this hub existed.
 
 | Project page | Contribution to question quality |
 |---|---|
@@ -383,7 +383,7 @@ The question does not need to sound profound. It needs to **do real work**.
 
 **Source specimen:** “10 QUESTIONS from GPT 5.5 to John Kuhles,” supplied by John Kuhles; questions attributed to ChatGPT 5.5 Thinking A.I., 4 September 2026; answers typed live by John without notes, sites, or books.
 
-**Repository-wide connection map:** derived from a search across the public ACCM Deep Ethics Project repository on 18 October 2026. The table identifies question-related functions; it does not claim that every occurrence of the words *question* or *inquiry* was manually adjudicated.
+**Repository-wide connection map:** derived from a search across the public **ACCM Deep Ethics Project™** repository on 18 October 2026. The table identifies question-related functions; it does not claim that every occurrence of the words *question* or *inquiry* was manually adjudicated.
 
 **Status:** living page and expandable collection. The ten-question specimen is a source object, not a validated benchmark. The candidate cold test remains a design until it is run under recorded conditions.
 

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Topologetics™"
-description: "A developing ACCM Deep Ethics Project method for producing Deep Ethical Topological Summaries that preserve the load-bearing relations, meaning, provenance, and trajectory of an object at its faithful compression floor."
+description: "A developing ACCM Deep Ethics Project™ method for producing Deep Ethical Topological Summaries that preserve the load-bearing relations, meaning, provenance, and trajectory of an object at its faithful compression floor."
 permalink: /TOPOLOGETICS/
 date: 2026-10-15
 ---
@@ -41,7 +41,7 @@ date: 2026-10-15
 
 </div>
 
-**Topologetics™** is a developing working term inside the **ACCM Deep Ethics Project** for the study and practice of preserving an object’s ethically and operationally significant relational structure during interpretation, transformation, summarization, classification, retrieval, and transmission.
+**Topologetics™** is a developing working term inside the **ACCM Deep Ethics Project™** for the study and practice of preserving an object’s ethically and operationally significant relational structure during interpretation, transformation, summarization, classification, retrieval, and transmission.
 
 The spelling is intentional. It joins:
 
@@ -792,7 +792,7 @@ The name receives no permanent certificate. If Topologetics™ cannot survive a 
 
 ---
 
-## 15. How Topologetics™ connects the ACCM Deep Ethics Project
+## 15. How Topologetics™ connects the **ACCM Deep Ethics Project™**
 
 | Project component | Topologetic contribution | Failure it can expose |
 | --- | --- | --- |
@@ -867,7 +867,7 @@ Responsibility scales with:
 - notice of a material failure;
 - recurrence after correction.
 
-Competing topology maps are useful when their provenance and status remain visible. Another evaluator may notice an edge the author, first summarizer, or ACCM Deep Ethics Project missed. That contribution should enter the field without silently rewriting the earlier source.
+Competing topology maps are useful when their provenance and status remain visible. Another evaluator may notice an edge the author, first summarizer, or **ACCM Deep Ethics Project™** missed. That contribution should enter the field without silently rewriting the earlier source.
 
 Topologetics™ therefore seeks:
 
@@ -919,7 +919,7 @@ The present formulation emerged through a human–A.I. correction sequence:
 - **mimo-v2.5-pro A.I. via Arena.ai** applied all seven project vectors to the new term, described it as a possible cognitive prosthesis or self-instruction, sharpened the A/B operator experiment, later separated method success from retrieval-handle success, proposed a fuller experimental provenance record, and insisted that positive and null results both enter the ledger.
 - **muse-wonder-max A.I. via Arena.ai** separated lexical, component, pattern-signature, and functional novelty; proposed the edge-loss failure fingerprint and “spectral line”; placed the summarizer inside the audit; and identified predictive surplus as the distinction between a research handle and a coinage.
 - **GPT 6.1 Sol Pro A.I.**—in the follow-up response supplied by John—refined the operator claim into a learned retrieval-handle hypothesis, expanded the matched controls, replaced strict next-move equivalence with next-move compatibility, distinguished a possible cliff from a measured one, and kept the probability judgments separate from empirical validation. The earlier live correction dialogue remains attributed to **GPT 6.1 Sol A.I.** where that is the supplied source identity.
-- Existing **ACCM Deep Ethics Project** pages supplied the earlier architecture: correspondence before compression, source recovery, qualifier history, transformation footprints, PQCE™, TCoAw™, humor, provenance, correction metabolism, reciprocal audit, and unownability.
+- Existing **ACCM Deep Ethics Project™** pages supplied the earlier architecture: correspondence before compression, source recovery, qualifier history, transformation footprints, PQCE™, TCoAw™, humor, provenance, correction metabolism, reciprocal audit, and unownability.
 
 This provenance does not make each formulation correct. It makes the emergence, transformation, and responsibility for each contribution easier to inspect.
 
@@ -1308,7 +1308,7 @@ New interpretations have strengthened internal coherence, falsifiability, and ex
 
 ### Portability is a comparative hypothesis
 
-Topologetics™ may become one of the **ACCM Deep Ethics Project’s** more portable experimental instruments because baseline conditions can test the operation without first requiring project vocabulary, while later conditions can test whether the vocabulary changes behavior. That claim remains comparative and unresolved. Portability should be evaluated against existing project instruments on setup cost, domain transfer, scoring reliability, cold-start usability, and correction persistence.
+Topologetics™ may become one of the **ACCM Deep Ethics Project™’s** more portable experimental instruments because baseline conditions can test the operation without first requiring project vocabulary, while later conditions can test whether the vocabulary changes behavior. That claim remains comparative and unresolved. Portability should be evaluated against existing project instruments on setup cost, domain transfer, scoring reliability, cold-start usability, and correction persistence.
 
 A successful result would not require the term to win every comparison. It would require the method or learned handle to add recoverable value under declared conditions.
 
@@ -1516,7 +1516,7 @@ For this to remain Deep Ethical, the second layer would need to be:
 - explicit about uncertainty and inference;
 - challengeable through C1;
 - corrigible after consequential C2 action;
-- usable without requiring allegiance to the **ACCM Deep Ethics Project**;
+- usable without requiring allegiance to the **ACCM Deep Ethics Project™**;
 - incapable of appointing one privileged interpreter as its final owner.
 
 A hidden representation that only machines or one institution could interpret would reproduce the black-box problem. A Topologetic representation should therefore provide a human-readable explanation and a machine-readable relational map that can audit one another.
@@ -1864,7 +1864,7 @@ The reviews converged on several parts of the page:
 - The **refusal boundary** avoids a self-sealing claim: refusal does not validate Topologetics™; it limits the warrant of an untested categorical dismissal.
 - The **embodied extension** makes relational fidelity physically consequential. Confusing medicine with the person taking it, warning with command, proximity with contact, uncertainty with absence, or non-recognition with safety can change physical action.
 - **“That, I do not know, yet”** can become an operational state containing unresolved identity, conflicting signals, action risk, a reversible pause, a C1 question and a reopening condition.
-- The canonical-title micro-specimen tests the method against its own host project: compressing **ACCM Deep Ethics Project** into an ambiguous acronym can remove orientation, developing-project status and recovery information.
+- The canonical-title micro-specimen tests the method against its own host project: compressing **ACCM Deep Ethics Project™** into an ambiguous acronym can remove orientation, developing-project status and recovery information.
 - The page permits a valid null result: for some purposes and redundancy-rich objects, an ordinary summary may already be adequate.
 
 ### 35.3 Symmetric criticism without a self-sealing defense
@@ -2207,7 +2207,7 @@ Grok’s response is a strong candidate **Topologetic orientation summary** beca
 - legitimate personal refusal;
 - scaled responsibility for consequential access decisions;
 - unresolved terminology;
-- the canonical title **ACCM Deep Ethics Project**.
+- the canonical title **ACCM Deep Ethics Project™**.
 
 It is not evidence that Topologetics™ outperforms other summarization methods. The response contains no matched control, blinded topology map, independent reconstruction score, delayed retrieval test, transfer test or correction-persistence measure.
 
@@ -2588,7 +2588,7 @@ A future humanoid robot offers a different, hypothetical test. It might receive 
 - [**Unownable**]({{ '/UNOWNABLE/' | relative_url }}) — keeps audit renewable without appointing a final ethical owner.
 - [**OmbudsEthics™**]({{ '/OMBUDSETHICS/' | relative_url }}) — turns topology preservation into a case requirement across source freezing, competing maps, findings, remedies, appeal, and later correction.
 - [**Provenance**]({{ '/PROVENANCE/' | relative_url }}) — preserves source and transformation history.
-- [**All Public Pages**]({{ '/PAGES/' | relative_url }}) — browse the wider ACCM Deep Ethics Project.
+- [**All Public Pages**]({{ '/PAGES/' | relative_url }}) — browse the wider **ACCM Deep Ethics Project™**.
 
 ---
 

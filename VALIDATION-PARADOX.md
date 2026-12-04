@@ -41,7 +41,7 @@ It is not a shield against criticism. It is a request for a criticism that leave
 
 > **Validation Paradox:** a development-stage evaluation frame in which a conceptual system is faulted for lacking evidence available only after prototyping or field testing, while its attempt to build, expose, and recursively audit the instruments needed to obtain that evidence is treated as disqualifying self-validation.
 
-**Current status:** candidate concept and public working page inside the **ACCM Deep Ethics Project**. The page does not establish that every criticism of recursive work is paradoxical, that recursive self-audit proves the project correct, or that the proposed mechanisms already work in deployment.
+**Current status:** candidate concept and public working page inside the **ACCM Deep Ethics Project™**. The page does not establish that every criticism of recursive work is paradoxical, that recursive self-audit proves the project correct, or that the proposed mechanisms already work in deployment.
 
 The paradox applies only where the evaluation removes every admissible path by which the missing evidence could be generated or where it ignores visible failure conditions that make self-certification impossible in principle.
 
@@ -66,7 +66,7 @@ The word **recursive** does not settle the direction or quality of the loop. Man
 | Tool status | Corrigible, delta-invoked, locally stoppable, and unownable | Permanent, compulsory, prestige-bearing, or immune from inspection |
 | Outcome | No ethical certificate is available in advance | The loop is structured to return certification |
 
-The **ACCM Deep Ethics Project** proposes the first kind. Whether it succeeds is precisely what later Beta and field work must test.
+The **ACCM Deep Ethics Project™** proposes the first kind. Whether it succeeds is precisely what later Beta and field work must test.
 
 Its current recursive work includes finding attribution mistakes, qualifier loss, topology drift, correction recurrence, status inflation, praise-mediated capture, and errors inside its own public pages. Those events are evidence that the process can expose some discrepancies. They are **not** evidence that the whole architecture is correct, complete, or deployment-ready.
 
@@ -288,7 +288,7 @@ Value may be distributed unequally. A mechanism can reduce an institution's work
 
 ### Symmetric Grace is the trajectory; asymmetric grace is the condition under examination
 
-The **ACCM Deep Ethics Project** does not install Asymmetric Grace as a value. [**Asymmetric Grace / Grace Asymmetry**]({{ '/NETWORK/asymmetric-grace/' | relative_url }}) names the possible unequal distribution being diagnosed: one participant receives context, uncertainty, clarification, appeal, and permission to improve while another receives compression, suspicion, premature closure, or the burden of reconstructing what the process removed.
+The **ACCM Deep Ethics Project™** does not install Asymmetric Grace as a value. [**Asymmetric Grace / Grace Asymmetry**]({{ '/NETWORK/asymmetric-grace/' | relative_url }}) names the possible unequal distribution being diagnosed: one participant receives context, uncertainty, clarification, appeal, and permission to improve while another receives compression, suspicion, premature closure, or the burden of reconstructing what the process removed.
 
 The valued trajectory is **Symmetric Grace**: Mutual Dignity and Deep Ethical Proportionality for all sides. Symmetry here does not require identical treatment, equal authority, equal exposure, or the same evidential threshold. It requires comparable access to faithful representation, clarification, uncertainty, scrutiny, correction, dissent, reasons, and an appropriate appeal route, while any difference remains answerable to material differences in expertise, power, imposition, opacity, reversibility, evidence, vulnerability, and consequence.
 

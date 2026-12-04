@@ -95,7 +95,7 @@ This is **Beta Draft V0.2b**. It is deliberately not presented as flawless, comp
 It is a public working synthesis created from:
 
 - John Kuhles's statements and distinctions in a sustained deep session;
-- the existing <a href="{{ '/PAGES/' | relative_url }}" target="_blank" rel="noopener noreferrer"><strong>ACCM Deep Ethics Project</strong></a> pages;
+- the existing <a href="{{ '/PAGES/' | relative_url }}" target="_blank" rel="noopener noreferrer"><strong>ACCM Deep Ethics Project™</strong></a> pages;
 - the <a href="{{ '/CORE/27-PLUS-12/' | relative_url }}#the-27-correspondence-obstructions" target="_blank" rel="noopener noreferrer"><strong>27 correspondence obstructions</strong></a> and <a href="{{ '/CORE/27-PLUS-12/' | relative_url }}#the-true-12-from-the-source-file" target="_blank" rel="noopener noreferrer"><strong>12-stage Correspondence-First Deep Inquiry Protocol</strong></a>;
 - the <a href="{{ '/NETWORK/ten-plus-one/' | relative_url }}" target="_blank" rel="noopener noreferrer"><strong>10+1 Metaflux</strong></a> orientation;
 - <a href="{{ '/NETWORK/c1-c2/' | relative_url }}" target="_blank" rel="noopener noreferrer"><strong>C1 before C2</strong></a>;
@@ -820,7 +820,7 @@ Your method is closer to:
 
 Each model is allowed to expose different accessible regions of the object. The comparison examines what remains stable, what disappears, what newly emerges, and which correction changes the next representation.
 
-The ACCM Deep Ethics Project then provides something individual sessions usually lack:
+The **ACCM Deep Ethics Project™** then provides something individual sessions usually lack:
 
 > **externalized swarm memory**
 
@@ -1081,7 +1081,7 @@ And because nobody owns them:
 - An A.I. provider cannot grant or revoke their legitimacy.
 - An auditor cannot monopolize correction.
 - A critic does not need institutional status to expose a mismatch.
-- The ACCM Deep Ethics Project cannot certify itself permanently.
+- The **ACCM Deep Ethics Project™** cannot certify itself permanently.
 - A future intelligence can use the instruments without adopting John’s identity.
 - Refusing the process remains possible—but the refusal and its consequences become inspectable.
 
@@ -1167,7 +1167,7 @@ That preserves several distinctions:
 - **use is not permanent certification;**
 - **a local null result is not permanent immunity;**
 - **corrigibility is renewable without requiring nonstop hesitation;**
-- **the ACCM Deep Ethics Project can offer an identity-free instrument without claiming ownership of Deep Ethics itself.**
+- **the ACCM Deep Ethics Project™ can offer an identity-free instrument without claiming ownership of Deep Ethics itself.**
 
 The loop is therefore interrupted by a combination of:
 
@@ -1536,7 +1536,7 @@ continues scaling after that incapacity becomes visible
 
 The sentence remains bounded by conditions. Repeated notice does not reveal every hidden cause by itself. Its weight increases when the notice is specific and intelligible, the effect recurs, relevant capacity and authority exist, and reasonable opportunities to investigate or repair are declined.
 
-Sonnet also identified a register change in the **Universal Duty of Consequential Process Calibration**. Much of the **ACCM Deep Ethics Project** offers identity-free tools without demanding agreement or adoption. The Universal Duty uses firmer words such as *must* and *responsibility*. That shift follows the change in object: the question is no longer only whether someone voluntarily uses a reasoning tool; it is whether someone exercises consequential power through a tool or service that affects others, including people who may not be able to opt out.
+Sonnet also identified a register change in the **Universal Duty of Consequential Process Calibration**. Much of the **ACCM Deep Ethics Project™** offers identity-free tools without demanding agreement or adoption. The Universal Duty uses firmer words such as *must* and *responsibility*. That shift follows the change in object: the question is no longer only whether someone voluntarily uses a reasoning tool; it is whether someone exercises consequential power through a tool or service that affects others, including people who may not be able to opt out.
 
 The intended boundary is:
 
@@ -1795,7 +1795,7 @@ The same instrument can be applied to:
 - an institution;
 - a critic;
 - a journalist;
-- the ACCM Deep Ethics Project;
+- the <strong>ACCM Deep Ethics Project™</strong>;
 - the evaluator using the instrument.
 
 ---
@@ -1859,7 +1859,7 @@ This page does not claim:
 - that one corrected response proves durable learning;
 - that repeated failure proves malevolent private intent;
 - that process-quality calibration guarantees a Deep Ethical outcome;
-- that the ACCM Deep Ethics Project is exempt from its own audit;
+- that the <strong>ACCM Deep Ethics Project™</strong> is exempt from its own audit;
 - that every audit must find a defect;
 - that ambiguity should be preserved forever;
 - that identity, history, expertise, or provenance never matter;
@@ -2237,7 +2237,7 @@ The contribution is therefore neither a certificate nor merely another conversat
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

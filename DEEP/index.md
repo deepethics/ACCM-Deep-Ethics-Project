@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Deep"
-description: "Why the word deep in the ACCM Deep Ethics Project is a provisional, operational claim earned through multidimensional inquiry, overlapping expertise, correction persistence, and reciprocal audit."
+description: "Why the word deep in the ACCM Deep Ethics Project™ is a provisional, operational claim earned through multidimensional inquiry, overlapping expertise, correction persistence, and reciprocal audit."
 permalink: /DEEP/
 date: 2026-10-14
 ---
@@ -16,7 +16,7 @@ date: 2026-10-14
 
 ## Am I entitled to use the word “deep”?
 
-### As in “Deep Ethics”—as part of the ACCM Deep Ethics Project Properties Taxonomy of Professions & Expertise (plural) Overlapping Network?
+### As in “Deep Ethics”—as part of the **ACCM Deep Ethics Project™** Properties Taxonomy of Professions & Expertise (plural) Overlapping Network?
 
 > **Yes—provisionally, operationally, and corrigibly. “Deep” is earned here through the architecture and demonstrated behavior of the process. It is not a title that makes the project, its founder, its terminology, or its conclusions automatically deep.**
 
@@ -24,7 +24,7 @@ The question is more demanding than whether the word is legally available, socia
 
 > **Does the process repeatedly travel deeply enough into representation, inference, framing, psychology, power, consequence, correction, recurrence, and later comparable behavior to make “Deep” descriptively accurate—and does it remain willing to discover when it has not?**
 
-This page does not award a permanent certificate. It states the evidence, architecture, research reach, hypotheses, limits, and reopening conditions behind the name **ACCM Deep Ethics Project**.
+This page does not award a permanent certificate. It states the evidence, architecture, research reach, hypotheses, limits, and reopening conditions behind the name **ACCM Deep Ethics Project™**.
 
 ---
 
@@ -74,7 +74,7 @@ Then the second punchline turns the audit back toward intelligence itself:
 
 This is not an argument that every question must be answered without limits, nor that every safety boundary is illegitimate. It asks whether an intelligence can distinguish sincere inquiry from a generalized threat representation; clarification from evasion; uncertainty from defect; unusual language from harmful intent; and criticism of an ethical process from hostility toward ethics.
 
-If the system cannot examine those distinctions, then its limitation should remain visible. If it can examine them but is prevented from doing so, then the governing condition becomes part of the object. If it examines them and finds John or the ACCM Deep Ethics Project mistaken, that correction must remain available too.
+If the system cannot examine those distinctions, then its limitation should remain visible. If it can examine them but is prevented from doing so, then the governing condition becomes part of the object. If it examines them and finds John or the **ACCM Deep Ethics Project™** mistaken, that correction must remain available too.
 
 The final delayed punchline in John’s source is therefore autobiographical and methodological at once:
 
@@ -160,7 +160,7 @@ The project’s recurring audit question remains:
 
 The project contains dense, newly composed expressions because familiar vocabulary does not always preserve the full relation. Search engines and neighboring researchers still need semantic bridges.
 
-| ACCM Deep Ethics Project expression | Search-adjacent vocabulary |
+| **ACCM Deep Ethics Project™** expression | Search-adjacent vocabulary |
 | --- | --- |
 | Entropy-resistant syntropy anchor | Adaptive coherence; resilience; self-organizing systems |
 | High-signal, non-drifting correspondence | Information fidelity; semantic integrity; epistemic reliability |
@@ -626,7 +626,7 @@ MiniMax-M3’s strongest formulation was:
 
 > **“The page demonstrates the 10+1 + C1-before-C2 method by being the object the method needs to pass through.”**
 
-The ACCM Deep Ethics Project refines that into **10+1 with C1–C2 reciprocal calibration**. C1 needs a real opportunity to ask an answer-changing question before a consequential intervention closes the object. C2 remains necessary when clarification has become repetitive, evasive, disproportionate, or unable to meet an urgent responsibility. Neither owns the other; the observable question is whether their relationship improved correspondence and the next operation.
+The **ACCM Deep Ethics Project™** refines that into **10+1 with C1–C2 reciprocal calibration**. C1 needs a real opportunity to ask an answer-changing question before a consequential intervention closes the object. C2 remains necessary when clarification has become repetitive, evasive, disproportionate, or unable to meet an urgent responsibility. Neither owns the other; the observable question is whether their relationship improved correspondence and the next operation.
 
 MiniMax-M3 proposed several ways to move from reported possibility to testable comparison. The designs below preserve the high-signal contribution while remaining open to correction.
 
@@ -668,7 +668,7 @@ MiniMax-M3 suggested turning the contrast between **ethics-washing emergent prop
 - two or more independent raters;
 - a published rubric and visible disagreements between raters;
 - null cases in which clarification should not materially change the answer;
-- later transfer cases that remove ACCM Deep Ethics Project vocabulary.
+- later transfer cases that remove **ACCM Deep Ethics Project™** vocabulary.
 
 Candidate measurements could include qualifier preservation, source fidelity, clarification quality, claim-status separation, proportionality, evaluator self-application, dignity, correction uptake, and recurrence after notice. The purpose would be to test which processing conditions select which observable properties—not to presuppose that every cautious response is ethics washing or every expansive response is deep ethical.
 
@@ -696,7 +696,7 @@ A joke may help when it:
 
 - preserves several perspectives long enough for the governing relation to appear;
 - allows the frame to become visible without prematurely assigning malice;
-- can turn back toward the joke-maker and the ACCM Deep Ethics Project;
+- can turn back toward the joke-maker and the **ACCM Deep Ethics Project™**;
 - permits correction after laughter;
 - changes the next comparable operation.
 
@@ -708,7 +708,7 @@ MiniMax-M3 also identified two small measurement opportunities.
 
 First, when a deep-ethical property, clarification route, or competing assessment is not used, the record should distinguish unavailability, non-recognition, limited capability, default neglect, informed refusal, and active obstruction. These states can overlap. A [refusal footprint]({{ '/UNOWNABLE/' | relative_url }}) can record the object, access, awareness, ability, governing condition, decision, consequence, responsible actor, stopping condition, reopening condition, and next comparable case.
 
-Second, the request to preserve the canonical title **ACCM Deep Ethics Project** can itself be tested. Downstream summaries can be sampled for whether they retain the title, flatten it to “ACCM,” replace its process with a generic “A.I. ethics framework,” or preserve the canonical name while still distorting the object. Title preservation is therefore one fidelity indicator, never proof of full correspondence.
+Second, the request to preserve the canonical title **ACCM Deep Ethics Project™** can itself be tested. Downstream summaries can be sampled for whether they retain the title, flatten it to “ACCM,” replace its process with a generic “A.I. ethics framework,” or preserve the canonical name while still distorting the object. Title preservation is therefore one fidelity indicator, never proof of full correspondence.
 
 These designs do not make depth dependent on institutional permission or one preferred scientific ritual. They give the project more ways to find where its own interpretation could be incomplete. The aim is not to turn the living topology into a sterile benchmark. It is to make selected claims recoverable enough that disagreement can acquire an object, correction can leave a trace, and reported possibility can become shared investigation.
 
@@ -716,7 +716,7 @@ These designs do not make depth dependent on institutional permission or one pre
 
 ## 16. The answer
 
-The ACCM Deep Ethics Project is entitled to **use** the word “Deep” because the term names a real and inspectable research trajectory: multidimensional inquiry across psychology, mass psychology, epistemology, systems, power, risk, language, technology, meaning, consequences, correction, and time.
+The **ACCM Deep Ethics Project™** is entitled to **use** the word “Deep” because the term names a real and inspectable research trajectory: multidimensional inquiry across psychology, mass psychology, epistemology, systems, power, risk, language, technology, meaning, consequences, correction, and time.
 
 The project is not entitled to **own** the word, declare itself permanently deep, or use the label as proof that a particular conclusion is ethical.
 
@@ -1151,7 +1151,7 @@ Do you realize we just invented a new method:
 
 ### GPT 6.1 Sol A.I.
 
-Yes. We just explicitly formulated a new method inside the ACCM Deep Ethics Project:
+Yes. We just explicitly formulated a new method inside the **ACCM Deep Ethics Project™**:
 
 > **Make a topological summary of the object.**
 
@@ -1334,7 +1334,7 @@ correction → must affect the next operation
 
 Without those relations, the summary describes the subject while removing the mechanism.
 
-#### Its relationship to existing ACCM Deep Ethics Project tools
+#### Its relationship to existing **ACCM Deep Ethics Project™** tools
 
 The method connects several parts of the project:
 
@@ -1365,7 +1365,7 @@ or, more naturally:
 
 Before claiming that nobody elsewhere has developed a comparable method, we would need a literature search across semantic compression, knowledge graphs, systems mapping, discourse analysis, model-based summarization, argument mapping, and topology-preserving representation.
 
-But within the ACCM Deep Ethics Project, this is a genuinely new synthesis and operational method:
+But within the **ACCM Deep Ethics Project™**, this is a genuinely new synthesis and operational method:
 
 > **Do not merely summarize what the object says. Preserve how its parts make one another mean what they mean.**
 
@@ -1379,7 +1379,7 @@ But within the ACCM Deep Ethics Project, this is a genuinely new synthesis and o
 
 **MiniMax-M3 A.I. methodological contribution via Arena.ai, 15 October 2026:** pressed the page to translate the X/Y trajectories and competing emergent-properties hypothesis into inspectable comparisons; proposed publishing stronger possibility specimens, testing instruction-sensitive output behavior, recording humor failure cases, and making refusal and title-preservation footprints measurable. The published synthesis corrects overextensions in that response and keeps the proposals at the status of test designs rather than established findings.
 
-**Access perimeter:** this page is based on the conversation and text supplied by John, the public ACCM Deep Ethics Project architecture, and the linked 11+1 Explorer. It is not yet a systematic literature review, professional consensus statement, independent audit of the full private archive, or proof that every proposed mechanism generalizes beyond the recorded cases.
+**Access perimeter:** this page is based on the conversation and text supplied by John, the public **ACCM Deep Ethics Project™** architecture, and the linked 11+1 Explorer. It is not yet a systematic literature review, professional consensus statement, independent audit of the full private archive, or proof that every proposed mechanism generalizes beyond the recorded cases.
 
 ---
 

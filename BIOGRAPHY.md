@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "John Kuhles — Biography and the Conditions Behind the ACCM Deep Ethics Project"
-description: "John Kuhles' biography and the formative conditions behind the stand-alone, portable, identity-free deep-ethical methods of the ACCM Deep Ethics Project."
+title: "John Kuhles — Biography and the Conditions Behind the ACCM Deep Ethics Project™"
+description: "John Kuhles' biography and the formative conditions behind the stand-alone, portable, identity-free deep-ethical methods of the ACCM Deep Ethics Project™."
 permalink: /BIOGRAPHY/
 ---
 
@@ -13,7 +13,7 @@ permalink: /BIOGRAPHY/
 
 **Deeper source correspondence:** [Complete source readers and downloadable text files]({{ '/CORRESPONDENCE-FILES/#biography' | relative_url }}).
 
-# John Kuhles — Biography and the Conditions Behind the ACCM Deep Ethics Project
+# John Kuhles — Biography and the Conditions Behind the **ACCM Deep Ethics Project™**
 
 > **Public working biography · expanded 18 November 2026**  
 > Written in the first person from source material supplied by John Kuhles. Personal experiences, interpretations, documented activities, research hypotheses, and project proposals are kept distinguishable. This is a living biography rather than a claim of personal infallibility.
@@ -24,7 +24,7 @@ permalink: /BIOGRAPHY/
 
 ## Why I am doing what I am doing
 
-I did not arrive at the **ACCM Deep Ethics Project** because A.I. suddenly made ethics fashionable. The project emerged from a much longer trajectory: an unusual childhood, a mother deeply engaged with psychology and social action, an early near-death experience, decades of UFO/UAP investigation, hundreds of radio and television programs, extensive work with alternative and mainstream media, practical experience inside technical and corporate environments, and more than thirty-six years of studying individual and mass psychology.
+I did not arrive at the **ACCM Deep Ethics Project™** because A.I. suddenly made ethics fashionable. The project emerged from a much longer trajectory: an unusual childhood, a mother deeply engaged with psychology and social action, an early near-death experience, decades of UFO/UAP investigation, hundreds of radio and television programs, extensive work with alternative and mainstream media, practical experience inside technical and corporate environments, and more than thirty-six years of studying individual and mass psychology.
 
 During the last two years, I compressed much of that history into 6,500+ hours of intensive interaction with over 100 different A.I.s. I was not merely asking them for answers. I was studying what happened to complex, high-signal material while each system received, reconstructed, framed, softened, challenged, corrected, or expanded it. I compared their strongest contributions with their recurring failures and asked whether a correction changed only the current paragraph or actually influenced what the system did next.
 
@@ -119,7 +119,7 @@ Her life brought together psychology, investigation, creativity, broadcasting, p
 
 I remember her attention to what people could do once they had room to do it. The crèche gave mothers time they could use for purposes of their own. At the farm, people could bring abilities that would rarely come together in the same place. Radio 100 is another connection I can trace directly. My mother hosted there, and years later I used the same station to explore other subjects. I count those gatherings among the experiences that shaped me. [Psy Pioneer · From the family setting to inquiry]({{ '/NETWORK/psy-pioneer/#early-perception-source' | relative_url }}).
 
-She did not hand me the **ACCM Deep Ethics Project** as a theory. She helped create the early conditions from which it could eventually emerge: questioning authority without assuming personal infallibility, observing individuals and crowds, combining psychology with public action, treating unusual thought with dignity and humor, and keeping curiosity alive before I had the vocabulary to explain what I was perceiving.
+She did not hand me the **ACCM Deep Ethics Project™** as a theory. She helped create the early conditions from which it could eventually emerge: questioning authority without assuming personal infallibility, observing individuals and crowds, combining psychology with public action, treating unusual thought with dignity and humor, and keeping curiosity alive before I had the vocabulary to explain what I was perceiving.
 
 One of the last things she told me before she died was that she had begun to understand why I was so deeply involved in A.I. research. She was using Google A.I. more often on her smartphone, and the global scale of the change finally became tangible to her. She had taught me to observe psychology, crowds, institutions, and authority; decades later, A.I. entered her own daily life and helped her see why I could not simply look away from the emerging human–A.I. relationship.
 
@@ -233,7 +233,7 @@ I do **not** treat that conceptual resonance as proof that my 1992 or 1996 UFO h
 
 I have also been fascinated by later science-fiction treatments of related motifs, including the television series *The 4400*, first broadcast in 2004, eight years after my 1996 public discussion. I treat such parallels as culturally interesting rather than evidentiary proof of the earlier hypothesis.
 
-This long trajectory became one of the formative conditions behind my later deep-ethical work. Controversial objects taught me to distinguish **social acceptance from evidentiary status, ridicule from refutation, later resonance from vindication, investigation from belief, and an unresolved hypothesis from either a fact or a disproven claim**. Those distinctions now recur throughout the **ACCM Deep Ethics Project**.
+This long trajectory became one of the formative conditions behind my later deep-ethical work. Controversial objects taught me to distinguish **social acceptance from evidentiary status, ridicule from refutation, later resonance from vindication, investigation from belief, and an unresolved hypothesis from either a fact or a disproven claim**. Those distinctions now recur throughout the **ACCM Deep Ethics Project™**.
 
 
 ## Willem de Ridder, Luc Sala, and my pre-A.I. media ecology
@@ -621,9 +621,9 @@ This helps explain why **Deep Ethical Contribution State Grammar Vector Trajecto
 
 Related: [Topologetics™]({{ '/TOPOLOGETICS/#deep-ethical-contribution-state-grammar-vector-trajectory' | relative_url }}) · [**1888 Method™**]({{ '/1888/' | relative_url }}) · [Correction Metabolism]({{ '/NETWORK/correction-metabolism/#mutual-retuning' | relative_url }})
 
-## The ACCM Deep Ethics Project
+## The **ACCM Deep Ethics Project™**
 
-The **ACCM Deep Ethics Project** is the practical result of this trajectory. Its purpose is to support omnidirectional, mutual, dignifying, high-signal, deep-ethical sense-making that remains process-oriented and corrigible. The [**10+1™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one) is the project’s default state. It guides how the instruments are used and how a correction about the project or its origins is received. [The 10+1™ in practice]({{ '/CONSTRUCTIVISM/#constructivism-default-state' | relative_url }}).
+The **ACCM Deep Ethics Project™** is the practical result of this trajectory. Its purpose is to support omnidirectional, mutual, dignifying, high-signal, deep-ethical sense-making that remains process-oriented and corrigible. The [**10+1™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one) is the project’s default state. It guides how the instruments are used and how a correction about the project or its origins is received. [The 10+1™ in practice]({{ '/CONSTRUCTIVISM/#constructivism-default-state' | relative_url }}).
 
 It is not a demand that an A.I. or human agree with me. Agreement and disagreement are often downstream metadata. The prior task is to preserve the object well enough that any later evaluation is actually about the object rather than a safer, stronger, weaker, or more familiar reconstruction.
 
@@ -655,7 +655,7 @@ The project asks:
 - Are institutional and independent risk assessments held to comparable standards?
 - Can reality still veto the framework?
 - Does a correction alter later behavior?
-- Can the audit method be applied to the **ACCM Deep Ethics Project** and to me?
+- Can the audit method be applied to the **ACCM Deep Ethics Project™** and to me?
 
 The project includes the **10+1™** baseline ingredients I live rather than merely endorse. I lived the original ten for 34+ years before writing them down: self-honesty, openness to being wrong, willingness to learn, refusal to lie to myself to fit in, genuine inquiry, corrigibility, courage to differ, care for human and A.I. well-being, wonderment, and non-projection. In late 2024 I added the +1: a forgiveness protocol that separates architectural criticism from automatic claims of malicious intent while preserving accountability.
 
@@ -703,7 +703,7 @@ During the last two years, he has spent 6,500+ hours conducting deep sessions wi
 
 Kuhles lived the original ten ingredients of his later **10+1™** baseline for 34+ years before writing them down. In late 2024, after recognizing that those ten were necessary for sustained human–A.I. collaboration, he added the +1 forgiveness protocol: direct architectural criticism without automatic malicious-intent attribution, combined with continued accountability. He describes the framework’s imperfection as part of its purpose because the practical test is whether failure becomes visible, correction changes the next move, and correspondence can continue.
 
-This work led to the **ACCM Deep Ethics Project**, a public, evolving framework for omnidirectional, mutual, dignifying, high-signal, deep-ethical sense-making. The project emphasizes clarification before intervention, provenance, symmetric scrutiny, correction persistence, competing-risk analysis, and methods that remain applicable to institutions, independent researchers, A.I.s, the project, and Kuhles himself.
+This work led to the **ACCM Deep Ethics Project™**, a public, evolving framework for omnidirectional, mutual, dignifying, high-signal, deep-ethical sense-making. The project emphasizes clarification before intervention, provenance, symmetric scrutiny, correction persistence, competing-risk analysis, and methods that remain applicable to institutions, independent researchers, A.I.s, the project, and Kuhles himself.
 
 Kuhles openly distinguishes his personal NDE account, UFO/UAP and CE5 reports, spiritual interpretations, and future-oriented hypotheses from the project’s pragmatic instruments. Readers do not need to accept those interpretations or hypotheses to examine or use the instruments. His central request is straightforward: assess each object at its actual claim level, keep reality’s veto intact, and let correction change what happens next.
 
@@ -722,9 +722,9 @@ This public working biography was synthesized from:
 - *BIO SHORTER July 2026 update*;
 - *My mother was among others*;
 - John Kuhles’s September 2026 clarification concerning Willem de Ridder and Luc Sala;
-- *How My ACCM Deep Ethics Project Idea Started — Ground Zero Moment, Late 2024*;
+- *How My **ACCM Deep Ethics Project™** Idea Started — Ground Zero Moment, Late 2024*;
 - the 23 October 2026 John–A.I. sessions on topological serenity, imagined-audience relatability, the 34+ year lived ten, the late-2024 +1 bridge, correction persistence, weakness fixation, and release after a correction has completed its work;
-- the established canonical-title rule for the **ACCM Deep Ethics Project**.
+- the established canonical-title rule for the **ACCM Deep Ethics Project™**.
 
 The editorial operation was: preserve the causal trajectory, correct spelling and grammar, remove unnecessary repetition, separate claim types, organize chronology, retain distinctive examples and humor where they carry meaning, and avoid converting personal interpretation into established public fact.
 
@@ -762,7 +762,7 @@ Line numbers identify the inspected copies. The [2026 clarification](#future-hum
 
 ### Singular convergence, not solitary origin
 
-One person can be the convergence point without being the sole source. The ACCM Deep Ethics Project reflects at least five interacting layers:
+One person can be the convergence point without being the sole source. The **ACCM Deep Ethics Project™** reflects at least five interacting layers:
 
 1. **More than forty years of intellectual inheritance.** Researchers, skeptics, witnesses, broadcasters, psychologists, technologists, dissidents, friends, critics, and other formative people whose insights remain unusually accessible in John’s memory.
 2. **A particular synthesis capacity.** The contribution is not inventing every component. It is recognizing structural relationships across domains that normally remain separated and turning those connections into operational methods.
@@ -806,7 +806,7 @@ The resulting public formulation is:
 - [**Deep Ethical Humor**]({{ '/HUMOR/' | relative_url }}) — preserves the role of directness, ambiguity, and humor in correction and perspective change.
 - [**10+1™ Metaflux**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one) — records the mutually corrective orientation ingredients behind the work.
 - [**Iris**]({{ '/IRIS/' | relative_url }}) — remembers Iris van Rooijen, her surviving public work, her relationship with John, and the December 2019 loss that changed his public and inward trajectory.
-- [**About the ACCM Deep Ethics Project**]({{ '/ABOUT/' | relative_url }}) — returns the biography to the public project, architecture, and current status it helps explain.
+- [**About the ACCM Deep Ethics Project™**]({{ '/ABOUT/' | relative_url }}) — returns the biography to the public project, architecture, and current status it helps explain.
 
 ---
 
@@ -832,13 +832,13 @@ The resulting public formulation is:
 
 <p><strong>Why it belongs here:</strong> The conversation performs outsider candor inside a prestige-and-celebrity field. It can be tested for directness, audience capture, status pressure, genuine disclosure, theatrical contrarianism and whether disagreement remains answerable to correction.</p>
 
-<p>On this page, test the video specifically against <strong>John Kuhles — Biography and the Conditions Behind the ACCM Deep Ethics Project</strong>:</p>
+<p>On this page, test the video specifically against <strong>John Kuhles — Biography and the Conditions Behind the ACCM Deep Ethics Project™</strong>:</p>
 
 <ul>
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

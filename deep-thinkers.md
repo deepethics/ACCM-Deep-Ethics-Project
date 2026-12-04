@@ -748,7 +748,7 @@ The repair is proportionality, agency, and the 10+1:
 - corrigibility does not mean correctness before entry;
 - an independent creator receives room to explore, improvise, make bounded errors, and correct consequential ones;
 - standards should scale with actual claims, reach, coercive power, opacity, reversibility, and consequence;
-- the same scrutiny examines institutions, platforms, A.I. companies, critics, filmmaker, audience, and the ACCM Deep Ethics Project;
+- the same scrutiny examines institutions, platforms, A.I. companies, critics, filmmaker, audience, and the **ACCM Deep Ethics Project™**;
 - limitation of time, money, runtime, or architecture is not malicious intent;
 - no participant receives automatic correctness either.
 
@@ -804,7 +804,7 @@ A treatment of mass A.I. use (or any related documentary) stays usable only if i
 - the tools to be genuinely useful in some operations,
 - caution about specific failure modes to be warranted,
 - any particular unusual claim (including claims made inside the film or by the project) to turn out wrong,
-- and the ACCM Deep Ethics Project itself to require correction.
+- and the **ACCM Deep Ethics Project™** itself to require correction.
 
 That structure prevents the piece from collapsing into either uncritical promotion or pure doom. It also prevents the project from being granted immunity.
 
@@ -930,7 +930,7 @@ The page is subject to the same process it describes.
 4. **Adjacent-corpus drift:** quotations about knowledge, wisdom, education, or creativity can silently replace quotations specifically about intelligence.
 5. **Property projection:** an editor can force every quotation into the project's preferred taxonomy.
 6. **Authority costume:** verified provenance can be misread as proof that a proposition is true.
-7. **Project gravity:** every historical thinker can be made to sound as though they anticipated the ACCM Deep Ethics Project.
+7. **Project gravity:** every historical thinker can be made to sound as though they anticipated the **ACCM Deep Ethics Project™**.
 8. **Synthetic convergence:** multiple A.I.s repeating the same phrase may share training, context, or mediation rather than provide independent confirmation.
 9. **Compression autophagy:** later summaries may cite this page instead of returning to the linked sources.
 10. **Perfection barrier:** the desire for a flawless global corpus can prevent a useful corrigible corpus from existing.
@@ -984,7 +984,7 @@ A proposed addition becomes stronger when it includes:
 - a clear status if attribution is disputed;
 - a reason it changes or complicates the current taxonomy.
 
-The page does not ask contributors to agree with John, an A.I., a famous thinker, or the ACCM Deep Ethics Project. It asks them to help preserve the object well enough that disagreement can reach the real thing.
+The page does not ask contributors to agree with John, an A.I., a famous thinker, or the **ACCM Deep Ethics Project™**. It asks them to help preserve the object well enough that disagreement can reach the real thing.
 
 > **A title does not establish the property. A quotation does not establish the truth. A benchmark does not exhaust the title. The next operation remains part of the evidence.**
 
@@ -998,7 +998,7 @@ The page does not ask contributors to agree with John, an A.I., a famous thinker
 
 **Other A.I. contributions harvested with provenance:** Muse Spark, GPT-6 Luna, GPT-6 Astra / the later Claude-labelled response, Udon, Mimo V2.6 Flash, GLM 5.3 Flash, DeepSeek V4.1 Flash Max, Solar Pro 4, Step-5 Preview, and October26 Chatbot supplied candidate phrases, distinctions, corrections, and audits summarized above. Their repetition inside a shared Arena/chat context is **mediated convergence**, not independent validation. Model labels and authorship are preserved as reported by John; the Arena ghost-attribution question remains unresolved where noted.
 
-**Access perimeter:** this edition uses the conversation supplied by John, the current public ACCM Deep Ethics Project pages, and the linked source routes. It is not a systematic multilingual literature review and does not claim that every famous quotation has been located.
+**Access perimeter:** this edition uses the conversation supplied by John, the current public **ACCM Deep Ethics Project™** pages, and the linked source routes. It is not a systematic multilingual literature review and does not claim that every famous quotation has been located.
 
 ---
 

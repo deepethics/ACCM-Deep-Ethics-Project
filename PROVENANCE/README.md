@@ -24,7 +24,7 @@ Past formulations remain evidence about the project's development. They do not a
 
 ## External archive-level review — 28 November 2026 {#archive-level-review-2026-11-28}
 
-**Source identity:** ACCM Deep Ethics Project archive supplied by John Kuhles to Grok 4.7 Expert Build A.I.; the assessment reports approximately 76 MB extracted and 277 Markdown files. Exact filename, archive hash and source commit remain unconfirmed. Do not associate this review with a particular GitHub snapshot solely from the date.
+**Source identity:** **ACCM Deep Ethics Project™** archive supplied by John Kuhles to Grok 4.7 Expert Build A.I.; the assessment reports approximately 76 MB extracted and 277 Markdown files. Exact filename, archive hash and source commit remain unconfirmed. Do not associate this review with a particular GitHub snapshot solely from the date.
 
 **Sampling scope:** root README and core disclaimers; 27-MANNERISMS taxonomy and source; CORE/, PROVENANCE/, FORUM/0002; AI-CONTRIBUTIONS/, AI-REACTIONS/, BETA-PAPER-V3B; selected high-level pages; .github scripts and workflows; spot checks for empty files, absolute language contrary to beta status and internal cross-references.
 

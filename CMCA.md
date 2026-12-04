@@ -223,7 +223,7 @@ Sentence 3 governs whether published subtitles can stay online during review. Th
 
 ## How the method developed {#origin}
 
-John Kuhles brought a [Google A.I. evaluation of the ACCM Deep Ethics Project](https://share.google/aimode/JQoC8NjARKd6a309u) into the exchange. The evaluation cited the new [GitLab mirror](https://accm-deep-ethics-project-043a73.gitlab.io/) and said, “Most governance and content-moderation systems treat the evaluator as infallible.” The cited project homepage could establish the project’s requirement for auditable collaboration. A claim about how most existing systems operate would need evidence about those systems.
+John Kuhles brought a [Google A.I. evaluation of the **ACCM Deep Ethics Project™**](https://share.google/aimode/JQoC8NjARKd6a309u) into the exchange. The evaluation cited the new [GitLab mirror](https://accm-deep-ethics-project-043a73.gitlab.io/) and said, “Most governance and content-moderation systems treat the evaluator as infallible.” The cited project homepage could establish the project’s requirement for auditable collaboration. A claim about how most existing systems operate would need evidence about those systems.
 
 Google A.I. acknowledged the overreach and quoted the original scope accurately at the start of its repair. It then described the earlier claim as a generalization about “all existing governance systems.” The repair widened **most** to **all** and dropped the explicit reference to **content moderation**. The two formulations are visible in the supplied exchange. A cause such as pressure for smoother paraphrasing remains a hypothesis.
 

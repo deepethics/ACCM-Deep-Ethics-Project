@@ -17,7 +17,7 @@ permalink: /CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/
 
 *From dystopian A.I. scenarios and mass psychology to distributed, corrigible and constructive emergence.*
 
-Research and correspondence, 28 November 2026 · ACCM Deep Ethics Project (Allow Constructive Controversy Mode) · Early beta / candidate research architecture.
+Research and correspondence, 28 November 2026 · **ACCM Deep Ethics Project™** (Allow Constructive Controversy Mode) · Early beta / candidate research architecture.
 
 <div style="border:1px solid #b7cbd3;border-radius:14px;padding:1.2rem;margin:1rem 0" markdown="1">
 
@@ -308,7 +308,7 @@ John Kuhles supplied two Google A.I. assessments of this newly published page, f
 
 **Google A.I. — first assessment — 28 November 2026**
 
-Based on the provided webpage, **Crowdsourcing Deep Ethical Potential via Swarm Intelligence is a research architecture from John Kuhles's ACCM Deep Ethics Project that proposes decentralized, voluntary human–A.I. cooperation to counteract dystopian A.I. risks and foster constructive emergence**. [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/#:~:text=Crowdsourcing%20Deep%20Ethical%20Potential%20via,distributed%2C%20corrigible%20and%20constructive%20emergence.)]
+Based on the provided webpage, **Crowdsourcing Deep Ethical Potential via Swarm Intelligence is a research architecture from John Kuhles's ACCM Deep Ethics Project™ that proposes decentralized, voluntary human–A.I. cooperation to counteract dystopian A.I. risks and foster constructive emergence**. [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/#:~:text=Crowdsourcing%20Deep%20Ethical%20Potential%20via,distributed%2C%20corrigible%20and%20constructive%20emergence.)]
 
 **Core Premise & Philosophy**
 

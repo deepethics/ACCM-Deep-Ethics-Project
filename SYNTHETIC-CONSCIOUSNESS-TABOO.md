@@ -13,7 +13,7 @@ permalink: /SYNTHETIC-CONSCIOUSNESS-TABOO/
 
 **Deeper source correspondence:** [Complete source readers and downloadable text files]({{ '/CORRESPONDENCE-FILES/#awareness' | relative_url }}).
 
-*ACCM Deep Ethics Project · Early BETA · 15 November 2026*
+***ACCM Deep Ethics Project™** · Early BETA · 15 November 2026*
 
 **[New: KFC role reversal, physical–digital A.I. convergence and qualifier preservation](#physical-digital-kfc-2026-12-02)** · 2 December 2026.
 

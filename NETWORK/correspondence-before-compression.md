@@ -15,7 +15,7 @@ description: "A deep-ethical extraction from Caveman: preserve meaning, provenan
 
 **BETA — selected adaptation, not an installation recommendation and not a new numbered protocol**
 
-Caveman begins with a practical engineering problem: A.I. systems can spend tokens repeating ceremony, restating conclusions, narrating routine tool calls and reproducing large amounts of recoverable data. Its strongest contribution to the **ACCM Deep Ethics Project** is not “talk like a caveman.” It is the deeper set of invariants underneath the joke:
+Caveman begins with a practical engineering problem: A.I. systems can spend tokens repeating ceremony, restating conclusions, narrating routine tool calls and reproducing large amounts of recoverable data. Its strongest contribution to the **ACCM Deep Ethics Project™** is not “talk like a caveman.” It is the deeper set of invariants underneath the joke:
 
 > **Compression has to remain subordinate to meaning, exact payloads, recoverability, evidence and measured task performance.**
 
@@ -120,7 +120,7 @@ That principle generalizes:
 
 > **Treat any element whose identity depends on exact form as payload rather than prose.**
 
-For the ACCM Deep Ethics Project, exact payloads can include:
+For the **ACCM Deep Ethics Project™**, exact payloads can include:
 
 - verbatim quotations;
 - canonical titles;
@@ -439,7 +439,7 @@ Particularly useful source objects:
 - [Caveman-compress](https://github.com/juliusbrussee/caveman/blob/main/skills/caveman-compress/README.md)
 - [Engine correctness invariants](https://github.com/juliusbrussee/caveman/blob/main/engine/CLAUDE.md)
 
-The Caveman repository is licensed under **Apache License 2.0**. This page is a selective English-language interpretation and project-specific adaptation. It does not represent Julius Brussee's endorsement of the ACCM Deep Ethics Project. The exclusions and extensions are ours.
+The Caveman repository is licensed under **Apache License 2.0**. This page is a selective English-language interpretation and project-specific adaptation. It does not represent Julius Brussee's endorsement of the **ACCM Deep Ethics Project™**. The exclusions and extensions are ours.
 
 ---
 
@@ -485,7 +485,7 @@ The Caveman repository is licensed under **Apache License 2.0**. This page is a 
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

@@ -17,7 +17,7 @@ permalink: /AI-POWERED-SEARCH-ENGINE-BENCHMARK/
 
 **Current status · Early build-up to beta · Data collection opened 24 November 2026**
 
-An artificial intelligence (A.I.) search answer can give many readers their first account of a controversy. Which claims does it put in the foreground? Which sources can readers follow? What happens to the question when a generated answer paraphrases it? The ACCM Deep Ethics Project is collecting dated exchanges to make those choices inspectable and prepare a later comparison across search engines. Rankings and findings about population-level effects remain open research questions.
+An artificial intelligence (A.I.) search answer can give many readers their first account of a controversy. Which claims does it put in the foreground? Which sources can readers follow? What happens to the question when a generated answer paraphrases it? The **ACCM Deep Ethics Project™** is collecting dated exchanges to make those choices inspectable and prepare a later comparison across search engines. Rankings and findings about population-level effects remain open research questions.
 
 <aside class="accm-rounded-quote" aria-label="How to read this archive" markdown="1">
 

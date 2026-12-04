@@ -6,6 +6,7 @@ from __future__ import annotations
 import csv
 import hashlib
 import argparse
+import re
 import subprocess
 from datetime import date
 from pathlib import Path
@@ -14,6 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 PDF_DIR = ROOT / "Deep-Ethical-PDFs"
 BASE = "https://deepethics.github.io/ACCM-Deep-Ethics-Project"
+PROJECT_TITLE = re.compile(r"ACCM Deep Ethics Project(?:™)?(?![\w™]| (?:Lite|Admin)\b)")
 ADDITIONS = [
     ("Generative Correspondence Ecology™", f"{BASE}/GENERATIVE-CORRESPONDENCE-ECOLOGY/", "GENERATIVE-CORRESPONDENCE-ECOLOGY.pdf", "GENERATIVE-CORRESPONDENCE-ECOLOGY.md"),
     ("Identity Free Meta Tools™", f"{BASE}/IDENTITY-FREE-META-TOOLS/", "IDENTITY-FREE-META-TOOLS.pdf", "IDENTITY-FREE-META-TOOLS.md"),
@@ -153,7 +155,7 @@ def main() -> None:
         writer.writerows(rows)
 
     md_lines = [
-        "# ACCM Deep Ethics Project — Public PDF Index",
+        "# **ACCM Deep Ethics Project™** — Public PDF Index",
         "",
         f"**Public pages exported:** {len(pdfs)}",
         "",
@@ -163,8 +165,9 @@ def main() -> None:
         "|---|---|---|",
     ]
     for row in rows:
+        title = PROJECT_TITLE.sub("**ACCM Deep Ethics Project™**", row["title"])
         md_lines.append(
-            f"| [{row['title']}]({row['public_url']}) | "
+            f"| [{title}]({row['public_url']}) | "
             f"[{row['pdf_file']}]({row['pdf_file']}) | `{row['source_file']}` |"
         )
     (PDF_DIR / "PDF-INDEX.md").write_text("\n".join(md_lines) + "\n", encoding="utf-8")

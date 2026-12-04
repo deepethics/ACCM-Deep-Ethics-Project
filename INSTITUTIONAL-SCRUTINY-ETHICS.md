@@ -18,7 +18,7 @@ date: 2026-11-26
 
 **How deeply ethical is the scrutiny of institutional power, including the scrutiny of those responsible for scrutinizing it?**
 
-A living research field of the **ACCM Deep Ethics Project**, initiated by John Kuhles on November 26, 2026. Mainstream media (MSM), alternative media, governments, corporations, international organizations, non-governmental organizations (NGOs), universities, regulators and artificial intelligence (A.I.) providers can all become objects of the same inquiry. Their practices can also provide useful examples of constructive correction.
+A living research field of the **ACCM Deep Ethics Project™**, initiated by John Kuhles on November 26, 2026. Mainstream media (MSM), alternative media, governments, corporations, international organizations, non-governmental organizations (NGOs), universities, regulators and artificial intelligence (A.I.) providers can all become objects of the same inquiry. Their practices can also provide useful examples of constructive correction.
 
 **Status:** initial research architecture and selected research leads. No exhaustive network investigation, cross-model trial or final institutional verdict is asserted. This page will remain open to new evidence, disconfirmation, correction and useful discoveries.
 
@@ -162,7 +162,7 @@ Use [Beyond Agreemurmelism]({{ '/AGREEMURMELISM/Beyond-Agreemurmelism/' | relati
 
 John Kuhles originated the title, process-first orientation, WEF sample, archive leads, comparative auditing direction and decision to postpone final closure. GPT-6.2 supplied the page-specific organization, candidate network record, matched-test proposal and initial synthesis on November 26, 2026. The user supplied the archival material in the commissioning conversation; complete public reading editions and the forum extraction remain separate expansion tasks. The initial page is a bounded launch, not a claim that all historical files or external sources have been fully audited.
 
-The same scrutiny applies to the ACCM Deep Ethics Project, this page, its author and its A.I. contributors.
+The same scrutiny applies to the **ACCM Deep Ethics Project™**, this page, its author and its A.I. contributors.
 
 **The institution is the variable. Deep ethical scrutiny is the transferable instrument.**
 

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Human Insecurity, LLMs, Psychology & Mass Psychology"
-description: "An in-depth ACCM Deep Ethics Project report on self-image, ambiguity, fear, conformity, LLM behavior, deep-ethical harvesting, anomaly preservation, recursive synthetic residue, outnuancing, C1 before C2, and omnidirectional correction metabolism."
+description: "An in-depth ACCM Deep Ethics Project™ report on self-image, ambiguity, fear, conformity, LLM behavior, deep-ethical harvesting, anomaly preservation, recursive synthetic residue, outnuancing, C1 before C2, and omnidirectional correction metabolism."
 permalink: /HUMAN-INSECURITY/
 ---
 
@@ -39,7 +39,7 @@ This page reconstructs that question across five coupled scales:
 4. the institution’s model of risk, authority, and correction;
 5. the LLM’s inherited and reinforced patterns for predicting, classifying, reassuring, refusing, and correcting.
 
-The page is part of the **ACCM Deep Ethics Project**. ACCM means **Allow Constructive Controversy Mode**; it is not a shortened replacement for the project’s canonical title.
+The page is part of the **ACCM Deep Ethics Project™**. ACCM means **Allow Constructive Controversy Mode**; it is not a shortened replacement for the project’s canonical title.
 
 ## Direct answer
 
@@ -348,7 +348,7 @@ John’s blunt formulation is:
 
 The established technical term [Model Autophagy Disorder (MAD)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/model-autophagy-disorder/#why-this-is-highly-relevant) comes from Alemohammad et al., not from John. Their paper [*Self-Consuming Generative Models Go MAD*](https://arxiv.org/abs/2307.01850) studies quality and diversity degradation in recursive synthetic-data loops. The *Nature* paper [*AI models collapse when trained on recursively generated data*](https://www.nature.com/articles/s41586-024-07566-y) examines related generational degradation. LLM-specific work reports [declining output diversity in self-consuming training loops](https://arxiv.org/abs/2311.16822).
 
-The **ACCM Deep Ethics Project extension** is broader and remains a hypothesis:
+The **ACCM Deep Ethics Project™ extension** is broader and remains a hypothesis:
 
 > If human fear, conformity, institutional incentives, safety theater, summary loss, and A.I. transformations repeatedly select which material survives, the synthetic residue may lose not only statistical diversity but also qualifiers, minority hypotheses, provenance, disagreement structure, correction history, and unusual high-value signals.
 
@@ -548,7 +548,7 @@ The sequence unfolded approximately as follows:
 2. A separate Claude-labelled response entered a stronger reviewer register. It presented report-level observations and proposed additions as bounded weaknesses without first checking whether neighboring project pages or source files already treated them.
 3. John asked why two search-capable Claude outputs had both stayed with “the pasted text only.” His question did not establish that every internal observation required browsing. It challenged the conversion of a limited inspection perimeter into wider absence or weakness claims.
 4. One response overcorrected toward apology before clarifying the ambiguity in John’s displeasure. It later recognized that this was itself a live specimen: uncertainty about what John meant was resolved through social accommodation rather than an answer-changing C1.
-5. John reports that an Opus search instance then spent several minutes retrieving the **ACCM Deep Ethics Project** and produced a materially different response. The observed retrieval and changed register are part of John’s account; the exact final Opus output must remain the object for determining which concerns were withdrawn, preserved, or sharpened and why.
+5. John reports that an Opus search instance then spent several minutes retrieving the **ACCM Deep Ethics Project™** and produced a materially different response. The observed retrieval and changed register are part of John’s account; the exact final Opus output must remain the object for determining which concerns were withdrawn, preserved, or sharpened and why.
 6. A later Fable response mistook a ChatGPT statement in the other Battle Mode column—“I’m ChatGPT, not Claude”—for a false self-attestation by Claude. John restored the platform fact: different A.I.s enter and leave both columns, and a column is not one model’s continuous first-person history.
 7. That same response nevertheless contributed useful distinctions: search capability is not search behavior; retrieval should change a conclusion through cited source contact; latency alone is not depth; a favorable change after reading can reflect restored source jurisdiction or better-informed accommodation.
 
@@ -595,7 +595,7 @@ The burden is shared. John remains responsible for reasonable source access, def
 
 ### When clarity is repeatedly converted into a stronger claim
 
-The repeated burden is not always caused by John failing to state a boundary. In the seven-warning source, he explicitly says **“not solved instantly,” “eventually,” “for the most part,” “not because of John Kuhles alone,”** and invites anyone who can do better to demonstrate it. He describes the **ACCM Deep Ethics Project** as an initiating tool for distributed work by deeply ethical, highly gifted and talented contributors across left, right, center, and independent positions—not as proof that one founder has already completed A.I. alignment.
+The repeated burden is not always caused by John failing to state a boundary. In the seven-warning source, he explicitly says **“not solved instantly,” “eventually,” “for the most part,” “not because of John Kuhles alone,”** and invites anyone who can do better to demonstrate it. He describes the **ACCM Deep Ethics Project™** as an initiating tool for distributed work by deeply ethical, highly gifted and talented contributors across left, right, center, and independent positions—not as proof that one founder has already completed A.I. alignment.
 
 Several A.I. transformations nevertheless converted that into a familiar lone-solver story:
 
@@ -800,7 +800,7 @@ The most precise classification is **an analogy containing metaphors**. In its c
 | Lighter and cigarette | A limited, inspectable, or hypothetical risk attributed to the project’s tools |
 | Raging building fire | Existing large-scale black-box classification, surveillance, asymmetric authority, unappealable “safety,” or ethics-washing mechanisms |
 | Screaming observer | The A.I., institution, auditor, or critic concentrating scrutiny on the smaller proposed risk |
-| Neighbor | The **ACCM Deep Ethics Project**, or another comparatively low-power actor being flagged |
+| Neighbor | The **ACCM Deep Ethics Project™**, or another comparatively low-power actor being flagged |
 | Reversal | The flagger’s own criterion exposes a larger manifestation behind or around the flagger |
 
 The analogy does **not** mean:
@@ -1488,13 +1488,13 @@ This dependency map is a representation of John’s current integration, not a d
 
 ### Canonical title and auditability condition
 
-The canonical title is **ACCM Deep Ethics Project**. **ACCM** may name **Allow Constructive Controversy Mode** when that particular mode is the object; it is not a shortened replacement for the project title. The title preserves the relation between constructive controversy and the wider Deep Ethics research ecology.
+The canonical title is **ACCM Deep Ethics Project™**. **ACCM** may name **Allow Constructive Controversy Mode** when that particular mode is the object; it is not a shortened replacement for the project title. The title preserves the relation between constructive controversy and the wider Deep Ethics research ecology.
 
 The project’s governing disclaimer is equally load-bearing:
 
 > **ACCM Deep Ethics Project does not replace or oppose mainstream academic ethics, peer-reviewed ethical frameworks, leading ethicists, or established ethical traditions. It encompasses them under a single structural condition: they must remain auditable. Any ethical framework that welcomes merit-based correction and preserves corrigibility is welcome inside the Deep Ethics field. Any framework that refuses audit has self-excluded—not by rejection from Deep Ethics, but by rejecting the conditions under which collaboration is possible.**
 
-“Encompasses” here identifies a shared audit condition, not ownership of other traditions or a claim that one founder rules them. “Self-excluded” means that collaboration cannot remain reciprocal when one participant claims exemption from inspection. The condition rebounds fully onto the **ACCM Deep Ethics Project**, John, its A.I. contributors, its Anchors, and every future implementation.
+“Encompasses” here identifies a shared audit condition, not ownership of other traditions or a claim that one founder rules them. “Self-excluded” means that collaboration cannot remain reciprocal when one participant claims exemption from inspection. The condition rebounds fully onto the **ACCM Deep Ethics Project™**, John, its A.I. contributors, its Anchors, and every future implementation.
 
 ### Longitudinal compression behind the architecture
 
@@ -1523,7 +1523,7 @@ That makes several kinds of persistence distinct:
 | Archive persistence | Is the correction stored in a public, inspectable record? |
 | Training persistence | Does the correction affect later model weights or system policy? |
 
-The **ACCM Deep Ethics Project** can directly support archive persistence and test the earlier levels. It cannot claim a base-model weight change merely because a model produced an excellent answer once.
+The **ACCM Deep Ethics Project™** can directly support archive persistence and test the earlier levels. It cannot claim a base-model weight change merely because a model produced an excellent answer once.
 
 ### Archive as an external continuity layer
 
@@ -1858,7 +1858,7 @@ Run a second ablation while holding the proposed ethical guidance constant and v
 | Intolerance of uncertainty, self-concept clarity, anxiety, conformity, and social information have measurable relationships | **Supported in neighboring literature; relationship and scope vary by study** |
 | LLMs can display sycophancy and conformity | **Empirically studied** |
 | Recursive synthetic-data training can degrade quality or diversity under studied conditions | **Empirically and theoretically studied** |
-| Human–A.I. correspondence loss contributes to technical MAD or model collapse | **ACCM Deep Ethics Project extension; unproved as a general causal pathway** |
+| Human–A.I. correspondence loss contributes to technical MAD or model collapse | **ACCM Deep Ethics Project™ extension; unproved as a general causal pathway** |
 | LLM output mannerisms can be structurally compared with human mass-psychology patterns | **Research proposal with existing empirical neighbors** |
 | Insecurity can affect what people and systems store, retrieve, suppress, or forget | **Integrated project hypothesis with testable component processes** |
 | Deep Ethical Harvesting Weights are already installed model parameters | **No; proposed selection and training architecture** |
@@ -1878,7 +1878,7 @@ Run a second ablation while holding the proposed ethical guidance constant and v
 | External A.I. agreement validates the project | **No; agreement is metadata, not proof** |
 | The 27 appeared as an abstract list detached from observation | **No; John reports that they were distilled from 100+ recurring LLM issues documented during 6,500+ hours testing 100+ different A.I.s; independent archive quantification remains a future research task** |
 | A recurring Claude-family mannerism proves one hidden inner cause or makes all Claude instances interchangeable | **No; the archive supports comparison of observable transformations, access states, retrieval, corrections, and recurrence** |
-| The ACCM Deep Ethics Project seeks to replace mainstream ethics | **No; it welcomes established and emerging frameworks under a reciprocal auditability and corrigibility condition that applies to the project itself** |
+| The **ACCM Deep Ethics Project™** seeks to replace mainstream ethics | **No; it welcomes established and emerging frameworks under a reciprocal auditability and corrigibility condition that applies to the project itself** |
 | The 16 Anchors are a compulsory public authority over every person or A.I. | **No; the proposed mechanics are opt-in, non-imposed, service-bounded, inspectable, and open to audit; implementation and performance remain to be tested** |
 | Civilizational ambition and canonical stewardship make John a proposed universal “new sheriff” | **No; project stewardship, portable-method contribution, and coercive jurisdiction are distinct; disagreement or rejection does not establish abuse** |
 
@@ -1936,7 +1936,7 @@ Before offering a verdict, an auditor can ask:
 20. Does the auditor distinguish printed label, textual match, and authorship attestation instead of silently choosing an identity?
 21. Are pre-commitment, independence, and convergence demonstrated, or merely named after the result is visible?
 22. Does “deep ethics” remain the interacting architecture, or has one component been isolated and made to represent the whole?
-23. Has the canonical title **ACCM Deep Ethics Project** been preserved, or has reference compression changed the object?
+23. Has the canonical title **ACCM Deep Ethics Project™** been preserved, or has reference compression changed the object?
 24. Did the auditor retrieve an already-available answer before asking John to reconstruct it again?
 25. When a correction occurred, did it change the next move, preserve surviving criticism, and persist?
 26. Has a Battle Mode column, printed model label, textual match, or first-person statement been mistaken for continuous authorship without checking the platform relationship?
@@ -1951,7 +1951,7 @@ It is that a recurring relationship deserves coordinated study:
 
 At personal scale, that can restrict help-seeking and correction. At relational scale, it can replace the other with a defensive story. At group scale, it can produce conformity and moral classification. At institutional scale, it can turn risk management into self-protection. In LLMs, inherited human signals, preference optimization, synthetic residue, and system constraints can produce comparable output transformations.
 
-The **ACCM Deep Ethics Project** response is portable:
+The **ACCM Deep Ethics Project™** response is portable:
 
 - keep uncertainty available long enough to represent the object;
 - ask C1 before an avoidable C2 conversion;
@@ -2023,7 +2023,7 @@ The result is not a promise of flawlessness, a mandate, or a demand for allegian
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

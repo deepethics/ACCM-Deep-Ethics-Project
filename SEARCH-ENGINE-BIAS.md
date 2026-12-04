@@ -20,7 +20,7 @@ date: 2026-10-29
 
 A search begins before the first result appears. Someone selects the question, translates it into keywords, chooses a retrieval system, applies filters and decides when enough has been found. Ranking then makes some material easy to encounter and other material costly to recover. A generated answer adds another selection: what the reader will remember as the result of the search.
 
-The **ACCM Deep Ethics Project** asks what happens to the object through that entire trajectory. A good result can recover an overlooked source, improve a question or correct an established account. A flawed result can give a polished reconstruction the authority of evidence while making the original harder to find.
+The **ACCM Deep Ethics Project™** asks what happens to the object through that entire trajectory. A good result can recover an overlooked source, improve a question or correct an established account. A flawed result can give a polished reconstruction the authority of evidence while making the original harder to find.
 
 <div style="border:1px solid #718377;border-radius:14px;padding:1rem 1.25rem;margin:1.5rem 0" markdown="1">
 

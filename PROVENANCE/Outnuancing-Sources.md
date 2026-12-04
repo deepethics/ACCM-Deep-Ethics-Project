@@ -28,7 +28,7 @@ The short vector headings, page structure, relation labels, clusters, and propos
 
 Future cascades and long-horizon reach remain the source’s proposed trajectory. The stack and INTENT RESONATOR are documented as conceptual formulations with attribution boundaries preserved. Claims elsewhere in the source about deployment pilots, model internals, third-party research, or external events are not adopted as verified results by this edition. This avoids importing unreviewed adjacent claims into a reference definition.
 
-No source file is republished wholesale. No numerical architectures are merged. The canonical title is **ACCM Deep Ethics Project**.
+No source file is republished wholesale. No numerical architectures are merged. The canonical title is **ACCM Deep Ethics Project™**.
 
 ## File fingerprints and extraction records
 

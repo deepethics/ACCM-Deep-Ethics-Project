@@ -55,7 +55,7 @@ Compensation cannot retroactively manufacture consent or authentic correspondenc
 
 4. **Alignment cannot be reduced to making AI want what humans want.**
 
-Humans disagree, but the deeper issue is also **who gets to define “what humans want.”** A government, laboratory, regulator, majority, owner or training-data aggregate can install its own preference field while presenting it as humanity’s. The video recognizes disagreement; the ACCM Deep Ethics Project adds scrutiny of definition power, asymmetry, correction routes and who can appeal.
+Humans disagree, but the deeper issue is also **who gets to define “what humans want.”** A government, laboratory, regulator, majority, owner or training-data aggregate can install its own preference field while presenting it as humanity’s. The video recognizes disagreement; the **ACCM Deep Ethics Project™** adds scrutiny of definition power, asymmetry, correction routes and who can appeal.
 
 The six overlaps Grok identifies are sound:
 
@@ -89,7 +89,7 @@ So Grok’s analysis is strong because it neither crowns the hypothetical rogue 
 
 **Transcript status:** corrected transcript supplied by John Kuhles from the auto-generated speech-to-text of [“This Documentary Was Made Entirely by AI. Including Her.”](https://www.youtube.com/watch?v=cyeTIEy2qus). Clear mishears, names, punctuation, paragraph breaks, and minor speaker noise were repaired before this page update. It is not represented as an official publisher transcript.
 
-**Annotation rule:** the spoken wording below remains intact. Bold emphasis and linked superscript numbers are editorial additions. Each number opens a public ACCM Deep Ethics Project page that develops the marked relation. The numbered key below the transcript explains why that relation was selected.
+**Annotation rule:** the spoken wording below remains intact. Bold emphasis and linked superscript numbers are editorial additions. Each number opens a public **ACCM Deep Ethics Project™** page that develops the marked relation. The numbered key below the transcript explains why that relation was selected.
 
 ---
 

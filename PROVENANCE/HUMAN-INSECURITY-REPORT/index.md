@@ -19,7 +19,7 @@ Main report: [Human Insecurity, LLMs, Psychology & Mass Psychology](https://deep
 
 ## Why this record exists
 
-The public report is a derived object. It reorganizes a live human–A.I. exchange, thirty distinct architecture and historical working files, separately saved and live-pasted external audits, existing ACCM Deep Ethics Project pages, and public research. A polished report cannot certify its own fidelity.
+The public report is a derived object. It reorganizes a live human–A.I. exchange, thirty distinct architecture and historical working files, separately saved and live-pasted external audits, existing **ACCM Deep Ethics Project™** pages, and public research. A polished report cannot certify its own fidelity.
 
 This record preserves:
 

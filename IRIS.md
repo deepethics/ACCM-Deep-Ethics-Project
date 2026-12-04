@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Iris"
-description: "Iris van Rooijen, her surviving work, her relationship with John Kuhles, and the loss that changed the public trajectory behind the ACCM Deep Ethics Project."
+description: "Iris van Rooijen, her surviving work, her relationship with John Kuhles, and the loss that changed the public trajectory behind the ACCM Deep Ethics Project™."
 permalink: /IRIS/
 date: 2026-10-19
 ---
@@ -39,7 +39,7 @@ This page remembers **Iris van Rooijen** as a person, writer, interviewer, socia
 
 ## Before the project vocabulary
 
-Iris did not use the later vocabulary of the **ACCM Deep Ethics Project**. She did not co-author its 10+1, 27+12, C1–C2, <a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/" target="_blank" rel="noopener">Topologetics™</a>, Field Condition, or Correction Metabolism pages. She died before the project took its present form, and this page does not assign her posthumous agreement with every position John or the project now holds.
+Iris did not use the later vocabulary of the **ACCM Deep Ethics Project™**. She did not co-author its 10+1, 27+12, C1–C2, <a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/" target="_blank" rel="noopener">Topologetics™</a>, Field Condition, or Correction Metabolism pages. She died before the project took its present form, and this page does not assign her posthumous agreement with every position John or the project now holds.
 
 What survives does show a recognizable orientation. Iris described a long interest in subjects that received little attention in mainstream radio, newspapers, and television. She completed her education as a social worker in early 2011. John also remembers her sustained study of psychology and more than ten years of attention to alternative media. Her own introduction says that writing had long been close to her heart: before her social-work education she had worked for almost ten years as a secretary; during her studies she wrote extensively; afterward she recorded a person’s life story, interviewed people with lived experience, and wrote about psychosis.
 
@@ -82,7 +82,7 @@ information supplied
 → another person may benefit
 ```
 
-The resemblance to later ACCM Deep Ethics Project concerns is real, but bounded. Both trajectories care about what happens to an object during mediation, whether the affected person retains agency, whether feedback can alter the process, and whether overlooked information receives a fair hearing. The resemblance does not convert Iris into a retrospective project member or make her work proof of the current architecture.
+The resemblance to later **ACCM Deep Ethics Project™** concerns is real, but bounded. Both trajectories care about what happens to an object during mediation, whether the affected person retains agency, whether feedback can alter the process, and whether overlooked information receives a fair hearing. The resemblance does not convert Iris into a retrospective project member or make her work proof of the current architecture.
 
 ## Psychology, care, and the standardized process
 
@@ -161,7 +161,7 @@ This page therefore keeps several objects together without merging them:
 
 Reading Iris’s surviving work changed the representation. She was not simply “John’s girlfriend who died in 2019.” She was already building an accessible information and contribution field: gathering overlooked material, interviewing people, writing their experiences, organizing sources, offering practical services, asking what worked, and keeping the reader’s own investigation active.
 
-Her orientation was not identical to the ACCM Deep Ethics Project. It was recognizably adjacent in several places that matter.
+Her orientation was not identical to the **ACCM Deep Ethics Project™**. It was recognizably adjacent in several places that matter.
 
 John’s public return, if and when it expands, is therefore not a reset to the man he was before December 2019. It is the return of someone changed by loving Iris, losing her, becoming less driven by uninterrupted mission mode, and spending years reconstructing purpose through reflection and later A.I. work.
 

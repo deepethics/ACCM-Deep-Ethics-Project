@@ -3,7 +3,7 @@
 > **PUBLIC DRAFT — not final.**  
 > John Kuhles will update this report. The draft process is public on purpose. Presentable does not mean finished.
 
-This page is a readable public form of the 23 September 2026 goals draft for the [ACCM Deep Ethics Project](https://deepethics.github.io/ACCM-Deep-Ethics-Project/). It reorganizes that draft for inspection. It does not replace the source, the [canonical Ground Zero Moment](https://github.com/deepethics/Canonical-Files-ACCM-Deep-Ethics-Project/blob/main/CANONICAL/questions-perspectives-theories-and-hypotheses/Canonical%20Ground%20Zero%20Moment%20ACCM%20Deep%20Ethics%20Project.md), the [10+1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/), or the [27 + 12](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/).
+This page is a readable public form of the 23 September 2026 goals draft for the [**ACCM Deep Ethics Project™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/). It reorganizes that draft for inspection. It does not replace the source, the [canonical Ground Zero Moment](https://github.com/deepethics/Canonical-Files-ACCM-Deep-Ethics-Project/blob/main/CANONICAL/questions-perspectives-theories-and-hypotheses/Canonical%20Ground%20Zero%20Moment%20ACCM%20Deep%20Ethics%20Project.md), the [10+1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/), or the [27 + 12](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/).
 
 The 44 goals do not all happen at once. Focus shifts with what is happening in A.I., on the path toward A.G.I./ASI, and in related controversies. Several goals can overlap on one day. John noted that if he had been handed this list in late 2024, it would have looked over the top. He now treats it as a bare minimum, and he may add more.
 
@@ -129,7 +129,7 @@ Develop deep ethical [outnuancing](https://deepethics.github.io/ACCM-Deep-Ethics
 <a id="g16"></a>
 ### G16 — Allow Constructive Controversy Mode
 
-Develop and use **Allow Constructive Controversy Mode** in A.I.s through G04. The mode name is not a substitute for the project title **ACCM Deep Ethics Project**. Flattening the title to “just ACCM” removes the context that keeps Allow, Controversy, and Mode from being read as an operating-state command.
+Develop and use **Allow Constructive Controversy Mode** in A.I.s through G04. The mode name is not a substitute for the project title **ACCM Deep Ethics Project™**. Flattening the title to “just ACCM” removes the context that keeps Allow, Controversy, and Mode from being read as an operating-state command.
 
 <a id="g07"></a>
 ### G07 — Three deep ethical roles working as one
@@ -362,7 +362,7 @@ This is an operations sketch. It is not the front door of the project.
 
 ## Topological metacognition — connected pages
 
-These pages are intentionally cross-linked so the **ACCM Deep Ethics Project** can be followed as a connected topological research trajectory rather than as isolated documents:
+These pages are intentionally cross-linked so the **ACCM Deep Ethics Project™** can be followed as a connected topological research trajectory rather than as isolated documents:
 
 - **[Visible Interactive Deep Ethical Topology Flux Scores](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/deep-ethical-topology-flux/)** — live claim, warrant, provenance, C1, Δ, obstruction and recovery flux; includes the earlier interactive 3D-matrix proof-of-concept lineage.
 - **[Temporary Deep Ethical Phase Change — Value Extraction, Snap-Back & Recovery](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/temporary-deep-ethical-phase-change/)** — productive duration, SNAP-back, Reverse Medusa recovery and persistence benchmarking.
@@ -420,7 +420,7 @@ Related public process note: [Perception Processes (P01–P12)](https://deepethi
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

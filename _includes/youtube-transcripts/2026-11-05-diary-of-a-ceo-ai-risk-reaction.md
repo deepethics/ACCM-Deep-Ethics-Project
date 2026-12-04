@@ -1,4 +1,4 @@
-The closest connection is **who gets to decide which risks other people must bear**. Bartlett asks who has the right to press the button. McAfee asks who has the right to withhold benefits by stopping development. The ACCM Deep Ethics Project puts both decisions through scrutiny, including the evidence, the people affected, the authority to act, and the opportunity to reconsider. [Due Process for Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS/#burdens-and-risk)
+The closest connection is **who gets to decide which risks other people must bear**. Bartlett asks who has the right to press the button. McAfee asks who has the right to withhold benefits by stopping development. The **ACCM Deep Ethics Project™** puts both decisions through scrutiny, including the evidence, the people affected, the authority to act, and the opportunity to reconsider. [Due Process for Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS/#burdens-and-risk)
 
 | What the discussion raises | How the project would examine it |
 |---|---|

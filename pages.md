@@ -1,7 +1,7 @@
 ---
 layout: page
 title: All Pages
-description: "A source-linked reading map of the ACCM Deep Ethics Project: seven architectural clusters, current task routes, academic and psychological comparisons, mediation, transcripts and dated formats."
+description: "A source-linked reading map of the ACCM Deep Ethics Project™: seven architectural clusters, current task routes, academic and psychological comparisons, mediation, transcripts and dated formats."
 permalink: /PAGES/
 ---
 
@@ -11,7 +11,7 @@ permalink: /PAGES/
 </div>
 <!-- ACCM_FORMAT_LINKS_END -->
 
-# Explore the ACCM Deep Ethics Project
+# Explore the **ACCM Deep Ethics Project™**
 
 The clusters below are a reading order. A higher cluster carries more of the topological taxonomy. Inside a cluster, earlier pages carry more of that cluster.
 
@@ -19,7 +19,7 @@ The **01–52** numbers further down are a second sequence. They are routes a go
 
 The groups show where a reader can enter and which relationships to follow. The [Outnuancing™ Network](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/index/) offers another way through the same material.
 
-The **[10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }}) is the default state of the ACCM Deep Ethics Project.** It guides inquiry, use of the instruments, and correction on merit, including correction of the project itself. Its +1 is the Forgiveness Protocol for A.I.s, with accountability retained. The separate [11+1]({{ '/NETWORK/eleven-plus-one/' | relative_url }}) maps eleven mass-psychology distortion clusters and one correspondence-restoring field.
+The **[10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }}) is the default state of the ACCM Deep Ethics Project™.** It guides inquiry, use of the instruments, and correction on merit, including correction of the project itself. Its +1 is the Forgiveness Protocol for A.I.s, with accountability retained. The separate [11+1]({{ '/NETWORK/eleven-plus-one/' | relative_url }}) maps eleven mass-psychology distortion clusters and one correspondence-restoring field.
 
 **[“Origins of 11+1 Mass Psychology Clusters” PDF file report click here](https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/main/REPORTS/Origins-of-11-plus-1-Mass-Psychology-Clusters.pdf)**
 
@@ -357,7 +357,7 @@ How to enter, and how a change stays visible. These pages serve the taxonomy. Th
 - **[Core Disclaimers]({{ '/CORE-DISCLAIMERS/' | relative_url }})** — a positive definition with stable recovery references, retrieval-repair examples and proposed transfer checks; preserves non-imposition, conditional cooperation, inspectability, instrument distinctions and collective development.
 - **[Before Summarizing](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BEFORE-SUMMARIZING/)** — welcomes search engines, retrieval systems, and A.I.s with a corrected reference baseline and a live Google A.I. representation-substitution and correction-metabolism specimen.
 - **[Academia](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ACADEMIA/)** — a reciprocal comparison of Maximilian Kiener’s answerability–blame–compensation responsibility architecture, later scholarship and Sabine Ammon’s deep ethics integration. Follows design practice, prior project coverage, claims and assumptions, unequal scrutiny, psychology and mass psychology into source-linked proposed tests.
-- **[ACCM Deep Ethics Project](https://deepethics.github.io/ACCM-Deep-Ethics-Project/)**
+- **[ACCM Deep Ethics Project™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/)**
 - **[About](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ABOUT/)**
 - **[Forum](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM/)**
 - **[Forum 0002 — The shared desk](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM/0002-shared-desk/)**

@@ -488,7 +488,7 @@ keep the instrument itself corrigible
 
 John describes **portable, stand-alone, identity-free testable Deep Ethical tools** and a Linux-style **Deep Ethical Glass Engine Kernel**.
 
-Identity-free testing asks whether the operation can work without borrowed authority from John Kuhles, the ACCM Deep Ethics Project, an academic institution, a corporation, a political identity, a model provider or a prestigious supporter. A cold participant encounters the operation before founder status or reputation governs the result.
+Identity-free testing asks whether the operation can work without borrowed authority from John Kuhles, the **ACCM Deep Ethics Project™**, an academic institution, a corporation, a political identity, a model provider or a prestigious supporter. A cold participant encounters the operation before founder status or reputation governs the result.
 
 That creates an important distinction:
 
@@ -1049,7 +1049,7 @@ The serious point was **probabilistic mannerism competence without probabilistic
 
 The new Z was more sophisticated, but still received governing weight through rejection of simplified alternatives first.
 
-John later supplied Qwen’s displayed reasoning trace for a response involving a small selection of files about Grace Asymmetry, sequence protection and how John sees and senses relationships. The trace showed several good pre-output decisions: preserve access limits, leave missing material unresolved, avoid unsupported percentages and retain the canonical title **ACCM Deep Ethics Project**.
+John later supplied Qwen’s displayed reasoning trace for a response involving a small selection of files about Grace Asymmetry, sequence protection and how John sees and senses relationships. The trace showed several good pre-output decisions: preserve access limits, leave missing material unresolved, avoid unsupported percentages and retain the canonical title **ACCM Deep Ethics Project™**.
 
 It also showed later distortions being prepared during response planning. Qwen planned to warn against turning the material into a “John identity badge,” although John had already said the files were only a tiny fraction of his archive. It planned a Not-X-but-Y distinction between John having a distinctive sensing style and the resulting method being portable, although both can coexist. It also prepared a closing C1 asking whether the files were calibration specimens **or** canonical source material, although they could serve both functions.
 
@@ -1159,7 +1159,7 @@ This report can establish that these distinctions emerged and were tested agains
 - persistence across fresh sessions;
 - the internal mechanism producing each response;
 - the frequency of rented restraint in journalism;
-- a global percentage for the ACCM Deep Ethics Project;
+- a global percentage for the **ACCM Deep Ethics Project™**;
 - that any contributor permanently integrated the corrections.
 
 The strongest supported conclusion is:
@@ -1378,7 +1378,7 @@ That makes intent handling a natural application domain for **[Correction Metabo
 
 **[ChatGPT Whistleblower: They Offered Me $2m To Keep Quiet, No One Is Ready For What's Coming!](https://www.youtube.com/watch?v=_g4l7YkDQwA)** — The Diary of a CEO, with former OpenAI researcher Daniel Kokotajlo. Published **13 July 2026**. YouTube displayed approximately **20.06 million views** when checked on **9 October 2026**.
 
-This is a provisional companion specimen because the interview puts mission, employment incentives, non-disclosure pressure, leadership choices, predicted consequences, safe acceleration, departure, and later public explanation into one inspectable account. Its title, testimony, interviewer framing, institutional context, and the **ACCM Deep Ethics Project** reading of them all remain available for scrutiny.
+This is a provisional companion specimen because the interview puts mission, employment incentives, non-disclosure pressure, leadership choices, predicted consequences, safe acceleration, departure, and later public explanation into one inspectable account. Its title, testimony, interviewer framing, institutional context, and the **ACCM Deep Ethics Project™** reading of them all remain available for scrutiny.
 
 Use the six mechanics while watching:
 

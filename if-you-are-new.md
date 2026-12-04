@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "If you are new"
-description: "A pragmatic front door to the ACCM Deep Ethics Project: one question for the job you already have. The rest of the site can wait."
+description: "A pragmatic front door to the ACCM Deep Ethics Project™: one question for the job you already have. The rest of the site can wait."
 permalink: /IF-YOU-ARE-NEW/
 ---
 
@@ -17,7 +17,7 @@ permalink: /IF-YOU-ARE-NEW/
 >
 > The questions on this page name a use. They do not claim the method has already done that job. You do not have to adopt a position. You can take one tool, use it on your own material, and leave.
 
-The ACCM Deep Ethics Project is a public, unfinished set of tools for one practical failure: the thing you asked about gets replaced by a nearby, easier version, and the replacement is then treated as the thing.
+The **ACCM Deep Ethics Project™** is a public, unfinished set of tools for one practical failure: the thing you asked about gets replaced by a nearby, easier version, and the replacement is then treated as the thing.
 
 The standing question is already on the project’s front page:
 
@@ -33,7 +33,7 @@ The current framework is called **[16 Anchor Ethics™]({{ '/NETWORK/16-anchor-e
 
 ## Who this is mainly for
 
-The ACCM Deep Ethics Project is not designed for people who want celebrity gossip, football news, or tabloid chatter. It is mainly for people working on high-stakes controversies, or living with their consequences, where the actual question, evidence, qualifiers, and competing risks can be lost. Those controversies are partly framed as gossip, a camp fight, or a label about the person who raised it, in order to bypass scrutiny. The scrutiny includes the claim, the frame, the people and systems judging it, and this project’s own treatment of it.
+The **ACCM Deep Ethics Project™** is not designed for people who want celebrity gossip, football news, or tabloid chatter. It is mainly for people working on high-stakes controversies, or living with their consequences, where the actual question, evidence, qualifiers, and competing risks can be lost. Those controversies are partly framed as gossip, a camp fight, or a label about the person who raised it, in order to bypass scrutiny. The scrutiny includes the claim, the frame, the people and systems judging it, and this project’s own treatment of it.
 
 ## People who use A.I. on anything contested
 
@@ -172,7 +172,7 @@ John Kuhles asked for a newcomer page in the voice of the job, not a compression
 ## Related pages
 
 - [**A Deeper Introduction — Before the Verdict**]({{ '/DEEPER-INTRODUCTION/' | relative_url }}) — opens the workshop behind this short front door.
-- [**About the ACCM Deep Ethics Project**]({{ '/ABOUT/' | relative_url }}) — gives the project-wide mission, architecture, status, and navigation.
+- [**About the ACCM Deep Ethics Project™**]({{ '/ABOUT/' | relative_url }}) — gives the project-wide mission, architecture, status, and navigation.
 - [**27 + 12**]({{ '/CORE/27-PLUS-12/' | relative_url }}) — contains the longer obstruction taxonomy and correspondence-first inquiry process.
 - [**C1 Before C2**]({{ '/NETWORK/c1-c2/' | relative_url }}) — develops the clarification-before-intervention move used throughout this page.
 - [**Human Insecurity, LLMs, Psychology & Mass Psychology**]({{ '/HUMAN-INSECURITY/' | relative_url }}) — follows ambiguity, fear, conformity, and correction access across humans and models.
@@ -210,7 +210,7 @@ John Kuhles asked for a newcomer page in the voice of the job, not a compression
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

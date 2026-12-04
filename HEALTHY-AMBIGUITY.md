@@ -19,7 +19,7 @@ last_modified_at: 2026-11-01
 
 Healthy ambiguity keeps materially different possibilities available while an inquiry develops. Its Deep Ethical quality depends on how that room is distributed, what the inquiry makes possible, who carries the consequences, and whether correction can change the evaluation itself.
 
-John Kuhles brings these relationships together throughout the **ACCM Deep Ethics Project**. This page follows his quotations across the public project and the 25 October 2026 conversation that commissioned this synthesis, with a 1 November development on accuracy, active patience and unfolding understanding. The connective prose is an A.I.-assisted, corrigible reconstruction; direct quotations retain their speakers and source status.
+John Kuhles brings these relationships together throughout the **ACCM Deep Ethics Project™**. This page follows his quotations across the public project and the 25 October 2026 conversation that commissioned this synthesis, with a 1 November development on accuracy, active patience and unfolding understanding. The connective prose is an A.I.-assisted, corrigible reconstruction; direct quotations retain their speakers and source status.
 
 **Typography:** At John's request, all-capital emphasis in his quotations is displayed as **bold lowercase**. Abbreviations, wording, qualifiers and punctuation are preserved. The linked sources retain their original typography. His [Dutch Directness explanation]({{ '/NETWORK/dutch-directness/' | relative_url }}) describes capitals as heightened attention rather than automatic shouting.
 

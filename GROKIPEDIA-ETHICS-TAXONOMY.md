@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Grokipedia Ethics Taxonomy"
-description: "Thirty Grokipedia entries mapped to the ACCM Deep Ethics Project, with a worked example and a proposal for what their combined properties could reveal."
+description: "Thirty Grokipedia entries mapped to the ACCM Deep Ethics Project™, with a worked example and a proposal for what their combined properties could reveal."
 permalink: /GROKIPEDIA-ETHICS-TAXONOMY/
 date: 2026-11-20
 ---
@@ -24,7 +24,7 @@ date: 2026-11-20
 
 </div>
 
-John searched Grokipedia for “deep ethics” and saw distinct traditions with points of contact with the **ACCM Deep Ethics Project** (Allow Constructive Controversy Mode). The first twenty entries retain the project’s original ranking for practical relevance, drawn from the 20 November 2026 [Grokipedia search](https://grokipedia.com/search?q=deep+ethics). Entries 21–30 come from John’s saved capture of search pages 1–3. The numbering reflects the project’s editorial order. The descriptions show how each topic can work with ACCM methods.
+John searched Grokipedia for “deep ethics” and saw distinct traditions with points of contact with the **ACCM Deep Ethics Project™** (Allow Constructive Controversy Mode). The first twenty entries retain the project’s original ranking for practical relevance, drawn from the 20 November 2026 [Grokipedia search](https://grokipedia.com/search?q=deep+ethics). Entries 21–30 come from John’s saved capture of search pages 1–3. The numbering reflects the project’s editorial order. The descriptions show how each topic can work with ACCM methods.
 
 [Top 30](#top-30) · [Follow the public correction](#follow-the-public-correction) · [Combine the entries](#combine-the-entries) · [The same detour](#the-same-detour) · [Check the next case](#check-the-next-case) · [A.I., media, and public judgment](#ai-media-and-public-judgment) · [Properties expansion](#deep-ethics-taxonomy-properties-expansion)
 
@@ -43,7 +43,7 @@ John Kuhles supplied these article copies on 1 December 2026 during the discussi
 
 ### 1–10
 
-| Rank | Connection to the ACCM Deep Ethics Project | Grokipedia entry |
+| Rank | Connection to the **ACCM Deep Ethics Project™** | Grokipedia entry |
 | --- | --- | --- |
 | **1** | **[Topologetics™]({{ '/TOPOLOGETICS/' | relative_url }}) and [DEDDA™]({{ '/DEDDA/' | relative_url }})** (Deep Ethical Drift Detector App). Follow information from source to summary to reuse. Which qualifiers, attributions, or relationships survive the handoff? | [Information ethics](https://grokipedia.com/page/Information_ethics) |
 | **2** | **[Correction Metabolism]({{ '/NETWORK/correction-metabolism/' | relative_url }}) and [Deep Ethical RSI]({{ '/DEEP-ETHICAL-RSI/' | relative_url }})** (recursive self-improvement). Follow an ethical judgment into practice and see whether a warranted correction changes the next comparable decision. | [Pragmatic ethics](https://grokipedia.com/page/Pragmatic_ethics) |
@@ -58,7 +58,7 @@ John Kuhles supplied these article copies on 1 December 2026 during the discussi
 
 ### 11–20
 
-| Rank | Connection to the ACCM Deep Ethics Project | Grokipedia entry |
+| Rank | Connection to the **ACCM Deep Ethics Project™** | Grokipedia entry |
 | --- | --- | --- |
 | **11** | **[Dutch Directness]({{ '/NETWORK/dutch-directness/' | relative_url }}) and [clarification timing]({{ '/DEEP-ETHICAL-RSI/#avo-clarification-timing' | relative_url }})**. When does asking a question protect the other person’s purpose, and when does it delay work that can already proceed? | [Communication ethics](https://grokipedia.com/page/Communication_ethics) |
 | **12** | **[Topologetics™]({{ '/TOPOLOGETICS/' | relative_url }}) and story fidelity.** A retelling can keep the events and still change who was steering, what the detour was for, or why the destination mattered. | [Narrative ethics](https://grokipedia.com/page/narrative_ethics) |
@@ -73,7 +73,7 @@ John Kuhles supplied these article copies on 1 December 2026 during the discussi
 
 ### 21–30 {#entries-21-30}
 
-| Rank | Connection to the ACCM Deep Ethics Project | Grokipedia entry |
+| Rank | Connection to the **ACCM Deep Ethics Project™** | Grokipedia entry |
 | --- | --- | --- |
 | **21** | **[PR Psychology]({{ '/PR-PSYCHOLOGY/' | relative_url }}) and [Cognitive Warfare]({{ '/COGNITIVE-WARFARE/' | relative_url }}).** Before publication, ask who commissioned the message, which audience it targets, what response it seeks, and what the audience can see about that purpose. Then follow the result through Media ethics (#4). | [Marketing ethics](https://grokipedia.com/page/Marketing_ethics) |
 | **22** | **[10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }}) and the [1888 Method™]({{ '/1888/' | relative_url }}).** Examine how self-honesty, care, courage, and willingness to be corrected show up when someone is under pressure. What does the evaluator do when an objection puts one of their own judgments at stake? | [Virtue ethics](https://grokipedia.com/page/Virtue_ethics) |
@@ -92,7 +92,7 @@ John Kuhles points to mass media’s capacity for “full spectrum” mass perce
 
 1. **Recover the source and trace the distribution.** Compare the relevant passage with the headline, excerpt, and subsequent retellings. Record which claims, qualifiers, or replies gained or lost visibility and which channels carried each version. Use the [11+1 Mass Psychology Clusters]({{ '/NETWORK/eleven-plus-one/' | relative_url }}) and the [11+1 Cluster Explorer](https://accm-11-plus-1-explorer.kuhlesjohn.chatgpt.site/) to compare possible mechanisms. What evidence would distinguish a one-off editorial error from an incentive shared across outlets or a coordinated decision?
 2. **Check where the correction went.** Compare the prominence and placement of the original and the repair. Look for updates where people first encountered the account, such as the headline, a syndicated copy, a social post, or a clip description. Record any audience overlap the evidence supports. A correction on the source page can coexist with an earlier version still circulating elsewhere.
-3. **Carry the repair into the next report.** [AI Trend Watch]({{ '/AI-TREND-WATCH/' | relative_url }}) gives a practical format for high-reach expert claims. Keep what the speaker said, what other evidence establishes, and the ACCM Deep Ethics Project’s assessment separately recoverable. On the next comparable report, check whether the repaired practice carries forward and whether anyone who used the earlier account revisits their decision.
+3. **Carry the repair into the next report.** [AI Trend Watch]({{ '/AI-TREND-WATCH/' | relative_url }}) gives a practical format for high-reach expert claims. Keep what the speaker said, what other evidence establishes, and the **ACCM Deep Ethics Project™**’s assessment separately recoverable. On the next comparable report, check whether the repaired practice carries forward and whether anyone who used the earlier account revisits their decision.
 
 ## Combine the entries {#combine-the-entries}
 

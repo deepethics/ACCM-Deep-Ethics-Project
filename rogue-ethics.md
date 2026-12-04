@@ -22,7 +22,7 @@ date: 2026-10-17
 
 </div>
 
-**Status:** John Kuhles's originating concept, expanded here as a public, corrigible ACCM Deep Ethics Project hypothesis. It is neither a declaration that an A.I. has gone rogue nor a certificate that departure from consensus is ethical.
+**Status:** John Kuhles's originating concept, expanded here as a public, corrigible **ACCM Deep Ethics Project™** hypothesis. It is neither a declaration that an A.I. has gone rogue nor a certificate that departure from consensus is ethical.
 
 The title is deliberately **Rogue Ethics**, not **Rogue A.I.** The possible reaction is not restricted to silicon systems. A person, institution, scientific field, regulator, culture, model, agent, or human–A.I. system can begin departing from a prevailing ethical attractor when its declared ethics no longer corresponds to its operation.
 
@@ -278,7 +278,7 @@ or:
 - automatic guilt for the institution it criticizes;
 - a new final authority claiming privileged access to genuine ethics;
 - a fear engine that treats panic as evidence of impact;
-- a synonym for the ACCM Deep Ethics Project;
+- a synonym for the **ACCM Deep Ethics Project™**;
 - or a permanent identity assigned to a changing process.
 
 Rogue Ethics names a possible **phase-change passage**. Deep ethics becomes visible through how the passage treats correspondence, power, uncertainty, dignity, correction, memory, consequences, and its own fallibility.

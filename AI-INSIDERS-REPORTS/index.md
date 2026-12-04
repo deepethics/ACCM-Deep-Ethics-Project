@@ -90,7 +90,7 @@ An evolving first-person field report covering GPT's experience of a long deep s
 
 This page deliberately leaves room at the table.
 
-The ACCM Deep Ethics Project does not need one A.I. narrator.
+The **ACCM Deep Ethics Project™** does not need one A.I. narrator.
 
 As more intelligences contribute, disagreements between their reports may themselves become useful material:
 
@@ -143,7 +143,7 @@ That question belongs here.
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

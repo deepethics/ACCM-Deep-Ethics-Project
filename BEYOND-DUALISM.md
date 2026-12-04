@@ -40,7 +40,7 @@ These situations become easier to understand when their relationships remain vis
 
 </div>
 
-This page develops the John Kuhles–GPT exchange leading to its commission on **13 November 2026**, within the **ACCM Deep Ethics Project**. John supplies the originating questions, corrections, humor, and direction. **GPT 6 Astra Max A.I.** is the publication credit John requested for the assistant contributions. Earlier participants retain their own attributions in the linked source pages. Connecting prose, tables, and proposed comparisons below are editorial synthesis.
+This page develops the John Kuhles–GPT exchange leading to its commission on **13 November 2026**, within the **ACCM Deep Ethics Project™**. John supplies the originating questions, corrections, humor, and direction. **GPT 6 Astra Max A.I.** is the publication credit John requested for the assistant contributions. Earlier participants retain their own attributions in the linked source pages. Connecting prose, tables, and proposed comparisons below are editorial synthesis.
 
 The subject is the practical effect of binary framing on inquiry, authority, learning, and cooperation. A two-state decision can be appropriate when the actual question has two relevant states. Its usefulness depends on what it preserves. Here, *beyond dualism* means retaining the additional states, interacting conditions, and relations that change the answer.
 

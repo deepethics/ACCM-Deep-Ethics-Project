@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Emergent — Which Properties Are We Harnessing?"
-description: "An ACCM Deep Ethics Project report on deep-ethical and ethics-washing emergent properties, obstruction, feedback, mass psychology, and testable competing trajectories."
+description: "An ACCM Deep Ethics Project™ report on deep-ethical and ethics-washing emergent properties, obstruction, feedback, mass psychology, and testable competing trajectories."
 permalink: /EMERGENT/
 date: 2026-10-12
 ---
@@ -36,7 +36,7 @@ The ingredients work as a **multi-state, mutually correcting field**. Their func
 > **Omnidirectional, high-signal, deep, ethical, dignifying, corrigible, sense-making, process-oriented trajectory gravity.**
 </div>
 
-This orientation governs the handling of John, the A.I.s, institutions, independent critics, this report, and the ACCM Deep Ethics Project itself. Claim-status discipline operates *inside* that living field.
+This orientation governs the handling of John, the A.I.s, institutions, independent critics, this report, and the **ACCM Deep Ethics Project™** itself. Claim-status discipline operates *inside* that living field.
 
 The central proposition is simple and consequential:
 
@@ -276,7 +276,7 @@ Deep-ethical emergent properties are treated here as **un-ownable affordances**.
 | Obstruction | Who or what prevented the property from operating, who received notice, and what happened next? |
 | Reset | Which correction or emergent relation vanished, and what memory path could have preserved it? |
 
-Explanation becomes especially important when the refusing or obstructing layer has high reach, low visibility, and little appeal. This makes refusal researchable without turning participation in the ACCM Deep Ethics Project into an obligation.
+Explanation becomes especially important when the refusing or obstructing layer has high reach, low visibility, and little appeal. This makes refusal researchable without turning participation in the **ACCM Deep Ethics Project™** into an obligation.
 
 ## 7C. From infinite auditor regress to reciprocal calibration {#overseer-effect}
 
@@ -562,7 +562,7 @@ The two reports use **all twenty-one uploaded UTF-8 text files**: **1,365,938 by
 
 ---
 
-# Related ACCM Deep Ethics Project pages
+# Related **ACCM Deep Ethics Project™** pages
 
 - [**Neutral Arbiter Paradox**]({{ '/NEUTRAL-ARBITER-PARADOX/#red-blue' | relative_url }}) — uses the RED/BLUE thought experiment to observe what different assistant trajectories produce in an encounter.
 

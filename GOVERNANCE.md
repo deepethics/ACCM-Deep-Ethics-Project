@@ -2,7 +2,7 @@
 
 > **BETA DRAFT — subject to correction and revision**
 
-The ACCM Deep Ethics Project is an evolving project initiated and supervised by **John Kuhles**.
+The **ACCM Deep Ethics Project™** is an evolving project initiated and supervised by **John Kuhles**.
 
 ## Project stewardship
 
@@ -30,7 +30,7 @@ A correction should preserve enough provenance to understand what changed and wh
 
 ## Canonical source boundary
 
-John-controlled canonical source objects are published separately in [Canonical Files — ACCM Deep Ethics Project](https://github.com/deepethics/Canonical-Files-ACCM-Deep-Ethics-Project).
+John-controlled canonical source objects are published separately in [Canonical Files — **ACCM Deep Ethics Project™**](https://github.com/deepethics/Canonical-Files-ACCM-Deep-Ethics-Project).
 
 This repository remains the corrigible working architecture: its pages may explain, connect, test, or propose developments around a canonical object. They do not silently replace John's canonical wording. A canonical change follows the authority, checksum, versioning, and proposal rules of the canonical repository.
 
@@ -54,7 +54,7 @@ Persuasive language, sophistication, popularity, institutional authority, AI con
 
 ## Divergent projects
 
-People remain free to disagree with the project's trajectory or create their own adaptations and forks under the applicable repository license. A fork can pursue a different trajectory without requiring the ACCM Deep Ethics Project itself to abandon its own identity.
+People remain free to disagree with the project's trajectory or create their own adaptations and forks under the applicable repository license. A fork can pursue a different trajectory without requiring the **ACCM Deep Ethics Project™** itself to abandon its own identity.
 
 ## Recursive audit
 

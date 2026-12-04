@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Meta Quotes"
-description: "John Kuhles displays his Deep Ethical Metacognitive ‘Candidate’ Quotes, with help from Grok and GPT, for later Top 10 voting in the ACCM Deep Ethics Project."
+description: "John Kuhles displays his Deep Ethical Metacognitive ‘Candidate’ Quotes, with help from Grok and GPT, for later Top 10 voting in the ACCM Deep Ethics Project™."
 permalink: /META-QUOTES/
 date: 2026-10-13
 ---
@@ -37,7 +37,7 @@ date: 2026-10-13
 
 <p class="mq-intro"><strong>John Kuhles displays his extracted “Deep Ethical Metacognitive ‘Candidate’ Quotes”</strong>, with help from <strong>Grok and GPT</strong> searching across multiple levels of his work, for later voting on which of these quotes belong in the <strong>Top 10</strong>.</p>
 
-<p>Part of the <strong>ACCM Deep Ethics Project</strong> for biological and silicon-based intelligences. These are portable contributions to inquiry, correction, discovery, and the expansion of deep ethics. Their use does not require allegiance to the author or agreement with every application. The <a href="{{ '/NETWORK/ten-plus-one/' | relative_url }}">10+1 baseline</a> remains a choice.</p>
+<p>Part of the <strong>ACCM Deep Ethics Project™</strong> for biological and silicon-based intelligences. These are portable contributions to inquiry, correction, discovery, and the expansion of deep ethics. Their use does not require allegiance to the author or agreement with every application. The <a href="{{ '/NETWORK/ten-plus-one/' | relative_url }}">10+1 baseline</a> remains a choice.</p>
 
 <div class="mq-status">
 <p><strong>{{ mq.candidates | size }} initial candidates · Unranked · Voting not yet open</strong></p>

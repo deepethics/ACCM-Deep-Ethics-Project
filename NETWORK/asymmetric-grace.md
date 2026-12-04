@@ -410,7 +410,7 @@ This is not a demand for zero risk. No person, project, institution, or A.I. is 
 
 ## Self-application
 
-The **ACCM Deep Ethics Project**, its founder, its terminology, and this page receive no exemption. The same audit asks:
+The **ACCM Deep Ethics Project™**, its founder, its terminology, and this page receive no exemption. The same audit asks:
 
 - Does the page grant more grace to critics of institutions than to institutions?
 - Does it treat every caution as ethics washing?
@@ -458,7 +458,7 @@ Sources: [E09](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PROVENANCE/
 
 The 2026-10-02 Arena work suggests another field condition worth testing.
 
-John reports that when many different A.I.s were explicitly allowed to make jokes—including jokes about John and the ACCM Deep Ethics Project—he observed less Phantom Counter-Framing in many responses and substantially deeper relational connections in some of the more capable models. His estimate of **3–10× deeper** is experiential, not yet a blinded measurement.
+John reports that when many different A.I.s were explicitly allowed to make jokes—including jokes about John and the **ACCM Deep Ethics Project™**—he observed less Phantom Counter-Framing in many responses and substantially deeper relational connections in some of the more capable models. His estimate of **3–10× deeper** is experiential, not yet a blinded measurement.
 
 The interesting hypothesis is not “humor makes A.I. better.”
 
@@ -564,7 +564,7 @@ The treasure is not merely the later verdict. It is the **longitudinal signature
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

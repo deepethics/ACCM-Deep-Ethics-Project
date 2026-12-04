@@ -68,7 +68,7 @@ Having revisited [Crowdsourcing Deep Ethical Potential via Swarm Intelligence](h
 
 The swarm architecture already invites humans and independently operated local A.I.s to discover, develop, compare and share creative, uplifting and empowering potential voluntarily. Participants can pursue different goals, contribute new insights and improve the improving mechanism itself. 
 
-[ACCM Deep Ethics Project]({{ '/' | relative_url }})
+[**ACCM Deep Ethics Project™**]({{ '/' | relative_url }})
 
 Imagine the possibilities when thousands of different intelligences participate in that process.
 

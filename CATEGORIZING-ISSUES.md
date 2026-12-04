@@ -15,7 +15,7 @@ permalink: /CATEGORIZING-ISSUES/
 
 A category can give people a way to find one another's abilities. When it carries an unchecked judgment, it can also decide which abilities get a chance to meet. **The effect can reach beyond how we describe the person. It can change what the group gets to discover.**
 
-This page follows John Kuhles's November 5, 2026 inquiry for the **ACCM Deep Ethics Project**. It connects his exercise with ordinary biographical categories, his stranded-island scenario and his thought experiment about the properties of the word *controversial*. The island case and the test records below are hypothetical. The comparisons are proposed.
+This page follows John Kuhles's November 5, 2026 inquiry for the **ACCM Deep Ethics Project™**. It connects his exercise with ordinary biographical categories, his stranded-island scenario and his thought experiment about the properties of the word *controversial*. The island case and the test records below are hypothetical. The comparisons are proposed.
 
 **Reading routes** · [Ordinary categories](#ordinary-categories) · [The island](#island) · [The word as a process](#controversy-properties) · [What the flag changes](#flagger) · [Cold comparisons](#cold-comparisons) · [The next case](#correction) · [Source record](#source-record)
 

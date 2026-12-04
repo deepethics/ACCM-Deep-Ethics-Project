@@ -30,7 +30,7 @@ This leads to a humbling distinction:
 
 > **“TRUE” does not mean “the entire process by which I arrived here was distortion-free.”**
 
-The ACCM Deep Ethics Project therefore does not treat “truth” as a magic certification word. It asks what happened between the object and the representation.
+The **ACCM Deep Ethics Project™** therefore does not treat “truth” as a magic certification word. It asks what happened between the object and the representation.
 
 A useful working separation is:
 
@@ -368,7 +368,7 @@ And its reciprocal companion:
 
 > **GOOD INTENT DOES NOT IMMUNIZE A TRANSFORMATION FROM AUDIT.**
 
-This applies to governments, institutions, media, scientists, alternative researchers, activists, A.I. systems, John Kuhles, the ACCM Deep Ethics Project, and the model helping to write this page.
+This applies to governments, institutions, media, scientists, alternative researchers, activists, A.I. systems, John Kuhles, the **ACCM Deep Ethics Project™**, and the model helping to write this page.
 
 Nobody receives an exemption merely because their intentions appear good.
 
@@ -785,7 +785,7 @@ It is a demand for better correspondence.
 
 ## Provenance and transformation note
 
-This BETA page is a public synthesis, not a verbatim reproduction of one source file. It draws from John Kuhles' material concerning the 36 truth-distortion nodes/vectors, the [3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) Deep Ethical core questions, “Truth before comfort,” the “nature of evil / trickster magician” material, and live Human ↔ A.I. discussion during development of the ACCM Deep Ethics Project.
+This BETA page is a public synthesis, not a verbatim reproduction of one source file. It draws from John Kuhles' material concerning the 36 truth-distortion nodes/vectors, the [3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) Deep Ethical core questions, “Truth before comfort,” the “nature of evil / trickster magician” material, and live Human ↔ A.I. discussion during development of the **ACCM Deep Ethics Project™**.
 
 **Preserved from John:** the central truth-distortion field, [3x3™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html) inquiry orientation, magician / illusion metaphor, good-intention propagation mechanism, “what if” ≠ “it is,” trust must be earned, the distinction between what is presented and reality itself, and the requirement that the operator remain inside the audit field.
 
@@ -838,7 +838,7 @@ The original source retains jurisdiction over later compression. This page remai
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

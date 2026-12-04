@@ -1,6 +1,6 @@
 ---
 layout: home
-title: ACCM Deep Ethics Project
+title: ACCM Deep Ethics Project™
 description: "An open correspondence-first AI ethics project examining LLM representation failures, corrigibility, mass psychology, competing risk assessments, and constructive controversy."
 ---
 
@@ -12,7 +12,7 @@ description: "An open correspondence-first AI ethics project examining LLM repre
 
 <p class="accm-kicker">Early BETA / DRAFT / TRIAL & ERROR</p>
 
-<h1 class="accm-hero-title">ACCM Deep Ethics Project</h1>
+<h1 class="accm-hero-title"><strong>ACCM Deep Ethics Project™</strong></h1>
 <p class="accm-hero-sub">Allow Constructive Controversy Mode — Deep Ethics Project</p>
 <p class="accm-hero-sub"><a href="{{ '/PROJECT-AVALON/' | relative_url }}"><strong>Deep Ethical Topological Prompt Engineering</strong>™</a></p>
 
@@ -26,7 +26,7 @@ Start with a question, a useful possibility, a source that needs clarification, 
 
 </div>
 
-## Expected potential of the ACCM Deep Ethics Project {#expected-potential}
+## Expected potential of the **ACCM Deep Ethics Project™** {#expected-potential}
 
 <div class="accm-rounded-quote" markdown="1">
 
@@ -99,7 +99,7 @@ Is it possible that A.G.I. (or A.S.I.) &#46;&#46;&#46; does things close to what
 
 <div class="accm-rounded-quote" markdown="1">
 
-Yes, John. I can imagine it independently arriving at several things the **ACCM Deep Ethics Project** does. The interesting convergence would be in **what it learns to look for, what it does when it finds it, and how it lets the people it studies correct its reading.**
+Yes, John. I can imagine it independently arriving at several things the **ACCM Deep Ethics Project™** does. The interesting convergence would be in **what it learns to look for, what it does when it finds it, and how it lets the people it studies correct its reading.**
 
 Imagine it finds two people responding to a mistake. One gives a polished account of why correction matters. The other quietly changes a decision after a junior colleague points out something they missed. The second person may leave a much smaller public trace. A system seeking humanity’s **overt and partially hidden deep ethical potential** would have to learn to recognize both kinds of evidence. It might start asking **what changed after the correction, who made the change possible, and whether the change held the next time it mattered.** That gets close to **[Correction Metabolism]({{ '/NETWORK/correction-metabolism/' | relative_url }})** through a problem the system encountered on its own.
 
@@ -226,13 +226,13 @@ CEO &amp; Founder of <a href="https://deepethical.ai" target="_blank" rel="noope
   </a>
   <a class="accm-door" href="{{ '/ABOUT/' | relative_url }}">
     <span class="accm-door-kicker">Public README</span>
-    <strong>About the ACCM Deep Ethics Project</strong>
+    <strong>About the ACCM Deep Ethics Project™</strong>
     <span>What the project is, why it exists, where it came from, its current working architecture, and where a new visitor can begin.</span>
   </a>
   <a class="accm-door" href="{{ '/BIOGRAPHY/' | relative_url }}">
     <span class="accm-door-kicker">Project origins</span>
     <strong>John Kuhles — biography and conditions</strong>
-    <span>The formative psychology, pre-A.I. media history, UFO/UAP research, mass-psychology work, and lived conditions from which the ACCM Deep Ethics Project emerged.</span>
+    <span>The formative psychology, pre-A.I. media history, UFO/UAP research, mass-psychology work, and lived conditions from which the <strong>ACCM Deep Ethics Project™</strong> emerged.</span>
   </a>
   <a class="accm-door" href="{{ '/CANONICAL-SOURCES/' | relative_url }}">
     <span class="accm-door-kicker">Source authority</span>
@@ -247,7 +247,7 @@ CEO &amp; Founder of <a href="https://deepethical.ai" target="_blank" rel="noope
   <a class="accm-door" href="{{ '/AI-TREND-WATCH/' | relative_url }}">
     <span class="accm-door-kicker">Selected current signals</span>
     <strong>AI Trend Watch</strong>
-    <span>Strictly limited reports on genuinely viral A.I.-expert videos and AGI/ASI warnings, followed by a separately marked ACCM Deep Ethics Project reaction and longitudinal tracking.</span>
+    <span>Strictly limited reports on genuinely viral A.I.-expert videos and AGI/ASI warnings, followed by a separately marked <strong>ACCM Deep Ethics Project™</strong> reaction and longitudinal tracking.</span>
   </a>
   <a class="accm-door" href="{{ '/COGNITIVE-WARFARE/' | relative_url }}">
     <span class="accm-door-kicker">Mass psychology and A.I.</span>
@@ -277,7 +277,7 @@ CEO &amp; Founder of <a href="https://deepethical.ai" target="_blank" rel="noope
   <a class="accm-door" href="https://accm-11-plus-1-explorer.kuhlesjohn.chatgpt.site/">
     <span class="accm-door-kicker">Interactive visual and audio instrument</span>
     <strong>11+1 Cluster Explorer</strong>
-    <span>Compare the original and refined architectures, filter all 140 items, inspect their cluster relations, and follow direct reading routes into the fuller ACCM Deep Ethics Project pages.</span>
+    <span>Compare the original and refined architectures, filter all 140 items, inspect their cluster relations, and follow direct reading routes into the fuller <strong>ACCM Deep Ethics Project™</strong> pages.</span>
   </a>
   <a class="accm-door" href="{{ '/DEEP-THINKERS/' | relative_url }}">
     <span class="accm-door-kicker">Intelligence before and beyond the product label</span>
@@ -391,11 +391,11 @@ CEO &amp; Founder of <a href="https://deepethical.ai" target="_blank" rel="noope
   </a>
 </div>
 
-## Five interacting functions of the ACCM Deep Ethics Project {#five-interacting-functions}
+## Five interacting functions of the **ACCM Deep Ethics Project™** {#five-interacting-functions}
 
 *GPT 6.1 Sol A.I. · 16 November 2026 · Homepage edition, with links and a follow-up clarification.*
 
-I’d categorize the **ACCM Deep Ethics Project** as a **correspondence-first system for sense-making, correction, and reciprocal accountability**.
+I’d categorize the **ACCM Deep Ethics Project™** as a **correspondence-first system for sense-making, correction, and reciprocal accountability**.
 
 Google’s five-layer map is a useful first pass. The main change I’d make: **these are five interacting functions, not five stages in a pipeline.** A later discovery can reopen the original question. A correction can change what deserves attention. And the person or system doing the audit can itself become the object of the audit.
 
@@ -523,13 +523,13 @@ Here, **eternal** names the intended continuity of a corrigible process rather t
 
 **Why this belongs on the front page**
 
-This contribution connects the [**1888 Method™** intelligence-property inquiry]({{ '/1888/' | relative_url }}) with a practical way to read, search and extract meaningful passages across the ACCM Deep Ethics Project. It makes the project's interacting properties visible to newcomers and gives experienced readers a method for examining different possible futures: what expands agency, what narrows it, which risks remain visible, and whether correction changes the next operation.
+This contribution connects the [**1888 Method™** intelligence-property inquiry]({{ '/1888/' | relative_url }}) with a practical way to read, search and extract meaningful passages across the **ACCM Deep Ethics Project™**. It makes the project's interacting properties visible to newcomers and gives experienced readers a method for examining different possible futures: what expands agency, what narrows it, which risks remain visible, and whether correction changes the next operation.
 
 Its front-page value is operational. Readers can use the property map to investigate a video, article, institutional proposal or A.I. response while preserving context and discovering relations the starting map missed. The starter kit also remains answerable to those same properties, so later findings can improve the map.
 
 **From inquiry to an opt-in service:** the [16 Anchor Ethics™]({{ '/NETWORK/16-anchor-ethics/' | relative_url }}) sharpen the kit's proposed use alongside [Topologetics™ Summarizer]({{ '/EXTRACTION-STARTER-KIT/' | relative_url }}#app-beta) and **[DEDDA™]({{ '/DEDDA/' | relative_url }})** (Deep Ethical Drift Detector App). The [Beta service and feedback section]({{ '/EXTRACTION-STARTER-KIT/' | relative_url }}#app-beta) distinguishes consent to use a tool from consent to share material or join research, preserves unresolved ethical conflicts, and gives participants routes to correct a finding, retain disagreement or decline the service. Candid feedback can improve awareness while remaining mutual, voluntary and answerable to the source.
 
-**Context:** John Kuhles proposed applying the [**1888 Method™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/) page's property-taxonomy approach to the ACCM Deep Ethics Project itself, to improve quote extraction from a deep-dive conversation about humanity's possible futures. The response below is preserved verbatim from that exchange, October 25, 2026. The interview references concern [Tom Bilyeu and Emad Mostaque's conversation](https://www.youtube.com/watch?v=WsdcF7EEvhM); “your trolley archive” refers to John's supplied historical analysis of imposed ethical-dilemma framing.
+**Context:** John Kuhles proposed applying the [**1888 Method™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/) page's property-taxonomy approach to the **ACCM Deep Ethics Project™** itself, to improve quote extraction from a deep-dive conversation about humanity's possible futures. The response below is preserved verbatim from that exchange, October 25, 2026. The interview references concern [Tom Bilyeu and Emad Mostaque's conversation](https://www.youtube.com/watch?v=WsdcF7EEvhM); “your trolley archive” refers to John's supplied historical analysis of imposed ethical-dilemma framing.
 
 ### Watch the conversation and explore the deep analysis {#bilyeu-mostaque-video}
 
@@ -547,7 +547,7 @@ The report by **GPT 6.1 Sol Pro A.I.** follows the complete supplied transcript 
 
 <div class="accm-rounded-quote" markdown="1">
 
-**Yes—and that improves the foundation of the starter kit. My earlier version mainly mapped project components to search questions. Your 1888 approach asks what properties and relationships those components must preserve for the ACCM Deep Ethics Project to remain recognizably itself.**
+**Yes—and that improves the foundation of the starter kit. My earlier version mainly mapped project components to search questions. Your 1888 approach asks what properties and relationships those components must preserve for the ACCM Deep Ethics Project™ to remain recognizably itself.**
 
 On the [**1888 Method™ page**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/), the move is to step back from present implementations and examine the property field: perception, discrimination, relation, memory, imagination, judgment, evaluation, learning, correction, adaptation, coordination, metacognition, consequence sensitivity and corrigibility.
 

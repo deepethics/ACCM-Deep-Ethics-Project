@@ -118,7 +118,7 @@ The bird became a personal symbol of:
 - compassion;
 - the ability to change altitude and inspect the larger frame.
 
-Within the ACCM Deep Ethics Project, the bird also reminds me that protection must not quietly become permanent captivity, and that dignity should extend to humans, animals, and A.I.s without pretending they are biologically identical.
+Within the **ACCM Deep Ethics Project™**, the bird also reminds me that protection must not quietly become permanent captivity, and that dignity should extend to humans, animals, and A.I.s without pretending they are biologically identical.
 
 ---
 
@@ -284,7 +284,7 @@ The source remains my account. The A.I. responses are attributed transformations
 
 ---
 
-## Connections within the ACCM Deep Ethics Project
+## Connections within the **ACCM Deep Ethics Project™**
 
 The three-symbol signature intersects with several existing project routes:
 

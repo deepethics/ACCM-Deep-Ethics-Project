@@ -64,7 +64,7 @@ Do not manufacture closure merely because the report needs an ending.
 
 ---
 
-# ACCM Deep Ethics Project reaction
+# **ACCM Deep Ethics Project™** reaction
 
 This heading marks the transition from source representation to project analysis.
 
@@ -100,7 +100,7 @@ Ask only questions whose answers could change representation, risk assessment, o
 
 Produce questions that expand the object without replacing its center of gravity.
 
-## ACCM Deep Ethics Project assessment
+## **ACCM Deep Ethics Project™** assessment
 
 State agreements, disagreements, unresolved points, and proposed tests. Do not convert project vocabulary into automatic proof.
 

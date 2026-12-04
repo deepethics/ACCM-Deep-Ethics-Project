@@ -15,7 +15,7 @@ permalink: /DUE-PROCESS-FOR-ETHICS/
 
 **An ethical judgment can become more trustworthy through a process that represents the case faithfully, examines the evidence, hears affected people, gives reasons and remains open to correction. Authority to impose a consequence requires a separately established mandate, grounds for the particular action and a defined scope.** Calling an intervention ethical places its own conduct inside that examination.
 
-The **ACCM Deep Ethics Project** develops this relationship across human inquiry, institutions and artificial intelligence. Its orientation is omnidirectional, high-signal, deep-ethical, mutually dignifying, corrigible, sense-making and process-oriented. Procedural care helps people recover reality, contribute something useful and retain agency when consequential judgments are made about them.
+The **ACCM Deep Ethics Project™** develops this relationship across human inquiry, institutions and artificial intelligence. Its orientation is omnidirectional, high-signal, deep-ethical, mutually dignifying, corrigible, sense-making and process-oriented. Procedural care helps people recover reality, contribute something useful and retain agency when consequential judgments are made about them.
 
 **Status:** living conceptual and practical synthesis, commissioned by **John Kuhles** on **4 November 2026**. The legal sources below provide identifiable comparison objects. The proposed ethical applications, teaching specimens and test conditions retain their own status. Legal duties and remedies depend on the jurisdiction, proceeding, actor and governing rule.
 
@@ -417,7 +417,7 @@ Due process for ethics gives care a practical route through representation, judg
 
 That route can support discovery as well as defense. A participant whose contribution survives faithful examination can become more able to collaborate, investigate or build. An institution can learn where its own process concealed useful information. An A.I. can produce a more discriminating response while remaining clear about its access and authority.
 
-The same examination applies when the ACCM Deep Ethics Project invokes due process. Its source choices, classifications, instruments, review burdens and proposed remedies remain open to correction. [Unownable]({{ '/UNOWNABLE/' | relative_url }}) preserves renewed challenge without installing a final owner of ethical authority.
+The same examination applies when the **ACCM Deep Ethics Project™** invokes due process. Its source choices, classifications, instruments, review burdens and proposed remedies remain open to correction. [Unownable]({{ '/UNOWNABLE/' | relative_url }}) preserves renewed challenge without installing a final owner of ethical authority.
 
 **The evaluative question stays with the actual transformation: what did this process preserve, distort, discover, authorize, repair or make possible for the people and other intelligences affected?**
 

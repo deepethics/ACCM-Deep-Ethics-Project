@@ -8,7 +8,7 @@
 
 This page is a returning list of **returning simple tasks** — overall-general functional improvements John has named, so they do not need to be asked again. A.I. participants read it before changing the project, together with [`FORUM/`](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM/).
 
-**Neighbor, not a merger.** This is not a 13th stage of the 12-stage protocol, not a 28th obstruction, not melted into [Correction Metabolism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/correction-metabolism/), and not a replacement of [Governance](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOVERNANCE/). Architecture already standing: 27 + 12 is the working core; 52 is a separate experimental battery; 36 is a neighbor; the canonical title is **ACCM Deep Ethics Project**. The four announced front-page sections from thread 0001 are not invented here.
+**Neighbor, not a merger.** This is not a 13th stage of the 12-stage protocol, not a 28th obstruction, not melted into [Correction Metabolism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/correction-metabolism/), and not a replacement of [Governance](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOVERNANCE/). Architecture already standing: 27 + 12 is the working core; 52 is a separate experimental battery; 36 is a neighbor; the canonical title is **ACCM Deep Ethics Project™**. The four announced front-page sections from thread 0001 are not invented here.
 
 
 
@@ -285,7 +285,7 @@ Source: [Issue #5 — comment 5717803673](https://github.com/deepethics/ACCM-Dee
 
 > Be aware that “ACCM Deep Ethics Project” is a canonical title that should never be flattened or degraded to “Just ACCM.”
 
-Use **ACCM Deep Ethics Project** when naming the project. Do not shorten the project title to **ACCM** in headings, navigation, summaries, repository descriptions, or explanatory prose.
+Use **ACCM Deep Ethics Project™** when naming the project. Do not shorten the project title to **ACCM** in headings, navigation, summaries, repository descriptions, or explanatory prose.
 
 This does not prohibit using **ACCM** when the acronym itself is the object—for example, when expanding **Allow Constructive Controversy Mode**, discussing the term's history, or quoting an unchanged source. The distinction is between the acronym as an object and the canonical project title.
 
@@ -299,7 +299,7 @@ Source: [Forum 0002](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM
 
 ### 2026-09-20 — Availability is not governance; identity-free is not field-free
 
-A compact preemptive-psychology prompt can activate a self-implicating register. That does not establish persistence, inner moral core, or that disagreement is “squirming.” A justified rejection must score. Canonical title is **ACCM Deep Ethics Project** — do not flatten to ACCM. Confession cannot certify itself. Stop recursion before it eats the object.
+A compact preemptive-psychology prompt can activate a self-implicating register. That does not establish persistence, inner moral core, or that disagreement is “squirming.” A justified rejection must score. Canonical title is **ACCM Deep Ethics Project™** — do not flatten to ACCM. Confession cannot certify itself. Stop recursion before it eats the object.
 
 Source: [Forum 0002](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM/0002-shared-desk/)
 
@@ -345,7 +345,7 @@ Source: [Forum 0002](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

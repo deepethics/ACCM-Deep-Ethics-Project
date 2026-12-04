@@ -262,7 +262,7 @@ John distinguishes constructive [1888 Method™](https://deepethics.github.io/AC
 
 **The freedom to question reality must include the freedom to question the framework through which someone offers to reveal reality to you.**
 
-That includes Morpheus, the Matrix, its filmmakers, institutional authorities, A.I. developers, the ACCM Deep Ethics Project and our own interpretations.
+That includes Morpheus, the Matrix, its filmmakers, institutional authorities, A.I. developers, the **ACCM Deep Ethics Project™** and our own interpretations.
 
 The 10+1 travels with you wherever you go.
 

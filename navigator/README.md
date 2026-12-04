@@ -1,6 +1,6 @@
-# ACCM Deep Ethics Project · Field Navigator
+# **ACCM Deep Ethics Project™** · Field Navigator
 
-A lightweight, responsive, static companion to the canonical **ACCM Deep Ethics Project** website. The public title is intentionally preserved in full; it is never shortened to “ACCM”.
+A lightweight, responsive, static companion to the canonical **ACCM Deep Ethics Project™** website. The public title is intentionally preserved in full; it is never shortened to “ACCM”.
 
 This comparison preview preserves the design, search behavior, artwork and page-index snapshot supplied by the Agent of Arena.ai. The publication pass labels the preview and isolates its offline cache from other apps. The canonical project remains the source of truth.
 
@@ -33,4 +33,4 @@ Upload the contents of this folder to any static web host (GitHub Pages, Netlify
 
 ## Attribution and scope
 
-Project text and destinations are linked back to the [official ACCM Deep Ethics Project](https://deepethics.github.io/ACCM-Deep-Ethics-Project/). Artwork and the founder portrait were supplied by John Kuhles for this request. This navigator is a navigation aid, not an alternative source, score, or final partition of the project.
+Project text and destinations are linked back to the [official **ACCM Deep Ethics Project™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/). Artwork and the founder portrait were supplied by John Kuhles for this request. This navigator is a navigation aid, not an alternative source, score, or final partition of the project.

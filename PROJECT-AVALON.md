@@ -16,7 +16,7 @@ date: 2026-10-29
 
 **Deep Ethical Topological Prompt Engineering™ — from a long controversial archive to an inspectable field of useful inquiry.**
 
-This page records a new practical stage of the **ACCM Deep Ethics Project**. John Kuhles directed a sustained human–A.I. investigation of a long Project Avalon Forum thread, corrected the allocation of attention when flaw-finding displaced useful contributions, and helped turn the archive into a source-linked inventory, overlapping clusters and continuing inquiry pathways. He then returned substantial portions of the work to the originating forum.
+This page records a new practical stage of the **ACCM Deep Ethics Project™**. John Kuhles directed a sustained human–A.I. investigation of a long Project Avalon Forum thread, corrected the allocation of attention when flaw-finding displaced useful contributions, and helped turn the archive into a source-linked inventory, overlapping clusters and continuing inquiry pathways. He then returned substantial portions of the work to the originating forum.
 
 **Completed worked application:** 164 pages, 3,277 posts, 336 editorial investigation topics and 32 overlapping clusters in the retrieved health-thread edition. **Developing next stage:** transfer to further subjects, comparison with other approaches, participant feedback and practical follow-through. Each stage has a different observable result.
 

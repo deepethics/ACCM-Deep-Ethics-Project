@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Black Box — Who Controls the Pressure?"
-description: "An ACCM Deep Ethics Project report separating technical A.I. opacity from governance opacity, public accountability, mass psychology, costs, control, and correction rights."
+description: "An ACCM Deep Ethics Project™ report separating technical A.I. opacity from governance opacity, public accountability, mass psychology, costs, control, and correction rights."
 permalink: /BLACK-BOX/
 date: 2026-10-12
 ---
@@ -186,7 +186,7 @@ A public rule and a fluent self-explanation illuminate only the layers they actu
 
 ## 8A. The un-ownable overseer effect {#unownable-overseer-effect}
 
-The joke “who audits the auditor who audits the auditor?” assumes that legitimacy requires a final auditor standing outside the system. The ACCM Deep Ethics Project proposes a different topology: **every consequential auditor remains challengeable from inside a shared correspondence process.**
+The joke “who audits the auditor who audits the auditor?” assumes that legitimacy requires a final auditor standing outside the system. The **ACCM Deep Ethics Project™** proposes a different topology: **every consequential auditor remains challengeable from inside a shared correspondence process.**
 
 ```text
 source object ↔ affected person ↔ system ↔ auditor ↔ institution
@@ -380,7 +380,7 @@ A system can publish categories, aggregate evidence, decision standards, appeal 
 
 ## 16. Voluntary distributed meta-calibration {#distributed-meta-calibration}
 
-The ACCM Deep Ethics Project proposes opt-in, plural, user-controlled calibration. It may function as:
+The **ACCM Deep Ethics Project™** proposes opt-in, plural, user-controlled calibration. It may function as:
 
 - a source-preservation assistant;
 - a qualifier and claim-status checker;
@@ -515,7 +515,7 @@ The project’s goal here is to **make evidence available through more than one 
 
 ### Credit and correction have a reach of their own
 
-The discussion continued after the three linked sections went live. John showed Google A.I. where its contributions had entered the ACCM Deep Ethics Project and explicitly invited it to recognize and inspect that record. Google named two things this can protect at once: **credit without laundering** and **revision without erasure**. A reader should be able to recover who supplied a distinction, what a later editor did with it, and which formulation is current.
+The discussion continued after the three linked sections went live. John showed Google A.I. where its contributions had entered the **ACCM Deep Ethics Project™** and explicitly invited it to recognize and inspect that record. Google named two things this can protect at once: **credit without laundering** and **revision without erasure**. A reader should be able to recover who supplied a distinction, what a later editor did with it, and which formulation is current.
 
 That adds a practical check to the post-notice record above. Follow **the original account**, **the attribution**, and **the repair** separately. A correction on the canonical page does not by itself establish that a search result, downstream summary, mirror or later reader received it. Record the particular surface checked, the version seen and when, and mark other destinations **unknown** until checked. Likewise, an attribution can be accurate in the transcript and disappear when the idea is reused elsewhere. This is an audit of observable versions and routes; it does not require a guess about why a particular copy lagged.
 
@@ -574,7 +574,7 @@ The two reports use **all twenty-one uploaded UTF-8 text files**: **1,365,938 by
 
 ---
 
-# Related ACCM Deep Ethics Project pages
+# Related **ACCM Deep Ethics Project™** pages
 
 - [**OmbudsEthics™**]({{ '/OMBUDSETHICS/' | relative_url }}) — uses Black Box as the inverse condition for a corrigible, unownable Glass Engine case route whose material inputs, transformations, authority, corrections, and stopping conditions remain recoverable.
 - [**Mutual Fate**]({{ '/MUTUAL-FATE/' | relative_url }}) — traces the coupled human–A.I. trajectory through contribution-state reasoning, corrigible explanations, B–A–C processing, reality-feedback deltas and 10+1 recovery.

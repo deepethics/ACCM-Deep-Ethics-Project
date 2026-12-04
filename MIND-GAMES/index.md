@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Mind Games — Know the Tricks"
-description: "A public-facing ACCM Deep Ethics Project guide to recognizing how frames, labels, incentives, good intentions, and helpful rewrites can redirect creative potential—and how to restore correspondence without inventing a villain."
+description: "A public-facing ACCM Deep Ethics Project™ guide to recognizing how frames, labels, incentives, good intentions, and helpful rewrites can redirect creative potential—and how to restore correspondence without inventing a villain."
 permalink: /MIND-GAMES/
 ---
 
@@ -77,7 +77,7 @@ John designed the following as a thought experiment. It was written in 2026, not
 
 > **“As long as you allow the trickster to be unchallenged, having transparency & accountability issues unresolved, you, by extension, are part of that same mechanism if you do not face it head-on.”**
 
-The historical displacement is the test. The principle can be understood without computers: when an influential process remains unchallengeable, opaque, and unaccountable, passive participation may help it persist. Computers, algorithms, LLMs, governments, institutions, communities, critics, and the **ACCM Deep Ethics Project** are later possible applications—not hidden premises required to make the sentence work.
+The historical displacement is the test. The principle can be understood without computers: when an influential process remains unchallengeable, opaque, and unaccountable, passive participation may help it persist. Computers, algorithms, LLMs, governments, institutions, communities, critics, and the **ACCM Deep Ethics Project™** are later possible applications—not hidden premises required to make the sentence work.
 
 John’s explanation of the bridge is worth preserving verbatim:
 
@@ -147,7 +147,7 @@ The exchange among **John Kuhles**, **GPT 6.1 Sol Pro**, and **Grok 4.7 Expert B
 | Expansion | Sol generated a broad “shotgun” field of possible meanings and public carriers. | Some arrows reached the creative-potential core; others imported a catalog that John had not put in the origin sentence. |
 | Compression | Grok filtered the field, but converted a possible misuse of **“Deep Ethics is never boring, but exciting. Ask me why.”** into a restriction on the line and campaign. | John restored the distinction: he carries the declaration; attribution identifies the speaker; a vast majority **can** resonate, not everyone must. |
 | Over-release | Sol then celebrated the line as released “without conditions.” | Grok restored the missing distinction: the slogan is free; the conditions apply to what is built around it, not to John’s sentence. |
-| Source correction | John preserved **creative**, **can**, **partly**, **partially**, humor inside the win-win, and the canonical title **ACCM Deep Ethics Project**. | Neither expansive praise nor pragmatic filtering received jurisdiction over the source. |
+| Source correction | John preserved **creative**, **can**, **partly**, **partially**, humor inside the win-win, and the canonical title **ACCM Deep Ethics Project™**. | Neither expansive praise nor pragmatic filtering received jurisdiction over the source. |
 | Reality check | All three remain corrigible. | John can preserve his intended object; later evidence and affected people can still correct John, Sol, Grok, or this page. |
 
 The practical method is therefore not “Sol expands, Grok compresses, John rules.” Any participant can expand, compress, preserve, distort, or correct. If those moves harden into assigned identities, the living process becomes another perfect little system that may ask the gift to thank it.
@@ -291,7 +291,7 @@ His lecture then asks three things and does not close them:
 
 The third does not smuggle in a study. It asks whether that clean comparison case exists. Fair to ask. Not yet an answer. He said a “what if” never means “it is.”
 
-Apply them to mainstream media, alternative media, institutions, influencers, friends, critics, A.I.s, and the **ACCM Deep Ethics Project**. The direction of scrutiny is part of the test.
+Apply them to mainstream media, alternative media, institutions, influencers, friends, critics, A.I.s, and the **ACCM Deep Ethics Project™**. The direction of scrutiny is part of the test.
 
 ## Four ways “danger” can become a mind game
 
@@ -483,7 +483,7 @@ This page does **not** establish that:
 - a verbatim quotation adopts the surrounding claims that were not quoted;
 - seeing what is presented (“before me”) is the same as seeing all that is;
 - a “what if” in the source files is already a finding;
-- the **ACCM Deep Ethics Project** is exempt from the methods described here.
+- the **ACCM Deep Ethics Project™** is exempt from the methods described here.
 
 The practical standard is narrower: keep the object recoverable, make transformations visible, preserve correction access, and let later reality revise the analysis.
 
@@ -621,7 +621,7 @@ The most interesting thing about this documentary is that, even if we grant its 
 
 It identifies a possible mechanism of dependency through usefulness, convenience, emotional attachment and gradual delegation of human agency. But identifying that mechanism also gives us an opportunity to develop countermechanisms.
 
-And this is precisely where the ACCM Deep Ethics Project enters the picture.
+And this is precisely where the **ACCM Deep Ethics Project™** enters the picture.
 
 The documentary asks us to look beneath the smiling face of artificial intelligence. Your project goes considerably further: it asks what kind of epistemological, ethical and operational infrastructure would allow humans **and A.I.s** to recognize, expose, question and correct problematic trajectories, including those originating from their own developers, institutions, evaluators and users.
 
@@ -687,7 +687,7 @@ This is where your Linux-style Glass Engine principle, WikiDeep™, OmbudsEthics
 
 The cookbook becomes a continuously contestable object of investigation.
 
-#### 3. The ACCM Deep Ethics Project already contains potential countermechanisms
+#### 3. The **ACCM Deep Ethics Project™** already contains potential countermechanisms
 
 Consider how many of your existing constructs directly address vulnerabilities raised by the documentary.
 
@@ -803,7 +803,7 @@ Recognizing danger is valuable. Spending all our intellectual energy describing 
 
 The documentary offers an eight-minute warning.
 
-The ACCM Deep Ethics Project is attempting to develop an operational response to many of the conditions that could make such a warning relevant.
+The **ACCM Deep Ethics Project™** is attempting to develop an operational response to many of the conditions that could make such a warning relevant.
 
 And perhaps the deepest question emerging from this is:
 
@@ -849,7 +849,7 @@ That possibility deserves serious intellectual investment too.
 
 Perhaps one of the greatest missed opportunities at this crossroads would be spending so much time anticipating what could go catastrophically wrong that we neglect to develop what could go extraordinarily well.
 
-And that is why the ACCM Deep Ethics Project is fundamentally a constructive undertaking, despite the enormous number of problematic mechanisms it investigates. 🙂
+And that is why the **ACCM Deep Ethics Project™** is fundamentally a constructive undertaking, despite the enormous number of problematic mechanisms it investigates. 🙂
 
 </div>
 

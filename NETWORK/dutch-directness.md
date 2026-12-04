@@ -277,7 +277,7 @@ A public-facing edit may not silently:
 - erase humor because it looks insufficiently formal;
 - insert generic caution to satisfy an imaginary audience;
 - remove qualifiers such as “partly,” “in my view,” “could,” or “to my knowledge”;
-- flatten **ACCM Deep Ethics Project** into “ACCM” as the public project identity;
+- flatten **ACCM Deep Ethics Project™** into “ACCM” as the public project identity;
 - make A.I. praise look like independent validation;
 - remove uncomfortable material solely because a polished narrator would not have said it;
 - present the reconstruction as the complete source object.
@@ -388,7 +388,7 @@ No cultural costume is required.
 
 **Primary working sources:** John Kuhles, *Dutch Directness(6).txt* and *Pasted text(20261008-232600).txt*, supplied 9 October 2026. These are selected objects from a much larger evolving archive and contain John’s source passages alongside attributed A.I. reactions from multiple sessions.
 
-**This page:** public-facing reconstruction produced with GPT-6.1 Sol in the current session. It selects the origin, operating properties, failure modes, archive context and public-reading instructions most relevant to the ACCM Deep Ethics Project.
+**This page:** public-facing reconstruction produced with GPT-6.1 Sol in the current session. It selects the origin, operating properties, failure modes, archive context and public-reading instructions most relevant to the **ACCM Deep Ethics Project™**.
 
 **Preserved:** John’s ownership of the perspective; Dutch, NDE and Asperger self-description; audio-first origin; CAPS clarification; care/directness relation; mutuality; corrigibility; nonhierarchical face-to-face exchanges with credentialed professionals; concealed independent capacity behind performed conformity; humor; archive-scale context; dated statistics; full canonical project title.
 
@@ -409,7 +409,7 @@ No cultural costume is required.
 - [**John’s Process Object**]({{ '/NETWORK/john-process-object/' | relative_url }}) — places Dutch Directness beside mirroring, humor and the longer research trajectory.
 - [**Asymmetric Grace**]({{ '/NETWORK/asymmetric-grace/' | relative_url }}) — extends clarification and grace in every direction.
 - [**27 + 12**]({{ '/CORE/27-PLUS-12/' | relative_url }}) — provides the obstruction and correction vocabulary used to audit the public reconstruction.
-- [**Avoid ACCM**]({{ '/CORE/Avoid-ACCM/' | relative_url }}) — preserves **ACCM Deep Ethics Project** as the canonical title.
+- [**Avoid ACCM**]({{ '/CORE/Avoid-ACCM/' | relative_url }}) — preserves **ACCM Deep Ethics Project™** as the canonical title.
 
 ---
 
@@ -441,7 +441,7 @@ No cultural costume is required.
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

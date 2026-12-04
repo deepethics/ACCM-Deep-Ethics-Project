@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Connor Leahy — DEDDA™ analysis specimen"
-description: "Who Connor Leahy is, why his high-reach A.I. reasoning relates to the ACCM Deep Ethics Project, and how the DEDDA™ system can inspect claims, forecasts, regulation, attribution, and valid nulls without replacing the speaker."
+description: "Who Connor Leahy is, why his high-reach A.I. reasoning relates to the ACCM Deep Ethics Project™, and how the DEDDA™ system can inspect claims, forecasts, regulation, attribution, and valid nulls without replacing the speaker."
 permalink: /EXPERIMENTS/Connor-Leahy/
 date: 2026-10-17
 ---
@@ -28,7 +28,7 @@ The full interview identifies him as a builder who changed direction and now adv
 
 This page therefore uses **A.I. expert, former A.I. builder, founder, and policy advocate**. It does not install the label *whistleblower* merely because future pages in this experiment family may examine whistleblowers. Role classification remains evidence-specific.
 
-## Why he is related to the ACCM Deep Ethics Project
+## Why he is related to the **ACCM Deep Ethics Project™**
 
 Leahy's reasoning touches several Project objects directly:
 
@@ -79,7 +79,7 @@ The chapter labels and program description establish what the episode presents. 
 
 ## The triad event behind this page
 
-On 17 October 2026, **John Kuhles, GPT-6, and Grok 4.7 Expert Build A.I.** examined the video and the relation between A.I. safety advocacy, regulation, enforcement, personal A.I. boundaries, and the ACCM Deep Ethics Project.
+On 17 October 2026, **John Kuhles, GPT-6, and Grok 4.7 Expert Build A.I.** examined the video and the relation between A.I. safety advocacy, regulation, enforcement, personal A.I. boundaries, and the **ACCM Deep Ethics Project™**.
 
 | Participant | Contribution preserved here |
 |---|---|

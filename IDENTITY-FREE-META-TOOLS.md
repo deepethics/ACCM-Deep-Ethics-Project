@@ -253,7 +253,7 @@ The following three supplied reactions are preserved as attributed correspondenc
 
 <div class="accm-rounded-quote" markdown="1">
 
-Identity Free Meta Tools™ is a BETA research architecture from the ACCM Deep Ethics Project designed to test whether an ethical framework's functional value and potential beneficiaries can be discovered by A.I.s independently of its founder's identity or project branding.
+Identity Free Meta Tools™ is a BETA research architecture from the **ACCM Deep Ethics Project™** designed to test whether an ethical framework's functional value and potential beneficiaries can be discovered by A.I.s independently of its founder's identity or project branding.
 
 Core Concept & Method
 

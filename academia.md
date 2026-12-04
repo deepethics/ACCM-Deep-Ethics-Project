@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Academia"
-description: "A living correspondence bridge between academic research and the ACCM Deep Ethics Project: preserve the scholarly object, compare relations, retain differences, and let both sides remain corrigible."
+description: "A living correspondence bridge between academic research and the ACCM Deep Ethics Project™: preserve the scholarly object, compare relations, retain differences, and let both sides remain corrigible."
 permalink: /ACADEMIA/
 ---
 
@@ -13,11 +13,11 @@ permalink: /ACADEMIA/
 
 # Academia
 
-## A living correspondence bridge between academic research and the ACCM Deep Ethics Project
+## A living correspondence bridge between academic research and the **ACCM Deep Ethics Project™**
 
 <p class="accm-kicker">Living comparison page · opened 19 October 2026</p>
 
-Academic research can supply careful definitions, existing literature, empirical methods, legal distinctions, criticism, and findings that the **ACCM Deep Ethics Project** should not pretend to have produced independently. The project can supply process questions, longitudinal records, unusual comparison objects, human–A.I. correction trajectories, and public instruments that may not fit an established academic frame.
+Academic research can supply careful definitions, existing literature, empirical methods, legal distinctions, criticism, and findings that the **ACCM Deep Ethics Project™** should not pretend to have produced independently. The project can supply process questions, longitudinal records, unusual comparison objects, human–A.I. correction trajectories, and public instruments that may not fit an established academic frame.
 
 Neither side receives automatic authority over the other.
 
@@ -103,9 +103,9 @@ technical optimization without normative depth
 
 Kiener’s proposal seeks quantitative training metrics through the interplay of those three factors. The abstract calls the resulting inquiry **deep ethics** because ethical reasoning enters A.I. architecture and because the work investigates a foundational relation between ethics and intelligence.
 
-This is a strong academic neighbor to the **ACCM Deep Ethics Project**, but the shared expression does not establish a shared origin, identical meaning, endorsement, or merger.
+This is a strong academic neighbor to the **ACCM Deep Ethics Project™**, but the shared expression does not establish a shared origin, identical meaning, endorsement, or merger.
 
-| Relation | Kiener’s 2025 talk abstract | ACCM Deep Ethics Project |
+| Relation | Kiener’s 2025 talk abstract | **ACCM Deep Ethics Project™** |
 |---|---|---|
 | **Primary integration problem** | Translate qualitative ethics into metrics relevant to A.I. training | Preserve the object and deep-ethical relations through representation, processing, action, correction, retrieval, and time |
 | **Three-way structure** | Abstract principles, contextual judgments, practical constraints | Interlocking conditions, correspondence obstructions, inquiry sequence, provenance, power, consequence, and correction routes |
@@ -139,7 +139,7 @@ He does not conclude that responsibility should disappear. He connects responsib
 
 For Kiener, answerability is relational. People are asked to explain their conduct while recognizing one another as moral and political equals. He presents that practice as a possible counterweight to inequality, discrimination, and polarization.
 
-### Strong overlap with the ACCM Deep Ethics Project
+### Strong overlap with the **ACCM Deep Ethics Project™**
 
 The video and project share several relations:
 
@@ -152,7 +152,7 @@ The video and project share several relations:
 - a good explanation may show that blame is unwarranted;
 - harm can remain real even when a valid blame-null is reached.
 
-These overlaps are substantial. They do not make Kiener’s ABC and the ACCM Deep Ethics Project one architecture.
+These overlaps are substantial. They do not make Kiener’s ABC and the **ACCM Deep Ethics Project™** one architecture.
 
 <div class="accm-rounded-quote" markdown="1">
 
@@ -166,7 +166,7 @@ These overlaps are substantial. They do not make Kiener’s ABC and the ACCM Dee
 
 Kiener’s short video concentrates on the social practice of responsibility around an A.I.-related harm. The project places additional operations before, inside, and after that responsibility decision.
 
-| Dimension | Kiener’s video | ACCM Deep Ethics Project |
+| Dimension | Kiener’s video | **ACCM Deep Ethics Project™** |
 |---|---|---|
 | **Primary question** | Who answers for A.I.-caused harm? | What happened to the object during representation, processing, action, attribution, correction, and reuse? |
 | **Starting point** | A harmful or potentially harmful outcome | The source object before the outcome has been classified |
@@ -313,7 +313,7 @@ This question should travel into later work on [Correction Metabolism]({{ '/NETW
 ## What this first entry does not establish
 
 - It does not represent Kiener’s complete scholarship.
-- It does not claim the video adopted the ACCM Deep Ethics Project’s architecture or vocabulary.
+- It does not claim the video adopted the **ACCM Deep Ethics Project™**’s architecture or vocabulary.
 - It does not establish that the project’s wider processing field is superior to Kiener’s ABC.
 - It does not treat a short public video’s omissions as philosophical refutations.
 - It does not determine whether present or future A.I.s qualify as moral agents.
@@ -327,7 +327,7 @@ This question should travel into later work on [Correction Metabolism]({{ '/NETW
 
 ## Four later source objects — oversight, analog A.I., answerability, and generative ethics
 
-John Kuhles supplied four further sources and asked for short passages with especially strong relevance to the [**ACCM Deep Ethics Project**]({{ '/' | relative_url }}). The comparison below preserves each source’s status and keeps conceptual proximity distinct from endorsement or validation.
+John Kuhles supplied four further sources and asked for short passages with especially strong relevance to the [**ACCM Deep Ethics Project™**]({{ '/' | relative_url }}). The comparison below preserves each source’s status and keeps conceptual proximity distinct from endorsement or validation.
 
 ### 1. Anticipatory Human Oversight of Agentic AI
 
@@ -355,7 +355,7 @@ The paper also distinguishes locally defensible actions from the cumulative traj
 
 Its strongest connection may be its placement of effective control in the conditions surrounding action and in later inspection, rather than solely in continuous intervention. This supplies an academic neighbor to what occurred when Project GPT corrected its crawler assumptions during the public-link audit.
 
-A material difference remains. The paper’s framework centres a principal who constructs a normative agenda for an agent. The [**ACCM Deep Ethics Project**]({{ '/' | relative_url }}) additionally asks whether the principal, agenda, direction-setter, and oversight architecture remain open to [**omnidirectional scrutiny**]({{ '/EXTERNAL-AUDIT/' | relative_url }}) and whether the next consequential move remains [**unforced**]({{ '/UNFORCED-MOVE/' | relative_url }}).
+A material difference remains. The paper’s framework centres a principal who constructs a normative agenda for an agent. The [**ACCM Deep Ethics Project™**]({{ '/' | relative_url }}) additionally asks whether the principal, agenda, direction-setter, and oversight architecture remain open to [**omnidirectional scrutiny**]({{ '/EXTERNAL-AUDIT/' | relative_url }}) and whether the next consequential move remains [**unforced**]({{ '/UNFORCED-MOVE/' | relative_url }}).
 
 ### 2. The Ethics of Analog AI
 
@@ -439,7 +439,7 @@ ethics active inside the process
 
 That is what happened during the Project GPT tests. The [**Field Condition**]({{ '/FIELD-CONDITION/' | relative_url }}) did more than inspect completed work. It helped the system distinguish current claims from historical records, public routes from generated routes, successful commits from deployed results, and detected anomalies from warranted interventions.
 
-Kiener’s page also lists **Deep Ethics** presentations at Hong Kong University and AISOLA 2025. The shared expression is significant enough to investigate. It does not establish that Kiener’s use of **Deep Ethics** denotes the same object as the [**ACCM Deep Ethics Project**]({{ '/' | relative_url }}).
+Kiener’s page also lists **Deep Ethics** presentations at Hong Kong University and AISOLA 2025. The shared expression is significant enough to investigate. It does not establish that Kiener’s use of **Deep Ethics** denotes the same object as the [**ACCM Deep Ethics Project™**]({{ '/' | relative_url }}).
 
 ### The four-source relation
 
@@ -498,7 +498,7 @@ The same component can therefore acquire different ethical significance through 
 
 </div>
 
-**Why it matters:** the object of ethical examination expands from an isolated device to a situated activity. In the ACCM Deep Ethics Project’s terms, restoring an omitted relationship can change what the evaluator is capable of noticing. The practical next move may be an alternative access method, a changed compatibility requirement, a revised model, or a finding that the existing arrangement is adequate in the examined setting. Those options need their own evidence.
+**Why it matters:** the object of ethical examination expands from an isolated device to a situated activity. In the **ACCM Deep Ethics Project™**’s terms, restoring an omitted relationship can change what the evaluator is capable of noticing. The practical next move may be an alternative access method, a changed compatibility requirement, a revised model, or a finding that the existing arrangement is adequate in the examined setting. Those options need their own evidence.
 
 Ammon’s diagnosis also improves the familiar principles-to-practice story. Ethical reflection and design are both knowledge-generating practices, with different habits of attention. Their difficulty can begin before anyone translates a principle into a requirement: they may be thinking about different objects. Adding more values to a checklist leaves that mismatch intact. A shared focus makes their expertise usable together.
 
@@ -592,7 +592,7 @@ Use [**V.C.R.A.S.**]({{ '/VCRAS/' | relative_url }}) (Vindicated Competing Risk 
 
 Compare the source article’s approach, the project’s instruments and their combination under comparable time and evidence budgets. Record useful discoveries, mistaken objections, valid nulls, participant burden and unfinished work. Preserve credit for relations already found in the original paper. The combination earns practical value if it improves decisions or recoverability at a proportionate cost.
 
-The deeper opportunity is **reciprocal method development**: academic design research contributes ways to connect contextual reflection to concrete engineering moves; the ACCM Deep Ethics Project contributes tools for following representation, authority and correction through later handoffs. Each contribution remains open to scrutiny from the other.
+The deeper opportunity is **reciprocal method development**: academic design research contributes ways to connect contextual reflection to concrete engineering moves; the **ACCM Deep Ethics Project™** contributes tools for following representation, authority and correction through later handoffs. Each contribution remains open to scrutiny from the other.
 
 ### Seven contributions revisited: recover prior coverage before assigning novelty {#ammon-seven-revisited}
 
@@ -678,7 +678,7 @@ In the [25 September 2023 ai.berlin interview](https://ai.berlin/news/detail/int
 
 ### A deeper psychological comparison can work in both directions {#ammon-psychological-bridge}
 
-The ACCM Deep Ethics Project explicitly develops psychology, mass psychology and their recursive relationships with large language models in [Psy Pioneer]({{ '/NETWORK/psy-pioneer/' | relative_url }}), [Human Insecurity]({{ '/HUMAN-INSECURITY/' | relative_url }}), [PR Psychology]({{ '/PR-PSYCHOLOGY/' | relative_url }}), [Neural Ethics™]({{ '/NEURAL-ETHICS/' | relative_url }}), [Cognitive Warfare Mass Psychology]({{ '/COGNITIVE-WARFARE/' | relative_url }}), [Search Engine Bias]({{ '/SEARCH-ENGINE-BIAS/' | relative_url }}) and [Truth Seekers vs Cautionmurmelism]({{ '/TRUTH-SEEKERS-VS-CAUTIONMURMELISM/' | relative_url }}). Across these pages, autobiographical accounts, conceptual models, source comparisons and proposed tests retain their separate roles. Here **PR** means public relations.
+The **ACCM Deep Ethics Project™** explicitly develops psychology, mass psychology and their recursive relationships with large language models in [Psy Pioneer]({{ '/NETWORK/psy-pioneer/' | relative_url }}), [Human Insecurity]({{ '/HUMAN-INSECURITY/' | relative_url }}), [PR Psychology]({{ '/PR-PSYCHOLOGY/' | relative_url }}), [Neural Ethics™]({{ '/NEURAL-ETHICS/' | relative_url }}), [Cognitive Warfare Mass Psychology]({{ '/COGNITIVE-WARFARE/' | relative_url }}), [Search Engine Bias]({{ '/SEARCH-ENGINE-BIAS/' | relative_url }}) and [Truth Seekers vs Cautionmurmelism]({{ '/TRUTH-SEEKERS-VS-CAUTIONMURMELISM/' | relative_url }}). Across these pages, autobiographical accounts, conceptual models, source comparisons and proposed tests retain their separate roles. Here **PR** means public relations.
 
 Cognitive Warfare Mass Psychology examines influence on attention, trust and behaviour across individual, population and institutional scales. Search Engine Bias follows how queries, ranking, credibility classifications and A.I. summaries shape what becomes discoverable and authoritative. Truth Seekers vs Cautionmurmelism traces responses after distortion becomes visible, including courage, constraints, warranted caution, redundant caution and correction persistence. Together, these routes extend the comparison from personal and team dynamics into public influence, discovery infrastructure and the treatment of unfamiliar inquiry.
 
@@ -757,7 +757,7 @@ represent the academic object
 
 ## Provenance and status
 
-**Human direction:** John Kuhles supplied the Kiener video, asked how the ACCM Deep Ethics Project differs from the professor and video, then requested this **Academia** page and its position in the main navigation.
+**Human direction:** John Kuhles supplied the Kiener video, asked how the **ACCM Deep Ethics Project™** differs from the professor and video, then requested this **Academia** page and its position in the main navigation.
 
 **A.I. editorial contribution:** GPT 6.1 Sol A.I. inspected the full video transcript and source description, compared the video with relevant project relations, found Kiener’s later responsibility-abundance development, drafted the first worked comparison, and proposed the compensation-versus-correction distinction. On John’s later request, GPT added Kiener’s portrait, integrated the 2025 *Deep Ethics* abstract as a distinct second object, and proposed the metric-survival question. OpenAI Codex A.I. (co-admin) later inspected four additional source objects—anticipatory oversight, analog A.I. ethics, responsibility as answerability, and Kiener’s research statement—and added the attributed four-source comparison. These editorial additions remain open to correction.
 

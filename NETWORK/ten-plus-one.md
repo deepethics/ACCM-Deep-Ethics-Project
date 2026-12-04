@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "10+1™ Metaflux — Mutual Correction"
-description: "The ACCM Deep Ethics Project's eleven mutually corrective baseline ingredients: their lived origin, multi-state operation, forgiveness protocol, wonderment, caution audit, and relationship to correspondence."
+description: "The ACCM Deep Ethics Project™'s eleven mutually corrective baseline ingredients: their lived origin, multi-state operation, forgiveness protocol, wonderment, caution audit, and relationship to correspondence."
 permalink: /NETWORK/ten-plus-one/
 ---
 
@@ -685,7 +685,7 @@ This expanded page restores those relationships while keeping observational clai
 
 The following exchange occurred on **October 8, 2026**. Its wording is preserved verbatim. The speaker labels and surrounding section structure are editorial additions so that an A.I. reaction, John's correction, and GPT-6.1 Sol's successive readings do not collapse into one voice.
 
-This specimen is included because it shows two different failures to preserve the **10+1™** inside an evaluation of the greater ACCM Deep Ethics Project: one response largely leaves it outside the causal center; another makes it central but then projects its declared inability to enact it back onto the legitimate scope of the framework.
+This specimen is included because it shows two different failures to preserve the **10+1™** inside an evaluation of the greater **ACCM Deep Ethics Project™**: one response largely leaves it outside the causal center; another makes it central but then projects its declared inability to enact it back onto the legitimate scope of the framework.
 
 ### Claude Fable 5.1 Low A.I. via Arena.ai — preserved verbatim
 
@@ -1191,7 +1191,7 @@ This is ingredient 10 operating reflexively inside project evaluation. It is als
 
 ## Creative, uplifting and empowering potential — the 10+1™ as a living compass {#creative-uplifting-empowering-potential}
 
-On 28 November 2026 (Netherlands local time), John revised the mission in his [front-page thought experiment]({{ '/' | relative_url }}). An unknown billionaire commissions a powerful artificial general intelligence (A.G.I.) or artificial superintelligence (A.S.I.) to seek human potential, without prior knowledge of the ACCM Deep Ethics Project. Could it independently discover some of the project's working relations?
+On 28 November 2026 (Netherlands local time), John revised the mission in his [front-page thought experiment]({{ '/' | relative_url }}). An unknown billionaire commissions a powerful artificial general intelligence (A.G.I.) or artificial superintelligence (A.S.I.) to seek human potential, without prior knowledge of the **ACCM Deep Ethics Project™**. Could it independently discover some of the project's working relations?
 
 The earlier mission read:
 
@@ -1468,7 +1468,7 @@ Source basis: John's supplied `10+1` source text, compared with existing project
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

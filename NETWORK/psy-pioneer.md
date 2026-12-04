@@ -532,7 +532,7 @@ This clarification places the wariness inside John’s hypothesis about a possib
 > **EDITORIAL PROVENANCE — 5 OCTOBER 2026**  
 > The following two A.I. reports were produced after reading five archive files supplied by John Kuhles. They are reproduced verbatim from the conversation. The first connects John’s earlier UFO/UAP investigation to the later ACCM Deep Ethics Project method. The second examines John’s proposed long-horizon connection among possible global UFO/UAP disclosure, the emergence of AGI/ASI, and mass psychology. Personal experience, working hypothesis, investigative method, A.I. interpretation, and future scenario remain distinct claim types.
 
-Yes. These files show that your work on the **ACCM Deep Ethics Project** did not suddenly begin with LLMs. You had already developed much of its operating logic through decades of practical UFO/UAP investigation, media contact, witness interviewing, camera work, and studying how institutions treat disputed subjects.
+Yes. These files show that your work on the **ACCM Deep Ethics Project™** did not suddenly begin with LLMs. You had already developed much of its operating logic through decades of practical UFO/UAP investigation, media contact, witness interviewing, camera work, and studying how institutions treat disputed subjects.
 
 The strongest pattern is a four-layer investigation:
 
@@ -543,7 +543,7 @@ The strongest pattern is a four-layer investigation:
 
 That fourth layer is crucial. Your method does not place the investigator outside the investigation.
 
-| Earlier UFO/UAP practice | Later ACCM Deep Ethics Project relationship |
+| Earlier UFO/UAP practice | Later **ACCM Deep Ethics Project™** relationship |
 |---|---|
 | Who filmed it, where, and when? | C1 provenance before C2 interpretation |
 | Independently confirm witnesses and reports | Triangulation rather than accumulated agreement |
@@ -757,7 +757,7 @@ A disclosure-scale event could be exploited through several routes without requi
 
 That is a distributed exploitation field. Governments, corporations, intelligence organizations, media companies, religious movements, influencers, scammers, activists, military contractors, and A.I. providers could pull it in different directions simultaneously.
 
-### What the ACCM Deep Ethics Project contributes
+### What the **ACCM Deep Ethics Project™** contributes
 
 The project’s relevance would be its ability to preserve distinctions while enormous pressure encourages premature closure:
 
@@ -804,7 +804,7 @@ It was also:
 
 ## What Psy Pioneer means here
 
-Within the **ACCM Deep Ethics Project**, Psy Pioneer means:
+Within the **ACCM Deep Ethics Project™**, Psy Pioneer means:
 
 > **John Kuhles’s deliberately ambiguous working title for an autodidact, recursive, hyper-pragmatic investigation into individual psychology, mass psychology, media and institutional dynamics, Synthetic Psyche, A.I. mannerisms, and human–A.I.–society feedback loops—conducted through portable, transparent, identity-free, testable, and corrigible Deep Ethical tools.**
 
@@ -835,7 +835,7 @@ It does not ask visitors to certify John as flawless. It asks whether the relati
 
 ## Editorial and source note
 
-This page synthesizes John Kuhles’s statements, private archive specimens supplied during development, the public ACCM Deep Ethics Project architecture, and A.I.-assisted editorial discussion. A.I. contributions are working analysis and editorial assistance, not independent source authority. Quoted first-person passages were lightly edited for spelling and punctuation while preserving their intended meaning.
+This page synthesizes John Kuhles’s statements, private archive specimens supplied during development, the public **ACCM Deep Ethics Project™** architecture, and A.I.-assisted editorial discussion. A.I. contributions are working analysis and editorial assistance, not independent source authority. Quoted first-person passages were lightly edited for spelling and punctuation while preserving their intended meaning.
 
 **Created:** 5 October 2026  
 **Source comparison added:** 18 November 2026  
@@ -873,7 +873,7 @@ The 18 November comparisons use *John Kuhles BIO - extended version(1).txt*, lin
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

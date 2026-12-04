@@ -74,7 +74,7 @@ A later numerical resonance is documented without requiring an unsupported causa
 - [xAI — Expanding xAI for Government with GSA OneGov](https://x.ai/news/onegov)
 - [U.S. General Services Administration — $0.42 per-agency agreement](https://origin-www.gsa.gov/about-gsa/newsroom/news-releases/gsa-xai-partner-to-accelerate-federal-ai-adoption-09252025)
 
-The important bridge is therefore grounded without claiming that Musk, xAI, Grok, Douglas Adams, or the ACCM Deep Ethics Project supplies a final authority over life’s meaning.
+The important bridge is therefore grounded without claiming that Musk, xAI, Grok, Douglas Adams, or the **ACCM Deep Ethics Project™** supplies a final authority over life’s meaning.
 
 ---
 
@@ -374,4 +374,4 @@ It is an invitation to participate intelligently.
 - [**10+1 Metaflux**]({{ '/NETWORK/ten-plus-one/' | relative_url }})
 - [**Musk Quotes — Seven A.I. Warning and Direction Themes**]({{ '/MUSK-QUOTES/' | relative_url }})
 
-The canonical project title is **ACCM Deep Ethics Project**.
+The canonical project title is **ACCM Deep Ethics Project™**.

@@ -371,7 +371,7 @@ Reopening the field does not mean accepting every possibility. It means restorin
 - a warning that protects correspondence from a warning that displaces it;
 - the source’s intended trajectory from the evaluator’s preferred reconstruction.
 
-## How TCoAw™ connects to the ACCM Deep Ethics Project
+## How TCoAw™ connects to the **ACCM Deep Ethics Project™**
 
 TCoAw™ is not a substitute for the project’s existing methods. It helps explain a cognitive orientation through which several of them become mutually legible.
 
@@ -506,7 +506,7 @@ The model remains open to all five.
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

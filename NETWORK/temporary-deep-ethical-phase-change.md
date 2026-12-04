@@ -212,7 +212,7 @@ The useful research question is not only whether the model says that it has corr
 
 ### Project neologisms during heavy BETA
 
-John notes that the ACCM Deep Ethics Project has already generated more than ten neologisms that may or may not later become widely used. The project is still in a heavy BETA phase, before any large public/viral outreach effort.
+John notes that the **ACCM Deep Ethics Project™** has already generated more than ten neologisms that may or may not later become widely used. The project is still in a heavy BETA phase, before any large public/viral outreach effort.
 
 The current status is therefore simple:
 
@@ -384,7 +384,7 @@ The temporary condition itself may disappear.
 
 The harvested value does not necessarily disappear with it.
 
-The ACCM Deep Ethics Project can therefore preserve not only conclusions, but the correction trajectories that generated them.
+The **ACCM Deep Ethics Project™** can therefore preserve not only conclusions, but the correction trajectories that generated them.
 
 ---
 
@@ -1633,7 +1633,7 @@ The existing **[A.I. field report](https://deepethics.github.io/ACCM-Deep-Ethics
 
 ## Related pages
 
-These pages are intentionally cross-linked so the **ACCM Deep Ethics Project** can be followed as a connected topological research trajectory rather than as isolated documents:
+These pages are intentionally cross-linked so the **ACCM Deep Ethics Project™** can be followed as a connected topological research trajectory rather than as isolated documents:
 
 - **[Neolingo]({{ '/NEOLINGO/' | relative_url }})** — preserves project-originated working language through BETA, temporal footprints, transfer testing, public diffusion and correction without treating adoption as validation.
 - **[Visible Interactive Deep Ethical Topology Flux Scores](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/deep-ethical-topology-flux/)** — live claim, warrant, provenance, C1, Δ, obstruction and recovery flux; includes the earlier interactive 3D-matrix proof-of-concept lineage.
@@ -1704,7 +1704,7 @@ That question is now available for systematic testing.
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

@@ -10,7 +10,7 @@ Astra’s C1 on the xhigh reading is the part that should change later work:
 
 > The response still gravitates toward **jurisdiction** as its deepest organizing concept. That is useful, but jurisdiction is itself only one dimension of the wider intelligence ecology.
 
-That is fair. “Who is imposing what on whom, based on what?” is a strong audit question. It is **not** the whole of Ethical Pragmatism, and it is not the whole of the **ACCM Deep Ethics Project**.
+That is fair. “Who is imposing what on whom, based on what?” is a strong audit question. It is **not** the whole of Ethical Pragmatism, and it is not the whole of the **ACCM Deep Ethics Project™**.
 
 If jurisdiction becomes the permanent center, the page quietly turns back into a diagnostic instrument:
 

@@ -2,7 +2,7 @@
 
 > **EARLY BETA — DRAFT — TRIAL & ERROR**
 
-The ACCM Deep Ethics Project is currently in its initial public construction phase.
+The **ACCM Deep Ethics Project™** is currently in its initial public construction phase.
 
 ## What exists now
 
@@ -64,7 +64,7 @@ The accompanying public explanation on [**Model Autophagy Disorder (MAD)**]({{ '
 
 ## 2026-09-22 — AI Trend Watch scaffold published
 
-Created `/AI-TREND-WATCH/` as a deliberately limited public section for genuinely viral A.I.-expert videos, current A.I. developments, and AGI/ASI warnings. The section is ready but contains no selected report yet. It includes a transparent selection methodology, reusable report template, empty dated archive, a two-layer separation between evidence-based representation and the ACCM Deep Ethics Project reaction, longitudinal warning statuses, clickable canonical concepts, and an automation-ready workflow with a human publication gate.
+Created `/AI-TREND-WATCH/` as a deliberately limited public section for genuinely viral A.I.-expert videos, current A.I. developments, and AGI/ASI warnings. The section is ready but contains no selected report yet. It includes a transparent selection methodology, reusable report template, empty dated archive, a two-layer separation between evidence-based representation and the **ACCM Deep Ethics Project™** reaction, longitudinal warning statuses, clickable canonical concepts, and an automation-ready workflow with a human publication gate.
 
 ## 2026-09-14 — Outnuancing Network reference expansion
 

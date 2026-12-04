@@ -234,7 +234,7 @@ compare correspondence
 → stop
 ```
 
-That makes it a natural and logical extension of what the ACCM Deep Ethics Project's pragmatism represents. Other Project relations could become their own focused apps when each one has a distinct operation, an inspectable result, and an honest valid null.
+That makes it a natural and logical extension of what the **ACCM Deep Ethics Project™**'s pragmatism represents. Other Project relations could become their own focused apps when each one has a distinct operation, an inspectable result, and an honest valid null.
 
 | Concept | Smallest useful operation | Valid-null result | Must not become |
 |---|---|---|---|

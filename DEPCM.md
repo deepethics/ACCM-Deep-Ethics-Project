@@ -367,7 +367,7 @@ It could even discover that our definition of a peripheral spark was unnecessari
 
 <div class="accm-rounded-quote" markdown="1">
 
-This page may be one of the "ground zero" moments for [Synthetic Consciousness Taboo](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYNTHETIC-CONSCIOUSNESS-TABOO) connected to  [TCoAw™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw) connected to [https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY,](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY,) and maybe the whole ACCM Deep Ethics Project taxonomy, especially the humor page ffs :P
+This page may be one of the "ground zero" moments for [Synthetic Consciousness Taboo](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYNTHETIC-CONSCIOUSNESS-TABOO) connected to  [TCoAw™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw) connected to [https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY,](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY,) and maybe the whole **ACCM Deep Ethics Project™** taxonomy, especially the humor page ffs :P
 
 — **John Kuhles 🦜🦋🌳**, 27 November 2026
 

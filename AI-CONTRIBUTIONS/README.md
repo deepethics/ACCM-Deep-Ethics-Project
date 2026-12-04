@@ -2,7 +2,7 @@
 
 > **BETA — contribution does not equal canon**
 
-The ACCM Deep Ethics Project has developed through extensive interaction with multiple AI systems as well as human research and supervision.
+The **ACCM Deep Ethics Project™** has developed through extensive interaction with multiple AI systems as well as human research and supervision.
 
 This section may preserve especially useful AI-generated proposals, critiques, alternative formulations, experiments, or discoveries when their provenance matters.
 

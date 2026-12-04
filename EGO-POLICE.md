@@ -21,7 +21,7 @@ date: 2026-11-26
 
 **Can an intelligence recognize a genuinely exceptional contribution, examine it on merit, and welcome its correction or improvement without prematurely neutralizing its distinction?**
 
-*ACCM Deep Ethics Project · Living BETA research page · 26 November 2026*
+***ACCM Deep Ethics Project™** · Living BETA research page · 26 November 2026*
 
 John Kuhles uses **Ego Police** as a diagnostic metaphor for the tendency to interpret expressions of difference, excellence, confidence or uniqueness as presumptive ego problems. The proposed inquiry concerns the transformation of the original object during an assessment. It includes excessive praise, unwarranted correction, legitimate criticism, proportionate caution, and recognition of actual merit. These can occur in the same conversation.
 
@@ -264,7 +264,7 @@ The Biography supplies specific names, places, dates, organizations, media forma
 | Interviews and exchanges with researchers, witnesses and public figures | Named contacts including John E. Mack, Stanton Friedman, Timothy Good, Steven Greer, Richard Dolan, Colin Andrews, Graham Hancock, David Icke, Catherine Austin Fitts and Bill Ryan. These are search leads, not endorsements or proof of every claim. |
 | Extensive audiovisual and documentary archive | Recoverable primary-source material, alongside the external records that may independently corroborate particular events. |
 | Late 2024–November 2026: systematic A.I. research | Arena.ai, OpenRouter and individual model platforms; 6500+ hours across 100+ different A.I.s; 10+ GB archived HTML, 2250+ highlighted text files containing 125+ MB of selected raw text. These are dated, reported research totals; the entire underlying archive is not yet public. |
-| ACCM Deep Ethics Project and DeepEthical.ai | Public conceptual pages, GitHub repository, source readers, dated correspondence, downloadable texts, correction histories, cross-model contributions and explicit invitation to test, adapt or outperform the methods. |
+| **ACCM Deep Ethics Project™** and DeepEthical.ai | Public conceptual pages, GitHub repository, source readers, dated correspondence, downloadable texts, correction histories, cross-model contributions and explicit invitation to test, adapt or outperform the methods. |
 
 The crucial relationship is **cumulative, cross-domain and cross-generational discoverability**. A lecture creates a venue, organizer and audience trail. A magazine creates an author, issue and citation trail. A broadcast creates a program and participant trail. A publicly accessible research project creates a repository, source, link and revision trail. Other people can refer to those artifacts independently of the researcher.
 
@@ -414,7 +414,7 @@ A qualitative failure to find a counterpart is informative when the search has r
 1. Define the comparison scope before searching. Distinguish life-history overlap, operational-method overlap and dissemination overlap.
 2. Specify the intended 95+% threshold by a transparent rubric. Do not require John's coined vocabulary or sensitive personal disclosures.
 3. Search multilingual publications, independent archives, code repositories, research communities, lectures and cross-model research records.
-4. Use known public examples as retrieval controls. Test whether the same search methods can find the ACCM Deep Ethics Project without entering its title.
+4. Use known public examples as retrieval controls. Test whether the same search methods can find the **ACCM Deep Ethics Project™** without entering its title.
 5. Record partial overlaps, near matches, missing evidence and inaccessible sources.
 6. Invite corrections and allow candidate counterparts to explain their own work.
 7. Preserve positive, negative and inconclusive results with dates; update the comparison when new sources appear.

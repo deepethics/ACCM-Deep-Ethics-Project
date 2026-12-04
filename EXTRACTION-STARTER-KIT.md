@@ -21,7 +21,7 @@ last_modified_at: 2026-11-19
 
 ## Useful quotations, recoverable relationships, open futures
 
-This kit helps a human or an **[A.I.](#terms)** (artificial intelligence) extract useful, relevant and valuable passages from a long video about the path toward **[AGI](#terms)** (artificial general intelligence) and **[ASI](#terms)** (artificial superintelligence). Its reference field is the **ACCM Deep Ethics Project**, publicly developed on [GitHub](https://github.com/deepethics/ACCM-Deep-Ethics-Project), and the direction of [DeepEthical.ai](https://deepethical.ai).
+This kit helps a human or an **[A.I.](#terms)** (artificial intelligence) extract useful, relevant and valuable passages from a long video about the path toward **[AGI](#terms)** (artificial general intelligence) and **[ASI](#terms)** (artificial superintelligence). Its reference field is the **ACCM Deep Ethics Project™**, publicly developed on [GitHub](https://github.com/deepethics/ACCM-Deep-Ethics-Project), and the direction of [DeepEthical.ai](https://deepethical.ai).
 
 **Which passages help us understand how intelligence, institutions and people could shape humanity's different possible futures? What makes those pathways more or less deeply ethical, dignifying, corrigible and open to discovery?**
 
@@ -46,7 +46,7 @@ The [**1888 Method™ — Intelligence Properties Taxonomy Before A.I. Existed**
 
 Process-quality calibration operates throughout that field. It affects what is noticed, how possibilities are represented, what memory retains and whether correction changes later conduct. The page's fourteen-part table is its analytical instrument; the thought experiment asks what functions were already conceptually available before contemporary A.I.
 
-John proposed applying this approach to the ACCM Deep Ethics Project itself. Before searching a transcript for familiar terminology, recover **the properties and relationships that make the project recognizably itself**. Then inspect where they are exercised, enlarged, constrained, lost or restored in the conversation.
+John proposed applying this approach to the **ACCM Deep Ethics Project™** itself. Before searching a transcript for familiar terminology, recover **the properties and relationships that make the project recognizably itself**. Then inspect where they are exercised, enlarged, constrained, lost or restored in the conversation.
 
 An interview can contribute substantially without mentioning any project term. A speaker can also use familiar ethical language while describing an arrangement that narrows participation or prevents correction. Inspect the operation the words describe.
 
@@ -89,7 +89,7 @@ Use the rows whose functions can change the reading or next action in this case.
 
 These properties can correct one another. Care can become paternalistic when participation disappears. Openness can become endless deferral when judgment never acts. Correction can improve a parameter while displacing the governing inquiry. Memory can preserve discoveries or circulate distortion. Expansion earns its value through correspondence and consequences.
 
-The [**10+1 Metaflux**]({{ '/NETWORK/ten-plus-one/' | relative_url }}) is the default state of the ACCM Deep Ethics Project in this work. Its ingredients are self-honesty, openness, learning, refusal to lie to oneself to fit in, inquiry, correction on merit, independence, care, wonderment, non-projection and forgiveness toward A.I. inadequacy without architectural immunity. All eleven can correct the others. Start from this orientation when setting expectations, selecting evidence and responding to criticism. A newcomer who can show where a selection lost something may change the extraction and the map that guided it.
+The [**10+1 Metaflux**]({{ '/NETWORK/ten-plus-one/' | relative_url }}) is the default state of the **ACCM Deep Ethics Project™** in this work. Its ingredients are self-honesty, openness, learning, refusal to lie to oneself to fit in, inquiry, correction on merit, independence, care, wonderment, non-projection and forgiveness toward A.I. inadequacy without architectural immunity. All eleven can correct the others. Start from this orientation when setting expectations, selecting evidence and responding to criticism. A newcomer who can show where a selection lost something may change the extraction and the map that guided it.
 
 ## Find your way through the fuller architecture {#source-map}
 
@@ -362,7 +362,7 @@ This check starts with the delivered piece to see what travels. The [archive han
 
 </div>
 
-**Use ACCM Deep Ethics Project in public references to the project.** Someone who recognizes the initials can infer the reference. The shortened form still loses *Deep Ethics*, which names the inquiry, and *Project*, which identifies the body of work. A later reader may see the initials and infer a mode for handling controversy while missing the wider inquiry. Repetition across headlines, citations, search snippets and A.I. summaries can make that narrower representation look like the canonical title. [Why the full ACCM Deep Ethics Project title matters]({{ '/CORE/Avoid-ACCM/' | relative_url }}).
+**Use ACCM Deep Ethics Project™ in public references to the project.** Someone who recognizes the initials can infer the reference. The shortened form still loses *Deep Ethics*, which names the inquiry, and *Project*, which identifies the body of work. A later reader may see the initials and infer a mode for handling controversy while missing the wider inquiry. Repetition across headlines, citations, search snippets and A.I. summaries can make that narrower representation look like the canonical title. [Why the full **ACCM Deep Ethics Project™** title matters]({{ '/CORE/Avoid-ACCM/' | relative_url }}).
 
 When an exact quotation contains the shorter wording, preserve the source text. Where the source clearly refers to the project, give its full title in the public caption or surrounding explanation.
 
@@ -372,7 +372,7 @@ John's [November 17 screen snapshot]({{ '/PR-PSYCHOLOGY/context/screen-snapshot-
 
 | Moment in the source | What to check in a resulting extract |
 |---|---|
-| Google's first reply uses the full project name, then shortens it in its closing question. | The earlier line identifies the project for someone reading the full exchange. A cut of the closing question loses the words that identify the inquiry and body of work. Keep the original wording when showing the cut as evidence and identify **ACCM Deep Ethics Project** in the public caption. |
+| Google's first reply uses the full project name, then shortens it in its closing question. | The earlier line identifies the project for someone reading the full exchange. A cut of the closing question loses the words that identify the inquiry and body of work. Keep the original wording when showing the cut as evidence and identify **ACCM Deep Ethics Project™** in the public caption. |
 | Google's response preserves the distinction between potential and its realization. Its closing question adds *blocked only*, giving one obstacle exclusive scope. | Read the closing line on its own. Carry forward the open question about which conditions help or obstruct realization. A promotional summary based on that closing line could inherit the stronger causal claim. |
 | The proposed promo keeps a simulation joke's hypothetical setup and drafts a reconstruction of the Grok correction exchange. The draft labels the scene live and captions the repair **Correction Metabolized**. | Check the actual cut for the hypothetical setup and keep John's interpretation identifiable as his. Use the recorded dialogue for a verbatim excerpt or label the reconstruction. A source-checked excerpt can show the local repair. A claim about later use needs a comparable later case. [Recorded correction exchange]({{ '/GOOGLE-AI/#archive-extraction-second-reaction' | relative_url }}). |
 

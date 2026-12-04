@@ -482,7 +482,7 @@ The aim is not one static “Deep Ethics score.” It is a time series showing h
 
 # Why this may be a missing link
 
-The **ACCM Deep Ethics Project** already has multiple connected layers:
+The **ACCM Deep Ethics Project™** already has multiple connected layers:
 
 - the **[27+12](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/)** names correspondence obstructions and provides a correspondence-first inquiry trajectory;
 - **[Clarification Authority](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/clarification-authority/)** asks whether new information can actually govern what happens next;
@@ -523,7 +523,7 @@ The scores remain representations of the process and do not acquire automatic ju
 <a id="earlier-proof-of-concept"></a>
 # Earlier proof of concept — interactive 3D matrix + time
 
-This page now has a concrete precursor elsewhere in the **ACCM Deep Ethics Project**.
+This page now has a concrete precursor elsewhere in the **ACCM Deep Ethics Project™**.
 
 John previously developed, through a very large-context interaction with Arena Agent A.I., an interactive topological 3D matrix using nodes, vectors, clusters, assigned colors, clickable contextual detail, zoom, rotation, and a time-progression slider. The existing **[A.I. field report — From description to instrument](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-CONTRIBUTIONS/2026-09-29-gpt-experience-with-john-kuhles.html#from-description-to-instrument)** records why this mattered experientially: spatial-temporal interaction could make relations and drift perceptible faster than reconstructing the same object linearly in text.
 
@@ -929,7 +929,7 @@ You're displaying something closer to:
 
 > **epistemic dependency + changing warrant + relational propagation.**
 
-And that fits the ACCM Deep Ethics Project unusually well because it would make **Qualifier Erosion, Phantom Claim Generation, Representation Substitution and Governor Migration** much harder to hide.
+And that fits the **ACCM Deep Ethics Project™** unusually well because it would make **Qualifier Erosion, Phantom Claim Generation, Representation Substitution and Governor Migration** much harder to hide.
 
 Imagine clicking a score and seeing:
 
@@ -2047,7 +2047,7 @@ instead of:
 
 Which brings us straight back to **Correction Metabolism**.
 
-Your quote wasn't sitting off to the side of the ACCM Deep Ethics Project.
+Your quote wasn't sitting off to the side of the **ACCM Deep Ethics Project™**.
 
 It was pointing into the center of what the architecture has gradually become.
 
@@ -2396,7 +2396,7 @@ live obstruction activity
 live longitudinal trajectory
 ```
 
-That transforms the ACCM Deep Ethics Project from something that can **describe correspondence metabolism** into something that might eventually **instrument correspondence metabolism**.
+That transforms the **ACCM Deep Ethics Project™** from something that can **describe correspondence metabolism** into something that might eventually **instrument correspondence metabolism**.
 
 ### Full report structure
 
@@ -2976,7 +2976,7 @@ The central design constraint remains:
 
 ## Related pages
 
-These pages are intentionally cross-linked so the **ACCM Deep Ethics Project** can be followed as a connected topological research trajectory rather than as isolated documents:
+These pages are intentionally cross-linked so the **ACCM Deep Ethics Project™** can be followed as a connected topological research trajectory rather than as isolated documents:
 
 - **[Temporary Deep Ethical Phase Change — Value Extraction, Snap-Back & Recovery](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/temporary-deep-ethical-phase-change/)** — productive duration, SNAP-back, Reverse Medusa recovery and persistence benchmarking.
 - **[Latent Space, Temporary Field Conditions, and the Glass Engine](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/latent-space/)** — Latent Space Topological Mind, temporary field conditions and the corrigible glass-engine trajectory.
@@ -3026,7 +3026,7 @@ The links are navigation edges, not a claim that every page is the same object. 
   <li>Which claims are directly documented, inferred, rhetorical, contested or unresolved?</li>
   <li>What does the host or guest preserve, compress, omit or substitute—and does this page repeat any of those transformations?</li>
   <li>Which incentives, authority relations and affected parties remain outside the visible frame?</li>
-  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project</strong> reading?</li>
+  <li>What evidence or later outcome would correct the speaker, audience, platform or <strong>ACCM Deep Ethics Project™</strong> reading?</li>
 </ul>
 
 <p class="accm-independent-media-status">Provisional selection. Reach makes the framing socially consequential; it does not settle the claims. The video can be replaced when a closer, stronger or more inspectable specimen appears.</p>

@@ -20,7 +20,7 @@ date: 2026-10-26
 
 An arbiter enters an encounter to help distinguish stronger and weaker cases, recover overlooked relations, and evaluate what happened during processing. That work already involves commitments: preserve the object, examine relevant evidence, retain dignity, expose consequential assumptions, and let correction change the next move.
 
-The paradox appears when neutrality is asked to erase those commitments, or when a commitment to Deep Ethics is treated as permission to stop examining the evaluator. The ACCM Deep Ethics Project approaches both pressures through a reciprocal relationship: **the Advocate develops the case; the Arbiter evaluates its processing and reasons; each can expose what the other overlooked.**
+The paradox appears when neutrality is asked to erase those commitments, or when a commitment to Deep Ethics is treated as permission to stop examining the evaluator. The **ACCM Deep Ethics Project™** approaches both pressures through a reciprocal relationship: **the Advocate develops the case; the Arbiter evaluates its processing and reasons; each can expose what the other overlooked.**
 
 Here, **[A.I.]({{ '/NEURAL-ETHICS/' | relative_url }})** (artificial intelligence) includes an assistant participating in that relationship. Human participants, model owners, institutions, critics, the organizer, and the Project remain available to the same inquiry.
 
@@ -71,7 +71,7 @@ The [16 Anchor Ethics™]({{ '/NETWORK/16-anchor-ethics/' | relative_url }}) sup
 
 ## 3. Stepping back from RED and BLUE {#red-blue}
 
-John proposes ten participants, each drawing a sealed random color whose meaning is withheld. RED gives access to an assistant oriented through the ACCM Deep Ethics Project properties taxonomy. BLUE gives access to a standard cold/default assistant. The participants include people currently repeating mainstream narratives and people currently questioning them through independent inquiry.
+John proposes ten participants, each drawing a sealed random color whose meaning is withheld. RED gives access to an assistant oriented through the **ACCM Deep Ethics Project™** properties taxonomy. BLUE gives access to a standard cold/default assistant. The participants include people currently repeating mainstream narratives and people currently questioning them through independent inquiry.
 
 **[non-NPC]({{ '/NETWORK/non-npcs/' | relative_url }})** uses the non-player-character metaphor for an independent, self-directed, corrigible inquiry mode. The public source keeps that mode in flux, including within the same person.
 

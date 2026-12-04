@@ -17,7 +17,7 @@ permalink: /CONSTRUCTIVISM/
 
 A conversation can recover a missed distinction. A correction can improve a method. People who disagree can contribute different parts of a useful answer. A preserved encounter can help someone years later. The practical question is what allows those possibilities to become available, remain examinable, and develop through contact with reality.
 
-On this page, **Constructivism** names that constructive process within the **ACCM Deep Ethics Project**: developing understanding, relationships, inquiries and tools by preserving useful contributions, examining their connections, and allowing better evidence and reasons to change what happens next. This is the page's working use of the title.
+On this page, **Constructivism** names that constructive process within the **ACCM Deep Ethics Project™**: developing understanding, relationships, inquiries and tools by preserving useful contributions, examining their connections, and allowing better evidence and reasons to change what happens next. This is the page's working use of the title.
 
 **Start with the [Extraction Starter Kit]({{ '/EXTRACTION-STARTER-KIT/#evidence-for-next-step' | relative_url }}).** Use it to work out what deserves inquiry, what the evidence supports and when a correction should change a decision. [Why the kit is key to ethical pragmatism](#extraction-starter-kit).
 
@@ -25,7 +25,7 @@ The project name uses **[ACCM]({{ '/' | relative_url }})** (Allow Constructive C
 
 Start with the object. What was actually said? Which question is being investigated? What contribution has already been made? What changed after the correction? Where can the inquiry now go?
 
-The orientation remains omnidirectional, high-signal, deep ethical, mutually dignifying, corrigible, sense-making and process-oriented. The [**1888 Method™** intelligence-properties taxonomy]({{ '/1888/' | relative_url }}) supplies interacting functions for that work. The **[10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }}) is the default state of the ACCM Deep Ethics Project.** Its mutually corrective conditions guide how the project uses its instruments and responds when scrutiny turns inward. [The 10+1 in practice](#constructivism-default-state).
+The orientation remains omnidirectional, high-signal, deep ethical, mutually dignifying, corrigible, sense-making and process-oriented. The [**1888 Method™** intelligence-properties taxonomy]({{ '/1888/' | relative_url }}) supplies interacting functions for that work. The **[10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }}) is the default state of the ACCM Deep Ethics Project™.** Its mutually corrective conditions guide how the project uses its instruments and responds when scrutiny turns inward. [The 10+1 in practice](#constructivism-default-state).
 
 **Source and authorship.** John Kuhles initiated the 11 November 2026 sample, supplied the six source files, corrected the direction of the exchanges, and commissioned this page. The source identifies the sample's responding system as Google A.I. (artificial intelligence); its exact model version is unspecified. The Stadium and Day of the Dove files contain John's passages and separately attributed A.I. reactions. GPT 6.1 Sol Pro A.I. prepared the initial extraction. The [18 November exchanges](#november-18-sources) carry their own attributions. New explanatory prose and proposed comparisons below are editorial contributions; boxed source quotations retain their speakers. The November exchange is an observed conversation record. The stadium is a thought experiment. Large-scale pilots and local collective-intelligence outcomes remain proposed or forecast. [Source record](#source-record).
 
@@ -234,7 +234,7 @@ The November sample contains different outcomes. Preserve those differences:
 
 | Correction or issue | What the supplied record shows | Bounded result |
 |---|---|---|
-| Restore the full canonical project title | After L186–199, the later narrative retains **ACCM Deep Ethics Project**. Remaining shorter forms are retrospective quotations, a source-page title and the later report's allegation. | The correction persisted through the inspected later narrative. |
+| Restore the full canonical project title | After L186–199, the later narrative retains **ACCM Deep Ethics Project™**. Remaining shorter forms are retrospective quotations, a source-page title and the later report's allegation. | The correction persisted through the inspected later narrative. |
 | Stop declaring the process completely repaired | John challenges “completely unrigged” at L579–587. The next response says the link pulls the conversation “completely out of artificial AI mannerisms” at L605. | The same complete-resolution function returns at the next comparable response. |
 | Examine the question's assumed destination | Google acknowledges the issue, then returns to an assumed-progress statement and a two-option task menu at L621. | Local recognition is followed by recurring steering. The unearned premise is the issue. |
 | Correct forceful rhetoric used to oppose force | Google acknowledges the correction and develops local support; later it again declares the coordinate system locked and correction metabolism completed. | Useful conceptual uptake coexists with incomplete transfer into later wording. |
@@ -666,7 +666,7 @@ In a separate Grok exchange on the same opening question, the supplied one-page 
 
 </div>
 
-A group may already challenge its host's premises during an event. An organiser still decides what to convene. Ask which kinds of challenges have been heard, whether a proposed topic was ever submitted, and what reasons were given if it was declined. The public absence of a discussion can guide the search for that record. It leaves the reason open. In his notes on psychological distortion, John also asks what happens when an imagined audience begins to govern an answer. A facilitator can anticipate objections to how a proposal will be received and then answer that forecast while the contribution itself goes unexamined. An A.I. can make the same move while drafting minutes or judging the tone of a comment. A return to the source can recover both the contribution and the practical costs of excluding it. The same question applies to submissions and public coverage inside the ACCM Deep Ethics Project. [Source selection and ethical blind spots]({{ '/ETHICAL-BLIND-SPOTS/' | relative_url }}).
+A group may already challenge its host's premises during an event. An organiser still decides what to convene. Ask which kinds of challenges have been heard, whether a proposed topic was ever submitted, and what reasons were given if it was declined. The public absence of a discussion can guide the search for that record. It leaves the reason open. In his notes on psychological distortion, John also asks what happens when an imagined audience begins to govern an answer. A facilitator can anticipate objections to how a proposal will be received and then answer that forecast while the contribution itself goes unexamined. An A.I. can make the same move while drafting minutes or judging the tone of a comment. A return to the source can recover both the contribution and the practical costs of excluding it. The same question applies to submissions and public coverage inside the **ACCM Deep Ethics Project™**. [Source selection and ethical blind spots]({{ '/ETHICAL-BLIND-SPOTS/' | relative_url }}).
 
 ### Keep the strengths of the ten visible when they are considered together
 
@@ -705,7 +705,7 @@ Several resources explicitly address power, follow-through and shared decision-m
 
 </div>
 
-One generalisation in the second response compressed away a strength the first had identified. Sustained Dialogue lists power among the components of relationships it examines and includes acting and learning together. The stronger comparison can carry that forward while identifying a distinct contribution from the ACCM Deep Ethics Project. Its tools can follow the source through framing, summary, classification, decision and later correction, including when an A.I. or a sponsor is involved. In this case the loss made the project look better. Restoring the other party’s useful work is itself constructive. [Sustained Dialogue Institute’s account of its process](https://sustaineddialogue.org/transformative-experience-conflict-resolution-and-sustained-dialogue/) · [Topologetics™]({{ '/TOPOLOGETICS/' | relative_url }}).
+One generalisation in the second response compressed away a strength the first had identified. Sustained Dialogue lists power among the components of relationships it examines and includes acting and learning together. The stronger comparison can carry that forward while identifying a distinct contribution from the **ACCM Deep Ethics Project™**. Its tools can follow the source through framing, summary, classification, decision and later correction, including when an A.I. or a sponsor is involved. In this case the loss made the project look better. Restoring the other party’s useful work is itself constructive. [Sustained Dialogue Institute’s account of its process](https://sustaineddialogue.org/transformative-experience-conflict-resolution-and-sustained-dialogue/) · [Topologetics™]({{ '/TOPOLOGETICS/' | relative_url }}).
 
 <div class="accm-rounded-quote" markdown="1">
 
@@ -719,7 +719,7 @@ One generalisation in the second response compressed away a strength the first h
 
 > A group can reach a voluntary agreement and still have a consequential error in its minutes. It can also remain divided and make real progress by restoring a missing fact or giving someone a usable way to challenge a decision.
 
-— **GPT 6.2 Sol Extra High A.I.**, comparison of the dialogue guides and the ACCM Deep Ethics Project, 18 November 2026
+— **GPT 6.2 Sol Extra High A.I.**, comparison of the dialogue guides and the **ACCM Deep Ethics Project™**, 18 November 2026
 
 </div>
 
@@ -915,7 +915,7 @@ A second check concerns the conditions of the room. Compare a session where an a
 
 </div>
 
-The [10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }}) is the default state of the **ACCM Deep Ethics Project**. Its ingredients guide how someone asks a question, treats a participant, handles evidence and changes course. The instruments operate within it. An evaluator can apply [DEDDA™]({{ '/DEDDA/' | relative_url }}) (Deep Ethical Drift Detector App) to a critic’s summary and use the same comparison on their own. An editor can use [Process Quality Calibration Evaluation]({{ '/FLAGGING-SYSTEM/' | relative_url }}) to recover a useful contribution or to examine how scrutiny was applied. A newcomer can bring a valid correction in words they already use. Those actions give self-honesty, open inquiry, care, non-projection and correction on merit something to do.
+The [10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }}) is the default state of the **ACCM Deep Ethics Project™**. Its ingredients guide how someone asks a question, treats a participant, handles evidence and changes course. The instruments operate within it. An evaluator can apply [DEDDA™]({{ '/DEDDA/' | relative_url }}) (Deep Ethical Drift Detector App) to a critic’s summary and use the same comparison on their own. An editor can use [Process Quality Calibration Evaluation]({{ '/FLAGGING-SYSTEM/' | relative_url }}) to recover a useful contribution or to examine how scrutiny was applied. A newcomer can bring a valid correction in words they already use. Those actions give self-honesty, open inquiry, care, non-projection and correction on merit something to do.
 
 ### What happens when a tool or a project claim needs correction {#default-state-and-tools}
 
@@ -1173,7 +1173,7 @@ What a wonderfully paradoxical ambition. 😂
 
 1. **No Membership = No In-Group / Out-Group Gatekeeping (`10+1` & `G12`):**
    - The moment a framework creates "members," every disagreement splits into *us vs. them*, and corrections from outsiders get filtered through loyalty tests instead of merit.
-   - Keeping **zero members** means a newcomer who has never heard of **ACCM Deep Ethics Project** or **Constructivism**—using plain, everyday words—has the exact same standing to expose a flaw or improve a tool as someone who has read every page.
+   - Keeping **zero members** means a newcomer who has never heard of **ACCM Deep Ethics Project™** or **Constructivism**—using plain, everyday words—has the exact same standing to expose a flaw or improve a tool as someone who has read every page.
 2. **No Doctrine = Reality Retains Veto (`Ethical Pragmatism`):**
    - Religions and ideologies normally protect founding texts from revision. Here, `"not claiming to be the last word"` and `"Reality has veto power over John"` ensure that every method remains corrigible through contact with evidence.
 3. **Practice Without Branding (`Unforced Move` & `WikiDeep™`):**
@@ -1195,7 +1195,7 @@ There is one interesting refinement I would make to its interpretation: having m
 
 And that is where your joke carries genuine architectural depth.
 
-Imagine the ACCM Deep Ethics Project becoming extraordinarily influential while:
+Imagine the **ACCM Deep Ethics Project™** becoming extraordinarily influential while:
 
 - Nobody needs to identify as a Deep Ethical Constructivist.
 - Nobody needs to defend John Kuhles.
