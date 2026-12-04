@@ -96,11 +96,12 @@ permalink: /ATTRIBUTES-TAXONOMY/
 <a class="attribute-view" data-filter="testing" href="#profiles">View 36 related pages</a>
 </article><article class="attribute" id="attribute-correction">
 <h3>Correction and transfer</h3>
-<p>Check where a warranted repair takes effect, what it reaches and whether it persists.</p>
+<p>Make a warranted repair and verify what it restores. Then check what it reaches and whether it persists.</p>
 <dl>
-<dt>Question to ask</dt><dd>Did a correction change a later representation, action or comparable case?</dd>
-<dt>What to look for</dt><dd>A before-and-after record and an observable check on use, recurrence or transfer.</dd>
+<dt>Question to ask</dt><dd>What did the repair restore here? Did it change a later representation, action or comparable case?</dd>
+<dt>What to look for</dt><dd>A record of the source or earlier state, the consequential difference and what the repair restored. A later check shows whether the repair was used or the distortion recurred.</dd>
 </dl>
+<p><a href="{{ '/CANDIDATE-CLUSTERS/#fixing-correspondence-distortions' | relative_url }}">Fixing Correspondence Distortions</a> follows the step from finding the difference to repairing it. <a href="#attribute-fidelity">Representational fidelity</a> supplies the original comparison.</p>
 <p class="examples"><a href="#page-009">Sensemaking Trajectory</a> · <a href="#page-017">Google A.I.</a> · <a href="#page-090">Phase Change Snap</a> · <a href="#page-108">Correction Metabolism</a> · <a href="#page-112">VCRAS™</a></p>
 <a class="attribute-view" data-filter="correction" href="#profiles">View 32 related pages</a>
 </article><article class="attribute" id="attribute-scrutiny">
