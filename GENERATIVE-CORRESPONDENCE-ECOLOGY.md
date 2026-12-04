@@ -17,6 +17,8 @@ permalink: /GENERATIVE-CORRESPONDENCE-ECOLOGY/
 
 # Generative Correspondence Ecology™
 
+**[New: Human-assisted source recovery — mutual dignity in operation](#manual-recovery-mutual-dignity-2026-12-04)** · Complete 1,418-line manual recovery, including the original Lite™ singularity spark and subsequent correspondence. [Read the source](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/context/lite-manual-recovery-2026-12-04.html).
+
 **Verbatim follow-up, 3 December 2026:** [Restricted retrieval and distributed recoverability](#follow-up-recoverability-positive-delta-2026-12-03) · [Positive Delta Discoverability™](#positive-delta-discoverability-2026-12-03) · [Evaluator competence and generative potential](#evaluator-generative-potential-2026-12-03).
 
 **Latest continuation:** [Conceptual brainstorming and the developing Field Condition](#field-condition-development-2026-12-03) · [ʘ∞ΔR™ — source continuity, uncertainty, delta and recovery](#canon-uncertainty-generative-ecology-2026-12-03).
@@ -43,6 +45,7 @@ John's ultra-minimalist, non-imposing A.I. gadget is proposed as one application
 |---|---|---|
 | Generative Correspondence Ecology™.txt — 3 December 2026 | [Chronological HTML reader](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/context/session-2026-12-03.html) | [Exact TXT export](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/context/session-2026-12-03.txt) · [Formatted Markdown](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/context/session-2026-12-03.md) |
 | Pasted text(20261203-113428).txt — earlier comparative answer referenced in exchange 003 | [Earlier answer (HTML)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/context/earlier-answer-2026-12-03.html) | [Exact TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/context/earlier-answer-2026-12-03.txt) |
+| ACCM Deep Ethics Project Lite.txt — manually recovered, 4 December 2026 | [Complete chronological HTML reader](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/context/lite-manual-recovery-2026-12-04.html) | [Exact TXT source](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/context/lite-manual-recovery-2026-12-04.txt) |
 
 **Archive integrity:** 77 exchanges, 5,779 source lines, 321,260 bytes in the supplied conversation export. The exact uploaded text and its CRLF line endings have been retained. Thirty SVG definitions in the upload and one recovered from the visible chat are published as individually readable SVGs. Speaker labels, stage headings, visual conversions, and source recovery links are editorial presentation, separate from the byte-exact source. Some original citation chips have no recoverable URL in the supplied export; these are identified, not invented. The comparison attachment is preserved separately. No claim is made that the upload is a complete native chat export beyond this supplied conversation range.
 
@@ -70,6 +73,8 @@ John's ultra-minimalist, non-imposing A.I. gadget is proposed as one application
 {% include_relative GENERATIVE-CORRESPONDENCE-ECOLOGY/context/field-condition-and-canon-2026-12-03.md %}
 
 {% include_relative GENERATIVE-CORRESPONDENCE-ECOLOGY/context/follow-up-recoverability-positive-delta-2026-12-03.md %}
+
+{% include_relative GENERATIVE-CORRESPONDENCE-ECOLOGY/context/manual-recovery-mutual-dignity-2026-12-04.md %}
 
 ---
 
