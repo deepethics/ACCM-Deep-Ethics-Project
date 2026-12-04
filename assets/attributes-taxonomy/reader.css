@@ -1,0 +1,59 @@
+
+.attributes-taxonomy {color-scheme:light;--ink:#1d3029;--muted:#465a50;--accent:#155445;--paper:#f6f3eb;--surface:#fffdf9;--line:#cbd4cc;--tint:#e7f0e9}
+.attributes-taxonomy * {box-sizing:border-box}
+.attributes-taxonomy [hidden] {display:none!important}
+.attributes-taxonomy {margin:0;background:var(--paper);color:var(--ink);font:1rem/1.58 system-ui,-apple-system,sans-serif}
+.attributes-taxonomy a {color:var(--accent);text-underline-offset:.2em}
+.attributes-taxonomy a:focus-visible, .attributes-taxonomy summary:focus-visible, .attributes-taxonomy button:focus-visible, .attributes-taxonomy input:focus-visible, .attributes-taxonomy select:focus-visible {outline:2px solid var(--accent);outline-offset:3px}
+.attributes-taxonomy h1, .attributes-taxonomy h2, .attributes-taxonomy h3 {font-family:Georgia,serif;line-height:1.15;overflow-wrap:anywhere}
+.attributes-taxonomy h1 {font-size:clamp(2.1rem,5.4vw,4.4rem);max-width:22ch;margin:.2em 0}
+.attributes-taxonomy h2 {font-size:clamp(1.7rem,3vw,2.4rem);margin:.1em 0 .45em}
+.attributes-taxonomy h3 {font-size:1.28rem;margin:0 0 .45em}
+.attributes-taxonomy p {margin:.55em 0}
+.attributes-taxonomy .shell {max-width:76rem;margin:auto;padding-inline:clamp(1rem,4vw,3rem)}
+.attributes-taxonomy .hero {background:var(--tint);border-bottom:1px solid var(--line);padding-block:clamp(2.1rem,5vw,4rem) 1.5rem}
+.attributes-taxonomy .kicker {color:var(--accent);font-weight:640;font-size:.95rem}
+.attributes-taxonomy .intro {max-width:76ch;color:var(--muted)}
+.attributes-taxonomy .top-nav {display:flex;flex-wrap:wrap;gap:.45rem 1.15rem;margin-top:1.1rem}
+.attributes-taxonomy .taxonomy-body {padding-block:1.5rem 4rem}
+.attributes-taxonomy section {padding-block:1.1rem 1.8rem;scroll-margin-top:1rem}
+.attributes-taxonomy .working-note {border-left:3px solid var(--accent);padding-left:.9rem;margin:.75rem 0 1.2rem;max-width:76ch}
+.attributes-taxonomy .cards, .attributes-taxonomy .paths, .attributes-taxonomy .profiles {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;align-items:start}
+.attributes-taxonomy .attribute, .attributes-taxonomy .path, .attributes-taxonomy .profile {border:1px solid var(--line);background:var(--surface);border-radius:.7rem;padding:1rem 1.15rem;scroll-margin-top:1rem}
+.attributes-taxonomy .attribute:target, .attributes-taxonomy .profile:target {outline:2px solid var(--accent);outline-offset:2px}
+.attributes-taxonomy .attribute dl {margin:.65rem 0}
+.attributes-taxonomy .attribute dt {font-size:.92em;font-weight:650;margin-top:.4em}
+.attributes-taxonomy .attribute dd {margin:0;color:var(--muted)}
+.attributes-taxonomy .examples, .attributes-taxonomy .path-links, .attributes-taxonomy .tagline, .attributes-taxonomy .source, .attributes-taxonomy .attribute-view {font-size:.89rem}
+.attributes-taxonomy .attribute-view {display:inline-block;margin-top:.3rem;font-weight:650}
+.attributes-taxonomy .path-links {list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.25rem .75rem;margin:.75rem 0 0}
+.attributes-taxonomy #profile-controls {display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) max-content max-content;gap:.65rem;align-items:end;padding:.9rem 1.05rem;border:1px solid var(--line);background:var(--tint);border-radius:.7rem}
+.attributes-taxonomy #profile-controls label {font-size:.87rem;font-weight:650;margin:0 0 .18rem;display:block}
+.attributes-taxonomy #profile-controls .check {display:flex;align-items:center;gap:.3rem;padding-block:.5rem}
+.attributes-taxonomy input[type="search"], .attributes-taxonomy select, .attributes-taxonomy button {border:1px solid #879e90;background:var(--surface);font:inherit;color:var(--ink);min-height:2.5rem;padding:.36rem .55rem;border-radius:.35rem}
+.attributes-taxonomy input[type="search"], .attributes-taxonomy select {display:block;width:100%}
+.attributes-taxonomy button {cursor:pointer}
+.attributes-taxonomy #profile-status {font-size:.92rem;color:var(--muted);margin:.6rem 0}
+.attributes-taxonomy .tagline {display:flex;flex-wrap:wrap;align-items:baseline;gap:.3rem .6rem}
+.attributes-taxonomy .lead-tag {align-self:start;display:inline-block;background:var(--tint);padding:.13em .48em;border-radius:.35rem;font-weight:630}
+.attributes-taxonomy .secondary-tags {color:var(--muted)}
+.attributes-taxonomy .profile-note {margin:.65em 0}
+.attributes-taxonomy .profile details {margin-top:.7rem;border-top:1px solid var(--line);padding-top:.55rem}
+.attributes-taxonomy summary {cursor:pointer;font-size:.91rem;font-weight:640}
+.attributes-taxonomy .evidence {font-size:.94rem;color:var(--muted);overflow-wrap:anywhere}
+.attributes-taxonomy .skip {position:absolute;top:-8rem;left:1rem}
+.attributes-taxonomy .skip:focus {top:.4rem;background:var(--surface);z-index:5;padding:.5rem}
+@media(max-width:54rem) {.attributes-taxonomy #profile-controls {grid-template-columns:1fr 1fr}}
+@media(max-width:39rem) {.attributes-taxonomy .cards, .attributes-taxonomy .paths, .attributes-taxonomy .profiles, .attributes-taxonomy #profile-controls {grid-template-columns:1fr}}
+@media print {.attributes-taxonomy .hero {background:#fff} .attributes-taxonomy .shell {max-width:none;padding-inline:0} .attributes-taxonomy .top-nav, .attributes-taxonomy #profile-controls, .attributes-taxonomy #profile-status, .attributes-taxonomy .attribute-view, .attributes-taxonomy .skip {display:none!important} .attributes-taxonomy .cards, .attributes-taxonomy .paths, .attributes-taxonomy .profiles {display:block} .attributes-taxonomy .attribute, .attributes-taxonomy .path, .attributes-taxonomy .profile {break-inside:avoid;margin-bottom:.6rem;border-color:#aaa}}
+
+.attributes-taxonomy {margin:0;line-height:1.58}
+.attributes-taxonomy .shell {padding-inline:clamp(.65rem,2vw,1.3rem)}
+.attributes-taxonomy .hero {border:1px solid var(--line);border-radius:.7rem;padding-block:clamp(1.2rem,4vw,2.4rem) 1rem}
+.attributes-taxonomy .taxonomy-body {padding-block:1.2rem 1.5rem}
+.attributes-taxonomy .top-nav {text-align:left}
+.attributes-taxonomy .top-nav a {display:inline}
+.attributes-taxonomy #profile-controls {grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:39rem) {
+  .attributes-taxonomy #profile-controls {grid-template-columns:1fr}
+}

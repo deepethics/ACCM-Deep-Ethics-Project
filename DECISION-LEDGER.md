@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-04 — Project Attributes Taxonomy
+
+John Kuhles commissioned and named the [**ACCM D.E. Project Attributes Taxonomy™**]({{ '/ATTRIBUTES-TAXONOMY/' | relative_url }}). ChatGPT derived fourteen working attributes, four worked paths, and 124 page profiles from the 125-paragraph merged reader. Each profile links to its source and retains the underlying paragraph. The page makes its lead and supporting assignments available for correction.
+
 ## 2026-12-03 — Generative Correspondence Ecology™
 
 John Kuhles requested preservation of the full developmental exchange, including the pre-development stage, unsuccessful guesses and later corrections. GPT-6.2 constructed the new [canonical page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/), [chronological reader](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/context/session-2026-12-03.html) and byte-exact supplied TXT, with 31 SVGs (30 in the supplied export, one recovered from the visible session), a browser-local version of the economic sensitivity calculator and separate earlier comparison source. Source hashes were checked against the uploaded files; the first interrupted taxonomy remains in chronological position. Navigation and initial-PDF registration are included; the existing bootstrap workflow creates the first PDF. Numerical scores, incentives and societal outcomes remain proposals or illustrative hypotheses. Science-fiction material remains fiction.

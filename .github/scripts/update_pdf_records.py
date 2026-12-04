@@ -17,6 +17,7 @@ PDF_DIR = ROOT / "Deep-Ethical-PDFs"
 BASE = "https://deepethics.github.io/ACCM-Deep-Ethics-Project"
 PROJECT_TITLE = re.compile(r"ACCM Deep Ethics Project(?:™)?(?![\w™]| (?:Lite|Admin)\b)")
 ADDITIONS = [
+    ("ACCM D.E. Project Attributes Taxonomy™", f"{BASE}/ATTRIBUTES-TAXONOMY/", "ATTRIBUTES-TAXONOMY.pdf", "ATTRIBUTES-TAXONOMY.md"),
     ("Generative Correspondence Ecology™", f"{BASE}/GENERATIVE-CORRESPONDENCE-ECOLOGY/", "GENERATIVE-CORRESPONDENCE-ECOLOGY.pdf", "GENERATIVE-CORRESPONDENCE-ECOLOGY.md"),
     ("Identity Free Meta Tools™", f"{BASE}/IDENTITY-FREE-META-TOOLS/", "IDENTITY-FREE-META-TOOLS.pdf", "IDENTITY-FREE-META-TOOLS.md"),
     ("Gaming Ethics™", f"{BASE}/GAMING-ETHICS/", "GAMING-ETHICS.pdf", "GAMING-ETHICS.md"),
