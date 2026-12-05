@@ -23,7 +23,7 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **[Open the searchable Correspondence Files overview]({{ '/CORRESPONDENCE-FILES/overview.html' | relative_url }})** · [Machine-readable catalogue (JSON)]({{ '/CORRESPONDENCE-FILES/catalogue.json' | relative_url }}) · [Download catalogue (TSV)]({{ '/CORRESPONDENCE-FILES/catalogue.tsv' | relative_url }}).
 
-**2 December 2026 inventory, incrementally extended 5 December:** 183 public reading/source records across 31 collections; 171 support the text-based reading view, and 167 have existing HTML editions. These are records and editions, not a claim that all 181 are unique uploads. The full private 2250+ highlights archive is not included.
+**2 December 2026 inventory, incrementally extended 5 December:** 184 public reading/source records across 31 collections; 172 support the text-based reading view, and 168 have existing HTML editions. These are records and editions, not a count of unique uploads. The full private 2250+ highlights archive is not included.
 
 The overview is searchable by title, collection and source path. Each record links to its available reading edition and downloads. The new reading view adds responsive paragraph layout, adjustable text size, search within the source and stable line-reference links; it preserves the source's actual wording, capitalization, qualifiers, punctuation and sequence. Existing HTML readers and earlier recovery paths remain available. Minor spelling correction is a separate, source-compared editorial operation; the new reading view does not perform it automatically.
 
@@ -33,12 +33,13 @@ For future human and A.I. references: use the actual source record, recover the 
 
 ### Alienating Real Ethics? — 5 December 2026
 
-[Humans Alienating Real Ethics?]({{ '/ALIENATING-REAL-ETHICS/' | relative_url }}) — the full supplied taxonomy-to-ethical-alienation correspondence (4,481 lines, exact uploaded bytes) and the concluding title/commissioning exchange.
+[Humans Alienating Real Ethics?]({{ '/ALIENATING-REAL-ETHICS/' | relative_url }}) — the full supplied taxonomy-to-ethical-alienation correspondence (4,481 lines, exact uploaded bytes), the concluding title/commissioning exchange, and the complete Grok Bot audit and evening revision check.
 
 | Source | Full HTML edition | TXT |
 |---|---|---|
 | Properties & Attributes Taxonomy — 5 December 2026 | [Read HTML]({{ '/ALIENATING-REAL-ETHICS/context/properties-attributes-taxonomy-2026-12-05.html' | relative_url }}) | [TXT]({{ '/ALIENATING-REAL-ETHICS/context/properties-attributes-taxonomy-2026-12-05.txt' | relative_url }}) |
 | Concluding exchange and commissioning | [Read HTML]({{ '/ALIENATING-REAL-ETHICS/context/concluding-exchange-2026-12-05.html' | relative_url }}) | [TXT]({{ '/ALIENATING-REAL-ETHICS/context/concluding-exchange-2026-12-05.txt' | relative_url }}) |
+| Grok Bot — open-letter audit and revision check, 5 December 2026 | [Read HTML]({{ '/ALIENATING-REAL-ETHICS/context/grok-bot-open-letter-audit-2026-12-05.html' | relative_url }}) | [TXT]({{ '/ALIENATING-REAL-ETHICS/context/grok-bot-open-letter-audit-2026-12-05.txt' | relative_url }}) |
 
 ### Not Boring™ — 2 December source collection {#not-boring-files}
 
