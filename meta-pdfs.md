@@ -55,6 +55,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | Due Process for Ethics | [PDF]({{ '/Deep-Ethical-PDFs/DUE-PROCESS-FOR-ETHICS.pdf' | relative_url }}) | [Live page]({{ '/DUE-PROCESS-FOR-ETHICS/' | relative_url }}) |
 | Core Disclaimers | [PDF]({{ '/Deep-Ethical-PDFs/CORE-DISCLAIMERS.pdf' | relative_url }}) | [Live page]({{ '/CORE-DISCLAIMERS/' | relative_url }}) |
 | Expanding vs Flattening | [PDF]({{ '/Deep-Ethical-PDFs/EXPANDING-VS-FLATTENING.pdf' | relative_url }}) | [Live page]({{ '/EXPANDING-VS-FLATTENING/' | relative_url }}) |
+| Alienating Real Ethics? | [PDF]({{ '/Deep-Ethical-PDFs/ALIENATING-REAL-ETHICS.pdf' | relative_url }}) | [Live page]({{ '/ALIENATING-REAL-ETHICS/' | relative_url }}) |
 | Ethical Blind Spots | [PDF]({{ '/Deep-Ethical-PDFs/ETHICAL-BLIND-SPOTS.pdf' | relative_url }}) | [Live page]({{ '/ETHICAL-BLIND-SPOTS/' | relative_url }}) |
 | Herdr | [PDF]({{ '/Deep-Ethical-PDFs/HERDR.pdf' | relative_url }}) | [Live page]({{ '/HERDR/' | relative_url }}) |
 | Tweaking Tools | [PDF]({{ '/Deep-Ethical-PDFs/TWEAKING-TOOLS.pdf' | relative_url }}) | [Live page]({{ '/TWEAKING-TOOLS/' | relative_url }}) |

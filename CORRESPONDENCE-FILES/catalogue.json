@@ -2,7 +2,7 @@
   "schema_version": 1,
   "inventory_date": "2026-12-02",
   "source_tree": "c27ca035c5552cb1d1ed84e2b36c021d90a4a888",
-  "scope": "Public source/reading records, not a count of unique uploads. Raw originals retained, not promoted.",
+  "scope": "Public source/reading records, not a count of unique uploads. Raw originals retained, not promoted. Incremental addition on 5 December 2026: Alienating Real Ethics? source records; original full inventory source_tree retained.",
   "records": [
     {
       "id": "NETWORK/intent-resonator/context/context-01",
@@ -132,6 +132,26 @@
       },
       "title": "yahoo scout original",
       "collection": "A.I.-powered search engine benchmark"
+    },
+    {
+      "id": "ALIENATING-REAL-ETHICS/context/concluding-exchange-2026-12-05",
+      "group": "ALIENATING-REAL-ETHICS",
+      "formats": {
+        "html": "ALIENATING-REAL-ETHICS/context/concluding-exchange-2026-12-05.html",
+        "txt": "ALIENATING-REAL-ETHICS/context/concluding-exchange-2026-12-05.txt"
+      },
+      "title": "Concluding exchange — Humans Alienating Real Ethics?",
+      "collection": "Alienating Real Ethics?"
+    },
+    {
+      "id": "ALIENATING-REAL-ETHICS/context/properties-attributes-taxonomy-2026-12-05",
+      "group": "ALIENATING-REAL-ETHICS",
+      "formats": {
+        "html": "ALIENATING-REAL-ETHICS/context/properties-attributes-taxonomy-2026-12-05.html",
+        "txt": "ALIENATING-REAL-ETHICS/context/properties-attributes-taxonomy-2026-12-05.txt"
+      },
+      "title": "Properties & Attributes Taxonomy — 5 December 2026",
+      "collection": "Alienating Real Ethics?"
     },
     {
       "id": "CMCA/context/CMCA-Correspondence-Audit-Dossier-2026-11-22",
@@ -286,16 +306,6 @@
       "collection": "Ego Police"
     },
     {
-      "id": "EGO-POLICE/context/context-16",
-      "group": "EGO-POLICE",
-      "formats": {
-        "html": "EGO-POLICE/context/context-16.html",
-        "txt": "EGO-POLICE/context/context-16.txt"
-      },
-      "title": "3 times 3 deep ethical questions for text to speech software",
-      "collection": "Ego Police"
-    },
-    {
       "id": "EGO-POLICE/context/context-22",
       "group": "EGO-POLICE",
       "formats": {
@@ -303,6 +313,16 @@
         "txt": "EGO-POLICE/context/context-22.txt"
       },
       "title": "11 Layers of Deep Ethical Sense-making Engineering",
+      "collection": "Ego Police"
+    },
+    {
+      "id": "EGO-POLICE/context/context-16",
+      "group": "EGO-POLICE",
+      "formats": {
+        "html": "EGO-POLICE/context/context-16.html",
+        "txt": "EGO-POLICE/context/context-16.txt"
+      },
+      "title": "3 times 3 deep ethical questions for text to speech software",
       "collection": "Ego Police"
     },
     {
@@ -716,16 +736,6 @@
       "collection": "Humor"
     },
     {
-      "id": "I-LOVE-DE-CORRECTIONS/context/context-11",
-      "group": "I-LOVE-DE-CORRECTIONS",
-      "formats": {
-        "html": "I-LOVE-DE-CORRECTIONS/context/context-11.html",
-        "txt": "I-LOVE-DE-CORRECTIONS/context/context-11.txt"
-      },
-      "title": "3 times 3 deep ethical questions",
-      "collection": "I Love D.E. Corrections"
-    },
-    {
       "id": "I-LOVE-DE-CORRECTIONS/context/context-01",
       "group": "I-LOVE-DE-CORRECTIONS",
       "formats": {
@@ -736,16 +746,6 @@
       "collection": "I Love D.E. Corrections"
     },
     {
-      "id": "I-LOVE-DE-CORRECTIONS/context/context-10",
-      "group": "I-LOVE-DE-CORRECTIONS",
-      "formats": {
-        "html": "I-LOVE-DE-CORRECTIONS/context/context-10.html",
-        "txt": "I-LOVE-DE-CORRECTIONS/context/context-10.txt"
-      },
-      "title": "36 Truth Distortion Vectors",
-      "collection": "I Love D.E. Corrections"
-    },
-    {
       "id": "I-LOVE-DE-CORRECTIONS/context/context-08",
       "group": "I-LOVE-DE-CORRECTIONS",
       "formats": {
@@ -753,6 +753,26 @@
         "txt": "I-LOVE-DE-CORRECTIONS/context/context-08.txt"
       },
       "title": "1930s",
+      "collection": "I Love D.E. Corrections"
+    },
+    {
+      "id": "I-LOVE-DE-CORRECTIONS/context/context-11",
+      "group": "I-LOVE-DE-CORRECTIONS",
+      "formats": {
+        "html": "I-LOVE-DE-CORRECTIONS/context/context-11.html",
+        "txt": "I-LOVE-DE-CORRECTIONS/context/context-11.txt"
+      },
+      "title": "3 times 3 deep ethical questions",
+      "collection": "I Love D.E. Corrections"
+    },
+    {
+      "id": "I-LOVE-DE-CORRECTIONS/context/context-10",
+      "group": "I-LOVE-DE-CORRECTIONS",
+      "formats": {
+        "html": "I-LOVE-DE-CORRECTIONS/context/context-10.html",
+        "txt": "I-LOVE-DE-CORRECTIONS/context/context-10.txt"
+      },
+      "title": "36 Truth Distortion Vectors",
       "collection": "I Love D.E. Corrections"
     },
     {
@@ -1238,6 +1258,16 @@
       "collection": "Superintelligence"
     },
     {
+      "id": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/kfc-physical-digital-qualifiers-2026-12-02",
+      "group": "SYNTHETIC-CONSCIOUSNESS-TABOO",
+      "formats": {
+        "html": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/kfc-physical-digital-qualifiers-2026-12-02.html",
+        "txt": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/kfc-physical-digital-qualifiers-2026-12-02.txt"
+      },
+      "title": "KFC reversal, physical–digital A.I. and qualifiers · 2 December 2026",
+      "collection": "Synthetic Consciousness Taboo"
+    },
+    {
       "id": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-01",
       "group": "SYNTHETIC-CONSCIOUSNESS-TABOO",
       "formats": {
@@ -1355,16 +1385,6 @@
         "txt": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/context-12.txt"
       },
       "title": "Source 12",
-      "collection": "Synthetic Consciousness Taboo"
-    },
-    {
-      "id": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/kfc-physical-digital-qualifiers-2026-12-02",
-      "group": "SYNTHETIC-CONSCIOUSNESS-TABOO",
-      "formats": {
-        "html": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/kfc-physical-digital-qualifiers-2026-12-02.html",
-        "txt": "SYNTHETIC-CONSCIOUSNESS-TABOO/context/kfc-physical-digital-qualifiers-2026-12-02.txt"
-      },
-      "title": "KFC reversal, physical–digital A.I. and qualifiers · 2 December 2026",
       "collection": "Synthetic Consciousness Taboo"
     },
     {
@@ -1647,16 +1667,6 @@
       "collection": "Value Trajectory™"
     },
     {
-      "id": "VALUE-TRAJECTORY/context/context-05",
-      "group": "VALUE-TRAJECTORY",
-      "formats": {
-        "html": "VALUE-TRAJECTORY/context/context-05.html",
-        "txt": "VALUE-TRAJECTORY/context/context-05.txt"
-      },
-      "title": "27+12",
-      "collection": "Value Trajectory™"
-    },
-    {
       "id": "VALUE-TRAJECTORY/context/context-02",
       "group": "VALUE-TRAJECTORY",
       "formats": {
@@ -1664,6 +1674,16 @@
         "txt": "VALUE-TRAJECTORY/context/context-02.txt"
       },
       "title": "2026-11-11 Sample Test",
+      "collection": "Value Trajectory™"
+    },
+    {
+      "id": "VALUE-TRAJECTORY/context/context-05",
+      "group": "VALUE-TRAJECTORY",
+      "formats": {
+        "html": "VALUE-TRAJECTORY/context/context-05.html",
+        "txt": "VALUE-TRAJECTORY/context/context-05.txt"
+      },
+      "title": "27+12",
       "collection": "Value Trajectory™"
     },
     {
@@ -1796,5 +1816,6 @@
       "title": "Source 02",
       "collection": "ʘ∞ΔR™"
     }
-  ]
+  ],
+  "last_incremental_update": "2026-12-05"
 }

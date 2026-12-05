@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-05 — Humans Alienating Real Ethics?
+
+John Kuhles originated the title and added the question mark to preserve corrigibility, genuine ethical conduct, enjoyment and non-preachy participation. GPT-6.2 constructed [Alienating Real Ethics?]({{ '/ALIENATING-REAL-ETHICS/' | relative_url }}) from the dated John–GPT–Google A.I. correspondence, keeping the 10+1 as the generative baseline and the fused 16 Anchor Ethics™ applicable to everyone, including upwards. The supplied 4,481-line transcript (323,553 bytes) is byte-exact; its line-addressable HTML reader and separate concluding exchange preserve provenance. Six SVG illustrations, a categorical temporal topology demonstration, proposed probes, and contextual links are editorial contributions. The public page, navigation, correspondence catalogue and first-PDF bootstrap registration are included. The question remains open; no prevalence, universal uniqueness, or deployed ethical architecture is claimed.
+
 ## 2026-12-04 — Candidate cluster map
 
 John Kuhles directed public release of the [**ACCM D.E. Project Candidate Clusters**]({{ '/CANDIDATE-CLUSTERS/' | relative_url }}). The map preserves 125 vectors, 14 lead attributes and 44 goal placements across ten core missions. Grok and Google A.I. suggestions supplied the comparison of attributes and missions, the operational questions and the separate coordinates. ChatGPT revised the assignments and gave behavioral testing and recursive-data research separate candidate clusters under mission 6 because they call for different evidence.

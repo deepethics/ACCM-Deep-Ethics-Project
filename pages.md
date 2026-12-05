@@ -35,6 +35,10 @@ Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Current development
 
 ## Current development routes {#current-development-routes}
 
+### Humans Alienating Real Ethics? — 5 December 2026
+
+[Alienating Real Ethics?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ALIENATING-REAL-ETHICS/) — the question mark preserves ethical practice and constructive potential alongside investigation of ethical alienation. The 10+1 generative baseline, fused omnidirectional 16 Anchor Ethics™, identity-free cooperation, proportionality, TCoAw™, Physical A.I. and the dated human–A.I. correction sequence. Includes the full supplied context reader, concluding exchange, six illustrations and a small interactive time-progression demonstration.
+
 **[Search the public project archive]({{ '/SEARCH/' | relative_url }})** — browser-local full-text search across public HTML and TXT, exact phrases, source excerpts, format filters and inspectable index coverage. No external search provider.
 
 ### Explore the topology through value and correction — 4 December 2026
@@ -271,6 +275,7 @@ Binary hypercautionism and the imported-authority specimen stay in this cluster.
 - **[Healthy Ambiguity](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY/)** — John Kuhles's source-linked quotations on exploring possibilities, temporarily postponing judgment, reciprocal grace, Bidirectional Scrutiny, PQCE™, practical action and correction that governs the next move.
 - **[Extraction Starter Kit](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT/)** — a property-first method for extracting useful, relevant and valuable passages from long videos about intelligence and humanity's possible futures; includes source coverage, attribution, scenario pathways, worked examples and a reusable prompt.
 - **[Ethics Washing — Declaration, Process, and Correction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ethics-washing/)**
+- **[Alienating Real Ethics?]({{ '/ALIENATING-REAL-ETHICS/' | relative_url }})** — genuine ethical practice and possible alienation; the 10+1, 16 Anchor Ethics™ in every direction, weak-point scrutiny and constructive potential.
 - **[Ethical Blind Spots]({{ '/ETHICAL-BLIND-SPOTS/' | relative_url }})** — ethical authority, funding and attention; John’s declared sourcing boundary, documented institutional relationships, A.I. source-certification drift and an application of all fourteen [**1888 Method™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/) intelligence properties.
 - **[Worked Specimen — Binary Hypercautionism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/hypercautionism/)**
 - **[Truth Seekers vs Cautionmurmelism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TRUTH-SEEKERS-VS-CAUTIONMURMELISM/)** — a live John–Arena Agent–GPT specimen tracing genuine truth-seeking, partial distortion, courage, limited-scope reasoning, restoration burden, redundant self-sealing caution, the caution-to-agreement pendulum, valid nulls and correction persistence.
