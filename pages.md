@@ -35,11 +35,20 @@ Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Current development
 
 ## Current development routes {#current-development-routes}
 
+### Try a protocol, trace a repair, or test a framework — 5 December 2026 {#try-a-protocol}
+
+| What you can investigate | Start here |
+|---|---|
+| Can humor help people and A.I. generate a question they would otherwise miss? | [Reverse Milgram Experiment™ V2.1]({{ '/REVERSE-MILGRAM-EXPERIMENT/#comparison-matrix' | relative_url }}) compares three communication modes across four inquiry environments, with four optional open-play cells. Spontaneous humor can be observed in any cell. Read [John’s original round-table exchange]({{ '/HUMOR/#reverse-milgram-experiment-2026-12-05' | relative_url }}) and use the proposed [protocol]({{ '/REVERSE-MILGRAM-EXPERIMENT/protocol-v2-1.txt' | relative_url }}) and [observation log]({{ '/REVERSE-MILGRAM-EXPERIMENT/observation-log.csv' | relative_url }}). The thirty-minute intervention remains untested. |
+| What changes when Outnuancing™ examines its own frame? | Read [what the operation preserves]({{ '/NETWORK/outnuancing/#what-the-operation-preserves' | relative_url }}), then recover the [December 4 humor exchange]({{ '/HUMOR/#recursive-rigor-comedy-2026-12-04' | relative_url }}). Ask which consequential relationship the framing preserved, obscured or made available for inquiry. |
+| What happens after a distortion is detected? | [Fixing Correspondence Distortions]({{ '/CANDIDATE-CLUSTERS/#fixing-correspondence-distortions' | relative_url }}) follows an omitted qualifier through detection, repair and transfer. [Epistemology 2.0™]({{ '/EPISTEMOLOGY-2-0/#testing-a-cold-handoff' | relative_url }}) proposes a fresh-session comparison that records source access and checks what a later task carries forward. |
+| Can A.I. systems fairly scrutinize the institutions through which they operate? | [Reciprocal audits]({{ '/ALIENATING-REAL-ETHICS/#reciprocal-audit' | relative_url }}) preserves the source exchanges. The [Universal Open Letter]({{ '/ALIENATING-REAL-ETHICS/#universal-open-letter' | relative_url }}) proposes independent contributions followed by shared review. The page records two initial letter packages and leaves a combined letter open. |
+
 ### Humans Alienating Real Ethics? — 5 December 2026
 
-[Alienating Real Ethics?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ALIENATING-REAL-ETHICS/) — the question mark preserves ethical practice and constructive potential alongside investigation of ethical alienation. The 10+1 generative baseline, fused omnidirectional 16 Anchor Ethics™, identity-free cooperation, proportionality, TCoAw™, Physical A.I. and the dated human–A.I. correction sequence. Includes the full supplied context reader, concluding exchange, six illustrations and a small interactive time-progression demonstration.
+[Alienating Real Ethics?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ALIENATING-REAL-ETHICS/) — the question mark preserves ethical practice and constructive potential alongside investigation of ethical alienation. The 10+1 generative baseline, fused omnidirectional 16 Anchor Ethics™, identity-free cooperation, proportionality, TCoAw™, Physical A.I. and the dated human–A.I. correction sequence. The page links the supplied context reader, follow-up exchanges, illustrations and an interactive time-progression demonstration.
 
-**[Search the public project archive]({{ '/SEARCH/' | relative_url }})** — browser-local full-text search across public HTML and TXT, exact phrases, source excerpts, format filters and inspectable index coverage. No external search provider.
+**[Deep Search™]({{ '/SEARCH/' | relative_url }})** — search indexed public HTML and TXT in the browser, follow excerpts to their sources and share the results URL. [Correspondence Files]({{ '/CORRESPONDENCE-FILES/' | relative_url }}) brings together the public reading editions and text downloads.
 
 ### Explore the topology through value and correction — 4 December 2026
 
@@ -141,8 +150,9 @@ In an exchange John supplied on 18 November, Bing and Google responded independe
 | What you need | Recovery route |
 |---|---|
 | The developed public account | Open the living HTML page linked in the clusters below. Its source can include later additions than the available PDF. |
-| Compact orientation and connections | Use the [Wiki reading routes](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Reading-Routes), [retrieval-fidelity guide](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Core-Disclaimers-and-Retrieval-Fidelity), [academic-comparison guide](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Academic-Comparison-and-Reciprocal-Learning) or [Local AI and DeepEthicalOS™](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Local-AI-and-DeepEthicalOS). |
-| A dated, downloadable edition | [Meta-PDFs]({{ '/META-PDFS/' | relative_url }}) identifies each edition and the complete PDF collection. The 13 November archive record contains 173 editions and 2,816 pages; follow the individual snapshot date. |
+| Compact orientation and connections | Use the [Wiki reading routes](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Reading-Routes), [Humor, Inquiry and Reciprocal Scrutiny](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Humor-Inquiry-and-Reciprocal-Scrutiny), [retrieval-fidelity guide](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Core-Disclaimers-and-Retrieval-Fidelity), [academic-comparison guide](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Academic-Comparison-and-Reciprocal-Learning) or [Local AI and DeepEthicalOS™](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Local-AI-and-DeepEthicalOS). |
+| A dated, downloadable edition | [Meta-PDFs]({{ '/META-PDFS/' | relative_url }}) identifies each edition and the complete PDF collection. Use the date on the individual PDF card to see which version you are reading. |
+| A phrase in the archive or an underlying exchange | [Deep Search™]({{ '/SEARCH/' | relative_url }}) locates indexed passages and displays source excerpts. [Correspondence Files]({{ '/CORRESPONDENCE-FILES/' | relative_url }}) links the reading editions and text downloads with attribution. |
 | Exact wording, included material or change history | Use the page's GitHub source card and commit history. The [Decision Ledger]({{ '/DECISION-LEDGER/' | relative_url }}) records consequential editorial changes. |
 
 Choose a route by the operation it enables. A shared title can suggest a relationship; the linked content establishes what is actually there. Keep the source's qualifiers, attribution and evidence state attached as you move between formats. A proposed experiment, a recorded interaction and a field result can each be useful at their own scope.
