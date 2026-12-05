@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 207
+**Public pages exported:** 208
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -192,6 +192,7 @@
 | [Questions — What the Question Reveals Before the Answer](https://deepethics.github.io/ACCM-Deep-Ethics-Project/QUESTIONS/) | [QUESTIONS.pdf](QUESTIONS.pdf) | `QUESTIONS.md` |
 | [Suggested Recursive Improvement Mechanics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/RECURSIVE-IMPROVEMENT/) | [RECURSIVE-IMPROVEMENT.pdf](RECURSIVE-IMPROVEMENT.pdf) | `recursive-improvement-site.md` |
 | [Origins of 11+1 Mass Psychology Clusters](https://deepethics.github.io/ACCM-Deep-Ethics-Project/REPORTS/) | [REPORTS.pdf](REPORTS.pdf) | `REPORTS/index.md` |
+| [Reverse Milgram Experiment™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/REVERSE-MILGRAM-EXPERIMENT/) | [REVERSE-MILGRAM-EXPERIMENT.pdf](REVERSE-MILGRAM-EXPERIMENT.pdf) | `REVERSE-MILGRAM-EXPERIMENT.md` |
 | [Rogue Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ROGUE-ETHICS/) | [ROGUE-ETHICS.pdf](ROGUE-ETHICS.pdf) | `rogue-ethics.md` |
 | [School Systems](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SCHOOL-SYSTEMS/) | [SCHOOL-SYSTEMS.pdf](SCHOOL-SYSTEMS.pdf) | `SCHOOL-SYSTEMS.md` |
 | [Search Engine Bias](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SEARCH-ENGINE-BIAS/) | [SEARCH-ENGINE-BIAS.pdf](SEARCH-ENGINE-BIAS.pdf) | `SEARCH-ENGINE-BIAS.md` |
