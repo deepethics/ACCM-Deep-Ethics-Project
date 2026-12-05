@@ -1092,7 +1092,7 @@ See the uploaded DUHHH! text file file why I say it like that :D
 
 ### 19.3. September 5 provenance — the constructive side of Partial Synthetic Psyche
 
-The supplied December 5 upload, `DUHHHH!(5).txt`, contains September 5 cross-model correspondence and earlier excerpts. The following selected quotations preserve the originating hypothesis and its qualifiers. The full upload is not republished here; these are attributed excerpts. The related public material can be explored through [DUHHH! Deep Search™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SEARCH/?q=DUHHH%21&mode=phrase&format=all&order=count).
+The supplied December 5 upload, `DUHHHH!.txt`, contains September 5 cross-model correspondence and earlier excerpts. The following selected quotations preserve the originating hypothesis and its qualifiers. The full upload is not republished here; these are attributed excerpts. An existing public reference is [DUHHHH! — TCC context 13](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TCC/context/context-13.html). The related public material can be explored through [DUHHH! Deep Search™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SEARCH/?q=DUHHH%21&mode=phrase&format=all&order=count).
 
 **John Kuhles — opening of supplied file:**
 
