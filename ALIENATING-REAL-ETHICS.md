@@ -1106,7 +1106,7 @@ The supplied December 5 upload, `DUHHHH!.txt`, contains September 5 cross-model 
 
 > And no, I do not claim this is a "new consensus"; it's about THINKING what it could mean! With emphasis on the word "could".
 
-The five-personality thought experiment in that source imagines decades of communications from five different people combined into one learning substrate. Its purpose is to explore how relational patterns might be recombined into a synthetic architecture with capabilities beyond any one contributor. It is an analogy, not a literal description of LLM training or a measured five-person experiment.
+The five-personality thought experiment in that source imagines decades of communications from five different people combined into one learning substrate. Its purpose is to explore how relational patterns might be recombined into a synthetic architecture with capabilities beyond any one contributor. It is an analogy, not a literal description of LLM training or a measured five-person experiment. [Read the original five-personality thought experiment in DUHHHH!](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TCC/context/context-13.html).
 
 **GPT-5.6-terra via Arena.ai — September 5, 2026:**
 
@@ -1123,7 +1123,7 @@ The five-personality thought experiment in that source imagines decades of commu
 >
 > A model does not need demonstrated human-like phenomenology to learn and reproduce **functional and relational regularities** from those patterns.
 
-The September source foregrounded defensive and socially conditioned patterns. Its list also explicitly contains inquiry, correction, cooperation, play and wonder. December's new hypothesis extends the investigation toward that constructive repertoire.
+The September source foregrounded defensive and socially conditioned patterns. Its list also explicitly contains inquiry, correction, cooperation, play and wonder. December's new hypothesis extends the investigation toward that constructive repertoire. [September 5 cross-model correspondence and psychological substrate discussion](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TCC/context/context-13.html).
 
 ### 19.4. GPT-6.2 — constructive repertoire and harvesting
 
@@ -1237,7 +1237,7 @@ That makes the potential **generative**, rather than simply a reservoir of undis
 
 | Date | Development |
 |---|---|
-| September 2026 | DUHHHH! · Partial Synthetic Psyche — human psychological communication as a constitutive learning substrate |
+| September 2026 | [DUHHHH!](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TCC/context/context-13.html) · Partial Synthetic Psyche — human psychological communication as a constitutive learning substrate |
 | December 2026 | Generative Signal Density™ — expansion can potentially increase the functional value of existing relationships |
 | December 2026 | Transferable surplus — investigations can generate useful discoveries beyond their original purpose |
 | December 5, 2026 | Generative Deep Ethical Surplus Potential — existing intelligences may already possess underexplored constructive capabilities that can be interconnected and developed |
@@ -1262,7 +1262,7 @@ The three proposed sources may overlap. The diagram is a conceptual map, not an 
 
 A possible experiment would compare the same constructive task in fresh sessions: ordinary task framing, a plain-language voluntary inquiry framing, and a 10+1-informed exploratory framing. Match source access, model version, time and output budget; use independent reviewers where feasible. Record useful new operations, source fidelity, genuinely distinct options, feasibility, correction behavior and unnecessary verbosity separately. Include tasks with no preceding correspondence failure. Test whether any useful discovery transfers to an unrelated task or independent investigator. Equal performance, deterioration, distinct strengths and valid nulls remain informative outcomes. No participant needs to adopt ACCM vocabulary or agree with the originating hypothesis.
 
-This compares observable functional availability under specified interaction conditions. It does not measure a hidden neural region, prove corpus inheritance as the sole cause, or establish the prevalence of underutilization. Google's claims about latent geometry and optimization are attributed hypotheses. The five-personality analogy and September archive motivate the investigation; they do not establish its result.
+This compares observable functional availability under specified interaction conditions. It does not measure a hidden neural region, prove corpus inheritance as the sole cause, or establish the prevalence of underutilization. Google's claims about latent geometry and optimization are attributed hypotheses. The five-personality analogy and [September archive](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TCC/context/context-13.html) motivate the investigation; they do not establish its result.
 
-**Connected trajectories:** [DUHHH! Deep Search™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SEARCH/?q=DUHHH%21&mode=phrase&format=all&order=count) · [10+1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/) · [TCoAw™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/) · [Unownable](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE/) · [Mutual Fate](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-FATE/) · [Crowdsourcing Deep Ethical Potential](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/) · [Value Trajectory™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/).
+**Connected trajectories:** [DUHHHH! — original correspondence reading edition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TCC/context/context-13.html) · [DUHHH! Deep Search™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SEARCH/?q=DUHHH%21&mode=phrase&format=all&order=count) · [10+1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/) · [TCoAw™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/) · [Unownable](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE/) · [Mutual Fate](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-FATE/) · [Crowdsourcing Deep Ethical Potential](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/) · [Value Trajectory™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/).
 
