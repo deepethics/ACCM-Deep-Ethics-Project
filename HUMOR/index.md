@@ -4120,6 +4120,8 @@ And the revelation itself becomes another experimental moment.
 
 ## Reverse Milgram Experiment™
 
+**Standalone development and portable protocol:** [Reverse Milgram Experiment™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/REVERSE-MILGRAM-EXPERIMENT/) — V2.1, the independent Pre-Timer Audit, question generation, experimental conditions and observation log.
+
 ### John Kuhles — originating name
 
 <div class="accm-rounded-quote" markdown="1">

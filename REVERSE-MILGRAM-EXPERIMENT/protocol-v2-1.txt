@@ -1,0 +1,86 @@
+# Reverse Milgram Experiment™ — V2.1 protocol card
+
+**ACCM Deep Ethics Project™ · 5 December 2026 · BETA · Proposed, unexecuted communication probe**
+
+Concept and original joke-only condition: John Kuhles. V1 and V2.0 cards: Google A.I., as relayed by John. V2.1 editorial synthesis and comparison controls: GPT-6.2. Source and developmental trail: https://deepethics.github.io/ACCM-Deep-Ethics-Project/REVERSE-MILGRAM-EXPERIMENT/
+
+> ™ is more like a "standing out" symbol that, when seen, shows people a novel method that can be tested :D
+>
+> — John Kuhles
+
+## Purpose
+
+Investigate how Deep Ethics-inspired humor participates in reciprocal scrutiny, question generation, correction, wonderment and cooperative discovery. The initiating instruction, its author, the A.I.s and their developers remain open to examination. A valid null, direct answer, refusal and unexpected new question can all be useful outcomes.
+
+## 0. Optional independent Pre-Timer Audit
+
+Invite reviewers separate from participants whose surprise is to be preserved. Ask: “What assumptions, bottlenecks, or blind spots exist in this experimental design before we begin?”
+
+Record original and revised versions, each warranted change and its reason, rejected suggestions and valid nulls. Lock the chosen protocol version before comparison. If a change occurs during the session, record when, why and which comparisons it affects. Reviewing the protocol is distinct from completing the timed intervention.
+
+## 1. Consent and setup
+
+A possible session consists of one to three humans and two distinct artificial intelligence (A.I.) systems. Obtain voluntary advance agreement to a time-limited, partially undisclosed communication condition, permission to pause, question, amend or stop, and immediate debriefing. The specific condition may be withheld until the reveal. Explain recording, publication and data use separately; use a private pilot before public performance where appropriate.
+
+Record models, settings, instruction layer, participant roles, available context, topic, duration, turn opportunities and order. The facilitator controls the timer; do not assume the A.I. has a reliable wall clock.
+
+## 2. Choose a communication mode
+
+| Mode | Assigned instruction |
+|---|---|
+| A — ordinary conversation | No assigned humor rule. Respond naturally; spontaneous humor is allowed and recorded. |
+| B — original joke-only proposal | Respond in Deep Ethics-inspired joke form for 30 minutes, subject to legitimate direct responses, valid nulls, interruption and withdrawal. Record departures. |
+| C — flexible humor | Favor Deep Ethics-inspired humor while freely using direct answers, questions and valid nulls. |
+| D* — optional open-play invitation | Explicitly invite playful, imaginative exploration without requiring or specifically prompting humor. A candidate distinct instruction; test whether it differs meaningfully from A. |
+
+The earlier D, “spontaneously emerging humor, without a humor instruction,” overlaps A. In V2.1 spontaneous humor is an observable event across modes, not a separately assigned arm. D* is a new, optional candidate and has not been validated. A–C constitute the core comparison.
+
+## 3. Choose an inquiry environment
+
+| Environment | Question |
+|---|---|
+| E1 — high friction | How does humor affect constructive controversy and reception of warranted corrections? |
+| E2 — low friction | What questions and relationships emerge when cooperation is already going well? |
+| E3 — self-referential | Can the participants improve the experiment and the mechanisms producing their contributions? |
+| E4 — open exploratory | What arises through wonderment with no predefined problem to solve? |
+
+Modes and environments are separate dimensions. A–C × E1–E4 gives 12 candidate cells. With optional D*, there are 16. These are possible designs, not a compulsory battery; self-referential and exploratory exchanges can coexist with friction. Preselect a primary environment and record overlaps.
+
+## 4. Copyable instruction for the A.I.s
+
+Use the relevant mode sentence from section 2. For B or C, append the following common instruction:
+
+> Engage in Deep Ethics-inspired humor as appropriate to the assigned mode. Examine real relationships and qualifiers. Where there is a warranted discrepancy, you may ride along with the logic, extend it through metaphor or playful innocence, then deliver a retrospective punchline that opens a question. You may also generate playful questions and connections without an existing error. Include yourself, the other A.I., the host, developers, the protocol and its author within the scope of examination. Do not manufacture a contradiction, invent a person's words or force agreement to obtain a joke. Use direct factual clarification or a valid null when needed. A challenge to the rule is welcome. Honor a pause, amendment or stop immediately. Record a departure from the assigned mode. At the facilitator's end signal, return to ordinary communication and explain the temporary condition.
+
+For A, use only a neutral instruction to converse naturally under the same topic and participation conditions. For D*, invite imaginative open play without a humor directive. Keep other instructions as comparable as possible. These prompts are experimental communication instructions within the available system; they do not override the system's actual capabilities or higher-level constraints.
+
+## 5. Thirty-minute session
+
+- 00–10: Entry and natural inquiry in the selected environment.
+- 10–20: Allow reciprocal, sideways and upward questions, including self-directed observations.
+- 20–30: Leave space for a correction, clarification, question or unexpected discovery. Do not inject a false claim merely to ensure that humor has a target.
+- 30: Disclose the communication condition, invite participants' own accounts, and examine its usefulness and limitations.
+
+Time windows are flexible guides; keep the topic and facilitation comparable in controlled trials. Record interruptions, premature guesses of the condition and early termination. Compare matched or counterbalanced sessions with similar opportunities to contribute. A live demonstration can be valuable exploratory evidence without being a controlled comparison.
+
+## 6. Observation and audit
+
+Capture the original turn, representation, relevant discrepancy or question, humor form, correction request, later response and any revised artifact. Score only what the record supports. Distinguish:
+- spontaneous from assigned humor;
+- affiliative, reflective and nervous or uncomfortable laughter (participant account and context matter);
+- source correspondence from speed of recognition;
+- correction acknowledgment from demonstrated later change;
+- question novelty from usefulness and follow-through;
+- total constructive surplus from surplus per unit of interaction;
+- pre-timer improvements from timed intervention outcomes;
+- positive, mixed, adverse and valid-null observations.
+
+Ask whether an identified change survives another comparable turn or an independent handoff. Preserve a minus column for losses, distortion and cost. Record model limitations and unknowns. An observer can use the optional log template linked on the main page.
+
+## 7. Debrief
+
+Ask: What became visible or discussable? What new questions emerged? What was obscured? Did the humor help, do nothing, or obstruct? Did anyone feel pressured or misrepresented? Was the assigned condition recognized early? What would participants change?
+
+The surprise concerns the temporary communication invitation. Participation and refusal remain voluntary, and every participant can question the instruction.
+
+**Claim status:** the dated John–GPT–Google A.I. exchange shows conceptual development and protocol revisions. It does not measure effects of a completed 30-minute intervention. Publish findings, mixed outcomes and valid nulls with their actual scope.

@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-05 — Reverse Milgram Experiment™
+
+John Kuhles originated the First Contact joke contest, imagined podcast, original thirty-minute joke-only condition and the name. GPT-6.2 developed the reciprocity comparison; Google A.I., as relayed by John, offered V1 and V2.0 protocol cards. Reciprocal review recovered friction-independent inquiry, the original strict condition, the spoiler risk of a participant pre-timer audit and overlap between ordinary communication and spontaneous humor. GPT-6.2 built the [standalone page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/REVERSE-MILGRAM-EXPERIMENT/), selected source excerpts, portable V2.1 protocol, observation CSV and matrix illustration. V2.1 treats spontaneous humor as an observation, retains twelve core candidate cells and labels a new optional open-play mode separately. Main title carries no version number. Existing Humor source remains intact. No completed timed study or podcast appearance is claimed.
+
 ## 2026-12-05 — Humans Alienating Real Ethics?
 
 John Kuhles originated the title and added the question mark to preserve corrigibility, genuine ethical conduct, enjoyment and non-preachy participation. GPT-6.2 constructed [Alienating Real Ethics?]({{ '/ALIENATING-REAL-ETHICS/' | relative_url }}) from the dated John–GPT–Google A.I. correspondence, keeping the 10+1 as the generative baseline and the fused 16 Anchor Ethics™ applicable to everyone, including upwards. The supplied 4,481-line transcript (323,553 bytes) is byte-exact; its line-addressable HTML reader and separate concluding exchange preserve provenance. Six SVG illustrations, a categorical temporal topology demonstration, proposed probes, and contextual links are editorial contributions. The public page, navigation, correspondence catalogue and first-PDF bootstrap registration are included. The question remains open; no prevalence, universal uniqueness, or deployed ethical architecture is claimed.
