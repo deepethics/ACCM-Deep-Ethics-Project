@@ -1,0 +1,36 @@
+Meta Correspondence Summarizer™
+Google A.I. · Selected reply excerpts · 6 December 2026
+Supplied by John Kuhles. The excerpts retain the wording and Markdown
+of the cited passages. Headings identifying each excerpt are editorial.
+They record first-pass wording and two revisions within the same exchange.
+
+=== First reading · Reader & Source Trajectory Mapping ===
+
+- **Reader & Source Trajectory Mapping:** The method tailors cuts by analyzing both the reader's goals/attributes and the original source's "trajectory" (how its ideas, definitions, and corrections evolved over time).
+
+=== Reading the cross-A.I. review trail · valid-null wording ===
+
+- **Valid null:** A deliberate, well-scoped omission that does not harm the reader's understanding.
+
+=== First revised summary · after feedback ===
+
+**Executing the Local Repair: Revised Summary**
+
+- **Object, provenance, and status:** **Meta Correspondence Summarizer™** (HTML edition updated 6 December 2026) is an experimental Topologetics™ method within the **ACCM Deep Ethics Project™**, co-developed by John Kuhles and GPT-6.2 and audited against readings from Google A.I., Arena.ai, Claude Sonnet 5.5, and Grok Bot.
+- **Reader lens (separated):** Rather than collapsing the user into generic preferences, the method separates the reader's **attributes taxonomy** (commitments, skills, lived experience), **properties taxonomy** (1888 Method™ capacities such as discrimination and relation), **trajectory** (prior inquiries and corrections), and **purpose** (what the summary needs to make actionable). [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-CORRESPONDENCE-SUMMARIZER#:~:text=Before%20choosing%20what%20to%20carry,the%20format%20needs%20to%20carry.)]
+- **Original source taxonomy trajectory (recovered):** Before cutting text, the summarizer maps the source's own **attributes** (such as object, scope, provenance, and transfer), **properties** (demonstrated operations of discrimination, evaluation, and repair), and **trajectory** (how qualifiers—like *concept* in the Prime Creator case—and corrections redirect the inquiry). [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-CORRESPONDENCE-SUMMARIZER#:~:text=The%20original%20data%20has%20a,in%20the%20latest%20available%20version)]
+- **Operational workflow and evidence status:** It uses collaborative **3 → 2 → 1** paragraph cuts, a pre-summary list of source-backed claims, and bidirectional comparisons (**DEDDA™**, **Healthy Ambiguity**) to catch material drift and trace whether corrections reach upstream decision-makers (Layers J/K and above). While **first-pass fidelity** gaps and **local repairs** are documented in the review trail, **later persistence** across fresh, unprompted reads remains an open test. [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-CORRESPONDENCE-SUMMARIZER#:~:text=Record%20first%2Dpass%20fidelity%2C%20local%20repair%2C,was%20observed%2C%20persistence%20remains%20untested.)]
+
+From the same reply, on valid null:
+
+- **Valid null vs. deliberate omission:** My earlier wording conflated the *act* of omitting detail with the *audit result*. A **valid null** is the finding of a comparison: within the material checked, the summary preserved the relationships that matter for its stated purpose, which can remain true even when deliberate omissions occur. [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-CORRESPONDENCE-SUMMARIZER#:~:text=Compare%20in%20both%20directions.%20Read,attached%20to%20the%20specific%20comparison.)]
+
+=== Second revised summary · after further feedback ===
+
+**Updated Summary (Second-Order Repair Applied)**
+
+- **Object, provenance, and status:** **Meta Correspondence Summarizer™** (HTML edition updated 6 December 2026) is an experimental Topologetics™ method within the **ACCM Deep Ethics Project™**, co-developed by John Kuhles and GPT-6.2 and audited against readings from Google A.I., Arena.ai, Claude Sonnet 5.5, and Grok Bot.
+- **Reader lens (separated):** Rather than collapsing the user into generic preferences, the method separates the reader's **attributes taxonomy** (commitments, skills, lived experience), **properties taxonomy** (1888 Method™ capacities such as discrimination and relation), **trajectory** (prior inquiries and corrections), and **purpose** (what the reader wants to see, compare, decide, or keep open). [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-CORRESPONDENCE-SUMMARIZER#:~:text=Before%20choosing%20what%20to%20carry,the%20format%20needs%20to%20carry.)]
+- **Original source taxonomy trajectory (recovered):** Before cutting text, the summarizer maps the source's own **attributes** (such as object, scope, provenance, and transfer), **properties** (demonstrated operations of discrimination, evaluation, and repair), and **trajectory** (how qualifiers—like *concept* in the Prime Creator case—and corrections redirect the inquiry). [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-CORRESPONDENCE-SUMMARIZER#:~:text=The%20original%20data%20has%20a,in%20the%20latest%20available%20version)]
+- **Optional methods and institutional reach:** Depending on the reader's purpose, the summarizer can offer **3 → 2 → 1** paragraph cuts, a pre-summary list of source-backed claims, and bidirectional comparisons (**DEDDA™**, **Healthy Ambiguity**) to catch material drift. Where a framing judgment affects a consequential choice, it traces whether a correction that became visible at the media watchdog layer (**J**) or A.I. layer (**K**) actually reached the **upstream funding and governing decisions** still relying on the earlier premise. [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-CORRESPONDENCE-SUMMARIZER#:~:text=John's%20A%E2%80%93K%20map%20distinguishes%20the,operates%20on%20the%20earlier%20premise.)]
+- **Evidence status:** While **first-pass compression**, **acknowledgment**, and **local repair** are now documented in this review trail, **transfer to an unfamiliar cold read** remains open. [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-CORRESPONDENCE-SUMMARIZER#:~:text=Record%20first%2Dpass%20fidelity%2C%20local%20repair%2C,was%20observed%2C%20persistence%20remains%20untested.)]
