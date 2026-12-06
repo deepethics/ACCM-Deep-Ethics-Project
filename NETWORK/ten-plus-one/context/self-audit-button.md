@@ -4,11 +4,17 @@
 
 This is the static, machine-readable companion to [The Button](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/context/self-audit-button.html). No JavaScript interaction is required to read all possible questions. The interactive page remains available to anyone who can use it.
 
+## Freedom to be playful
+
+The Button is a playful shift in how you **can** counter [Ethics Washing Type Mannerisms](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ethics-washing/). Sometimes seeing a predictable contradiction play out is funny in its own right. A joke can bring that contradiction into view and reopen the conversation. You choose whether to joke, ask directly, or move on. The other participant is free to reply, correct your reading, or decline.
+
 ## How it works
 
 The visitor chooses Funny / Sarcasm mode or Serious mode. Both express corresponding candidate inquiries. The first selection reveals a randomly chosen pair. Another random question samples the remaining pairs without replacement within a cycle; after a cycle, immediate repetition is avoided. Switching modes retains the current pair and displays its corresponding expression. Copying a question allows voluntary use elsewhere.
 
-These prompts invite inquiry; they do not establish that a distortion occurred. An audit can return a valid null. The humorous and serious versions are related formulations, not guaranteed to have identical pragmatic effects. Reading the inventory or simulating selection is distinct from testing the running browser implementation.
+When you’ve already seen a response correct a claim you never made, the “Congratulations!” line in pair 7 can work as a satirical callback. If you’re still checking what happened, the serious version leaves the question open. A check can find that the response was faithful. **Copy question** carries the selected wording on its own.
+
+Reading the inventory and testing the running browser implementation are separate ways to inspect the tool.
 
 ## All 19 question pairs — 38 expressions
 
