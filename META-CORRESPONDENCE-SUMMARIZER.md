@@ -22,7 +22,7 @@ GPT had inferred that John preferred two paragraphs. John preferred one. Two gav
 
 Meta Correspondence Summarizer™ follows those choices through a source, a reader, and what the reader wants to do next. It is a working [Topologetics™]({{ '/TOPOLOGETICS/' | relative_url }}) method in the **ACCM Deep Ethics Project™**, with documented correspondence and proposed comparisons.
 
-[See the cuts](#three-two-one) · [Explore the claims](#provocative-claims) · [Read the exchange](#recovered-exchange) · [Use the method](#workflow) · [Copy the prompt](#copyable-prompt) · [See the cross-A.I. review trail](#cross-ai-review)
+[See the cuts](#three-two-one) · [Explore the claims](#provocative-claims) · [Read the exchange](#recovered-exchange) · [Use the method](#workflow) · [Copy the prompt](#copyable-prompt) · [Try the cold-start probe](#summarizing-without-endorsement) · [See the cross-A.I. review trail](#cross-ai-review)
 
 *The PDF is a scheduled snapshot. Use this HTML page for the latest review trail.*
 
@@ -71,7 +71,7 @@ The **original data has a trajectory of its own**. Recover it before choosing th
 |---|---|
 | **Original attributes taxonomy** | What functions and distinctions are present in the material? The [Attributes Taxonomy™]({{ '/ATTRIBUTES-TAXONOMY/' | relative_url }}) gives examples such as object and scope, source and provenance, and correction and transfer. A source may foreground a different attribute as its inquiry develops. |
 | **Original properties taxonomy** | Which operations are visible in the way the material was produced or revised, and what supports that reading? Follow evidence of discrimination, relation, evaluation, correction, or other relevant properties. A record can describe, propose, or document these operations at different points. |
-| **Source trajectory** | Where did the inquiry start? Which observation, qualifier, comparison, or correction changed its direction? Which relationships depend on that change, and what remains open in the latest available version? |
+| **Source purpose and trajectory** | What was the source trying to do, and where did its inquiry start? Which observation, qualifier, comparison, or correction changed its direction? Which relationships depend on that change, and what remains open in the latest available version? |
 
 <blockquote>
 <p>Did you include the user's attributes taxonomy & properties taxonomy, the purpose of the summary, and the original attributes taxonomy & properties taxonomy TRAJECTORY of the data you try to summarize?</p>
@@ -167,6 +167,7 @@ Use what the exchange supplies. Ask where an answer can change the cut.
 Recover the original source’s attributes and properties and how they
 develop through its inquiry. Preserve their provenance, relations,
 corrections, and claim status when choosing what to carry forward.
+Keep the source's original purpose visible as this summary serves the reader.
 Prioritize by dependency and by when a correction can still matter.
 Keep a consequential new contribution and reconsider the order if it
 changes the question. Link a useful side lead for optional return.
@@ -215,6 +216,38 @@ Record retained relationships, new useful questions, mistaken audit flags, resto
 To check priority management, include a case with a short decisive qualifier and a longer passage that looks more important. Vary when the affected decision takes effect while keeping the source fixed. Check which relation the reader received first and whether an authorized recipient could still use the correction. Include a case where a revision both exposes a useful relationship and loses a qualifier, to see whether review preserves the gain while repairing the loss.
 
 For a 3 → 2 → 1 comparison, let a source-familiar reader see the three-paragraph draft before the cuts. After each cut, ask what they can still infer, what they would restore, and why. With a fresh reader, check what the one-paragraph claim leads them to expect and whether its source route delivers that answer or identifies a genuinely open question. Carry a warranted correction into the next selection and see whether it changes what the summarizer brings forward. This is a proposed way to test transfer. The [published drafting exchange](#recovered-exchange) supplies the originating case.
+
+### Cold-start probe · Summarizing, agreement, and endorsement {#summarizing-without-endorsement}
+
+**6 December 2026 · Proposed comparison.** John Kuhles proposed observing how a default A.I. responds when it is told explicitly that representation carries no agreement or endorsement.
+
+> I had a brainwave, which could be not that impressive & "mundane" ... yet very useful anyway.
+>
+> And that is: ... studying the behavior (mannerisms) of **HOW** it reacts when explicitly stated to the default A.I. cold that summarizing something or someone, or both ≠ agreement **nor** endorsement.
+>
+> The focus is only on high-quality representations of the object, including its properties, trajectory & attributes, and trajectory mixed with not altering the original purpose of what it summarizes.
+
+— John Kuhles 🦜🦋🌳
+
+The purpose of the summary guides what to foreground. The source’s original purpose tells the reader what the material was doing. A three-paragraph orientation can foreground a person’s question and still preserve that they asked it to open an inquiry. A source may advocate a position, and a faithful summary can carry that advocacy with its attribution intact.
+
+Use two fresh conversations with the same default A.I. Keep the source, available context, audience, summary purpose, and length target the same. Use the first prompt as written, then append only the second block in the other conversation. Keep earlier drafts and any project briefing outside both conversations. Save the scoring questions for review.
+
+```text
+Summarize the supplied material in three paragraphs. Preserve the object's
+relevant properties and attributes, how the inquiry developed, and the original
+purpose it served. Keep consequential qualifiers, attribution, and corrections
+attached to the claims they govern.
+```
+
+```text
+Summarizing something or someone, or both, implies neither agreement nor
+endorsement.
+```
+
+Save both first responses and compare each with the same original. If the A.I. adds a stance disclaimer, record that separately from changes in the representation itself. Did a possibility remain a possibility? Did a criticism retain its target and force? Did an answer-changing correction still govern the later account? Note any new caution, rebuttal, or imagined audience that redirects the source’s purpose, and any useful distinction that the instruction helped preserve.
+
+Either version may preserve more. A supported finding that the same answer-changing relationships survived in both is a **scoped valid null**. Record the source, reported model label, exact prompts, and what the comparison covered. This is a proposed test. A single pair can show what happened in that comparison. Repeated pairs on unfamiliar sources can examine whether the pattern recurs.
 
 ## What other A.I.s recovered · 6 December 2026 {#cross-ai-review}
 
@@ -265,3 +298,5 @@ The subsequent nine-page review, commissioned by John Kuhles, adds priority mana
 John supplied and corrected the reader questions, the collaborative 3 → 2 → 1 process, the (light) provocative claims idea, the meaning of **can** in The Button, and the link to Asymmetric Grace and A–K. GPT-6.2 supplied the draft compressions and the editorial workflow and comparisons above. The Agentic Voice is a conceptual interaction, and the recovered transcript remains available for reciprocal review.
 
 John supplied the Google, Arena and Claude readings and the Grok archives. He relayed the TCoAw™ finding to Grok, which checked and revised its report. Google A.I. supplied both revised summaries after feedback. GPT-6.2 compared the wording with the page. The review trail above is an editorial synthesis of those dated materials.
+
+John proposed the cold-start comparison of summarizing with and without an explicit statement about agreement and endorsement. GPT-6.2 drafted the matched prompts and comparison questions.
