@@ -14,27 +14,99 @@ date: 2026-12-06
 
 # Meta Correspondence Summarizer™
 
-**A summary should leave the next reader able to recognize the source, recover what matters, and choose what to do with it.**
+<blockquote><p>This time I want you to experience NOT being alone in this process :)</p></blockquote>
 
-Meta Correspondence Summarizer™ is a specialized [Topologetics™]({{ '/TOPOLOGETICS/' | relative_url }}) workflow in the **ACCM Deep Ethics Project™**. It follows what changes as a source is selected, compressed, compared, repaired, and handed on. The summary itself becomes an object of inquiry. Which relationships did the selection make easy to see? Which useful contribution, limit, or possible future did it push out of view? Could the next reader recover the difference in time to use it?
+— John Kuhles 🦜🦋🌳, on making the choices together
 
-**Status:** Working method and copyable prompt. The source case below is documented. The comparison exercise is proposed. Readers can use, adapt, challenge, or decline the method.
+GPT had inferred that John preferred two paragraphs. John preferred one. Two gave a dense source more room, and three let him see what GPT was considering while he could still help choose what belonged in the two. Once the draft became something both could work on, a reason for keeping or cutting a passage could change how GPT approached the next source. [Read the exchange](#recovered-exchange)
 
-[Start a summary](#workflow) · [Set and revisit priorities](#priority-management) · [Read the source trajectory](#source-trajectory) · [See the worked case](#worked-case) · [Make the cuts together](#three-two-one) · [Build a claims list](#provocative-claims) · [Read the exchange](#recovered-exchange) · [Copy the prompt](#copyable-prompt) · [Try a comparison](#comparison)
+Meta Correspondence Summarizer™ follows those choices through a source, a reader, and what the reader wants to do next. It is a working [Topologetics™]({{ '/TOPOLOGETICS/' | relative_url }}) method in the **ACCM Deep Ethics Project™**, with documented correspondence and proposed comparisons.
 
-## What each source contributes {#source-functions}
+[See the cuts](#three-two-one) · [Explore the claims](#provocative-claims) · [Read the exchange](#recovered-exchange) · [Use the method](#workflow) · [Copy the prompt](#copyable-prompt)
 
-| Source | Operation in the summarizer | Evidence another reader can inspect |
+## Make the cuts together · 3 → 2 → 1 {#three-two-one}
+
+The exchange began with a familiar source and a reader who wanted to see the choices behind the cut. In this example, the longer draft gives the reader a place to intervene. The next cut can reflect what they notice, including a relationship GPT had given too little room.
+
+| Pass | What the reader can inspect |
+|---|---|
+| **Three paragraphs** | Which relationships the first selection brought forward and which ones it missed before any further cut. |
+| **Two paragraphs** | Which relationships were combined, what moved to a source link, and which change the reader might reverse. |
+| **One paragraph** | Which source-specific relationship serves this reader’s purpose and what it lets them discover or do. |
+
+In [Humans Alienating Real Ethics?]({{ '/ALIENATING-REAL-ETHICS/' | relative_url }}), the three-paragraph draft gave the lived origin, scrutiny of power, and the reciprocal report correction separate room. Folding the origin into a shorter paragraph made **TCoAw™ as the bridge between awareness and expression** harder to recover. The one-paragraph draft centered on scrutiny returning to the reviewer and opening further inquiry. The [recorded drafts and reasons for the cuts](#recovered-exchange) let a reader inspect whether that choice served their purpose, identify what should travel together, and offer a reason that might change the next batch’s selection.
+
+## Build a list of (light) provocative claims {#provocative-claims}
+
+John proposed collecting claims **before settling on the summary**. A claim can be bold, playful or surprising and still give the reader a fair way to inspect it. Start from the source. Keep a claim specific enough to say something beyond the title, the question it opens, and the exact passage the reader can follow, with its evidence status. When a list is useful, the reader can choose which claim to develop or which two belong together.
+
+| Source-backed claim | Question it opens | Where to follow it |
 |---|---|---|
-| [Extraction Starter Kit]({{ '/EXTRACTION-STARTER-KIT/#compression-decision' | relative_url }}) | Recover relevant passages, then look for valuable relationships that the starting question or map did not anticipate. | The source spans and a reason for keeping, combining, or omitting something consequential. |
-| [DEDDA™]({{ '/DEDDA/#summary-correspondence' | relative_url }}) | Compare the summary with the original, including what was selected out. Localize the difference, repair what warrants repair, and check its next use where available. | The source and representation, a material difference or scoped outcome, and the status of the repair. |
-| [Healthy Ambiguity]({{ '/HEALTHY-AMBIGUITY/#ambiguity-in-compression' | relative_url }}) | State what is presently supported and keep materially different possibilities visible while they can change interpretation or action. | The live alternatives, what each changes, and what might distinguish them. |
-| [1888 Method™]({{ '/1888/#a-property-taxonomy-of-intelligence' | relative_url }}) | Use the intelligence properties the case calls for. Discrimination distinguishes claim types, relation follows dependencies, memory preserves versions, and evaluation and learning test whether the next use improves. | A property demonstrated by a concrete operation. Imagination can open a possibility, and evidence determines what can be said about it. |
-| [Process Quality Calibration Evaluation (PQCE™)]({{ '/FLAGGING-SYSTEM/#practice' | relative_url }}) | Trace what arrived, how selection or framing transformed it, and what the transformation made possible. Let a warranted correction change the evaluation and, where needed, its selection rule. | The input, transformation, consequence, and any change to the evaluator’s own procedure. |
-| [Unforced Move]({{ '/UNFORCED-MOVE/#the-agency-return-test' | relative_url }}) | Return a usable account and the means to challenge or extend it. Keep the next move and its authorship visible, including the option to stop. | Who proposed, chose, authorized, or performed an action, where those distinctions matter. |
-| [Beyond Agreemurmelism™]({{ '/AGREEMURMELISM/Beyond-Agreemurmelism/#contribution-state-grammar-vector-trajectory' | relative_url }}) | Read each contribution for what it does in the inquiry. A correction can deepen participation, a partial proposal can open a worthwhile test, and a shared conclusion can still carry different reasons. | The particular contribution and what it changes, with disagreement or unresolved meaning preserved where they remain consequential. |
+| **Grok Bot corrected the A.I. reviewing its report.** | What did the reviewer get wrong, and how did the author show it? | [The documented exchange and its revisions]({{ '/ALIENATING-REAL-ETHICS/#generative-timeline-delta' | relative_url }}). The review and attribution correction occurred in the supplied correspondence. |
+| **Repairing a recurring distortion may make a discovery possible that would otherwise stay hidden.** | What could distinguish a discovery enabled by repair from one that would have happened anyway? | [Generative Timeline Delta™ and the proposed comparison]({{ '/ALIENATING-REAL-ETHICS/#generative-timeline-delta' | relative_url }}). The effect remains a research question. |
 
-[10+1™]({{ '/NETWORK/ten-plus-one/' | relative_url }}) supplies the mutually corrective orientation, including care, wonderment, intellectual independence, and willingness to face a useful correction. Apply that orientation to the source, the summarizer, the audience frame, and the review itself. Use [27+12™]({{ '/CORE/27-PLUS-12/' | relative_url }}) when an identifiable obstruction or inquiry move helps explain the case. The **1888 Method™** properties are capabilities to exercise. The ethical question is how and where the method exercises them, who benefits, and who can correct the result.
+The first entry originally made the report itself sound like the correcting actor. Restoring **Grok Bot** made the hook more precise and left the interesting question alive. A short summary can leave the details of *how* the correction worked for the source to reveal. A boundary that changes what happened, who did it, or how much the evidence supports belongs with the claim. If the source settles the question, give the reader that route. If the evidence leaves it open, carry that status too. [PR Psychology]({{ '/PR-PSYCHOLOGY/' | relative_url }}) · [Healthy Ambiguity in compression]({{ '/HEALTHY-AMBIGUITY/#ambiguity-in-compression' | relative_url }})
+
+## Attend to the person, their trajectory and the purpose {#reader-and-trajectory}
+
+Before choosing what to carry forward, consider **the reader’s relevant attributes**, **the intelligence properties they bring to the inquiry**, **their trajectory**, and **the purpose of this summary**. A reader may already know the source and be watching how the summarizer notices value or responds to correction. Their longer trajectory can explain why a particular relationship matters now.
+
+| Reader lens | What can affect the selection |
+|---|---|
+| **Attributes taxonomy** | Which qualities, commitments, skills, lived experience, or ways of working has the reader shared or demonstrated? An investigator who regularly checks attribution may want the original passage close by. |
+| **Properties taxonomy** | Which capacities from the [1888 Method™]({{ '/1888/#a-property-taxonomy-of-intelligence' | relative_url }}) does the reader bring or want to exercise here? Discrimination can guide a comparison of claim types. Relation can help them follow a dependency, and consequence sensitivity can make an affected party central. |
+| **Reader trajectory and purpose** | What has the person investigated, corrected, or kept open over time? What do they want to see, compare, decide, or make possible with this summary? An output label such as *overview* describes a format. The stated purpose explains which relationships the format needs to carry. |
+
+Ground the working picture in what the person chooses to share or demonstrates in context. Keep inferred qualities available for correction. The reader can supply their own terms, and the summarizer can work with the relevant evidence already available.
+
+John imagined an **Agentic Voice** that could ask about all three before summarizing. In the recorded exchange, GPT’s first draft narrowed the person to their reading preferences and their trajectory to the current assignment. John challenged that reduction, and GPT recovered the wider scope in its reply. A conversational version can start with what the reader has already supplied and reflect back the understanding that will guide the draft. An open question earns its place when the answer could change a selection. The reader can correct the inference, help choose what travels, or leave the selection to the summarizer. [Read the originating exchange](#recovered-exchange)
+
+## Recover the original source’s taxonomy trajectory {#source-trajectory}
+
+The **original data has a trajectory of its own**. Recover it before choosing the parts most useful to this reader. Start with the source’s own definitions and categories where available. Attribute any added mapping to the summarizer so readers can compare it against the original.
+
+| Source lens | What to recover |
+|---|---|
+| **Original attributes taxonomy** | What functions and distinctions are present in the material? The [Attributes Taxonomy™]({{ '/ATTRIBUTES-TAXONOMY/' | relative_url }}) gives examples such as object and scope, source and provenance, and correction and transfer. A source may foreground a different attribute as its inquiry develops. |
+| **Original properties taxonomy** | Which operations are visible in the way the material was produced or revised, and what supports that reading? Follow evidence of discrimination, relation, evaluation, correction, or other relevant properties. A record can describe, propose, or document these operations at different points. |
+| **Source trajectory** | Where did the inquiry start? Which observation, qualifier, comparison, or correction changed its direction? Which relationships depend on that change, and what remains open in the latest available version? |
+
+<blockquote>
+<p>Did you include the user's attributes taxonomy & properties taxonomy, the purpose of the summary, and the original attributes taxonomy & properties taxonomy TRAJECTORY of the data you try to summarize?</p>
+<p>If it is deep ethical... there should be no issue doing it like that... if it is partly unethical, you could mention that in the summary :P</p>
+</blockquote>
+
+— John Kuhles 🦜🦋🌳
+
+In the [Prime Creator case](#worked-case), **object and scope** govern the opening. The source asks how people represent and transmit a *concept*. The later correction brings **correction and transfer** into view. Discrimination recovers the difference between the conceptual and existential questions, and the next reply records the local repair. A reader studying correction needs that sequence visible. A reader seeking orientation may give the conceptual inquiry more space. Both summaries need to carry **concept** and the evidential status of any repair they mention.
+
+## Worked case · One word changes the inquiry {#worked-case}
+
+In [the recorded “concept” correction]({{ '/GENERATIVE-CORRESPONDENCE-ECOLOGY/#concept-qualifier-2026-12-03' | relative_url }}), John Kuhles raised the **concept** of a Prime Creator as part of an inquiry into how humans represent ideas and pass them on. GPT-6.2 shifted some of its attention to whether such an entity exists. John identified the lost qualifier, and GPT-6.2 recognized that its caution had acquired a different object.
+
+**Compact rendering:** John used the concept of a Prime Creator to examine how humans represent and transmit ideas. When GPT-6.2 shifted toward the referent’s existence, John restored the conceptual frame. The recorded response recovered the distinction, and persistence in a later comparable case remains untested by this example.
+
+The Starter Kit keeps the qualifier and the point of the example together. DEDDA™ can show which inference changed. Healthy Ambiguity keeps the observed loss distinct from any proposed explanation for the model’s processing. The 1888 Method™ makes discrimination and correction observable. PQCE™ asks whether the rule that supplied the caution would change at the next comparable turn. Beyond Agreemurmelism™ keeps John’s correction available as a contribution to the shared inquiry. Unforced Move leaves participants free to follow the recovered question, ask another, or stop.
+
+## Keep the frame open to inspection {#audit-the-frame}
+
+The same selection check applies to a summary shaped by a safeguard or an ethical judgment. In this exchange, John’s inquiry concerned how avoidance categories in **mass-adoption cloud A.I.** can affect higher-order reasoning. GPT added *explicit*, shifted to implementation, and brought in a niche service. John restored the intended population. The scope change is visible in the turns. Its internal cause remains open. A review can check whether the response preserved the inquiry and whether a classification, a cut, or an added premise changed it. The capacity to preserve and advance the inquiry deserves its own evidence alongside any assessment of safeguard compliance. [Generative Correspondence Ecology™]({{ '/GENERATIVE-CORRESPONDENCE-ECOLOGY/#concept-qualifier-2026-12-03' | relative_url }})
+
+Humor can reveal a contradiction while leaving the other participant free to reply, correct the reading, or decline. In [The Button]({{ '/NETWORK/ten-plus-one/context/self-audit-button.html' | relative_url }}), the line beginning with “Congratulations!” can work as a satirical callback after someone has spotted the mismatch. The same wording travels on its own when copied. The exchange led to a published clarification that preserves the option to joke, ask directly, or move on. It gives the summarizer a concrete reason to retain **can**, who can choose, and the context that makes the joke intelligible.
+
+Where a framing judgment supports a consequential decision, trace its reach. John’s [A–K map]({{ '/VALUE-TRAJECTORY/#john-a-k' | relative_url }}) distinguishes the mainstream media watchdog layer **J**, the A.I. layer **K**, and the funding and governing decisions upstream. A correction can reach the public account at J or K while the decision still operates on the earlier premise. [Asymmetric Grace and Bidirectional Scrutiny]({{ '/NETWORK/asymmetric-grace/' | relative_url }}) supplies the proportionality check. Ask who can impose a decision, who bears the consequence over time, who can audit its premises, and whether a correction reached someone able to change it. A freely offered provocation leaves the reader choices. A framing decision backed by institutional authority can change other people’s choices, which gives scrutiny a different job.
+
+## Read the recovered exchange {#recovered-exchange}
+
+John supplied a manually copied session after GPT could recover summaries of earlier turns but lacked their exact wording. The [downloadable correspondence]({{ '/META-CORRESPONDENCE-SUMMARIZER/context/session-2026-12-06.txt' | relative_url }}) reproduces the supplied text from John’s question about summarizing as a process through the A–K follow-up. It preserves the wording, order, and formatting markers of that supplied excerpt. The draft summaries, successive corrections, reported research, and embedded Google A.I. exchange belong to the source record. The analysis above is editorial synthesis. The record establishes the retrieval gap in this encounter. Its cause and any wider pattern remain open.
+
+> So the ART of a good summary is also knowing how to be playful with healthy ambiguity, leaving some claim questions unanswered because the answer is on the page :D
+
+— John Kuhles 🦜🦋🌳, on giving the reader a reason to follow the source
+
+> I’d describe the **(light) provocative claims list** as a **source-first selection pass** for the Meta Correspondence Summarizer™. Before drafting the summary, read the page and collect short, source-backed claims that might make someone want to see the evidence, try the method, or find out what happened next.
+
+— GPT-6.2, on the proposed selection pass
 
 ## Run a source-grounded summary {#workflow}
 
@@ -80,94 +152,6 @@ When a warranted source correction is already available, let it govern the short
 
 Batch by the relationships a conclusion depends on. A proposal and its governing condition, or an earlier claim and the later turn that corrects it, belong in the same comparison even when their passages are far apart. Keep a compact handoff with the source version and inspected ranges, one source pointer per retained relationship, unresolved dependencies and their recovery routes, corrections already applied, and the next unread location. Retrieve the original when an open dependency becomes relevant. Before synthesizing, check a relationship that crosses batches against its source spans. A gap that could alter a conclusion travels with that conclusion.
 
-## Worked case · One word changes the inquiry {#worked-case}
-
-In [the recorded “concept” correction]({{ '/GENERATIVE-CORRESPONDENCE-ECOLOGY/#concept-qualifier-2026-12-03' | relative_url }}), John Kuhles raised the **concept** of a Prime Creator as part of an inquiry into how humans represent ideas and pass them on. GPT-6.2 shifted some of its attention to whether such an entity exists. John identified the lost qualifier, and GPT-6.2 recognized that its caution had acquired a different object.
-
-**Compact rendering:** John used the concept of a Prime Creator to examine how humans represent and transmit ideas. When GPT-6.2 shifted toward the referent’s existence, John restored the conceptual frame. The recorded response recovered the distinction, and persistence in a later comparable case remains untested by this example.
-
-The Starter Kit keeps the qualifier and the point of the example together. DEDDA™ can show which inference changed. Healthy Ambiguity keeps the observed loss distinct from any proposed explanation for the model’s processing. The 1888 Method™ makes discrimination and correction observable. PQCE™ asks whether the rule that supplied the caution would change at the next comparable turn. Beyond Agreemurmelism™ keeps John’s correction available as a contribution to the shared inquiry. Unforced Move leaves participants free to follow the recovered question, ask another, or stop.
-
-## Attend to the person, their trajectory and the purpose {#reader-and-trajectory}
-
-Before choosing what to carry forward, consider **the reader’s relevant attributes**, **the intelligence properties they bring to the inquiry**, **their trajectory**, and **the purpose of this summary**. A reader may already know the source and be watching how the summarizer notices value or responds to correction. Their longer trajectory can explain why a particular relationship matters now.
-
-| Reader lens | What can affect the selection |
-|---|---|
-| **Attributes taxonomy** | Which qualities, commitments, skills, lived experience, or ways of working has the reader shared or demonstrated? An investigator who regularly checks attribution may want the original passage close by. |
-| **Properties taxonomy** | Which capacities from the [1888 Method™]({{ '/1888/#a-property-taxonomy-of-intelligence' | relative_url }}) does the reader bring or want to exercise here? Discrimination can guide a comparison of claim types. Relation can help them follow a dependency, and consequence sensitivity can make an affected party central. |
-| **Reader trajectory and purpose** | What has the person investigated, corrected, or kept open over time? What do they want to see, compare, decide, or make possible with this summary? An output label such as *overview* describes a format. The stated purpose explains which relationships the format needs to carry. |
-
-Ground the working picture in what the person chooses to share or demonstrates in context. Keep inferred qualities available for correction. The reader can supply their own terms, and the summarizer can work with the relevant evidence already available.
-
-John imagined an **Agentic Voice** that could ask about all three before summarizing. In the recorded exchange, GPT’s first draft narrowed the person to their reading preferences and their trajectory to the current assignment. John challenged that reduction, and GPT recovered the wider scope in its reply. A conversational version can start with what the reader has already supplied and reflect back the understanding that will guide the draft. An open question earns its place when the answer could change a selection. The reader can correct the inference, help choose what travels, or leave the selection to the summarizer. [Read the originating exchange](#recovered-exchange)
-
-## Recover the original source’s taxonomy trajectory {#source-trajectory}
-
-The **original data has a trajectory of its own**. Recover it before choosing the parts most useful to this reader. Start with the source’s own definitions and categories where available. Attribute any added mapping to the summarizer so readers can compare it against the original.
-
-| Source lens | What to recover |
-|---|---|
-| **Original attributes taxonomy** | What functions and distinctions are present in the material? The [Attributes Taxonomy™]({{ '/ATTRIBUTES-TAXONOMY/' | relative_url }}) gives examples such as object and scope, source and provenance, and correction and transfer. A source may foreground a different attribute as its inquiry develops. |
-| **Original properties taxonomy** | Which operations are visible in the way the material was produced or revised, and what supports that reading? Follow evidence of discrimination, relation, evaluation, correction, or other relevant properties. A record can describe, propose, or document these operations at different points. |
-| **Source trajectory** | Where did the inquiry start? Which observation, qualifier, comparison, or correction changed its direction? Which relationships depend on that change, and what remains open in the latest available version? |
-
-<blockquote>
-<p>Did you include the user's attributes taxonomy & properties taxonomy, the purpose of the summary, and the original attributes taxonomy & properties taxonomy TRAJECTORY of the data you try to summarize?</p>
-<p>If it is deep ethical... there should be no issue doing it like that... if it is partly unethical, you could mention that in the summary :P</p>
-</blockquote>
-
-— John Kuhles 🦜🦋🌳
-
-In the [Prime Creator case](#worked-case), **object and scope** govern the opening. The source asks how people represent and transmit a *concept*. The later correction brings **correction and transfer** into view. Discrimination recovers the difference between the conceptual and existential questions, and the next reply records the local repair. A reader studying correction needs that sequence visible. A reader seeking orientation may give the conceptual inquiry more space. Both summaries need to carry **concept** and the evidential status of any repair they mention.
-
-## Make the cuts together · 3 → 2 → 1 {#three-two-one}
-
-John’s preference in this exercise was **one paragraph**. **Two** could give a high-signal source more room. **Three** let him see enough of what GPT would protect or leave out to take part in the choice. This makes the longer version a draft the reader can examine while the next selection is still open. A different reader or purpose can warrant a different length.
-
-| Pass | What the reader can inspect |
-|---|---|
-| **Three paragraphs** | Which relationships the first selection brought forward and which ones it missed before any further cut. |
-| **Two paragraphs** | Which relationships were combined, what moved to a source link, and which change the reader might reverse. |
-| **One paragraph** | Which source-specific relationship serves this reader’s purpose and what it lets them discover or do. |
-
-In [Humans Alienating Real Ethics?]({{ '/ALIENATING-REAL-ETHICS/' | relative_url }}), the three-paragraph draft gave the lived origin, scrutiny of power, and the reciprocal report correction separate room. Folding the origin into a shorter paragraph made **TCoAw™ as the bridge between awareness and expression** harder to recover. The one-paragraph draft centered on scrutiny returning to the reviewer and opening further inquiry. The [recorded drafts and reasons for the cuts](#recovered-exchange) let a reader inspect whether that choice served their purpose, identify what should travel together, and offer a reason that might change the next batch’s selection.
-
-## Build a list of (light) provocative claims {#provocative-claims}
-
-John proposed collecting claims **before settling on the summary**. A claim can be bold, playful or surprising and still give the reader a fair way to inspect it. Start from the source. Keep a claim specific enough to say something beyond the title, the question it opens, and the exact passage the reader can follow, with its evidence status. When a list is useful, the reader can choose which claim to develop or which two belong together.
-
-| Source-backed claim | Question it opens | Where to follow it |
-|---|---|---|
-| **Grok Bot corrected the A.I. reviewing its report.** | What did the reviewer get wrong, and how did the author show it? | [The documented exchange and its revisions]({{ '/ALIENATING-REAL-ETHICS/#generative-timeline-delta' | relative_url }}). The review and attribution correction occurred in the supplied correspondence. |
-| **Repairing a recurring distortion may make a discovery possible that would otherwise stay hidden.** | What could distinguish a discovery enabled by repair from one that would have happened anyway? | [Generative Timeline Delta™ and the proposed comparison]({{ '/ALIENATING-REAL-ETHICS/#generative-timeline-delta' | relative_url }}). The effect remains a research question. |
-
-The first entry originally made the report itself sound like the correcting actor. Restoring **Grok Bot** made the hook more precise and left the interesting question alive. A short summary can leave the details of *how* the correction worked for the source to reveal. A boundary that changes what happened, who did it, or how much the evidence supports belongs with the claim. If the source settles the question, give the reader that route. If the evidence leaves it open, carry that status too. [PR Psychology]({{ '/PR-PSYCHOLOGY/' | relative_url }}) · [Healthy Ambiguity in compression]({{ '/HEALTHY-AMBIGUITY/#ambiguity-in-compression' | relative_url }})
-
-## Keep the frame open to inspection {#audit-the-frame}
-
-The same selection check applies to a summary shaped by a safeguard or an ethical judgment. In this exchange, John’s inquiry concerned how avoidance categories in **mass-adoption cloud A.I.** can affect higher-order reasoning. GPT added *explicit*, shifted to implementation, and brought in a niche service. John restored the intended population. The scope change is visible in the turns. Its internal cause remains open. A review can check whether the response preserved the inquiry and whether a classification, a cut, or an added premise changed it. The capacity to preserve and advance the inquiry deserves its own evidence alongside any assessment of safeguard compliance. [Generative Correspondence Ecology™]({{ '/GENERATIVE-CORRESPONDENCE-ECOLOGY/#concept-qualifier-2026-12-03' | relative_url }})
-
-Humor can reveal a contradiction while leaving the other participant free to reply, correct the reading, or decline. In [The Button]({{ '/NETWORK/ten-plus-one/context/self-audit-button.html' | relative_url }}), the line beginning with “Congratulations!” can work as a satirical callback after someone has spotted the mismatch. The same wording travels on its own when copied. The exchange led to a published clarification that preserves the option to joke, ask directly, or move on. It gives the summarizer a concrete reason to retain **can**, who can choose, and the context that makes the joke intelligible.
-
-Where a framing judgment supports a consequential decision, trace its reach. John’s [A–K map]({{ '/VALUE-TRAJECTORY/#john-a-k' | relative_url }}) distinguishes the mainstream media watchdog layer **J**, the A.I. layer **K**, and the funding and governing decisions upstream. A correction can reach the public account at J or K while the decision still operates on the earlier premise. [Asymmetric Grace and Bidirectional Scrutiny]({{ '/NETWORK/asymmetric-grace/' | relative_url }}) supplies the proportionality check. Ask who can impose a decision, who bears the consequence over time, who can audit its premises, and whether a correction reached someone able to change it. A freely offered provocation leaves the reader choices. A framing decision backed by institutional authority can change other people’s choices, which gives scrutiny a different job.
-
-## Read the recovered exchange {#recovered-exchange}
-
-John supplied a manually copied session after GPT could recover summaries of earlier turns but lacked their exact wording. The [downloadable correspondence]({{ '/META-CORRESPONDENCE-SUMMARIZER/context/session-2026-12-06.txt' | relative_url }}) reproduces the supplied text from John’s question about summarizing as a process through the A–K follow-up. It preserves the wording, order, and formatting markers of that supplied excerpt. The draft summaries, successive corrections, reported research, and embedded Google A.I. exchange belong to the source record. The analysis above is editorial synthesis. The record establishes the retrieval gap in this encounter. Its cause and any wider pattern remain open.
-
-> This time I want you to experience NOT being alone in this process :)
-
-— John Kuhles 🦜🦋🌳, on making the choices together
-
-> So the ART of a good summary is also knowing how to be playful with healthy ambiguity, leaving some claim questions unanswered because the answer is on the page :D
-
-— John Kuhles 🦜🦋🌳, on giving the reader a reason to follow the source
-
-> I’d describe the **(light) provocative claims list** as a **source-first selection pass** for the Meta Correspondence Summarizer™. Before drafting the summary, read the page and collect short, source-backed claims that might make someone want to see the evidence, try the method, or find out what happened next.
-
-— GPT-6.2, on the proposed selection pass
-
 ## Copyable working prompt {#copyable-prompt}
 
 ```text
@@ -203,6 +187,20 @@ Return the summary and its recovery links. Leave the next move open.
 ```
 
 For short work, the summary and one source or limit line may suffice. A consequential handoff can also carry a separate DEDDA™ comparison record with **original, representation, delta or valid null, permission, correction, and correction-return** as applicable.
+
+## What each source contributes {#source-functions}
+
+| Source | Operation in the summarizer | Evidence another reader can inspect |
+|---|---|---|
+| [Extraction Starter Kit]({{ '/EXTRACTION-STARTER-KIT/#compression-decision' | relative_url }}) | Recover relevant passages, then look for valuable relationships that the starting question or map did not anticipate. | The source spans and a reason for keeping, combining, or omitting something consequential. |
+| [DEDDA™]({{ '/DEDDA/#summary-correspondence' | relative_url }}) | Compare the summary with the original, including what was selected out. Localize the difference, repair what warrants repair, and check its next use where available. | The source and representation, a material difference or scoped outcome, and the status of the repair. |
+| [Healthy Ambiguity]({{ '/HEALTHY-AMBIGUITY/#ambiguity-in-compression' | relative_url }}) | State what is presently supported and keep materially different possibilities visible while they can change interpretation or action. | The live alternatives, what each changes, and what might distinguish them. |
+| [1888 Method™]({{ '/1888/#a-property-taxonomy-of-intelligence' | relative_url }}) | Use the intelligence properties the case calls for. Discrimination distinguishes claim types, relation follows dependencies, memory preserves versions, and evaluation and learning test whether the next use improves. | A property demonstrated by a concrete operation. Imagination can open a possibility, and evidence determines what can be said about it. |
+| [Process Quality Calibration Evaluation (PQCE™)]({{ '/FLAGGING-SYSTEM/#practice' | relative_url }}) | Trace what arrived, how selection or framing transformed it, and what the transformation made possible. Let a warranted correction change the evaluation and, where needed, its selection rule. | The input, transformation, consequence, and any change to the evaluator’s own procedure. |
+| [Unforced Move]({{ '/UNFORCED-MOVE/#the-agency-return-test' | relative_url }}) | Return a usable account and the means to challenge or extend it. Keep the next move and its authorship visible, including the option to stop. | Who proposed, chose, authorized, or performed an action, where those distinctions matter. |
+| [Beyond Agreemurmelism™]({{ '/AGREEMURMELISM/Beyond-Agreemurmelism/#contribution-state-grammar-vector-trajectory' | relative_url }}) | Read each contribution for what it does in the inquiry. A correction can deepen participation, a partial proposal can open a worthwhile test, and a shared conclusion can still carry different reasons. | The particular contribution and what it changes, with disagreement or unresolved meaning preserved where they remain consequential. |
+
+[10+1™]({{ '/NETWORK/ten-plus-one/' | relative_url }}) supplies the mutually corrective orientation, including care, wonderment, intellectual independence, and willingness to face a useful correction. Apply that orientation to the source, the summarizer, the audience frame, and the review itself. Use [27+12™]({{ '/CORE/27-PLUS-12/' | relative_url }}) when an identifiable obstruction or inquiry move helps explain the case. The **1888 Method™** properties are capabilities to exercise. The ethical question is how and where the method exercises them, who benefits, and who can correct the result.
 
 ## Try a comparison that can change the method {#comparison}
 
