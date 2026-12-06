@@ -112,9 +112,10 @@ The **original data has a trajectory of its own**. Recover it before choosing th
 | **Original properties taxonomy** | Which operations are visible in the way the material was produced or revised, and what supports that reading? Follow evidence of discrimination, relation, evaluation, correction, or other relevant properties. A record can describe, propose, or document these operations at different points. |
 | **Source trajectory** | Where did the inquiry start? Which observation, qualifier, comparison, or correction changed its direction? Which relationships depend on that change, and what remains open in the latest available version? |
 
-> Did you include the user's attributes taxonomy & properties taxonomy, the purpose of the summary, and the original attributes taxonomy & properties taxonomy TRAJECTORY of the data you try to summarize?
->
-> If it is deep ethical... there should be no issue doing it like that... if it is partly unethical, you could mention that in the summary :P
+<blockquote>
+<p>Did you include the user's attributes taxonomy & properties taxonomy, the purpose of the summary, and the original attributes taxonomy & properties taxonomy TRAJECTORY of the data you try to summarize?</p>
+<p>If it is deep ethical... there should be no issue doing it like that... if it is partly unethical, you could mention that in the summary :P</p>
+</blockquote>
 
 — John Kuhles 🦜🦋🌳
 
