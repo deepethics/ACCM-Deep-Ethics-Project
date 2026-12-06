@@ -20,7 +20,7 @@ Meta Correspondence Summarizer™ is a specialized [Topologetics™]({{ '/TOPOLO
 
 **Status:** Working method and copyable prompt. The source case below is documented. The comparison exercise is proposed. Readers can use, adapt, challenge, or decline the method.
 
-[Start a summary](#workflow) · [Set and revisit priorities](#priority-management) · [See the worked case](#worked-case) · [Make the cuts together](#three-two-one) · [Build a claims list](#provocative-claims) · [Read the exchange](#recovered-exchange) · [Copy the prompt](#copyable-prompt) · [Try a comparison](#comparison)
+[Start a summary](#workflow) · [Set and revisit priorities](#priority-management) · [Read the source trajectory](#source-trajectory) · [See the worked case](#worked-case) · [Make the cuts together](#three-two-one) · [Build a claims list](#provocative-claims) · [Read the exchange](#recovered-exchange) · [Copy the prompt](#copyable-prompt) · [Try a comparison](#comparison)
 
 ## What each source contributes {#source-functions}
 
@@ -38,8 +38,8 @@ Meta Correspondence Summarizer™ is a specialized [Topologetics™]({{ '/TOPOLO
 
 ## Run a source-grounded summary {#workflow}
 
-1. **Name the object, the reader and the intended use.** Record the source version, speaker or author, requested depth, and actual coverage. [Attend to the person and their trajectory](#reader-and-trajectory) before selecting what to preserve. A whole-source claim needs whole-source coverage. With partial access, summarize the reviewed material and identify the gap that could change the reading. If a necessary distinction remains open, use [C1 before C2]({{ '/NETWORK/c1-c2/' | relative_url }}) and seek only the clarification that could change the result.
-2. **Read for relationships and discovery.** First recover who said, qualified, authorized, corrected, or depended on what. [Set the order of attention](#priority-management) by what other conclusions depend on and when a correction could matter. Look for useful relationships the first selection overlooked. Track chronology, source ancestry, and the difference between a speaker’s contribution and a connection made by the summarizer. Keep a joke, refusal, or question where its function would be lost in a label.
+1. **Name the object, the reader and the intended use.** Record the source version, speaker or author, requested depth, and actual coverage. [Identify the reader’s relevant attributes and properties, their trajectory, and their purpose](#reader-and-trajectory) before selecting what to preserve. A whole-source claim needs whole-source coverage. With partial access, summarize the reviewed material and identify the gap that could change the reading. If a necessary distinction remains open, use [C1 before C2]({{ '/NETWORK/c1-c2/' | relative_url }}) and seek only the clarification that could change the result.
+2. **Read for relationships and discovery.** [Recover the original source’s attributes, properties, and trajectory](#source-trajectory). Follow who said, qualified, authorized, corrected, or depended on what. [Set the order of attention](#priority-management) by what other conclusions depend on and when a correction could matter. Look for useful relationships the first selection overlooked. Track chronology, source ancestry, and the difference between a speaker’s contribution and a connection made by the summarizer. Keep a joke, refusal, or question where its function would be lost in a label.
 3. **Draft to the requested length.** Test each proposed cut from the next reader’s position. Would they infer a different claim, miss a relevant possibility, attribute the contribution differently, or lose an option they could have used? Keep the necessary relation in the summary itself. Link supporting detail that can be recovered in time. When the reader wants to see how the selection was made, [show the three-, two- and one-paragraph versions](#three-two-one) and make the consequential choices available while they can still be revised.
 4. **Compare in both directions.** Read summary to source for unsupported inferences and source to summary for consequential losses or gains. Use a fresh source-first reading where available. When the draft already influenced the reviewer, record that exposure. Keep a **material drift**, **valid null**, **unresolved**, or **not testable** result attached to the specific comparison. Compare factual support separately from fidelity to what a speaker said. Check the [scope, maturity, and intended audience](#scope-and-voice) after polishing.
 5. **Repair, hand over, and stop proportionately.** [Restore the relation and trace its use](#repair-path) in conclusions, copies, and decisions already relying on the earlier version. Record whether a later comparable use applied the repair, repeated the drift, or remains untested. If the record supports a clean stop, deliver it. Where another move is warranted, make its basis and who decides it visible.
@@ -90,9 +90,29 @@ The Starter Kit keeps the qualifier and the point of the example together. DEDDA
 
 ## Attend to the person, their trajectory and the purpose {#reader-and-trajectory}
 
-Before choosing what to carry forward, consider **the person’s relevant qualities**, **the direction of their inquiry over time**, and **what this summary can help them do**. A reader may already know the source and be watching how the summarizer notices value or responds to correction. Their longer trajectory can explain why a particular relationship matters now. An output label such as *overview* or *audit* can help describe the format. The intended use explains what the person wants to be able to see, compare or do with it.
+Before choosing what to carry forward, consider **the reader’s relevant attributes**, **the intelligence properties they bring to the inquiry**, **their trajectory**, and **the purpose of this summary**. A reader may already know the source and be watching how the summarizer notices value or responds to correction. Their longer trajectory can explain why a particular relationship matters now.
+
+| Reader lens | What can affect the selection |
+|---|---|
+| **Attributes taxonomy** | Which qualities, commitments, skills, lived experience, or ways of working has the reader shared or demonstrated? An investigator who regularly checks attribution may want the original passage close by. |
+| **Properties taxonomy** | Which capacities from the [1888 Method™]({{ '/1888/#a-property-taxonomy-of-intelligence' | relative_url }}) does the reader bring or want to exercise here? Discrimination can guide a comparison of claim types. Relation can help them follow a dependency, and consequence sensitivity can make an affected party central. |
+| **Reader trajectory and purpose** | What has the person investigated, corrected, or kept open over time? What do they want to see, compare, decide, or make possible with this summary? An output label such as *overview* describes a format. The stated purpose explains which relationships the format needs to carry. |
+
+Ground the working picture in what the person chooses to share or demonstrates in context. Keep inferred qualities available for correction. The reader can supply their own terms, and the summarizer can work with the relevant evidence already available.
 
 John imagined an **Agentic Voice** that could ask about all three before summarizing. In the recorded exchange, GPT’s first draft narrowed the person to their reading preferences and their trajectory to the current assignment. John challenged that reduction, and GPT recovered the wider scope in its reply. A conversational version can start with what the reader has already supplied and reflect back the understanding that will guide the draft. An open question earns its place when the answer could change a selection. The reader can correct the inference, help choose what travels, or leave the selection to the summarizer. [Read the originating exchange](#recovered-exchange)
+
+## Recover the original source’s taxonomy trajectory {#source-trajectory}
+
+The **original data has a trajectory of its own**. Recover it before choosing the parts most useful to this reader. Start with the source’s own definitions and categories where available. Attribute any added mapping to the summarizer so readers can compare it against the original.
+
+| Source lens | What to recover |
+|---|---|
+| **Original attributes taxonomy** | What functions and distinctions are present in the material? The [Attributes Taxonomy™]({{ '/ATTRIBUTES-TAXONOMY/' | relative_url }}) gives examples such as object and scope, source and provenance, and correction and transfer. A source may foreground a different attribute as its inquiry develops. |
+| **Original properties taxonomy** | Which operations are visible in the way the material was produced or revised, and what supports that reading? Follow evidence of discrimination, relation, evaluation, correction, or other relevant properties. A record can describe, propose, or document these operations at different points. |
+| **Source trajectory** | Where did the inquiry start? Which observation, qualifier, comparison, or correction changed its direction? Which relationships depend on that change, and what remains open in the latest available version? |
+
+In the [Prime Creator case](#worked-case), **object and scope** govern the opening. The source asks how people represent and transmit a *concept*. The later correction brings **correction and transfer** into view. Discrimination recovers the difference between the conceptual and existential questions, and the next reply records the local repair. A reader studying correction needs that sequence visible. A reader seeking orientation may give the conceptual inquiry more space. Both summaries need to carry **concept** and the evidential status of any repair they mention.
 
 ## Make the cuts together · 3 → 2 → 1 {#three-two-one}
 
@@ -146,10 +166,12 @@ John supplied a manually copied session after GPT could recover summaries of ear
 ```text
 Make a source-grounded Topologetics™ summary for the stated purpose.
 Identify the source version, attribution, and actual coverage.
-Consider the reader’s relevant qualities, longer trajectory, and what
-they want to be able to do. Use what the exchange already supplies.
-Ask where an answer can change the selection.
-Recover the relations that govern what can be inferred or done.
+Identify the reader’s relevant attributes and intelligence properties,
+their longer trajectory, and what the summary should help them do.
+Use what the exchange supplies. Ask where an answer can change the cut.
+Recover the original source’s attributes and properties and how they
+develop through its inquiry. Preserve their provenance, relations,
+corrections, and claim status when choosing what to carry forward.
 Prioritize by dependency and by when a correction can still matter.
 Keep a consequential new contribution and reconsider the order if it
 changes the question. Link a useful side lead for optional return.
