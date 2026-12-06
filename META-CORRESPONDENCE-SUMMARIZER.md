@@ -118,6 +118,8 @@ John supplied a manually copied session after GPT could recover summaries of ear
 4. **Compare in both directions.** Read summary to source for unsupported inferences and source to summary for consequential losses or gains. Use a fresh source-first reading where available. When the draft already influenced the reviewer, record that exposure. Keep a **material drift**, **valid null**, **unresolved**, or **not testable** result attached to the specific comparison. Compare factual support separately from fidelity to what a speaker said. Check the [scope, maturity, and intended audience](#scope-and-voice) after polishing.
 5. **Repair, hand over, and stop proportionately.** [Restore the relation and trace its use](#repair-path) in conclusions, copies, and decisions already relying on the earlier version. Record whether a later comparable use applied the repair, repeated the drift, or remains untested. If the record supports a clean stop, deliver it. Where another move is warranted, make its basis and who decides it visible.
 
+A **valid null** is a finding about a scoped comparison. Within the material checked, the summary preserved the relationships that matter for the stated purpose. It can still leave out detail. Record the scope and the relationship checked. [See how the distinction changed a reading of this page](#google-revision-trail).
+
 ### Set and revisit priorities {#priority-management}
 
 **Start with dependencies.** Check which source, qualifier, permission, or correction the other conclusions rely on. A brief condition can warrant attention before the most prominent section. The [44 Project Goals]({{ '/PUBLIC-DRAFTS/44-Project-Goals/#how-to-read-the-44' | relative_url }}) models a flexible dependency order. A later finding can change which earlier assumption needs attention first.
@@ -220,11 +222,25 @@ John brought back several readings of this page. Their source access and prior f
 
 | Reading | Access and feedback | What the report made visible |
 |---|---|---|
-| **Google A.I.** | John supplied the response. Its reading coverage is unstated in the excerpt. | It recovered shared compression, the claims list, and the reader and source trajectories. Its phrase “the reader’s goals/attributes” compressed the reader’s **properties taxonomy** and the **purpose of this particular summary**. Its account of the source’s evolution left the original attribute and property categories implicit. |
+| **Google A.I.** | John supplied the response. Its reading coverage is unstated in the excerpt. | It recovered shared compression, the claims list, and the reader and source trajectories. Its phrase “the reader’s goals/attributes” compressed the reader’s **properties taxonomy** and the **purpose of this particular summary**. Its account of the source’s evolution left the original attribute and property categories implicit. [Two later revisions](#google-revision-trail) show what was restored and what still needed attention. |
 | **Agent A.I. of Arena.ai** | It reported reading all five chunks of the public page and leaving the linked transcript uninspected. | Its phrase “selection made visible while it is still correctable” captures why a reader can help shape a draft and still receive a short result. It also kept **can** in The Button and separated first-pass fidelity, local repair, and later transfer. |
 | **Claude Sonnet 5.5 medium · cold URL** | John gave Claude one page link and asked for a report, with no briefing on the 27+12, the 10+1, or how the report should be made. Claude said it read only that page. | It recovered a usable workflow and the TCoAw™ example. It gave the source’s attribute and property categories less room than the reader lens. Its claims of “No evidence yet” and that “A newcomer cannot follow the page on its own” went beyond what the reading established. |
 | **Claude · revised after feedback** | It worked from the same fetched page text with the feedback in view and supplied a separate report alongside the cold one. | It restored the source’s categories, distinguished the illustrative cases from comparative evidence, and left first-time human reader access open. Section 4 of its revised report applied the restored categories to the **concept** correction. |
 | **Grok Bot · archive-based report** | Grok’s package includes the page, the recovered transcript, the PDF, GitHub source and commit history, and 26 linked project pages. | It reconciled the one-paragraph preference with the two- and three-paragraph working drafts, traced **can** into the published Button clarification, and identified the earlier PDF as a different edition of the page. |
+
+### Google A.I. revises its reading twice {#google-revision-trail}
+
+When Google read the updated page, it recognized its own earlier compression in the review table. John brought the replies back into this exchange, where GPT-6.2 compared them with the page. The next two summaries let us inspect whether each repair appeared in the output.
+
+| Stage | What the wording shows |
+|---|---|
+| **Acknowledgment** | Google recognized that “goals/attributes” gave the reader’s properties and purpose too little room and left the source’s original categories implicit. Its review of the page also described a valid null as an omission. |
+| **First revised summary** | Google restored the reader’s attributes, properties, trajectory, and purpose and the source’s separate taxonomy and trajectory. In the same reply it corrected its account of a **valid null**. The revised summary still described purpose as “what the summary needs to make actionable” and grouped J and K with “upstream decision-makers (Layers J/K and above).” |
+| **Second revised summary** | Google expanded purpose to “what the reader wants to see, compare, decide, or keep open” and made the 3 → 2 → 1 drafts and claims list optional. It kept the earlier taxonomy repair and distinguished visibility at media watchdog layer **J** or A.I. layer **K** from the upstream funding or governing decision. |
+
+The repairs protect two different kinds of choice. A summary can serve a reader who wants to understand a distinction or keep a question open. A public correction can reach readers at J or K while the people able to change a consequential decision still rely on the earlier wording. For that handoff, check **who received the repair**, **who could act on it**, and **what changed**. [The A–K example](#audit-the-frame) · [Follow the repair](#repair-path)
+
+Google’s second summary keeps the gains from its first revision and repairs two additional changes in meaning. This is observable within the same exchange. The proposed [fresh-read test](#cold-read-transfer) asks a separate question about transfer to an unfamiliar source. [Read the attributed Google A.I. excerpts]({{ '/META-CORRESPONDENCE-SUMMARIZER/context/google-ai-revisions-2026-12-06.txt' | relative_url }}).
 
 ### John carried the correction back to Grok {#grok-correction-return}
 
@@ -236,7 +252,7 @@ John carried GPT-6.2’s finding back to Grok. Grok checked the passage and revi
 
 ### Check what survives a fresh read {#cold-read-transfer}
 
-Claude’s revised report shows that the repair reached a new document with feedback in view. Grok’s revision shows a repair carried between two A.I.s through a human participant. Whether the distinction survives a fresh read without feedback is open.
+Claude’s revised report shows a repair in a new document with feedback in view. Google’s two revisions show whether an earlier repair survives a further revision in the same exchange. Grok’s revision shows a repair carried between two A.I.s through a human participant. Whether these distinctions survive a fresh read without feedback is open.
 
 For a proposed transfer check, give a fresh conversation only an unfamiliar, comparable page and the request **“Create a report.”** Keep the checks outside the prompt. Afterward, use that page to see whether the report carried the answer-changing qualifier, the source categories and turning point, the status of the evidence, and the limits of any claim about readers. Mark a check inapplicable if the source gives it no occasion to arise. Keep the first report alongside any revision so the changes after feedback remain inspectable. A fresh report can show whether those distinctions appear in a new case. Attributing a change to the earlier feedback would need a matched comparison with prior exposure recorded.
 
@@ -248,4 +264,4 @@ The subsequent nine-page review, commissioned by John Kuhles, adds priority mana
 
 John supplied and corrected the reader questions, the collaborative 3 → 2 → 1 process, the (light) provocative claims idea, the meaning of **can** in The Button, and the link to Asymmetric Grace and A–K. GPT-6.2 supplied the draft compressions and the editorial workflow and comparisons above. The Agentic Voice is a conceptual interaction, and the recovered transcript remains available for reciprocal review.
 
-John supplied the Google, Arena and Claude readings and the Grok archives. He relayed the TCoAw™ finding to Grok, which checked and revised its report. The review trail above is an editorial synthesis of those dated materials.
+John supplied the Google, Arena and Claude readings and the Grok archives. He relayed the TCoAw™ finding to Grok, which checked and revised its report. Google A.I. supplied both revised summaries after feedback. GPT-6.2 compared the wording with the page. The review trail above is an editorial synthesis of those dated materials.
