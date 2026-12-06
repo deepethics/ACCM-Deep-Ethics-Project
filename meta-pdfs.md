@@ -15,7 +15,7 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**208 public-page PDF editions · 3,808 pages · exported through December 5, 2026**
+**209 public-page PDF editions · 3,812 pages · exported through December 6, 2026**
 
 The December 1, 2026 updates add the Prediction Signature to [Epistemology 2.0™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/#prediction-signature), the SyRI case and WGS follow-up to [VCRAS™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VCRAS/#syri-wgs-case), and the right to challenge a classification to [Cognitive Warfare](https://deepethics.github.io/ACCM-Deep-Ethics-Project/COGNITIVE-WARFARE/#classification-and-the-right-to-challenge).
 
@@ -72,6 +72,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | **Truth Seekers vs Cautionmurmelism** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/TRUTH-SEEKERS-VS-CAUTIONMURMELISM.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TRUTH-SEEKERS-VS-CAUTIONMURMELISM/) |
 | **Validation Paradox** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/VALIDATION-PARADOX.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALIDATION-PARADOX/) |
 | Metacognitive Synthesis | [PDF]({{ '/Deep-Ethical-PDFs/METACOGNITIVE-SYNTHESIS.pdf' | relative_url }}) | [Live page]({{ '/METACOGNITIVE-SYNTHESIS/' | relative_url }}) |
+| Meta Correspondence Summarizer™ | [PDF]({{ '/Deep-Ethical-PDFs/META-CORRESPONDENCE-SUMMARIZER.pdf' | relative_url }}) | [Live page]({{ '/META-CORRESPONDENCE-SUMMARIZER/' | relative_url }}) |
 | **ACCM Deep Ethics Project™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/ACCM-Deep-Ethics-Project-Home.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/) |
 | **1888 — Intelligence Before A.I.** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/1888.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/) |
 | **27 Correspondence Obstructions** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/27-MANNERISMS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/27-MANNERISMS/) |
@@ -232,11 +233,11 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 ## Archive record
 
-- **PDF files:** 208
-- **Total pages:** 3,808
+- **PDF files:** 209
+- **Total pages:** 3,812
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
-- **Build result:** 208 successful PDFs; 0 failures
+- **Build result:** 209 successful PDFs; 0 failures
 - **Integrity:** SHA-256 checksums are retained with the archive
 
 [**Browse the Deep-Ethical-PDFs folder on GitHub**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/main/Deep-Ethical-PDFs)

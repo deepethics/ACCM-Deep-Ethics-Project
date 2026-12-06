@@ -489,6 +489,8 @@ This section develops the proposed service boundary; it adds no claim that the B
 
 ## Compare a summary with its source {#summary-correspondence}
 
+[Meta Correspondence Summarizer™]({{ '/META-CORRESPONDENCE-SUMMARIZER/#worked-case' | relative_url }}) shows how this comparison changes a short rendering of the documented qualifier-loss case.
+
 **6 December 2026 · Candidate procedure from the first five-page Topologetics™ summary exercise commissioned by John Kuhles.** A compact account can faithfully reproduce every passage it selects while leaving an answer-changing relationship outside the selection. The [Extraction Starter Kit]({{ '/EXTRACTION-STARTER-KIT/#compression-decision' | relative_url }}) brings that possibility into the scope of comparison.
 
 1. **Check the selection from the source.** Where access and permission allow, start with a bounded original passage and the intended use. Write down what could govern the answer before opening the summary. Include a relevant unselected span where available. Record what you could inspect and any help needed to recover it. If you have already seen the summary, record that exposure. A fresh reader can supply a separate first reading where useful.

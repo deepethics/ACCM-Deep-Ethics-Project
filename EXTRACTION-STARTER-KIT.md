@@ -747,6 +747,8 @@ Show a purpose-specific loss note: what was condensed, what was left out and whe
 
 #### Decide what the short version needs to carry {#compression-decision}
 
+[Meta Correspondence Summarizer™]({{ '/META-CORRESPONDENCE-SUMMARIZER/#workflow' | relative_url }}) carries this decision into a complete summary and handoff.
+
 **6 December 2026 · Editorial development from John Kuhles’s five-page Topologetics™ summary exercise.** John proposed two paragraphs per page, with room for a third when a shorter cut would lose something consequential. The extra paragraph gives the source author and other readers a specific editorial decision to inspect. The paragraph count is a working format for this exercise.
 
 Start with the intended use. Try removing a passage or combining it with a neighbor, then read the result as someone who only has the summary. Would the cut change what they can attribute, infer, question, or do next? Retain the relevant speaker, relation, qualifier, condition, unresolved alternative, or repair where that difference matters. Where two cuts serve different uses, record the reason for the one you deliver and link the material available for recovery. A caveat that merely reacts to a claim the source never made can be removed along with the assumption that prompted it.

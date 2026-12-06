@@ -380,6 +380,8 @@ Compare the same material across conditions that vary when the explanatory conne
 
 ## Keep live possibilities through compression {#ambiguity-in-compression}
 
+[Meta Correspondence Summarizer™]({{ '/META-CORRESPONDENCE-SUMMARIZER/#short-version' | relative_url }}) applies these distinctions at the point where a passage is cut, kept, or linked for recovery.
+
 **6 December 2026 · Application to John Kuhles’s five-page Topologetics™ summary exercise.** Present understanding can be accurate while the inquiry it describes stays open. A summary carries both states when it says what was observed, which interpretations the evidence still allows, and what a later observation could change. Give space to uncertainty where resolving it would change the next question, inference, or choice. Apply the same scrutiny to a favored reading, the source author, the summarizer, and the evaluator.
 
 In the [Reverse Milgram Experiment™]({{ '/REVERSE-MILGRAM-EXPERIMENT/#comparison-matrix' | relative_url }}), revision of the protocol is documented. The effects of the proposed thirty-minute exercise remain open. A laugh may accompany recognition, affiliation, pressure, discomfort, or simple amusement. Its context, the participant’s account where available, and what happens next can help distinguish these possibilities. A short summary can carry the observed change to the design, the live possibilities, and an indication of what evidence would help. Compressing them to a claim that the intervention works would close the very inquiry the protocol makes possible.

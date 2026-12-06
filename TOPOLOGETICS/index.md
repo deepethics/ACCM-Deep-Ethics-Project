@@ -19,6 +19,8 @@ date: 2026-10-15
 
 # Topologetics™
 
+**[Meta Correspondence Summarizer™]({{ '/META-CORRESPONDENCE-SUMMARIZER/' | relative_url }})** · a working process for choosing what to retain, checking what changed, and carrying the repaired account into a reader’s next use.
+
 **[New: visual–textual correspondence preservation](#visual-textual-correspondence-2026-12-03)** · availability, transferability, recoverability and the observed cross-model copy gap.
 
 **[New: one word preserves a multidirectional field of inquiry](#concept-qualifier-2026-12-03)** · 3 December 2026 · the dropped “concept” qualifier and the live correction in Generative Correspondence Ecology™.
