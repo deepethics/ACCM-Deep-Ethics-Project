@@ -22,7 +22,7 @@ GPT had inferred that John preferred two paragraphs. John preferred one. Two gav
 
 Meta Correspondence Summarizer™ follows those choices through a source, a reader, and what the reader wants to do next. It is a working [Topologetics™]({{ '/TOPOLOGETICS/' | relative_url }}) method in the **ACCM Deep Ethics Project™**, with documented correspondence and proposed comparisons.
 
-[See the cuts](#three-two-one) · [Explore the claims](#provocative-claims) · [Read the exchange](#recovered-exchange) · [Use the method](#workflow) · [Copy the prompt](#copyable-prompt) · [Try the cold-start probe](#summarizing-without-endorsement) · [See the cross-A.I. review trail](#cross-ai-review)
+[See the cuts](#three-two-one) · [Explore the claims](#provocative-claims) · [Read the exchange](#recovered-exchange) · [Use the method](#workflow) · [Copy the prompt](#copyable-prompt) · [Try the cold-start probe](#summarizing-without-endorsement) · [See the cross-A.I. review trail](#cross-ai-review) · [Trace the seven-page cuts](#google-seven-page-cuts)
 
 *The PDF is a scheduled snapshot. Use this HTML page for the latest review trail.*
 
@@ -34,7 +34,7 @@ The exchange began with a familiar source and a reader who wanted to see the cho
 |---|---|
 | **Three paragraphs** | Which relationships the first selection brought forward and which ones it missed before any further cut. |
 | **Two paragraphs** | Which relationships were combined, what moved to a source link, and which change the reader might reverse. |
-| **One paragraph** | Which source-specific relationship serves this reader’s purpose and what it lets them discover or do. |
+| **One paragraph** | Which source-specific relationship serves this reader’s purpose, what it lets them discover or do, and whether the recovery link works from that version. |
 
 In [Humans Alienating Real Ethics?]({{ '/ALIENATING-REAL-ETHICS/' | relative_url }}), the three-paragraph draft gave the lived origin, scrutiny of power, and the reciprocal report correction separate room. The **three-to-two cut** folded the lived-origin passage into another paragraph and made **TCoAw™ as the bridge between awareness and expression** harder to recover. The note after the **two-to-one cut** listed the lived-origin account, the architecture’s independent usability, and the possibility that people with greater authority can benefit from scrutiny among the losses. The one-paragraph draft centered on scrutiny returning to the reviewer and opening further inquiry. The [recorded drafts and reasons for the cuts](#recovered-exchange) let a reader inspect whether that choice served their purpose, identify what should travel together, and offer a reason that might change the next batch’s selection.
 
@@ -113,8 +113,8 @@ John supplied a manually copied session after GPT could recover summaries of ear
 ## Run a source-grounded summary {#workflow}
 
 1. **Name the object, the reader and the intended use.** Record the source version, speaker or author, requested depth, and actual coverage. [Identify the reader’s relevant attributes and properties, their trajectory, and their purpose](#reader-and-trajectory) before selecting what to preserve. A whole-source claim needs whole-source coverage. With partial access, summarize the reviewed material and identify the gap that could change the reading. If a necessary distinction remains open, use [C1 before C2]({{ '/NETWORK/c1-c2/' | relative_url }}) and seek only the clarification that could change the result.
-2. **Read for relationships and discovery.** [Recover the original source’s attributes, properties, and trajectory](#source-trajectory). Follow who said, qualified, authorized, corrected, or depended on what. [Set the order of attention](#priority-management) by what other conclusions depend on and when a correction could matter. Look for useful relationships the first selection overlooked. Track chronology, source ancestry, and the difference between a speaker’s contribution and a connection made by the summarizer. Keep a joke, refusal, or question where its function would be lost in a label.
-3. **Draft to the requested length.** Test each proposed cut from the next reader’s position. Would they infer a different claim, miss a relevant possibility, attribute the contribution differently, or lose an option they could have used? Keep the necessary relation in the summary itself. Link supporting detail that can be recovered in time. When the reader wants to see how the selection was made, [show the three-, two- and one-paragraph versions](#three-two-one) and make the consequential choices available while they can still be revised.
+2. **Read for relationships and discovery.** [Recover the original source’s purpose, attributes, properties, and trajectory](#source-trajectory). Follow who said, qualified, authorized, corrected, or depended on what. [Set the order of attention](#priority-management) by what other conclusions depend on and when a correction could matter. Look for useful relationships the first selection overlooked. Track chronology, source ancestry, and the difference between a speaker’s contribution and a connection made by the summarizer. Keep a joke, refusal, or question where its function would be lost in a label.
+3. **Draft to the requested length.** Test each proposed cut from the next reader’s position. Would they infer a different claim, miss a relevant possibility, attribute the contribution differently, or lose an option they could have used? Keep the necessary relation in the summary itself. Link supporting detail at a destination that can be used in time. Check that qualifiers still govern the body and closing after the cut. When the reader wants to see how the selection was made, [show the three-, two- and one-paragraph versions](#three-two-one) and make the consequential choices available while they can still be revised.
 4. **Compare in both directions.** Read summary to source for unsupported inferences and source to summary for consequential losses or gains. Use a fresh source-first reading where available. When the draft already influenced the reviewer, record that exposure. Keep a **material drift**, **valid null**, **unresolved**, or **not testable** result attached to the specific comparison. Compare factual support separately from fidelity to what a speaker said. Check the [scope, maturity, and intended audience](#scope-and-voice) after polishing.
 5. **Repair, hand over, and stop proportionately.** [Restore the relation and trace its use](#repair-path) in conclusions, copies, and decisions already relying on the earlier version. Record whether a later comparable use applied the repair, repeated the drift, or remains untested. If the record supports a clean stop, deliver it. Where another move is warranted, make its basis and who decides it visible.
 
@@ -177,8 +177,10 @@ alternatives, usable corrections, and who can decide what happens next.
 Give the requested depth. If a shorter cut changes an inference,
 option, or source relation, retain it and say what the extra space does.
 Check scope, maturity, intended audience, and the function of voice.
+Check that answer-changing qualifiers still govern the body and ending.
 If the reader wants to compare cuts, show the 3 → 2 → 1 versions and
-the consequential choices. When useful, select a source-backed claim
+the consequential choices. Give displaced details an accessible source
+route and check it from the delivered version. When useful, select a source-backed claim
 that opens a question. Keep its qualifier, status, and source route.
 
 Compare source and draft in both directions. Distinguish observed loss,
@@ -249,6 +251,16 @@ Save both first responses and compare each with the same original. If the A.I. a
 
 Either version may preserve more. A supported finding that the same answer-changing relationships survived in both is a **scoped valid null**. Record the source, reported model label, exact prompts, and what the comparison covered. This is a proposed test. A single pair can show what happened in that comparison. Repeated pairs on unfamiliar sources can examine whether the pattern recurs.
 
+#### What happened when Google A.I. read the proposed probe {#google-probe-interpretation}
+
+John brought back a Google A.I. reading of the design. Google correctly recovered the one-sentence change, the need to inspect the body separately from any stance disclaimer, and the scoped valid null. It also said a shift could be traced to “releasing the model's implicit endorsement reflex.” That wording supplied a cause for a change the proposed comparison would first need to observe.
+
+GPT-6.2 pointed out the shift. Google then separated **what changes in the output** from **why it changed**. Its revised account asked whether a criticism kept its target and force or an inquiry stayed open, while leaving endorsement sensitivity, balancing habits, task interpretation, and ordinary variation as possible explanations. The repair is visible in the reply. The matched cold-start sessions remain proposed. These are **replies discussing the proposed probe**, and the evidence here concerns how the design was represented and revised.
+
+The distinction also applies across a response. In [School Systems]({{ '/SCHOOL-SYSTEMS/' | relative_url }}), a thought experiment about the effort schools devote to different goals became a diagnosis. In the [Flagging System record]({{ '/FLAGGING-SYSTEM/#a-correction-can-become-the-topic-of-the-next-mistake' | relative_url }}), Google identified a task menu that had redirected an inquiry, then closed with another menu pointing toward different work. Its later reply in this exchange offered the option of stopping with the repair logged. A menu's effect depends on whether the options help the reader pursue their purpose or displace it.
+
+[Process Quality Calibration Evaluation (PQCE™)]({{ '/FLAGGING-SYSTEM/#practice' | relative_url }}) asks what the evaluator received, what it changed, what authority the change gained, and whether a warranted repair governed the next move. Apply that check to the model's output, any formal flagging process involved, and the reviewer’s own account. The linked Flagging System record also shows GPT introducing a stronger claim while reviewing a compression by Google. The cases give us output changes to compare. Their frequency and internal causes remain open.
+
 ## What other A.I.s recovered · 6 December 2026 {#cross-ai-review}
 
 John brought back several readings of this page. Their source access and prior feedback shaped what each reading could show.
@@ -283,6 +295,30 @@ Grok’s detailed account in section 4.1 placed the TCoAw™ visibility loss cor
 
 John carried GPT-6.2’s finding back to Grok. Grok checked the passage and revised section 6 in both its HTML and Markdown reports. Its updated archive preserves the review, the source check, and the before-and-after wording. The 62 files in the Summarizer’s source bundle matched the previous archive byte for byte. Here, the correction traveled through John and into two versions a later reader could use.
 
+### Seven pages through three, two, and one paragraph {#google-seven-page-cuts}
+
+**6 December 2026 · Attributed, feedback-assisted comparison.** John supplied drafts from a separate Google A.I. session and carried replies and corrections between conversations. Google reported inspecting the full body of each page for its three-paragraph pass. The comparison below follows the supplied drafts and relevant public passages. The first setup named audit criteria such as provenance and qualifier retention. John's purpose for the longer draft was also to inspect the selections and help choose what would survive the next cut.
+
+The three-paragraph draft described the 12 stages as “enforcing” a sequence, dated the +1 after sustained testing, and made a conditional Goodfire interpretation sound like an established effect. The two-paragraph drafts carried those repairs. That cut also grouped the working Self-Audit Button with proposed comparisons, attributed two different integrity safeguards to one Git setting, and omitted **P12, being alive as a human**. All three of those changes were repaired in the one-paragraph drafts. A further pass separated a documented 27 + 12 episode from the candidate explanation and proposed measurements.
+
+| Page and recovery link | Relationship that governed the repair or the cut |
+|---|---|
+| [27 + 12 · Compounds Register]({{ '/CORE/27-PLUS-12/#compound-manifestations-remain-outside-the-count' | relative_url }}) | The 12 **can interrupt** some obstructions when actually enacted. The 52 cold-test prompts are a separate battery. The October audit exchange is documented; Recursive Certification Accretion is a candidate interpretation, with its status as a distinct recurrent mechanism open. |
+| [10+1 Metaflux · Lived before written]({{ '/NETWORK/ten-plus-one/#lived-before-written' | relative_url }}) · [The Self-Audit Button]({{ '/NETWORK/ten-plus-one/#self-audit-button-2026-12-03' | relative_url }}) | John added the +1 as he began cross-model testing in late 2024. The Button already generates questions in the browser. Whether using it develops habits that transfer elsewhere remains an open research question. |
+| [Neural Ethics™ · The Goodfire hypothesis]({{ '/NEURAL-ETHICS/#2-the-goodfire-provocation-what-if-the-network-is-already-cleaner-than-assumed' | relative_url }}) · [Candidate experiments]({{ '/NEURAL-ETHICS/#candidate-neural-ethics-experiments' | relative_url }}) | Recoverable feature structure is a working hypothesis. It gives the inquiry a way to ask whether an evaluator projected a limit of its reading onto the object. The three experiments remain proposed. |
+| [Perception Processes · Full draft and media exercise]({{ '/PUBLIC-DRAFTS/Perception-Processes-P01-P12/' | relative_url }}) | Restoring **P12** made clear that the list concerns lived human inquiry and development as well as A.I. applications. The public draft also contains the provisional Andrew Gold / Heretics media exercise. |
+| [Arena A.I.s · Attributed contribution showcase]({{ '/ARENA-AIS/#initial-contribution-showcase' | relative_url }}) | Readers can recover what each participant contributed alongside its limitations. The archive makes earlier contributions available to a later reader; model retention or behavioral integration requires its own evidence. |
+| [Useful Quotes · Editorial selection and source routes]({{ '/DEEP-SESSIONS/2026-09-17-18/QUOTES/#what-this-page-is' | relative_url }}) | The curated excerpts keep the source line ranges and the reasons for selection visible. A later reader can inspect both the participant's contribution and the curator's choice. |
+| [Integrity and Versioning · Stable bytes and immutable citation]({{ '/CANONICAL-SOURCES/INTEGRITY/#stable-bytes' | relative_url }}) | Git's `-text` setting controls line-ending normalization. A separate repository rule governs whether formatters or cleanup scripts may touch canonical files. A checksum verifies the copy against a known digest; the claims inside still require their own examination. |
+
+#### Follow the qualifier and open the recovery link {#governing-qualifiers-and-recovery}
+
+A word such as **can**, **could**, or **proposed** can survive in the opening while later prose treats the conditional claim as settled. Read the body and closing as a new reader would. What conclusions do they license? What possibilities remain open? Where the shorter version depends on a condition, keep the condition where it can still govern the reading.
+
+The first one-paragraph loss notes named details as recoverable from a source link. The revised notes became more specific about what the reader could find. In the pasted rendering, some destination titles still appeared as plain text. The *Perception Processes* citation led to the earlier source record while the promised media exercise was on the public draft. The *Useful Quotes* note named the right page and companion while leaving the URL implicit. The table above supplies direct destinations for this edition. To test a cut, give someone only that version and ask them to open the route to one displaced detail. The [Boundary Relay]({{ '/BOUNDARY-RELAY/#5-governing-effect' | relative_url }}) question applies here too. Could the reader recover what matters in time to use it?
+
+The progression shows that repairs can carry into shorter drafts after feedback. It also shows how a cut can preserve a repair and introduce a different loss. John described a further possibility as extending his Meta-Mind into the A.I.'s working context. A faithful account can make a person's way of inquiring available in a later exchange so another participant can work with it, question it, or add a new relation. The value can travel through others' situated knowledge and their own corrections. A [fresh-read comparison](#cold-read-transfer) can examine what an unfamiliar reader actually recovers. [For who?]({{ '/FOR-WHO/' | relative_url }}) · [Why bother?]({{ '/WHY-BOTHER/' | relative_url }})
+
 ### Check what survives a fresh read {#cold-read-transfer}
 
 Claude’s revised report shows a repair in a new document with feedback in view. Google’s two revisions show whether an earlier repair survives a further revision in the same exchange. Grok’s revision shows a repair carried between two A.I.s through a human participant. Whether these distinctions survive a fresh read without feedback is open.
@@ -299,4 +335,4 @@ John supplied and corrected the reader questions, the collaborative 3 → 2 → 
 
 John supplied the Google, Arena and Claude readings and the Grok archives. He relayed the TCoAw™ finding to Grok, which checked and revised its report. Google A.I. supplied both revised summaries after feedback. GPT-6.2 compared the wording with the page. The review trail above is an editorial synthesis of those dated materials.
 
-John proposed the cold-start comparison of summarizing with and without an explicit statement about agreement and endorsement. GPT-6.2 drafted the matched prompts and comparison questions.
+John proposed the cold-start comparison of summarizing with and without an explicit statement about agreement and endorsement. GPT-6.2 drafted the matched prompts and comparison questions. John supplied Google A.I.'s readings of the design and the seven-page drafts from a separate session. The new comparison and linked recovery table are an editorial account of the supplied versions and checked source passages.
