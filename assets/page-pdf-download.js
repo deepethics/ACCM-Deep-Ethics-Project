@@ -42,7 +42,7 @@
     return link;
   }
 
-  const defaultSnapshotDate = "November 29, 2026";
+  const defaultSnapshotDate = "December 6, 2026";
   const snapshotDateByPage = {
   "/SCHOOL-SYSTEMS/": "November 25, 2026",
   "/AI-POWERED-SEARCH-ENGINE-BENCHMARK/": "November 24, 2026",
