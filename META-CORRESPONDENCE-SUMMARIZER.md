@@ -112,6 +112,12 @@ The **original data has a trajectory of its own**. Recover it before choosing th
 | **Original properties taxonomy** | Which operations are visible in the way the material was produced or revised, and what supports that reading? Follow evidence of discrimination, relation, evaluation, correction, or other relevant properties. A record can describe, propose, or document these operations at different points. |
 | **Source trajectory** | Where did the inquiry start? Which observation, qualifier, comparison, or correction changed its direction? Which relationships depend on that change, and what remains open in the latest available version? |
 
+> Did you include the user's attributes taxonomy & properties taxonomy, the purpose of the summary, and the original attributes taxonomy & properties taxonomy TRAJECTORY of the data you try to summarize?
+>
+> If it is deep ethical... there should be no issue doing it like that... if it is partly unethical, you could mention that in the summary :P
+
+— John Kuhles 🦜🦋🌳
+
 In the [Prime Creator case](#worked-case), **object and scope** govern the opening. The source asks how people represent and transmit a *concept*. The later correction brings **correction and transfer** into view. Discrimination recovers the difference between the conceptual and existential questions, and the next reply records the local repair. A reader studying correction needs that sequence visible. A reader seeking orientation may give the conceptual inquiry more space. Both summaries need to carry **concept** and the evidential status of any repair they mention.
 
 ## Make the cuts together · 3 → 2 → 1 {#three-two-one}
