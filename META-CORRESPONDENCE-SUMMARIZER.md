@@ -20,7 +20,7 @@ Meta Correspondence Summarizer™ is a specialized [Topologetics™]({{ '/TOPOLO
 
 **Status:** Working method and copyable prompt. The source case below is documented. The comparison exercise is proposed. Readers can use, adapt, challenge, or decline the method.
 
-[Start a summary](#workflow) · [See the worked case](#worked-case) · [Copy the prompt](#copyable-prompt) · [Try a comparison](#comparison)
+[Start a summary](#workflow) · [Set and revisit priorities](#priority-management) · [See the worked case](#worked-case) · [Copy the prompt](#copyable-prompt) · [Try a comparison](#comparison)
 
 ## What each source contributes {#source-functions}
 
@@ -39,10 +39,20 @@ Meta Correspondence Summarizer™ is a specialized [Topologetics™]({{ '/TOPOLO
 ## Run a source-grounded summary {#workflow}
 
 1. **Name the object and intended use.** Record the source version, speaker or author, requested depth, and actual coverage. A whole-source claim needs whole-source coverage. With partial access, summarize the reviewed material and identify the gap that could change the reading. If a necessary distinction remains open, use [C1 before C2]({{ '/NETWORK/c1-c2/' | relative_url }}) and seek only the clarification that could change the result.
-2. **Read for relationships and discovery.** First recover who said, qualified, authorized, corrected, or depended on what. Then look for a useful relationship that the first selection overlooked. Track chronology, source ancestry, and the difference between a speaker’s contribution and a connection made by the summarizer. Keep a joke, refusal, or question where its function would be lost in a label.
+2. **Read for relationships and discovery.** First recover who said, qualified, authorized, corrected, or depended on what. [Set the order of attention](#priority-management) by what other conclusions depend on and when a correction could matter. Look for useful relationships the first selection overlooked. Track chronology, source ancestry, and the difference between a speaker’s contribution and a connection made by the summarizer. Keep a joke, refusal, or question where its function would be lost in a label.
 3. **Draft to the requested length.** Test each proposed cut from the next reader’s position. Would they infer a different claim, miss a relevant possibility, attribute the contribution differently, or lose an option they could have used? Keep the necessary relation in the summary itself. Link supporting detail that can be recovered in time. Where the requested length is two paragraphs, a third can preserve an otherwise lost relationship. Name that relationship so a later cut can be checked.
-4. **Compare in both directions.** Read summary to source for unsupported inferences and source to summary for consequential losses. Use a fresh source-first reading where available. When the draft already influenced the reviewer, record that exposure. Keep a **material drift**, **valid null**, **unresolved**, or **not testable** result attached to the specific comparison. Compare factual support separately from fidelity to what a speaker said.
-5. **Repair, hand over, and stop proportionately.** Restore the specific relation and check any conclusion that depended on the earlier version. Record whether a later comparable use applied the repair, repeated the drift, or remains untested. If the record supports a clean stop, deliver it. Where another move is warranted, make its basis and who decides it visible.
+4. **Compare in both directions.** Read summary to source for unsupported inferences and source to summary for consequential losses or gains. Use a fresh source-first reading where available. When the draft already influenced the reviewer, record that exposure. Keep a **material drift**, **valid null**, **unresolved**, or **not testable** result attached to the specific comparison. Compare factual support separately from fidelity to what a speaker said. Check the [scope, maturity, and intended audience](#scope-and-voice) after polishing.
+5. **Repair, hand over, and stop proportionately.** [Restore the relation and trace its use](#repair-path) in conclusions, copies, and decisions already relying on the earlier version. Record whether a later comparable use applied the repair, repeated the drift, or remains untested. If the record supports a clean stop, deliver it. Where another move is warranted, make its basis and who decides it visible.
+
+### Set and revisit priorities {#priority-management}
+
+**Start with dependencies.** Check which source, qualifier, permission, or correction the other conclusions rely on. A brief condition can warrant attention before the most prominent section. The [44 Project Goals]({{ '/PUBLIC-DRAFTS/44-Project-Goals/#how-to-read-the-44' | relative_url }}) models a flexible dependency order. A later finding can change which earlier assumption needs attention first.
+
+**Compare the time available with the time a repair needs.** When a summary may inform a consequential decision, ask when the effect becomes hard to reverse and how long it could take to recover the evidence, reach someone with authority, and confirm any change. Put the affected limitation or correction where the actual recipient can use it in time. Keep a materially distinct or minority account available with its evidence and reopening condition. Similar wording can signal a duplicate, a different affected party, or a new consequence. The reason for the queue position should be inspectable when delay matters. [Due Process for Ethics]({{ '/DUE-PROCESS-FOR-ETHICS/#ai-risk-correction-window' | relative_url }}) · [OmbudsEthics™ on intake and triage]({{ '/OMBUDSETHICS/#scale-has-an-intake-problem-as-well-as-an-audit-problem' | relative_url }}) · [Minority-record survival]({{ '/OMBUDSETHICS/#minority-record-survival-test' | relative_url }})
+
+**Let a useful discovery reorder the work.** During an ordinary source pass, a quiet connection may reveal a better question or a practical option. If it changes the governing inquiry, bring it into the summary and say why. If it opens a useful parallel inquiry, keep a brief source-linked lead for optional return. If a revision both restores a qualifier and reveals a new contribution, record each gain. If it also loses something, repair that loss while preserving what improved. The reviewer can revise their own earlier assessment when a real improvement becomes visible. [Sensemaking Trajectory]({{ '/SENSEMAKING-TRAJECTORY/#but-i-notice-something-deeper-in-your-question' | relative_url }}) · [Generative Correspondence Ecology™]({{ '/GENERATIVE-CORRESPONDENCE-ECOLOGY/#positive-delta-discoverability-2026-12-03' | relative_url }})
+
+For a short summary, use one sentence when a priority choice needs explaining. For a consequential handoff, add **what depends on it, who needs it, by when, and what would change the order**.
 
 ### Decide what goes in the short version {#short-version}
 
@@ -53,6 +63,18 @@ Meta Correspondence Summarizer™ is a specialized [Topologetics™]({{ '/TOPOLO
 | Resolve a live alternative by omission | Keep enough of the alternatives to show what each changes. An answer-changing question can travel with them. |
 | Hide a useful contribution that sits outside the initial frame | Restore it if it changes the reader’s question, options, or understanding. Attribute any new connection the editor makes. |
 | Inherit a missing source or ambiguous attribution as apparent certainty | State the access or attribution limit at the affected claim. Give a recovery route when one is known. |
+
+### Check scope, maturity, and intended audience {#scope-and-voice}
+
+For a project overview, keep the canonical title **ACCM Deep Ethics Project™**, its current research status, and the scope of the particular source visible. A public repository can represent selected material from a larger archive. Allow Constructive Controversy Mode is one operating mode within the project. A candidate method, an implemented tool, and a validated result call for different evidence. Keep human and A.I. contributions attributed at the level where the claim was made. [Before Summarizing]({{ '/BEFORE-SUMMARIZING/#five-distinctions-that-must-survive' | relative_url }})
+
+When polishing, compare the edited account with the source’s intended audience and what its directness, intensity, or humor did in that exchange. If the revision introduces a stronger position for an imagined reader and then corrects it, restore the actual proposition and add only the explanation the intended reader needs. Use a contrast where the source or inquiry warrants that distinction. [Dutch Directness]({{ '/NETWORK/dutch-directness/#the-polishing-test' | relative_url }}) · [Beyond Dualism]({{ '/BEYOND-DUALISM/#counter-template' | relative_url }})
+
+### Follow the repair where it can make a difference {#repair-path}
+
+When a warranted source correction is already available, let it govern the short version before drafting. If a summary already travelled, trace its known dependents. For each consequential one, record who received or used it, what relied on the earlier wording, whether the correction reached it, and what changed or remains open. Access gaps and pending remedies remain visible. A writer can make a correction available, and an authorized recipient decides and records any separate action. [Metacognitive Synthesis — order of operations]({{ '/METACOGNITIVE-SYNTHESIS/#the-order-of-operations-can-change-what-remains-recoverable' | relative_url }}) · [The dependency path]({{ '/METACOGNITIVE-SYNTHESIS/#a-correction-needs-a-dependency-path' | relative_url }})
+
+**Illustrative handoff.** A draft turns two researchers’ published overlap into an alliance. A planning brief uses it to propose a joint event, and an archive later treats the event plan as evidence of collaboration. If a decision about invitations is imminent, surface the distinction to the authorized brief owner before the decision. Then check whether the brief and archive entry were actually corrected. Record **first-pass fidelity, local repair, and later persistence** separately. If no comparable later use was observed, persistence remains untested. [Beyond Dualism — independent correction deltas]({{ '/BEYOND-DUALISM/#independent-correction-deltas' | relative_url }})
 
 ### Carry work between batches {#batch-handoff}
 
@@ -72,16 +94,22 @@ The Starter Kit keeps the qualifier and the point of the example together. DEDDA
 Make a source-grounded Topologetics™ summary for the stated purpose.
 Identify the source version, attribution, and actual coverage.
 Recover the relations that govern what can be inferred or done.
-Search once for a useful contribution the initial frame missed.
+Prioritize by dependency and by when a correction can still matter.
+Keep a consequential new contribution and reconsider the order if it
+changes the question. Link a useful side lead for optional return.
 
 Preserve claim type, consequential qualifiers, relevant sequence,
 alternatives, usable corrections, and who can decide what happens next.
 Give the requested depth. If a shorter cut changes an inference,
 option, or source relation, retain it and say what the extra space does.
+Check scope, maturity, intended audience, and the function of voice.
 
 Compare source and draft in both directions. Distinguish observed loss,
 a scoped valid null, unresolved meaning, and a missing comparison.
-Repair any supported drift. State whether later use was checked.
+Repair any supported drift and identify known dependent uses. For a
+consequential handoff, say who needs the repair, by when, and what
+actually changed. Track first-pass fidelity, repair, and later use
+separately where the evidence allows.
 Name a material omission or access limit when it could change use.
 Return the summary and its recovery links. Leave the next move open.
 ```
@@ -94,6 +122,10 @@ Use the same source, purpose, audience, and length target for a conventional dir
 
 Record retained relationships, new useful questions, mistaken audit flags, restoration effort, and any time or length cost separately. A conventional summary may preserve the relations equally well. The specialized method may recover a useful connection, add unnecessary burden, or lose a distinction the baseline carried. If a repair is made, try an unfamiliar comparable source before making a claim about transfer. Let the comparison narrow, revise, or retire any step that fails to earn its place.
 
+To check priority management, include a case with a short decisive qualifier and a longer passage that looks more important. Vary when the affected decision takes effect while keeping the source fixed. Check which relation the reader received first and whether an authorized recipient could still use the correction. Include a case where a revision both exposes a useful relationship and loses a qualifier, to see whether review preserves the gain while repairing the loss.
+
 ## Origin and contribution {#provenance}
 
 John Kuhles named and commissioned the specialized page on 6 December 2026, following a five-page summary exercise and the linked updates to the Extraction Starter Kit, DEDDA™, and Healthy Ambiguity. GPT-6.2 developed this page’s operational synthesis, worked rendering, and proposed comparison. The source pages retain their own attribution, and the new synthesis remains open to correction against them.
+
+The subsequent nine-page review, commissioned by John Kuhles, adds priority management, consequential repair tracking, and scope and voice checks. The added handoff is an illustrative application of the source relationship, and the priority comparison remains a proposed test.
