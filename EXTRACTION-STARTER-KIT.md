@@ -4,7 +4,7 @@ title: "Extraction Starter Kit"
 description: "A property-first method for tracing consequential relationships from source to extract, checking what changes in reuse, and carrying corrections into later decisions."
 permalink: /EXTRACTION-STARTER-KIT/
 date: 2026-10-25
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-06
 ---
 
 <!-- ACCM_FORMAT_LINKS_START -->
@@ -39,6 +39,8 @@ Choose a question or decision the extraction will serve. Carry the relationships
 6. **Check the next use.** Ask what the intended reader can recover before the decision is made. At the next relevant use, record whether a condition or correction governed the outcome, which evidence reached the reader, when it arrived and what help they needed. Stop when the purpose is met or leave the question open where warranted.
 
 **Compact field card.** Carry the source edition and exact span, speaker and attribution basis, wording and form, governing relation and qualifier, claim type and evidence, who drew any new connection, and what could reopen the reading. Choose whichever [properties](#property-map) make a difference to the case. Retain each distinct contribution or answer-changing variation, with source locations for repeated versions that serve the same purpose. The [quote record](#quote-record) expands these fields for longer work.
+
+For summaries, use the [compression decision and reciprocal check](#compression-decision) to decide what can travel in a shorter form.
 
 ## Why the 1888 approach changes extraction {#property-first}
 
@@ -743,6 +745,16 @@ The proposed summarizer lets a person choose the task and reading depth, then in
 
 Show a purpose-specific loss note: what was condensed, what was left out and where a reader can recover it. Expanding a section should reconnect to actual source material. Feedback about a missing relation should update the summary and its dependent interpretation, then be checked on another passage. DEDDA™ may compare that repair with the source, while its own comparison remains open to correction. These are candidate output requirements for the Beta service.
 
+#### Decide what the short version needs to carry {#compression-decision}
+
+**6 December 2026 · Editorial development from John Kuhles’s five-page Topologetics™ summary exercise.** John proposed two paragraphs per page, with room for a third when a shorter cut would lose something consequential. The extra paragraph gives the source author and other readers a specific editorial decision to inspect. The paragraph count is a working format for this exercise.
+
+Start with the intended use. Try removing a passage or combining it with a neighbor, then read the result as someone who only has the summary. Would the cut change what they can attribute, infer, question, or do next? Retain the relevant speaker, relation, qualifier, condition, unresolved alternative, or repair where that difference matters. Where two cuts serve different uses, record the reason for the one you deliver and link the material available for recovery. A caveat that merely reacts to a claim the source never made can be removed along with the assumption that prompted it.
+
+In the first batch, the third paragraph on [Humans Alienating Real Ethics?]({{ '/ALIENATING-REAL-ETHICS/#generative-timeline-delta' | relative_url }}) let the summary carry the observed reciprocal report corrections alongside the proposed comparison of future trajectories. The other paragraphs carry institutional scrutiny and John’s account of the architecture’s lived origin. A revised two-paragraph version can merge those functions if a reader can still recover what occurred, what could happen, and whose contribution connected them.
+
+The [source-first check](#archive-source-first-check) and discovery pass give [DEDDA™]({{ '/DEDDA/#summary-correspondence' | relative_url }}) a way to inspect what selection left out, even when the retained sentences are faithful. In return, DEDDA™ supplies a bounded comparison of the source and extract, the consequence of any difference, and a check of whether a repair governed later use. The [1888 Method™]({{ '/1888/#a-property-taxonomy-of-intelligence' | relative_url }}) makes discrimination, relation, evaluation, and learning observable here. [10+1™]({{ '/NETWORK/ten-plus-one/' | relative_url }}) also places the extractor’s own selection and attachments within scrutiny. [27+12™]({{ '/CORE/27-PLUS-12/' | relative_url }}) helps locate the obstruction once the evidence shows one. [Healthy Ambiguity]({{ '/HEALTHY-AMBIGUITY/#ambiguity-in-compression' | relative_url }}) keeps materially different readings usable while they can still change the next move.
+
 ### Feedback that can actually improve the tools
 
 [Dutch Directness]({{ '/NETWORK/dutch-directness/' | relative_url }}) connects care, candid assessment, mutual dignity and correction. In a voluntary service, a person may encounter an unwelcome observation and find it useful. They may also find an error, an irrelevant intervention or a service they wish to decline. The Beta needs room for those different outcomes.
@@ -901,6 +913,10 @@ Give the purpose, scope and coverage, distinct source-linked entries,
 material changes and the resulting disposition. Include reopened or
 unresolved items that could affect future use. Use enough context to
 recover meaning. Include a dated handoff when there is a next reader.
+When summarizing to a target length, check what a reader would infer if
+they only had the shorter version. Keep any relation whose loss would
+change the claim, available alternatives, or next action. Use extra
+space when needed and identify the specific relation it preserves.
 ```
 
 ## Check the extraction before sharing it {#final-check}

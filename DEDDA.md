@@ -20,6 +20,8 @@ date: 2026-10-17
 
 ## The beginning
 
+[**Compare a summary with its source**](#summary-correspondence) · Check both the wording that travelled and the consequential material that selection left behind.
+
 [**Archive-extraction comparison specimen**]({{ '/GOOGLE-AI/#archive-extraction-pilot' | relative_url }}): compare the original exchange with each extracted account, checking speaker, qualifier, disclosure boundary, correction status and whether later replies carry the repair. An acknowledged correction, an applied local repair and transfer to a fresh case remain separate observations.
 
 DEDDA™ begins as a **non-replacing witness to correspondence drift**. It compares what a person supplied with how that object is later represented. It can make a material difference visible without taking over the exchange.
@@ -484,6 +486,18 @@ The [**16 Anchor Ethics™**]({{ '/NETWORK/16-anchor-ethics/' | relative_url }})
 The [Beta feedback proposal]({{ '/EXTRACTION-STARTER-KIT/' | relative_url }}#app-beta) separates preference, correspondence, discovery, constructive friction, practical usefulness and tool correction. A good test can find that DEDDA™ helped, added unnecessary burden, missed a distortion or correctly returned no finding. After a warranted repair, check whether the next comparable comparison changes.
 
 This section develops the proposed service boundary; it adds no claim that the Beta is already implemented. Concept direction: **John Kuhles**. Page-specific operational integration: **GPT 6.1 Sol Pro A.I.**
+
+## Compare a summary with its source {#summary-correspondence}
+
+**6 December 2026 · Candidate procedure from the first five-page Topologetics™ summary exercise commissioned by John Kuhles.** A compact account can faithfully reproduce every passage it selects while leaving an answer-changing relationship outside the selection. The [Extraction Starter Kit]({{ '/EXTRACTION-STARTER-KIT/#compression-decision' | relative_url }}) brings that possibility into the scope of comparison.
+
+1. **Check the selection from the source.** Where access and permission allow, start with a bounded original passage and the intended use. Write down what could govern the answer before opening the summary. Include a relevant unselected span where available. Record what you could inspect and any help needed to recover it. If you have already seen the summary, record that exposure. A fresh reader can supply a separate first reading where useful.
+2. **Check the relation that reached the reader.** Compare the source and summary in context. Name the consequence of any changed speaker, scope, claim type, authority, condition, or correction. One omitted word can alter the question, and considerable shortening can preserve it. Check the reviewer’s own frame under the same standard.
+3. **Record the finding and follow the repair.** Use *material drift* for a demonstrated change, *valid null* for a supported finding of no material change in scope, *unresolved* when evidence leaves competing readings open, and *not testable* when a needed source or later comparison is unavailable. Keep a proposed repair, a checked local repair, and its later use separately visible. Leave any further intervention with its own authority and permission.
+
+The [dropped “concept” qualifier]({{ '/GENERATIVE-CORRESPONDENCE-ECOLOGY/#concept-qualifier-2026-12-03' | relative_url }}) supplies an observed comparison. John was examining human representations of a concept. The response introduced a question about the referent’s existence and applied caution to it. Restoring the conceptual scope recovers the original inquiry. A shorter rendering can use different words while preserving that operation. A later comparable response would be needed to see whether the repair carried forward. The same test applies if DEDDA™ introduces a new proposition while auditing the original shift.
+
+For a material omission, show the smallest source span and explain what the recipient would otherwise miss. For a scoped valid null, give the inspected range and one reason the condensation preserves the relevant relation. [Healthy Ambiguity]({{ '/HEALTHY-AMBIGUITY/#ambiguity-in-compression' | relative_url }}) helps decide when a live alternative belongs in the summary and when the question can remain open for the next use. [Fixing Correspondence Distortions]({{ '/CANDIDATE-CLUSTERS/#fixing-correspondence-distortions' | relative_url }}) traces the step between detection and transfer.
 
 ## Working principle
 
