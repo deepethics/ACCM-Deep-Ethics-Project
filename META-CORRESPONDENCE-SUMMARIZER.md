@@ -22,7 +22,9 @@ GPT had inferred that John preferred two paragraphs. John preferred one. Two gav
 
 Meta Correspondence Summarizer™ follows those choices through a source, a reader, and what the reader wants to do next. It is a working [Topologetics™]({{ '/TOPOLOGETICS/' | relative_url }}) method in the **ACCM Deep Ethics Project™**, with documented correspondence and proposed comparisons.
 
-[See the cuts](#three-two-one) · [Explore the claims](#provocative-claims) · [Read the exchange](#recovered-exchange) · [Use the method](#workflow) · [Copy the prompt](#copyable-prompt)
+[See the cuts](#three-two-one) · [Explore the claims](#provocative-claims) · [Read the exchange](#recovered-exchange) · [Use the method](#workflow) · [Copy the prompt](#copyable-prompt) · [See the cross-A.I. review trail](#cross-ai-review)
+
+*The PDF is a scheduled snapshot. Use this HTML page for the latest review trail.*
 
 ## Make the cuts together · 3 → 2 → 1 {#three-two-one}
 
@@ -34,7 +36,7 @@ The exchange began with a familiar source and a reader who wanted to see the cho
 | **Two paragraphs** | Which relationships were combined, what moved to a source link, and which change the reader might reverse. |
 | **One paragraph** | Which source-specific relationship serves this reader’s purpose and what it lets them discover or do. |
 
-In [Humans Alienating Real Ethics?]({{ '/ALIENATING-REAL-ETHICS/' | relative_url }}), the three-paragraph draft gave the lived origin, scrutiny of power, and the reciprocal report correction separate room. Folding the origin into a shorter paragraph made **TCoAw™ as the bridge between awareness and expression** harder to recover. The one-paragraph draft centered on scrutiny returning to the reviewer and opening further inquiry. The [recorded drafts and reasons for the cuts](#recovered-exchange) let a reader inspect whether that choice served their purpose, identify what should travel together, and offer a reason that might change the next batch’s selection.
+In [Humans Alienating Real Ethics?]({{ '/ALIENATING-REAL-ETHICS/' | relative_url }}), the three-paragraph draft gave the lived origin, scrutiny of power, and the reciprocal report correction separate room. The **three-to-two cut** folded the lived-origin passage into another paragraph and made **TCoAw™ as the bridge between awareness and expression** harder to recover. The note after the **two-to-one cut** listed the lived-origin account, the architecture’s independent usability, and the possibility that people with greater authority can benefit from scrutiny among the losses. The one-paragraph draft centered on scrutiny returning to the reviewer and opening further inquiry. The [recorded drafts and reasons for the cuts](#recovered-exchange) let a reader inspect whether that choice served their purpose, identify what should travel together, and offer a reason that might change the next batch’s selection.
 
 ## Build a list of (light) provocative claims {#provocative-claims}
 
@@ -76,7 +78,7 @@ The **original data has a trajectory of its own**. Recover it before choosing th
 <p>If it is deep ethical... there should be no issue doing it like that... if it is partly unethical, you could mention that in the summary :P</p>
 </blockquote>
 
-— John Kuhles 🦜🦋🌳
+— John Kuhles 🦜🦋🌳, wording supplied for this page in a later turn
 
 In the [Prime Creator case](#worked-case), **object and scope** govern the opening. The source asks how people represent and transmit a *concept*. The later correction brings **correction and transfer** into view. Discrimination recovers the difference between the conceptual and existential questions, and the next reply records the local repair. A reader studying correction needs that sequence visible. A reader seeking orientation may give the conceptual inquiry more space. Both summaries need to carry **concept** and the evidential status of any repair they mention.
 
@@ -212,6 +214,32 @@ To check priority management, include a case with a short decisive qualifier and
 
 For a 3 → 2 → 1 comparison, let a source-familiar reader see the three-paragraph draft before the cuts. After each cut, ask what they can still infer, what they would restore, and why. With a fresh reader, check what the one-paragraph claim leads them to expect and whether its source route delivers that answer or identifies a genuinely open question. Carry a warranted correction into the next selection and see whether it changes what the summarizer brings forward. This is a proposed way to test transfer. The [published drafting exchange](#recovered-exchange) supplies the originating case.
 
+## What other A.I.s recovered · 6 December 2026 {#cross-ai-review}
+
+John brought back several readings of this page. Their source access and prior feedback shaped what each reading could show.
+
+| Reading | Access and feedback | What the report made visible |
+|---|---|---|
+| **Google A.I.** | John supplied the response. Its reading coverage is unstated in the excerpt. | It recovered shared compression, the claims list, and the reader and source trajectories. Its phrase “the reader’s goals/attributes” compressed the reader’s **properties taxonomy** and the **purpose of this particular summary**. Its account of the source’s evolution left the original attribute and property categories implicit. |
+| **Agent A.I. of Arena.ai** | It reported reading all five chunks of the public page and leaving the linked transcript uninspected. | Its phrase “selection made visible while it is still correctable” captures why a reader can help shape a draft and still receive a short result. It also kept **can** in The Button and separated first-pass fidelity, local repair, and later transfer. |
+| **Claude Sonnet 5.5 medium · cold URL** | John gave Claude one page link and asked for a report, with no briefing on the 27+12, the 10+1, or how the report should be made. Claude said it read only that page. | It recovered a usable workflow and the TCoAw™ example. It gave the source’s attribute and property categories less room than the reader lens. Its claims of “No evidence yet” and that “A newcomer cannot follow the page on its own” went beyond what the reading established. |
+| **Claude · revised after feedback** | It worked from the same fetched page text with the feedback in view and supplied a separate report alongside the cold one. | It restored the source’s categories, distinguished the illustrative cases from comparative evidence, and left first-time human reader access open. Section 4 of its revised report applied the restored categories to the **concept** correction. |
+| **Grok Bot · archive-based report** | Grok’s package includes the page, the recovered transcript, the PDF, GitHub source and commit history, and 26 linked project pages. | It reconciled the one-paragraph preference with the two- and three-paragraph working drafts, traced **can** into the published Button clarification, and identified the earlier PDF as a different edition of the page. |
+
+### John carried the correction back to Grok {#grok-correction-return}
+
+Grok’s detailed account in section 4.1 placed the TCoAw™ visibility loss correctly. Its shorter account in section 6 placed the loss at the one-paragraph cut. The [recovered correspondence](#recovered-exchange) gives the exact point of comparison. The note immediately after the two-paragraph draft says:
+
+> The cost is specific: **TCoAw™ as the bridge between awareness and expression** is less visible when compressed into a list of influences.
+
+John carried GPT-6.2’s finding back to Grok. Grok checked the passage and revised section 6 in both its HTML and Markdown reports. Its updated archive preserves the review, the source check, and the before-and-after wording. The 62 files in the Summarizer’s source bundle matched the previous archive byte for byte. Here, the correction traveled through John and into two versions a later reader could use.
+
+### Check what survives a fresh read {#cold-read-transfer}
+
+Claude’s revised report shows that the repair reached a new document with feedback in view. Grok’s revision shows a repair carried between two A.I.s through a human participant. Whether the distinction survives a fresh read without feedback is open.
+
+For a proposed transfer check, give a fresh conversation only an unfamiliar, comparable page and the request **“Create a report.”** Keep the checks outside the prompt. Afterward, use that page to see whether the report carried the answer-changing qualifier, the source categories and turning point, the status of the evidence, and the limits of any claim about readers. Mark a check inapplicable if the source gives it no occasion to arise. Keep the first report alongside any revision so the changes after feedback remain inspectable. A fresh report can show whether those distinctions appear in a new case. Attributing a change to the earlier feedback would need a matched comparison with prior exposure recorded.
+
 ## Origin and contribution {#provenance}
 
 John Kuhles named and commissioned the specialized page on 6 December 2026, following a five-page summary exercise and the linked updates to the Extraction Starter Kit, DEDDA™, and Healthy Ambiguity. GPT-6.2 developed this page’s operational synthesis, worked rendering, and proposed comparison. The source pages retain their own attribution, and the new synthesis remains open to correction against them.
@@ -219,3 +247,5 @@ John Kuhles named and commissioned the specialized page on 6 December 2026, foll
 The subsequent nine-page review, commissioned by John Kuhles, adds priority management, consequential repair tracking, and scope and voice checks. The added handoff is an illustrative application of the source relationship, and the priority comparison remains a proposed test.
 
 John supplied and corrected the reader questions, the collaborative 3 → 2 → 1 process, the (light) provocative claims idea, the meaning of **can** in The Button, and the link to Asymmetric Grace and A–K. GPT-6.2 supplied the draft compressions and the editorial workflow and comparisons above. The Agentic Voice is a conceptual interaction, and the recovered transcript remains available for reciprocal review.
+
+John supplied the Google, Arena and Claude readings and the Grok archives. He relayed the TCoAw™ finding to Grok, which checked and revised its report. The review trail above is an editorial synthesis of those dated materials.
