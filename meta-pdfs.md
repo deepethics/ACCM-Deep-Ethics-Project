@@ -72,6 +72,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | **Truth Seekers vs Cautionmurmelism** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/TRUTH-SEEKERS-VS-CAUTIONMURMELISM.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TRUTH-SEEKERS-VS-CAUTIONMURMELISM/) |
 | **Validation Paradox** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/VALIDATION-PARADOX.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALIDATION-PARADOX/) |
 | Metacognitive Synthesis | [PDF]({{ '/Deep-Ethical-PDFs/METACOGNITIVE-SYNTHESIS.pdf' | relative_url }}) | [Live page]({{ '/METACOGNITIVE-SYNTHESIS/' | relative_url }}) |
+| Meta Template Signature™ | [PDF]({{ '/Deep-Ethical-PDFs/META-TEMPLATE-SIGNATURE.pdf' | relative_url }}) | [Live page]({{ '/META-TEMPLATE-SIGNATURE/' | relative_url }}) |
 | Meta Correspondence Summarizer™ | [PDF]({{ '/Deep-Ethical-PDFs/META-CORRESPONDENCE-SUMMARIZER.pdf' | relative_url }}) | [Live page]({{ '/META-CORRESPONDENCE-SUMMARIZER/' | relative_url }}) |
 | **ACCM Deep Ethics Project™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/ACCM-Deep-Ethics-Project-Home.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/) |
 | **1888 — Intelligence Before A.I.** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/1888.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/) |

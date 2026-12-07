@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-07 — Meta Template Signature™
+
+John Kuhles commissioned and named [Meta Template Signature™]({{ '/META-TEMPLATE-SIGNATURE/' | relative_url }}), asking to retain the cream-and-navy reading edition and natural-case speaker label. GPT 6 Astra synthesized the supplied sixteen-part conversation into a source-linked article covering humor, process evaluation, recoverable compression, constructive applications, and a proposed independent archive extraction. The full reading edition and byte-exact supplied TXT preserve the earlier responses and corrections. Navigation, correspondence discovery, initial PDF, and source-format routes accompany the page. Research-history figures remain attributed to John; the fresh extraction is a proposal, and the cold-response comparison is not a population-wide result.
+
 ## 2026-12-06 — Meta Correspondence Summarizer™
 
 John Kuhles named and commissioned the [specialized page]({{ '/META-CORRESPONDENCE-SUMMARIZER/' | relative_url }}) after the five-page Topologetics™ exercise. GPT-6.2 integrated the Extraction Starter Kit, DEDDA™, Healthy Ambiguity, 1888 Method™, PQCE™, Unforced Move, and Beyond Agreemurmelism™ under the 10+1 baseline. The page carries distinct source functions, a documented qualifier-loss example, a copyable workflow, and a proposed comparison with a direct summary. Its first PDF and discovery routes are registered with the public page.

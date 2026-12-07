@@ -19,6 +19,10 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **Soon, 100+ more 'correspondence files' will be added here.** John plans to add them over the coming days.
 
+## Meta Template Signature™ · 7 December 2026
+
+[Complete sixteen-part conversation]({{ '/META-TEMPLATE-SIGNATURE/context/funny-and-exciting.html' | relative_url }}) · [Original supplied TXT]({{ '/META-TEMPLATE-SIGNATURE/context/funny-and-exciting.txt' | relative_url }}) · [Article]({{ '/META-TEMPLATE-SIGNATURE/' | relative_url }}). John Kuhles and GPT 6 Astra explore ethics, humor, intelligence, recoverable compression, constructive connections, and a fresh extraction from the archive.
+
 ## Centralized public-source overview {#overview-effect}
 
 **[Open the searchable Correspondence Files overview]({{ '/CORRESPONDENCE-FILES/overview.html' | relative_url }})** · [Machine-readable catalogue (JSON)]({{ '/CORRESPONDENCE-FILES/catalogue.json' | relative_url }}) · [Download catalogue (TSV)]({{ '/CORRESPONDENCE-FILES/catalogue.tsv' | relative_url }}).

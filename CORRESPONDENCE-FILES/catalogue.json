@@ -2,7 +2,7 @@
   "schema_version": 1,
   "inventory_date": "2026-12-02",
   "source_tree": "c27ca035c5552cb1d1ed84e2b36c021d90a4a888",
-  "scope": "Public source/reading records, not a count of unique uploads. Raw originals retained, not promoted. Incremental additions on 5 December 2026: Alienating Real Ethics? session and reciprocal audit source records; original full inventory source_tree retained.",
+  "scope": "Public source/reading records, not a count of unique uploads. Raw originals retained, not promoted. Incremental additions on 5 December 2026: Alienating Real Ethics? session and reciprocal audit source records; original full inventory source_tree retained. Incremental addition on 7 December 2026: Meta Template Signature™ conversation.",
   "records": [
     {
       "id": "NETWORK/intent-resonator/context/context-01",
@@ -1825,6 +1825,16 @@
       },
       "title": "Source 02",
       "collection": "ʘ∞ΔR™"
+    },
+    {
+      "id": "META-TEMPLATE-SIGNATURE/context/funny-and-exciting",
+      "group": "META-TEMPLATE-SIGNATURE",
+      "formats": {
+        "html": "META-TEMPLATE-SIGNATURE/context/funny-and-exciting.html",
+        "txt": "META-TEMPLATE-SIGNATURE/context/funny-and-exciting.txt"
+      },
+      "title": "Funny & Exciting — complete sixteen-part conversation",
+      "collection": "Meta Template Signature™"
     }
   ],
   "last_incremental_update": "2026-12-05"
