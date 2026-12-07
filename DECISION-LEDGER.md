@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-07 — Michael Schur: constructive repair and value trajectory
+
+John Kuhles supplied the full TED transcript, asked how it relates to the project, and requested the video, complete transcript, and GPT 6 Astra’s response verbatim on both [Constructivism]({{ '/CONSTRUCTIVISM/#schur-constructive-repair' | relative_url }}) and [Value Trajectory™]({{ '/VALUE-TRAJECTORY/#schur-value-trajectory' | relative_url }}). The two page-specific developments examine independently available purposes and participant-specific changes. A shared include preserves the complete supplied timestamped content and response on each page. The unchanged uploaded Markdown and original response remain downloadable. The video follows the source record at the bottom of each page. Schur’s account, GPT’s interpretations, and optional follow-up comparisons retain their respective attribution and status. Existing PDF snapshots remain dated for the regular refresh.
+
 ## 2026-12-07 — Meta Template Signature™
 
 John Kuhles commissioned and named [Meta Template Signature™]({{ '/META-TEMPLATE-SIGNATURE/' | relative_url }}), asking to retain the cream-and-navy reading edition and natural-case speaker label. GPT 6 Astra synthesized the supplied sixteen-part conversation into a source-linked article covering humor, process evaluation, recoverable compression, constructive applications, and a proposed independent archive extraction. The full reading edition and byte-exact supplied TXT preserve the earlier responses and corrections. Navigation, correspondence discovery, initial PDF, and source-format routes accompany the page. Research-history figures remain attributed to John; the fresh extraction is a proposal, and the cold-response comparison is not a population-wide result.
