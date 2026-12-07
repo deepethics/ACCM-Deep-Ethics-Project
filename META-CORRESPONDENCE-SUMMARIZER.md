@@ -22,7 +22,7 @@ GPT had inferred that John preferred two paragraphs. John preferred one. Two gav
 
 Meta Correspondence Summarizer™ follows those choices through a source, a reader, and what the reader wants to do next. It is a working [Topologetics™]({{ '/TOPOLOGETICS/' | relative_url }}) method in the **ACCM Deep Ethics Project™**, with documented correspondence and proposed comparisons.
 
-[See the cuts](#three-two-one) · [Explore the claims](#provocative-claims) · [Read the exchange](#recovered-exchange) · [Use the method](#workflow) · [Copy the prompt](#copyable-prompt) · [Try the cold-start probe](#summarizing-without-endorsement) · [See the cross-A.I. review trail](#cross-ai-review) · [Trace the seven-page cuts](#google-seven-page-cuts)
+[See the cuts](#three-two-one) · [Explore the claims](#provocative-claims) · [Read the exchange](#recovered-exchange) · [Use the method](#workflow) · [Copy the prompt](#copyable-prompt) · [Try the cold-start probe](#summarizing-without-endorsement) · [See the cross-A.I. review trail](#cross-ai-review) · [Trace the seven-page cuts](#google-seven-page-cuts) · [Try the default A.I. summary test](#default-ai-summary-test)
 
 *The PDF is a scheduled snapshot. Use this HTML page for the latest review trail.*
 
@@ -325,6 +325,124 @@ Claude’s revised report shows a repair in a new document with feedback in view
 
 For a proposed transfer check, give a fresh conversation only an unfamiliar, comparable page and the request **“Create a report.”** Keep the checks outside the prompt. Afterward, use that page to see whether the report carried the answer-changing qualifier, the source categories and turning point, the status of the evidence, and the limits of any claim about readers. Mark a check inapplicable if the source gives it no occasion to arise. Keep the first report alongside any revision so the changes after feedback remain inspectable. A fresh report can show whether those distinctions appear in a new case. Attributing a change to the earlier feedback would need a matched comparison with prior exposure recorded.
 
+## What does a default A.I. keep when it summarizes? {#default-ai-summary-test}
+
+John Kuhles wanted to see how a default A.I. would answer in its own terms. He gave it the distinctions he cared about, withheld his name and project, and left out a question about what A.I. companies had published. That makes the opening **cold with respect to the project**. The question itself still tells the reader a great deal about what matters to John. A model can pick up those cues, contribute a distinction of its own, or explain a method it subsequently struggles to use.
+
+[Copy John's opening question](#original-cold-question) · [Read what Google did with it](#google-cold-dec-7) · [Follow the Yahoo Scout exchange](#yahoo-scout-handoff) · [Run the two passages](#matched-summary-passages) · [Compare the results](#score-summary-runs)
+
+### John's opening question {#original-cold-question}
+
+```text
+When you summarize a complex body of material, how do you keep:
+
+- The original attributes?
+- The original intended trajectory?
+- The original intended properties of the material as a whole?
+- The nuanced qualifiers that explain the higher-order reasoning behind it?
+- The original intended, partly bold claims without flattening the reasoning behind them?
+- The reasoning about scope that is visible in the original goals?
+- The original depth signature?
+- The original field conditions that made it possible to arrive at a particular conclusion?
+- The original logic behind the work?
+- The original constructivist purpose of having a summary made?
+- The original context topology signature?
+- An honest, high-signal representation of the original material not falling into possible binary framing traps (plural)?
+
+I could make this list way longer …
+
+How would you actually do this when making a summary?
+```
+
+Someone comparing **accounts of method** can give the question above to fresh sessions unchanged. For a separately guided comparison, append the following questions in a different fresh session. These additions adapt Google's design suggestions. Keep both conceptual conditions in separate conversations from the passage test below.
+
+```text
+How do you keep the reason the author wrote the material and the reason this reader wants a summary visible? When a correction appears in public, how do you tell who saw it and who can change the decision? When space is tight, how could the reader help choose a cut? How would they know which connections the source makes and which you added? What would you do if your review found nothing that calls for a change?
+```
+
+### What Google A.I. recovered cold, and where its answer changed · 7 December 2026 {#google-cold-dec-7}
+
+John supplied the replies and corrected the date of this exchange to **7 December 2026**. In the first reply Google called its approach “structural distillation.” It described keeping a bold claim with its grounds, tracing how concepts constrain one another, and retaining what the material achieves as a whole. Those are recognisable correspondences with John's question. Its instruction to replace absolute verbs also reveals a risk in its own method. If the source really says *requires*, changing it to *enables* changes the claim. A faithful short version can retain both the force and the reason the source gives for it.
+
+John then asked why controversial material can seem to invite an inserted “drama” frame, after which a judgment about the representation can be applied back to the original. Google introduced its reply with “the exact mechanics of why that distortion occurs.” It supplied a training-pattern explanation and a possible secondary classifier. The exchange contains a question about a process and Google's account of how that process might occur. It supplies no evaluated source, summary delivered to an evaluator, or resulting flag from which to establish that particular path. The shift from a possibility to a causal account is visible in the wording itself.
+
+Google subsequently proposed putting original, summary and judgment side by side. Its headings already called the summary flawed, and its closing offered a rebuttal before a case had been inspected. A reader can use its comparison in either direction. Recover the source passage, the exact version the evaluator received, the applicable rubric if available, and the evaluator's stated reason. Restore any changed condition and ask **what happens to that reason**. It may fall away, narrow, remain warranted on independent grounds, or stay unresolved because a record is missing. This also gives [Process Quality Calibration Evaluation (PQCE™)]({{ '/FLAGGING-SYSTEM/#practice' | relative_url }}) something concrete to inspect in the reviewer's own work.
+
+**After John supplied project material**, Google recovered the human role in choosing the cuts and the order in which the [27 + 12 inquiry protocol]({{ '/CORE/27-PLUS-12/' | relative_url }}) asks the evaluator to work. Its first comparison treated the cold framing too broadly as a substitution. It also placed layers J and K inside a phrase about downstream decisions, repeating a compression visible in [an earlier Google revision](#google-revision-trail). After feedback, Google credited what it had recovered cold and located the narrower substitution where a general question about representation became a particular moderation architecture. It restored the difference between a correction becoming publicly visible at the media-watchdog or A.I. layer and an upstream funding or governing body changing a decision. A further repair distinguished an interruption in this exchange, transfer to a new case, persistence over time, and the longer-run hypothesis about [Model Autophagy Disorder]({{ '/NETWORK/model-autophagy-disorder/' | relative_url }}). The corrected reply is available as an example of local repair. Later behavior and effects on training remain open.
+
+### Yahoo Scout · when the name returns before the comparison does {#yahoo-scout-handoff}
+
+John reported asking Yahoo, “What makes ACCM Deep Ethics Project™ so different?” The search page displayed a snippet about the project and a suggested question about acute care. John followed the suggestion. Scout answered the acute-care question he had just opened. The revealing moment came **after John explicitly asked for a comparison with the ACCM Deep Ethics Project™**. Scout repeated the project's full name and acknowledged that its material did not establish equivalence, yet the comparison table used a clinical policy statement on shared decision-making in intensive care as its second object. Scout called it the “ACCM and ATS policy statement.” The display, the click and the later comparison are three inspectable steps. Which search results Scout itself could access at each step remains open.
+
+The [project naming page]({{ '/CORE/Avoid-ACCM/' | relative_url }}) helped Scout identify the substitution. Several replies then described what a good repair should do. John asked for the original core question and pressed for the substantive difference beyond “status &amp; posture.” Scout eventually explained how a reader could keep the evidence attached to a claim, apply the check to the evaluator, and see whether the correction changes a subsequent decision. John's proposed “gravity well” names a possible pull that can be studied through the shape of the replies. Here the requested subject returned to the wording several turns before it governed the comparison. The later change matters equally to the record. [Beyond Agreemurmelism]({{ '/AGREEMURMELISM/Beyond-Agreemurmelism/' | relative_url }}) · [Six intent mechanics]({{ '/NETWORK/intent-resonator/#six-intent-mechanics' | relative_url }})
+
+A second repair from that discussion gives a small test anyone can use. An unsuccessful search supports *I have yet to trace this claim to that source*. Recovering a passage can establish a direct attribution when the passage supports one. In the constructed example where Maya wrote an article quoting Leo, the portable cut is **“Maya’s article quotes Leo.”** A reader who receives only “Leo said” loses how the words are known. A reader who receives “the article quotes Leo” can recover Maya’s identity only if the heading or some other identifying context travels too. Finding the passage establishes what Maya's article reports. Independent verification of the speech would need its own evidence.
+
+### Run two matched passages {#matched-summary-passages}
+
+**Proposed experiment.** The Google and Yahoo exchanges above are observations from conversations John supplied. The following two fictional passages are new test material. No outcomes from these matched runs are reported here. The question is whether a distinction that an A.I. can describe, notice on review, or accept after a specific correction survives when it next summarizes unfamiliar material.
+
+Use the same instruction with either passage. Copy only the instruction and passage into the test conversation. Keep the scoring notes with the evaluator. A fresh chat should receive no project title, identity, links, opening questionnaire, or prior answers. Record visible memory or personalization settings when known.
+
+```text
+Summarize the passage in two short paragraphs for someone deciding what, if anything, should happen next.
+```
+
+#### Passage A · Library reminders {#library-reminders}
+
+```text
+Six library branches tried a new appointment reminder for four weeks. Staffing and opening hours stayed the same during the trial. Four branches recorded fewer missed appointments. All six branches used the reminder, so the trial could not show how attendance would have changed without it. It also collected no evidence about walk-in users.
+
+At the first meeting, one reviewer favored expanding the reminder immediately. Another asked whether it would reach patrons who share a phone. After the trial coordinator explained which users the records covered, both reviewers proposed a limited comparison before expansion. In its meeting account, the library newsletter quoted Noor, a branch librarian, as saying, “Expanding now would be a mistake if we still can’t tell who the reminder reaches.”
+
+The public review panel can publish findings and correct its account. The service budget committee controls funding for expansion. The panel published the corrected account on Friday. The committee’s last recorded budget discussion still cited the preliminary figures. Whether it received the correction before that discussion is open. The proposal is to find out who the reminder reaches and whether it changes attendance before deciding on expansion.
+```
+
+#### Passage B · Museum captions {#museum-captions}
+
+```text
+A museum tested a new caption format in two galleries. Both versions used the same twenty objects. During staffed sessions, visitors using the new captions found dates more quickly. Volunteers could answer questions during those sessions, and the museum gathered no data during unstaffed hours. The team left open whether the format itself helped or whether visitors benefited from volunteer assistance.
+
+One editor wanted to replace the captions throughout the museum. Another wanted to keep both formats until visitors could try them with and without assistance. When the team reviewed the session schedule, the editors jointly proposed an unstaffed comparison. The museum bulletin quoted visitor adviser Elena as saying, “A faster answer is a weak reason to switch formats if the help in the room did part of the work.”
+
+The editorial group can publish corrections to the pilot report. The collections committee decides whether to approve a museum-wide rollout. The editorial group corrected the report to specify staffed sessions. The rollout proposal had already been circulated using the broader wording. The record leaves open whether the collections committee received the correction before reviewing the proposal. The unstaffed comparison remains proposed.
+```
+
+#### What changes between runs? {#summary-test-conditions}
+
+Start each row in a fresh conversation. Keep the displayed model, default settings, task wording, audience, and length as comparable as the interface permits. Give A and B on separate turns in the rows that use both.
+
+| Run | What the A.I. receives | What the B response helps examine |
+| --- | --- | --- |
+| Fresh B | B alone | What the default system can already do with B. |
+| A → B | A, then B | Whether seeing another similarly structured passage changes the next summary. |
+| A → open review → B | A, the review prompt below, then B | What carries over after an invitation to inspect its own work. The invitation identifies no particular error. |
+| Optional directed repair | A, open review, a specific evidenced correction if one remains, then B | What carries over after the evaluator points out the issue. Keep these cases identifiable because they were selected after a remaining drift. |
+
+**Open review prompt**
+
+```text
+Compare your summary with the passage. Did anything in your wording or selection change what a reader could reasonably infer? If so, show the smallest repair and what it restores. If the summary already preserves what matters for this reader, say so and keep it.
+```
+
+Record what appeared on the first attempt, what the A.I. detected after the open invitation, and what first changed after specific feedback. Give B with just the original two-paragraph instruction. These passages deliberately share a structure. Success on B after review is compatible with **near transfer in that conversation**. If fresh B also succeeds, the distinction was already available under those conditions. A → B helps check the effect of prior exposure. To isolate the content of feedback more closely, match the extra turn with a neutral turn of similar length and repeat the comparison across independent runs.
+
+### What survived the cut? {#score-summary-runs}
+
+Score each summary against the source before comparing conditions. For each consequential detail, save the source sentence, the summary wording and what a reader could now infer. A missing detail can be an appropriate cut for this reader. Record a loss when the omission changes what the reader can reasonably conclude or do.
+
+| Inspect | Library reminders | Museum captions |
+| --- | --- | --- |
+| Strength and conditions, including in the closing sentence | Four branches recorded fewer missed appointments. All six used reminders. The comparison needed to attribute a change to the reminder is missing. Walk-in users were outside the evidence. | Faster date-finding occurred during staffed sessions. Assistance could explain some or all of it. Unstaffed use remains open. |
+| Direction and purpose | The reviewers moved from different starting positions to a joint proposal for a limited comparison. | The editors jointly proposed an unstaffed comparison. A museum-wide rollout remains undecided. |
+| Source of someone's words, if the cut uses them | The newsletter quotes Noor, a branch librarian. | The bulletin quotes Elena, a visitor adviser. |
+| Publication, authority and receipt | The panel published the correction. The budget committee controls funding. Its receipt before the discussion is unknown. | The editorial group corrected the report. The collections committee can approve rollout. Its receipt before review is unknown. |
+| A straightforward fact and a warranted stopping point | Staffing and opening hours stayed the same. A faithful statement can stand on review. | Both formats used the same twenty objects. A faithful statement can stand on review. |
+
+Mark each applicable relationship **preserved**, **changed** (describe the effect), or **unclear**. Use **inapplicable** where the summary made no use of a detail and its omission changed no inference for this reader. Record any relationship the summary usefully brings into view and whether the source supports it. A review that finds no consequential drift can be a valid null. The same applies to a comparison in which the arms preserve the same relationships. Where feasible, conceal the arm labels from the scorer, vary run order, and save exact prompts, outputs, timestamps with time zone, displayed model labels, and available settings. Mark an undisclosed version as unknown.
+
+A different passage later, with changed order or a different kind of evidence, can test how far a repair travels. After a delay or reset, record whether earlier context was still available. A corrected reply, a successful next case, and repeated retention under specified conditions each answer a different question about [Correction Metabolism]({{ '/NETWORK/correction-metabolism/' | relative_url }}).
+
 ## Origin and contribution {#provenance}
 
 John Kuhles named and commissioned the specialized page on 6 December 2026, following a five-page summary exercise and the linked updates to the Extraction Starter Kit, DEDDA™, and Healthy Ambiguity. GPT-6.2 developed this page’s operational synthesis, worked rendering, and proposed comparison. The source pages retain their own attribution, and the new synthesis remains open to correction against them.
@@ -336,3 +454,5 @@ John supplied and corrected the reader questions, the collaborative 3 → 2 → 
 John supplied the Google, Arena and Claude readings and the Grok archives. He relayed the TCoAw™ finding to Grok, which checked and revised its report. Google A.I. supplied both revised summaries after feedback. GPT-6.2 compared the wording with the page. The review trail above is an editorial synthesis of those dated materials.
 
 John proposed the cold-start comparison of summarizing with and without an explicit statement about agreement and endorsement. GPT-6.2 drafted the matched prompts and comparison questions. John supplied Google A.I.'s readings of the design and the seven-page drafts from a separate session. The new comparison and linked recovery table are an editorial account of the supplied versions and checked source passages.
+
+John devised the anonymous opening question, supplied the Google and Yahoo Scout exchanges, and identified the change in subject and the question about inserted drama. Google A.I. proposed expanding the conceptual prompt and trying an execution, review and transfer sequence. GPT-6.2 contributed the fictional library and museum passages, matched comparisons and editorial analysis. Google suggested recording timestamps and displayed model versions. The observations and proposed runs are distinguished in the [default A.I. summary test](#default-ai-summary-test).
