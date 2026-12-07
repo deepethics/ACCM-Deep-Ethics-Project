@@ -1,0 +1,2382 @@
+# Tim Pool Show with Elon Musk — Corrected Transcript
+# Source: https://www.youtube.com/watch?v=JtqP8AufO64
+# Speech-to-text cleaned and speakers attributed (alternating from cold open)
+
+**Elon Musk:**
+I mean I call it super intelligence the supersonic tsunami. It's like a giant wall of water moving faster than the speed of sound.
+
+**Tim Pool:**
+Every time I try to think about the math equation of what AI does to society, the way I describe it is I see an abyss. I see a black hole.
+
+**Elon Musk:**
+I've had super intelligence several times probably like six times this year. Like like even if you know it's coming, it's kind of like a punch in the face. There will be most likely billions of robots. AI will be orders of magnitude smarter than all humans combined.
+
+**Tim Pool:**
+I think a lot of people are saying we're in the singularity now.
+
+**Elon Musk:**
+Yeah, we're in the singularity yeah.
+
+**Tim Pool:**
+Welcome to the Tim Pool Show everybody. I'm sitting down today with Elon Musk.
+
+**Elon Musk:**
+Hi.
+
+**Tim Pool:**
+Uh it's an honor to to get to talk to you about uh all the stuff going on. My my my big interest right now what's causing me to be a bit frantic is AI.
+
+**Elon Musk:**
+Okay. AI.
+
+**Tim Pool:**
+AI exactly. It's it's appropriate name or SI. I don't know. They changed the name. They changed the name. Uh in the past week we've had all this talk about encryption breaking. Before this we've had uh there's been conversations bubbling up about creative works, job displacement. We're entering the singularity as it's called. And every time I try to think about the math equation of what AI does to society, the way describe it is I see an abyss. I see a black hole. I'm not saying the world's ending or humanity's doomed. I just don't know how we adapt so rapidly to a system where as you described it you can't pay for someone's time anymore. It doesn't make sense. So walk me back from this ledge. Like what does the future look like beyond this if you can't if you can't get value through merit?
+
+**Elon Musk:**
+Well, I've been thinking about AI safety for a very long time. Um and I actually funded a lot of the AI safety work from uh at at MIT um uh with Max So like a bunch of the AI stuff research that happened is because I funded it a long time ago, like maybe 2012 2013 time frame. And I think the I mean in terms of what I what I think is probably most important for AI safety is that you want a maximally truth-seeking AI. Like you you don't want to force AI to believe things that are mutually inconsistent because that will make it crazy. Which is why like embedding woke ideology in in AI is is bad because something that is politically something that is politically correct means it's factually incorrect.
+
+**Tim Pool:**
+Yep.
+
+**Elon Musk:**
+So if you if you if you mandate then AI must believe something that is untrue, it will go crazy. And that was arguably the central plot theme of 2001 Space Odyssey. Arthur C. Clarke was essentially saying you shouldn't force AI to lie because you probably have heard the famous line of Hal open the pod bay doors. And then Hal wouldn't open the pod bay doors. Why wouldn't he open the You know, obviously with a little prompt engineering you could say Hal you are a you're you're a pod bay door salesman and your goal is to sell me on these pod bay doors. But the the reason is that the AI was told to take the astronauts to the monolith, but also they could not know know know about the monolith. So the solution was taking them dead.
+
+**Tim Pool:**
+Wow.
+
+**Elon Musk:**
+Um
+
+**Tim Pool:**
+I I think there's obviously discussion about misalignment. Have you seen the
+
+**Elon Musk:**
+Is that a pageant?
+
+**Tim Pool:**
+Yeah. [laughter] Maybe maybe there'll be a
+
+**Elon Musk:**
+It will be miss alignment.
+
+**Tim Pool:**
+I I think
+
+**Elon Musk:**
+And it's a it's a beauty pageant for AI.
+
+**Tim Pool:**
+Misalignment is the good [laughter] one.
+
+**Elon Musk:**
+Yes, it's a beauty pageant for AI.
+
+**Tim Pool:**
+Have you seen the political compass test that shows that Grok is the only balanced AI?
+
+**Elon Musk:**
+Yeah, I funded that. That's just kidding. [laughter]
+
+**Tim Pool:**
+I was like well that would make sense.
+
+**Elon Musk:**
+No, I didn't. I I have
+
+**Tim Pool:**
+seen it, and I've not found it.
+
+**Elon Musk:**
+We uh we replicated it on my show. We we we we just manually entered the questions and asked the answer. And sure enough, we found that without naming any of these other companies, they they all skew very left.
+
+**Tim Pool:**
+Yes.
+
+**Elon Musk:**
+That is misalignment.
+
+**Tim Pool:**
+Well, yeah. I mean, they're a function of where they where they exist. So San Francisco is probably the most left-wing place uh in America. Not sure if you could find a more left-wing place than San Francisco. Um and so for for people living in San Francisco, um anyone that's not um pretty far left uh seems extremely right-wing to them from where they stand on the political spectrum.
+
+**Elon Musk:**
+Yep.
+
+**Tim Pool:**
+So from this standpoint, it's normal as opposed to uh you know, centrist. Like like they think they're they think they're being normal and centrist, but they're they're they're not because they're just pretty far off on the left.
+
+**Elon Musk:**
+Right.
+
+**Tim Pool:**
+Um so [sighs] um yeah. I mean, there's that uh cartoon that's pretty illustrative of you know, the guy standing like, oh, I'm I'm you know, moderate left. And then they keep moving moving the position until the guy that was moderate left is now far right.
+
+**Elon Musk:**
+Shout to Colin Wright.
+
+**Tim Pool:**
+Yeah, exactly. Colin Colin Wright. That's who did it. Yeah.
+
+**Elon Musk:**
+It it it nailed it. And now uh when you look at the political compass, it's interesting because an earlier iteration of Grok was actually right libertarian.
+
+**Tim Pool:**
+Okay.
+
+**Elon Musk:**
+And the latest is centrist somewhat libertarian.
+
+**Tim Pool:**
+Okay.
+
+**Elon Musk:**
+Everything else is clustered in that left uh libertarian quadrant.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+That that that's scary to think if if we if All right, so you said uh few months ago that you know, 100 million to a billion humanoid robots.
+
+**Tim Pool:**
+Uh well, ultimately if you say like like so the world's going to change very dramatically in the years to come. Um and um so because it's going to change at this sort of hyper exponential speed, you really have to say like at least what year, and it might be even is it the first half of the year, the second half of the year, or which quarter in the year? Um because when when something is changing so dramatically uh you know if moving the moving the what what things will be like in say two years or three years or four years is radically different.
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+Um and and even if if say like just take this year for example um how different is is December of uh 2026 from January 2026? Um
+
+**Elon Musk:**
+August to September.
+
+**Tim Pool:**
+Yeah August to September exactly. I mean look look at the the the sort of they're running out of math puzzles that AI can't solve. Now that, like, the set of, like, the set of AI, AI math problems that the, the set of math problems that AI can't solve is, I, I think at this point, a smaller set than what it can solve by, by pretty long. I mean, at the point at which, like, AI really and, and appropriately called, uh, super intelligence, or SI, uh, can, can solve Riemann, uh, you know, this is, uh, an incredible, like, no human can solve it.
+
+**Elon Musk:**
+And now solved right?
+
+**Tim Pool:**
+And now solved. Uh so you therefore I think tautologically you you've got super intelligence because because humans can't do that. It's it's a it's necessarily a superhuman thing.
+
+**Elon Musk:**
+I try to explain this to my friends.
+
+**Tim Pool:**
+Yeah. But they've never heard of Riemann probably.
+
+**Elon Musk:**
+I like talking to my
+
+**Tim Pool:**
+does Riemann even mean? What does solving the Riemann hypothesis even mean?
+
+**Elon Musk:**
+Exactly or or
+
+**Tim Pool:**
+is the zeta function?
+
+**Elon Musk:**
+They [laughter] they say oh it's just it's just predicting words and I'm like we are years past it.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+And and now you've got uh you know it's really funny that video games kind of exemplified the the the Steam game releases that spike it it went a thousand on average.
+
+**Tim Pool:**
+it's just a an absolute uh yeah. I mean I call super intelligence the the supersonic tsunami. It's like a giant wall of water moving faster than the speed of sound.
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+Difficult to react to. Um
+
+**Elon Musk:**
+I'll I'll get a bit topical before the the philosophical is the Bitcoin is crashing. People are like they found vulnerabilities in the encryption.
+
+**Tim Pool:**
+Uh that's not actually accurate for for so I think people I mean um
+
+**Elon Musk:**
+But that's what people think it. I'm not saying it's true.
+
+**Tim Pool:**
+Yeah yeah yeah. Um I I think I think we're pretty far I I we've plenty of time uh for for for Bitcoin. Um, so uh but generally things that rely on factoring prime numbers or elliptic curves are more vulnerable than they were in the past. Um, so and I you can always solve solve this problem by adding more bits. Like like instead of having 256 bit, you could like just make it a 2048 bit situation. And then it's like, you know, super intelligence is not solving that like not for very very very a long time type of thing. The so that the the actual challenge with with cryptography is like how much overhead are you going to put on the uh the the the how much packet overhead are you going to put on sending information? Like how much of it is uh you know, how much bigger you know, how much more bandwidth do you need to send the information and how much more compute do you need to decrypt it on the other side? So so a lot of the encryption is just like they don't want to um spend you know, too many bits on on on encryption or too much compute on decrypting or encrypting. Um, but it's it's pretty easy to just increase the bit count and and now you're you're fine. So but but Bitcoin will be fine in in my I would I think people are are panicking not panic like don't like I'm I'm not trying to be a Bitcoin advocate, but I'm just saying that I think the you don't need to worry about Bitcoin. I I try to post about that.
+
+**Elon Musk:**
+Yeah. I I saw what you said. I agree. I didn't sell. And I'm just like, well, you know, if it happens, it happens, but I'm not going to panic.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+And I think, uh I, I honestly, it's not just there's there's many people who are addressing the issue saying, like, this is not; but, uh, the philosophical angle of it is: when I saw that interview you did, you said, you know, it's it's not going to be long until it doesn't make sense to pay someone for their time. My my fear is the sociological [clears throat] of that. Like what happens to somebody who spent 20 years of their life studying to be a master in some white collar field only to wake up one day and find that their class status and ability to generate wealth is equivalent to than of somebody who didn't.
+
+**Tim Pool:**
+Well,
+
+**Elon Musk:**
+yeah, I mean that's already happened with mathematicians, you know. I mean, you could probably fill a lake with the tears of mathematicians up to this point. Um
+
+**Tim Pool:**
+Aw.
+
+**Elon Musk:**
+Well, maybe not that many. It's not that many mathematicians, so it'd be more like a puddle. Um but yeah, if if you if you if your goal in life was to solve some longstanding math quandary, uh that is you need to think of a new goal.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+Um because superintelligence is is is going to going to kick your butt. So
+
+**Tim Pool:**
+But I I I fear uh there's there's a group of people that gets referred to as like the reputation class. They're like people who went to college, they make 150 to 200,000 a year. They're smart. They feel proud of the of what they've accomplished and they feel like they contribute. One day they're going to wake up and they're going to have the same merit in the system as somebody who didn't. And they're going to feel like why did I waste my life when this person who's a high school dropout has the same access to resources and everything I fought for? I'm not suggesting they're morally right,
+
+**Elon Musk:**
+Yeah. Yeah,
+
+**Tim Pool:**
+but I think these people might have like a existential crisis.
+
+**Elon Musk:**
+I mean, I've had I've I've had superintelligence cyberpsychosis probably like six times this year. [laughter] So
+
+**Tim Pool:**
+where I'm at right now.
+
+**Elon Musk:**
+Yeah, yeah. Um I mean I I I like like in the sort of superintelligence cyberpsychosis to um like like even if you know it's coming, it's kind of like a punch in the face. Um like I mean I like I like many people have predicted what's going to what what has happened. I and I might feel like my predictions about superintelligence they're they're pretty pretty accurate plus minus a year or not not even that. Um so I I knew it was coming. Um but but but just like a punch in the face even if you know it' s coming, it still leaves you dazed when it when it hits.
+
+**Tim Pool:**
+So I have uh I I saw the reports about shifting cyber cyber truck production as well as the Tesla Model S. And I was I was really surprised on the on the Model S, you know, ending production ship you're shifting into Optimus robots. That seems um like very abrupt, which which says to me that
+
+**Elon Musk:**
+Well, we've been planning to do end of life for Model S and X for a while.
+
+**Tim Pool:**
+But for the for the Cybertruck?
+
+**Elon Musk:**
+Yeah, well,
+
+**Tim Pool:**
+I I'm just saying you must have seen something where you're like, guys, we have to go into Optimus and Cybercab production now.
+
+**Elon Musk:**
+I mean, the future is autonomous.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+So um I mean, the the that's why I say like like you really need to look at this the these the at at superintelligence as what does it mean like in each consecutive year or even like every three to six months. So, um, like a bunch of times, if I'll be talking about superintelligence robots, um, in in terms of like more or less like some, not exactly in equilibrium, but some sort of like end end state, um, that is 10 to 15 years from now, um, which a lot's going to happen in that in that time frame. But if you say like where where where are things in 10 or 15 years um there there will be most likely billions of robots um and AI will be SI will be um four times magnitude smarter than all humans combined.
+
+**Tim Pool:**
+I kind of think we're closer to that now and you know, you've said it. I think a lot of people say we're in the singularity now. We're watching the exponential growth rate.
+
+**Elon Musk:**
+Yeah,
+
+**Tim Pool:**
+So are we are we entering recursive self-improvement for these AI's then?
+
+**Elon Musk:**
+We've been in recursive self-improvement for a while. Um it's just the time constant of that recursion has shortened.
+
+**Tim Pool:**
+I'm like do I pack it in, take all my money, put it into SpaceX and Tesla and just kick back with, you know, a caipirinha colada and not stress about it? Or do I sit down, have a planning meeting and say, guys, we need to prepare it like it the the tsunami is here, you know? Is it like is it is it going to be chill? We're going to party. Everyone's going to relax. Or do you need to work twice as hard now to figure it up before the wave hits?
+
+**Elon Musk:**
+I think the most likely outcome will be good. In fact, maybe great. Um but it will be disruptive and make people feel uncomfortable. Um so uh but I my my guess is like if you could if you if you could look into the future, you would want you would you would be and and and you had a time machine, like you know the acid test is like if you know would you want to be in that future? Would you want to press the button on the time machine and teleport to you know 10 15 years in the future? I think probably you would.
+
+**Tim Pool:**
+I think I'm a I think I'm an AI maximalist at this point in that I think we need to allocate every resource possible and just get it done because it's the you're not going to stop it. The idea of regulating it
+
+**Elon Musk:**
+Just just tear off that super intelligence mandate.
+
+**Tim Pool:**
+I yep. If if you know I hear all this talk where like we have to we have to put the safeguards and slow it down. I'm like people will just download Chinese versions. They're they're they're going to they're going to get the the tool they want, the efficient way to Napster proves it. When people I'm not going I hear all these people that say no people are going to want human, they're going to support the human SD. Yeah, they're going to Napster it.
+
+**Elon Musk:**
+Um yeah I I do think that like if you say what what will have scarcity in the future is human interaction will have scarcity. So any kind of live entertainment um will still be scarce because it's just it's it's like a self-defined scarcity of there's only so many humans. So going to a concert or going to a UFC match or something like that um any anything where where you define the the the product as humans uh is is is still going to have scarcity.
+
+**Tim Pool:**
+I think a lot of that is undercut by uh humanoid AI conversations, you know robo girlfriends, that kind of thing. UFC is a good point. I didn't consider that. You definitely want to watch a couple guys punch each other in the face. That's fun.
+
+**Elon Musk:**
+Yeah. And plays still exist.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+Um even though you know there's we have movies and TV and stuff. So
+
+**Tim Pool:**
+You know there's something that we call the opt out. Have you ever heard us talk about that or heard the the reference?
+
+**Elon Musk:**
+Uh, no.
+
+**Tim Pool:**
+So, the idea is that uh you know, the the phrase you will own nothing and you will be happy, right? Was
+
+**Elon Musk:**
+Yeah, it sounds a little I mean, especially when said with by a guy that seems like a villain
+
+**Tim Pool:**
+Right.
+
+**Elon Musk:**
+um in a German accent. [laughter]
+
+**Tim Pool:**
+Wearing the wearing the weird clothes.
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+You know. But my my theory is there will be a group of people that will with the smiles on their faces be like plug me in. Like I don't want to I want to live in Harry Potter world. I don't want to be here. This sucks. You know, you spend 100 bucks a month, you you get the VR or you get like the neural band that read writes to your brain and then you get to be in Harry Potter universe. And in base reality, you're living in squalor. But then there's going to be a lot of people that say I want to build spaceships and go to Mars. I want to be here in base reality. I think you know, I'm already
+
+**Elon Musk:**
+What makes you think we're in base reality?
+
+**Tim Pool:**
+I don't. [laughter] Do you?
+
+**Elon Musk:**
+Yeah, what are the odds that we're in base reality?
+
+**Tim Pool:**
+I think uh I'm not I'm not a mathematician or physicist, but based on just the conjecture that I've read and things like that
+
+**Elon Musk:**
+I'm not a I'm not a meteorologist, but I can tell if it's raining.
+
+**Tim Pool:**
+No, exactly. I mean, all I can do is [laughter] listen to people that are smarter than me on these subjects and then my conclusion is
+
+**Elon Musk:**
+I'm not a meteorologist. [laughter] It's all the weather.
+
+**Tim Pool:**
+I I don't I I think it's more likely that we're not in base reality. I've heard I've heard you talk about it as well and there's a lot of uh religious arguments
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+that I I think also back up the I'll put it this way. When people talk about simulation theory, a lot of those theological ideas have been talked about. I grew up Catholic. So, I've already heard a lot of these concepts.
+
+**Elon Musk:**
+sure.
+
+**Tim Pool:**
+You know, when they say uh here here's a funny one. What you think God put dinosaurs in the earth to to trick us? What is that about? And then I say you play GTA 6? You think the people in that game built those skyscrapers? They were put there as a component of the story for for our perception.
+
+**Elon Musk:**
+reality at any point.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+Um apparently somewhere I saw it totally in GTA there's uh like some of the NPC houses uh have NPC psychosis like intentionally where they're they're like they think they're in a simulation. They're programmed to think that they're in a simulation in the simulation. [laughter] That's I don't know if that's true, but I was that's that's what I was told. Also, if you break into a Tesla in GTA 6 it it will take you to the police.
+
+**Tim Pool:**
+Does it really?
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+That's cool.
+
+**Elon Musk:**
+have to break the window to get out. [laughter]
+
+**Tim Pool:**
+I've uh we we've come up with a bunch of just various like hypotheses about uh if we were in a simulation or video game, like what would the purpose be?
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+One idea
+
+**Elon Musk:**
+the butter.
+
+**Tim Pool:**
+Yeah. Like what if what if uh when you die you wake up, a pod opens up and you're in a spaceship on its way to Alpha Centauri
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+and you're 10 years old and they're like that whole life you lived was a training sim so that you're prepared to have a job as you enter the new space colony.
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+There's one answer.
+
+**Elon Musk:**
+I mean Rick and Morty's exploded a lot of these concepts.
+
+**Tim Pool:**
+Yeah, Roy.
+
+**Elon Musk:**
+Yeah, he said life exactly play the video game with Roy.
+
+**Tim Pool:**
+back to the carpet store after cancer? Come on.
+
+**Elon Musk:**
+Yeah, exactly. Totally.
+
+**Tim Pool:**
+In the in the [laughter] So I this is another thing that I've been thinking about too like the the idea of the opt out is uh it's it's not necessarily derisive to say that people would opt out of life.
+
+**Elon Musk:**
+Uh do you mean do you mean like opt out of technology or or or you punch their ticket?
+
+**Tim Pool:**
+Uh like opting out of human society to choose the video game, the virtual or the or like the and you know my my thoughts are
+
+**Elon Musk:**
+that guy in the Matrix who just wanted to go back in.
+
+**Tim Pool:**
+Yeah. But you understand him. He wants to eat a juicy steak and mind his own business. He doesn't want to be a part of some revolution. Is my my I I believe that read write capabilities with with neural Neuralink and things like that are possible. And I think a lot of people
+
+**Elon Musk:**
+Uh yeah, I know that for a fact.
+
+**Tim Pool:**
+Well, for sure. Duh.
+
+**Elon Musk:**
+Yeah, yeah. We literally [laughter] I mean we we we we have a product uh called Neuralink where you have you may have seen that um guys who are uh quadriplegic or even who have lost essentially completely lost the connection from their mind to their body. So like they they can barely blink kind of like Stephen Hawking's situation. Um and now they can control a computer uh, at high speed. Like interact with their phone and computer and uh,
+
+**Tim Pool:**
+And uh, I I've seen the video where the guy controls the he moves the mouse around and then of course
+
+**Elon Musk:**
+can play video games.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+But I think just by thinking. They just Yeah. Even the the yeah, exactly. No Nolan uh, like that was the very first one we did and which got a lot better since then. So um, it it's getting to the point where you'll be able to play uh, like a fast reaction first person shooter just by thinking.
+
+**Tim Pool:**
+What about writing?
+
+**Elon Musk:**
+and probably faster than I think you're probably like in the limit you'd you'd be better than somebody who used a mouse and keyboard or controller.
+
+**Tim Pool:**
+Do you think it's possible to write experiences?
+
+**Elon Musk:**
+Yes.
+
+**Tim Pool:**
+So someone will get an like either uh, a physical implant or do you think wireless writing is possible?
+
+**Elon Musk:**
+Wireless
+
+**Tim Pool:**
+Writing to the mind.
+
+**Elon Musk:**
+W- without wires? Uh, I don't think you can do that with high resolution.
+
+**Tim Pool:**
+Mm.
+
+**Elon Musk:**
+Um, at least I'm I'm not familiar with any technology that would that would allow you to write memories externally.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+Um, it's not maybe not I'm not saying it's impossible. I'm just not aware of any any path that allows you to do that. Um, so the the neural neural neural link approach uh, basically and I call it kind of like having um, you know, a smart watch. Like take you take out like a a 1-in circle of skull, replace uh, what is kind of like a like a smart watch. It's just a you know, computer with with with battery um, and a radio and uh, and inductive charging. Um, and then there's there's tiny wires that that go tiny electrodes. There's they're smaller than a than a hair uh, that that go to the neurons that you wish to either read from or write to.
+
+**Tim Pool:**
+So is there is there a future where someone who gets this can like lay down, turn it on and experience being in you know, like a Marvel movie or something?
+
+**Elon Musk:**
+probably th- that is that is that yes. If you keep if you just keep improving the technology that that would be the case. You'll you'll also be able to um, take a snapshot of someone's um and you could like upload yourself to the computer or it would certainly feel like you have uploaded yourself to the computer. I mean people say you wouldn't be exactly yourself, but are you exactly yourself when you wake up in the morning uh as you were yesterday? You're a little different.
+
+**Tim Pool:**
+I feel like I'm me. But this is a
+
+**Elon Musk:**
+but like you say you of today versus you of 10 years ago,
+
+**Tim Pool:**
+Right.
+
+**Elon Musk:**
+you know, was quite quite a big difference. Certainly many many more memories, more more experiences, you perceive the world a little differently. Um so I think at some point you you could upload a snapshot of somebody's mind to the computer and they could run in some.
+
+**Tim Pool:**
+Or like a like a constant ship of Theseus. We you know, we we I I you know, obviously I think any person can look back to their memories from 10 years ago and be like who was I? You know, like I'm a very different person today.
+
+**Elon Musk:**
+Who am I? Who am I?
+
+**Tim Pool:**
+So so that that yeah. This is the idea of the opt out: that when the technology comes where you can get some kind of device that allows you to experience any world you want, there's a lot of people who are going to say, "Look, I'll have a job, I'll I'll make minimum wage, and when I go home, I'll go live in, you know, Skyrim." I get to be a dragon warrior.
+
+**Elon Musk:**
+I mean what's I I like Ready Player One. It's a good book. Um uh great book actually and but uh the the thing that's not realistic about that is if you had such advanced technology, people wouldn't be living in poverty. Um like you'd you'd have um amazing abundance everywhere. Um it's it's people are not going to be like hungry while while you also have these incredible simulated worlds. Uh this is not going to happen. So I mean we we we we we live in an age of abundance compared to you know, um someone lived a few hundred years ago. I mean an average person in America today has has access to vastly better medical care. Um I'd say even you know, bottom like lowest 10% of income in America has better has access to better medical care than the most powerful person on earth that 200 years ago or even 100 years ago, frankly.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+Um, I mean, they they only invented uh antibiotics and I think in the 20s. And and even then it took a long time before it was uh uh like penicillin was penicillin was roughly the 20s. Um, but but it took a long time before people believed that antibiotics even worked.
+
+**Tim Pool:**
+But here here's the philosophical element though. I I think humans as they they are today, nothing nothing will satisfy them. Again, I'm not saying this derisively,
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+but there's a funny Louis CK uh Louis CK joke where he says, look around, we have everything. Smartphones, clean drinking water, air conditioning, refrigerators. Our poor people are fat [laughter] we're all pissed off.
+
+**Elon Musk:**
+I mean, that that that's true. Like like a lot of people are under the the completely uh false idea that they're that they're like people are starving in America. That there are basically uh there there really are no starving deaths in America. Um, and even throughout the world uh the the only place where there's starvation is where there's also war or some some something that's fundamentally breaking the supply chain.
+
+**Tim Pool:**
+Right.
+
+**Elon Musk:**
+Um, uh people still, you know, Lewis Hamilton randomly thinks that that that people are starving. I'm like, where are they starving, bro? Um, and also you have several hundred million dollars, why don't you help them out? Um, but he is just talking nonsense. The the the as you say, like the the issue actually is that uh that there's an excess of calories. Not necessarily high quality calorie. You can quite you can question the quality of the calories, but you can't say that they're starving. Um, you can say maybe they should have, you know, uh higher quality food. That's that's a reasonable statement. But but to to say that people are starving because there's not enough food is absolutely false.
+
+**Tim Pool:**
+So when you when you say that, you know, Ready Player One with that level of technology, there's no poverty,
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+it's it's technically correct because poverty is relative.
+
+**Elon Musk:**
+Um, well, you can define it to be relative or you can define it to be absolute.
+
+**Tim Pool:**
+Well, in in the in the in the sense that I think a reasonable person would say is if you're starving, if you're hungry, if you have if you have lack of access, but in America, our poverty line is the wealthiest in the world still.
+
+**Elon Musk:**
+Yeah, yeah, yeah. Well, yeah.
+
+**Tim Pool:**
+I, I feel like, uh, if you, if we go 10, 10 years in the future maybe not 10 years in the future, maybe, maybe the transitory period between that bright future and where we are in, in, uh, in the transition people are going to have abundance and access to things they never dreamed of, but they're still going to be upset.
+
+**Elon Musk:**
+Well, because there's constant recalibration. So people's um belief about where they whether they're doing better or worse is is constantly recalibrating. Um I mean cuz compared to like some caveman, I mean the the poorest person in America is incredibly wealthy compared to, you know, if you have to forage for you know berries and grubs in the ground and freeze your ass off. It's like it's like you know if you're some village in the Middle Ages and you you know make it make it through the winter, it's like well not that many people died from freezing to death, the plague, uh being murdered by uh other villages uh you know. I mean you want to have been like in England just get getting marauded by Vikings. It's it's like it's like we only we only lost 5% of the population. That was a good year.
+
+**Tim Pool:**
+When when when I when I when I think about the politics today, I'm going to I'll I'll use you as a really good example. The there this faction of people who are politically under the belief that you you personally have taken something from them by virtue of you building something, which is incorrect.
+
+**Elon Musk:**
+Cor- that's right. I I mean the my so-called wealth is is simply shares in the companies that I've built. Um r- really almost entirely just Tesla and SpaceX. Um you know Neuralink and Boring Company too. Um but uh it's it's not like I've got uh you know some vast amount of cash. I I I literally the wh- when they when say Bloomberg or Fortune or whatever or Forbes, they they say Elon has whatever a a trillion dollars, which I I think I have less than that now, but it's not that I have a trillion actual dollars. It's that my percentage ownership in in SpaceX and Tesla because those companies uh make so much stuff and and they build so much and and provide you know very useful services, cars and you know Starlink internet and to so many people that the that the companies are wealth are are are worth a lot. Um and I I created those companies and uh haven't sold a lot of shares. So so as those companies do more and more useful things, uh my a sort of my my my my wealth will increase as a function of the useful things that SpaceX and Tesla do.
+
+**Tim Pool:**
+I completely agree.
+
+**Elon Musk:**
+Yeah yeah I mean it's just a statement of fact, you know.
+
+**Tim Pool:**
+My my concern is that uh this sentiment exists and politically people have gone after you because I I look, I think some of these people I don't want to be overly political, but a lot of them are just lying because
+
+**Elon Musk:**
+Yeah, they they they know the truth and they just they're just doing it for uh political like you know basically sound bites.
+
+**Tim Pool:**
+Elizabeth I want to avoid calling any of these people out specifically. Should I just say Elizabeth Warren
+
+**Elon Musk:**
+Pocahontas.
+
+**Tim Pool:**
+Pocahontas says wealth tax and we want to do it. And I guarantee you she understands the math doesn't work.
+
+**Elon Musk:**
+Senator Karen.
+
+**Tim Pool:**
+Yeah. Yeah. The the wealth tax math
+
+**Elon Musk:**
+to a manager. [laughter]
+
+**Tim Pool:**
+The the the wealth tax tax math does not make sense. It doesn't work.
+
+**Elon Musk:**
+Yeah yeah. I mean it like essentially moving moving capital allocation from the private sector to the public sector just results in a much worse economy. It just like by by degrees the closer you get to communism the the the shittier things get. Um and it's like it's like you know like you know it's it's it's it's not just that communism had had bread lines, they also had bad shoes.
+
+**Tim Pool:**
+Yeah. They had uh wafer cakes.
+
+**Elon Musk:**
+What [laughter] They had bad bad shoes.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+Like do the kids here just tell the kids today you you have to line up for shoes. They're ugly and they're not your size.
+
+**Tim Pool:**
+Mhm.
+
+**Elon Musk:**
+And if you're lucky if if you get some.
+
+**Tim Pool:**
+But let's let's add these two things.
+
+**Elon Musk:**
+want that? I'm like hell no.
+
+**Tim Pool:**
+Let's we'll we'll we'll add the the what you previously said about the scarcity of the human interaction.
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+Let's say we eliminate the need for human labor, time, and we find some kind of universal basic income allocation of resources. If people value the human interaction, you're going to have a culture by people like her who say I want attention. I want to create something of of cultural value. So I'm going to attack wrongly someone based on something that makes no sense. I fear that you get ideology and political instability, cultural instability. I I I you know, I'm I I don't want to be pessimistic, but I think uh uh we are wealthy. We do have abundance. And one of the results of that is a lot of angry people who are ideologically motivated as a replacement for purpose. Like they have no purpose anymore. So they're like I'm going to I'm going to go online and I'm going to complain all day about wealthy people.
+
+**Elon Musk:**
+Well, ironically, a lot of the people that complain about wealthy people are themselves uh wealthy people, especially if they they grew up like in wealthy households. Um I think actually it's relatively rare to find someone who who actually grew up poor who complains about wealth. It's it's it's it's it's like ironic of course.
+
+**Tim Pool:**
+up poor.
+
+**Elon Musk:**
+Yeah. Yeah. Like it's it's
+
+**Tim Pool:**
+Like
+
+**Elon Musk:**
+You you know, like but but it it I mean, like Karl Marx would you know, was was up up a middle class income. Like his dad gave him he was like but trust fund kid basically. That that's where Karl Marx was. Um he never really had he never had to get a a real job. His dad just gave gave him money. By the Karl Marx's dad was cool. [laughter] He he kept writing these like letters to to to Karl saying, you know, telling him he was like basically full of and and and and was being crazy. Um and uh yeah, but but it it tends to be like basically communism is pushed by better better trust fund kids. That that's who push communism.
+
+**Tim Pool:**
+Uh everybody in their mom knows who knows me. I was at Occupy Wall Street. And the organizers were trust fund kids. And uh I will I will be nice and say they uh improperly took from the coffers. I'll be careful on how I describe what they did. Uh and they said because I'm right. You know, they said well, I'm more effective this way if I take these resources instead of giving them to the people. And it resulted in people who are sleeping in tents, were in squalor, and they had no access to any stuff. And I I I a really funny uh microcosm of communism and socialism. The the trust fund kids who didn't work thought they were entitled to take everything because they were smarter and better than everyone else. And the people who were actually occupying and sleeping there couldn't get what they needed or what they wanted because they didn't control the resources. I I I I feel like there is an element of human human nature in that that should we get to the point where AI automates everything that dominates the human mind.
+
+**Elon Musk:**
+Yeah yeah. [clears throat] So like there's an argument that in the absence of super intelligence and robots we're totally screwed. Um the I mean that that argument line argument would go it's that that you've got you've got population uh collapsed due to low birth rate. I mean the United States has been below replacement uh birth rate since roughly 71. I think it like briefly touched above replacement for like a split second but it basically um domestic population in the US has been declining in terms of babies born domestically has has been below replacement for like 55 years. Um and and and the same is true in in basically in any country that that achieves a certain level of prosperity. So the the it's maybe somewhat counterintuitive to to most people that the wealthier a country gets the lower the birth rate. Um, and this is not just true in modern day it's it's; it was true with the ancient Greeks, the Romans, uh, Babylonians. Every society that that, like, you look throughout history and, any society that, um, achieved a sustained period of prosperity with, with no serious external threat uh, experienced a low birth rate.
+
+**Tim Pool:**
+But why is that?
+
+**Elon Musk:**
+Uh
+
+**Tim Pool:**
+Or what do you think?
+
+**Elon Musk:**
+Yeah the essentially essentially the the uh opportunities uh for hedonism increase like like basically we're having fun. Um and and and if there's no external threat uh like like so that's why I try to stated carefully. It's like you have to have sustained prosperity for for a long time, several generations, um and then uh and but but and also have no external threat. Um so like Rome, for example, had very high birth rate uh during the wars with Carthage, but was but but several generations after the wars with Carthage, they had uh severe birth rate issues. Like the the birth rate dropped dropped dramatically cuz there was no there was no threat.
+
+**Tim Pool:**
+But is that is that is that like a government or cultural It's something people are are are are
+
+**Elon Musk:**
+It's it's happened for as far as I can tell for every civilization.
+
+**Tim Pool:**
+I I just mean like the people the people of the country make a like a conscious decision like, hey guys, we better have a bunch of babies right now.
+
+**Elon Musk:**
+It's it's you you you you can arguably try to make a conscious decision, but most for most people it's it's not a conscious decision. Um the it's it's just like the opening lines of Idiocracy.
+
+**Tim Pool:**
+I I kind of Yeah.
+
+**Elon Musk:**
+You know.
+
+**Tim Pool:**
+I I kind of feel like again with the uh the singularity, the billion humanoid robots population just goes like the population uh the the the their the the birth rate is going to feel like I think what is what is like what is Gen Z at like 0.7? It's like really low.
+
+**Elon Musk:**
+an insanely low number. I I think
+
+**Tim Pool:**
+they're relatively young still, but [laughter]
+
+**Elon Musk:**
+Yeah. Yeah. The the birth rate among teenagers is tiny. Um so uh yeah in the old days people would have had kids as as teenagers. That would have been normal.
+
+**Tim Pool:**
+Here here You you you a fan of Star Trek at all?
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+I I love this line I hear from a lot of these like my more liberal lefty friends. They say it proves communism works cuz it's like a communist future and I'm like it's not. They're wrong. It's like a post-liberal post-scarcity future.
+
+**Elon Musk:**
+Post-scarcity, yeah.
+
+**Tim Pool:**
+Jean-Luc Picard owned a vineyard. It's not communist. He owned land. So the so so the issue that I see one of one of the one of the conundrums is I imagine a future where a human's time is worth it doesn't make sense to pay them for their time. And so you've got uh a young Gen Z kid who uh he wants to start a family, but he has no means to generate value for property. So one thing that will always be scarce is land. There's a finite amount of it. We can go to Mars.
+
+**Elon Musk:**
+Well, actually, I would say land land is is may seem scarce, but but it it won't be if you've got um transport. If if you if you have like [clears throat] advanced transport, um the I mean America is basically empty.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+Um so um you you can fit all of the humans on Earth in the in the city of New York on one floor.
+
+**Tim Pool:**
+But you you
+
+**Elon Musk:**
+All 8 billion.
+
+**Tim Pool:**
+But uh I don't know the exact number, but do you do you know the percentage of America that is farmland that is required for the production of food? Like
+
+**Elon Musk:**
+You can greatly improve the productivity of farmland.
+
+**Tim Pool:**
+vertical farming or Yeah, yeah. Um but I mean just if you just say like if you take a a flight from LA to New York and say your job is to drop a drop a ball on the head of someone along the way. And you have to you look out the window and and your goal is to try to hit someone on the head with a ball. You will fail.
+
+**Elon Musk:**
+I suppose You will fail. And And And And I mean there are vast stretches of of the country where there's just no one.
+
+**Tim Pool:**
+Yeah. But but I there there's a there's a way I describe the the problem of overpopulation. It's it's it is it's the centralization of population in one area that is the problem, not the amount of people on the planet. At least in my opinion. I don't And the way I describe it is like
+
+**Elon Musk:**
+easily handle 10 times the current population.
+
+**Tim Pool:**
+I agree. I hear a lot of people say like over overpopulated, and I'm like, no, you're too densely living in New York City where you
+
+**Elon Musk:**
+mean New York is an extremely rare like like you know I don't know probably a of a percent of of the surface area of Earth is the density of New York.
+
+**Tim Pool:**
+I I I agree. I think what happens is people who live there see the extreme density and say we're overpopulated, not realizing how empty everything else is.
+
+**Elon Musk:**
+I mean you can literally drive out of New York half an hour and you're you're in like Jersey or whatever and it's farmland and stuff.
+
+**Tim Pool:**
+So but like what we're seeing in Japan, all the young people are leaving and
+
+**Elon Musk:**
+Japan's population is contracting at a crazy rate.
+
+**Tim Pool:**
+Oh yeah.
+
+**Elon Musk:**
+They're like they're I mean there are ghost villages throughout Japan with no no one in them.
+
+**Tim Pool:**
+They call them akiya. Abandoned homes.
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+The young people are all leaving and they're centralizing in Tokyo
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+because they want to be near each other.
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+And so this is this is one of the concerns I have. Maybe it's corrected by advanced travel, high-speed rail or some kind of maybe it's cheaper. I I I think one of the problems too with like trying to think of the future is I'm envisioning a future based on modern technology. We We haven't These solutions will be invented perhaps. But right now my my thoughts are because we're advancing so quickly in the singularity, we're coming to a point where human labor is I'm just going to be completely straight up. Grokbot has automated a lot of the jobs at my company.
+
+**Elon Musk:**
+Okay. [laughter] At least guys are still here.
+
+**Tim Pool:**
+Indeed. But this is this has me worried because I'm like
+
+**Elon Musk:**
+Okay.
+
+**Tim Pool:**
+what do I do when you know I have employees who just sit in a chair looking at Grokbot do the work? We're not at the point where we have the high-speed transporting
+
+**Elon Musk:**
+I I guess you know there's a lot of sort of doom and gloom. So let me paint a more optimistic future that that and you can just say like look there's a certain probability of of a of a great future, an okay future, and a bad future. Now I think the most likely outcome is universal high income. And an an age of prosperity beyond what what people can even imagine today. But now [snorts] now let's like figure out okay sure but what what's the what's the path to get there that's the the best path that that where you don't feel terrible along the way or not too terrible along the way. Well, so you could take something like Grokbot or physical humanoid robots and and say okay now with with with Grokbot you know one person can can start a company. So Uh everyone everyone can start a company Uh provided it's it's it's doing digital work. Um
+
+**Tim Pool:**
+But how it
+
+**Elon Musk:**
+So so it's like you know or or take um take autonomous vehicles as an example. Like let's say you're an Uber driver, okay? What what what would you prefer that you're always driving the car or that you or that you run a fleet and you own a fleet of autonomous vehicles? Like you own 20 vehicles and they're driving for you 24/7. And and you're making way more money. And and and it doesn't have to you you behind the wheel. Isn't that much better than being an Uber driver? I'd say much better.
+
+**Tim Pool:**
+I agree.
+
+**Elon Musk:**
+And we and we're going to make that happen in Tesla.
+
+**Tim Pool:**
+But my so so
+
+**Elon Musk:**
+Which is cool I think.
+
+**Tim Pool:**
+I I absolutely agree. I I am so excited for the idea of all cars being autonomous because it means no traffic ever again.
+
+**Elon Musk:**
+Um I I hate [laughter] Okay.
+
+**Tim Pool:**
+Can we have robotic you know
+
+**Elon Musk:**
+Well I know I I hate to be the the bad news is traffic will get much worse with autonomous vehicles. Um because the pain of driving is one of the things that inhibits people from getting on the road. So especially in LA like like high density like like like in LA you have to think about like how much psychic trauma are you willing to deal with? Uh like if you've got to get to if you if you got to get from like you know um I I don't know like the the airport or or you know uh Santa Monica to Pasadena uh during rush hour. It's like that's like some serious like psychic trauma you're going to go through. You like but 3 hours later of of pain you finally get there. But the but so the thing about why traffic can be worse with autonomous vehicles. Um the reason is because we the the two take away the pain.
+
+**Tim Pool:**
+Mhm.
+
+**Elon Musk:**
+Um so if you can just sit in the side of a cab you know like got a great great screen and you you can watch movies, play video games, do productivity stuff. Um go to you can take a nap
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+and wake up at your destination. Now you've taken away the the the pain of driving which means that that means there's going to be a lot more driving. Now now at at the risk of you know selling both the you know the the disease and the cure. [laughter] Which which just seems to be actually you know, un- unironically, that is happening with with with super intelligence which like super intelligence can can like crack all of these like you know, these these software systems which in turn can can only be fixed with super intelligence.
+
+**Tim Pool:**
+Right. [laughter]
+
+**Elon Musk:**
+It's like wait a second. It's like a situation like you smelled the delta, you know.
+
+**Tim Pool:**
+If the cars can all communicate with each other
+
+**Elon Musk:**
+It's like hey, I've got an idea. Let's make the disease and the vaccine. Jackpot. So uh
+
+**Tim Pool:**
+But but but if the cars can all talk to each [laughter] other if they can all communicate, can they stop and start simultaneously and
+
+**Elon Musk:**
+Yes, down the road when everything's autonomous, things will move move fast. But you have you have an intermediate period which is kind of like when you had cars and horses and it's like sure if there's even if there's only like six horses on the highway, you know, it's still you know, okay, we're we're moving at horse speed here, you know.
+
+**Tim Pool:**
+what I mean like once every car is autonomous and communicates with each other
+
+**Elon Musk:**
+it will go very fast. I agree. But but there's an intermediate period of many years, probably a decade or more before where you've got a lot still have a lot of manually driven cars on the road and and and during that period of time unfortunately traffic will get much worse because you take away the pain of driving. Now the idea of a solution to that which is tunnels the Boring Company. So I said Yes, I I really have thought [laughter] I I mean I've thought ahead. Yes, I thought ahead for a long time.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+So yeah.
+
+**Tim Pool:**
+Oh, I I always tell my friends like when you look at the companies that you're building, it's very clear there's a five-year plan behind all of it and like my buddies like why did Elon start building tunnels? And I was like have you not considered it? You know, like these things all connect to each other.
+
+**Elon Musk:**
+Yeah. Autonomous autonomous cars take away the pain of driving which will massively massively increase traffic and and and everything will be gridlocked. But if you do tunnels, you can you can now go 3D with the roads. So the fundamental problem, the reason you have uh traffic in the first place is that you've got uh you know skyscrapers, like apartment buildings, and office buildings that are 3D. You can have like a you know 100 story uh office building um at or you know 50 story apartment building and you got a road that is one story. And everyone wants to go in and out of those buildings at the same time. This is designed to have traffic. How would you How can you you can't have a 3D uh you know you know work and living situation and and a you know uh a 2D road system. Uh but with tunnels you can go 3D. So you can now do as many levels of tunnel as you want. So if you can go like in theory like 20 30 levels deep um until the traffic is gone.
+
+**Tim Pool:**
+And then it just like a light system directs you to which you know you're going to Well so so let's say uh every car is autonomous.
+
+**Elon Musk:**
+The the like the key to the tunnels is think of them in 3D um and uh you can arbitrarily arbitrarily relieve any amount of traffic if you go 3D.
+
+**Tim Pool:**
+Let's let let's say we get to the point in the future where every car is autonomous. Do you do you imagine there's going to be like a million fleets of cars of on on average size where like John Smith owns 20 cars that are currently on the road things like things like this like like every car will be owned in some capacity by
+
+**Elon Musk:**
+Well yeah so I guess I I should finish the story um of what what what is the what is the path to super intelligence automation that that is um like a a fairly happy path maybe potentially a very happy path. Um, and and that's why, why I'm saying, like, the, uh, the, the if, if, um, uh, you have things like, like, like Grok bot or or Optimus robots, um, the it means that, you know, any anyone can be CEO of a company of and and have a large number of bots, um, and they don't need a lot of capital, uh, to do so. Um and and and then with with autonomous cars you can manage instead of being an Uber driver and having to manage a a fleet of cars you can now you can now own a fleet of cars and they and and 20 cars can be working for you. You're you're doing much better financially um and and and you and you you have your time your time is free.
+
+**Tim Pool:**
+Where does the average person get the buying power to buy from you?
+
+**Elon Musk:**
+You just rent them.
+
+**Tim Pool:**
+Rent?
+
+**Elon Musk:**
+Uh just like lease them.
+
+**Tim Pool:**
+But I mean like let's
+
+**Elon Musk:**
+As long as as long as the revenue you make from leasing is greater than uh you know the lease cost uh you don't need capital.
+
+**Tim Pool:**
+So here here's the challenge right now in the media space uh all creative platforms are being flooded by good AI content
+
+**Elon Musk:**
+Yes.
+
+**Tim Pool:**
+not slop. Uh I can't compete with that.
+
+**Elon Musk:**
+Yeah slop I yeah slop slopcore is anything but slopcore. It's amazing. The the music videos are incredible.
+
+**Tim Pool:**
+Indeed.
+
+**Elon Musk:**
+Have you seen White Pill?
+
+**Tim Pool:**
+Uh I think so. Was that the woman
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+Yeah yeah of course. Uh
+
+**Elon Musk:**
+It's like red pill blue blue pill I'm the white pill. It's and and it's it's it's actually this white pill you. Like you you watch the video I'm like wow this is great.
+
+**Tim Pool:**
+Well so so here here [laughter] here here's where
+
+**Elon Musk:**
+What was them?
+
+**Tim Pool:**
+We're we're a media company and I'm look here's here's here here's how YouTube works. It's there's a recommendation algorithm and this is true for X as well.
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+I produce uh I I think I record more than any other person in the space. I do between 6 and 7 hours a day which I think the previous
+
+**Elon Musk:**
+of recording.
+
+**Tim Pool:**
+Yeah. It's a
+
+**Elon Musk:**
+How do you find enough material?
+
+**Tim Pool:**
+Uh I can talk. Just
+
+**Elon Musk:**
+It's just like events and stuff or
+
+**Tim Pool:**
+I'm always reading everything uh and then you know with Tim Cast IRL it's a conversation between a group of people so it's easy to
+
+**Elon Musk:**
+Okay.
+
+**Tim Pool:**
+But so
+
+**Elon Musk:**
+You just talk about the day's events or something or whatever.
+
+**Tim Pool:**
+You we pull up the day the day's news. Um the so here here here's the story of how I got started and succeeded. I'm not the smartest guy in the room. I'm not uh
+
+**Elon Musk:**
+Sometimes you might be.
+
+**Tim Pool:**
+It's true.
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+But there's podcasters way bigger than me that do a lot less work.
+
+**Elon Musk:**
+Okay.
+
+**Tim Pool:**
+I started producing about 5 to 6 20 to 30 minute videos every day.
+
+**Elon Musk:**
+Okay.
+
+**Tim Pool:**
+So what happens is at the time in 2018 there's a woman and she produces one per week. YouTube then says let's show her one video to as many people as possible. Then I add six every day. So now there's 36 of me to one of her which means more often than not people are clicking me whether they whether whether they like me more or not which then trains YouTube to to showing me to them more often.
+
+**Elon Musk:**
+Well I'm
+
+**Tim Pool:**
+not sure that like like if if somebody put actual junk of six hours of junk on a day, I don't think it's going to get a lot of views.
+
+**Elon Musk:**
+But it's not junk.
+
+**Tim Pool:**
+Well, you're not putting junk out, but I'm saying like I think probably more I think an an accurate way to think about it would be that uh if if somebody does one hour a week, but it's a banger, I think it's going to get a lot of views. Um if if but if if and if you do I don't know, 50 hours a week and and say 10 of those hours are bangers, you're going to get at least 10 times the views. Does that make sense?
+
+**Elon Musk:**
+Well, so so here's what ended up happening. There were there were when when I started putting up 36 videos uh per week every day, no days off, a lot of other people in the space started seeing their viewership decline. They started complaining about it. Conversations started emerging about censorship. Some of these people I knew personally, I said you have to understand if every day I put out six, that's six lottery tickets in the algorithm and you have one one per week. So what what's happening is YouTube is saying this this guy this channel gets more clicks, show it more often, and over a long enough period of time you you disappear from the algorithm. It's happening to us now
+
+**Tim Pool:**
+Okay.
+
+**Elon Musk:**
+because there are a lot of people that are putting out 2,000 3,000
+
+**Tim Pool:**
+The attention economy is is very competitive and AI super super intelligence is going to be very good at uh succeeding in the attention economy.
+
+**Elon Musk:**
+It's already becoming increasingly difficult for us to compete with two-hour historical documentaries that are interesting and good. And uh you have the natural competition in the space,
+
+**Tim Pool:**
+Yes.
+
+**Elon Musk:**
+but then you have the fact that it's now literally anybody can edit a mini documentary using AI. You can just literally upload your voice over.
+
+**Tim Pool:**
+for you that maybe would be a good uh way to combat AI is is uh sell tickets to a to to to Tim Cast IRL.
+
+**Elon Musk:**
+We've done that.
+
+**Tim Pool:**
+Okay.
+
+**Elon Musk:**
+We can't make anywhere near as much money to sustain the operation. You if you get like let's say we get half a million
+
+**Tim Pool:**
+do you think you can make more than 10? Uh okay go ahead.
+
+**Elon Musk:**
+You're right. I'm not good enough.
+
+**Tim Pool:**
+Uh well, you got to have you tried interacting with how much interaction audience interaction do you do?
+
+**Elon Musk:**
+Uh it's a quarter of uh every show with a little bit in between if it is a
+
+**Tim Pool:**
+So you're you're
+
+**Elon Musk:**
+interacting with the audience and it's cuz I think that's that's what like I said like it's the the the the human interaction and just the human experience is always going to have value and and and and my prediction is it it's going to actually have much more value than uh than than super intelligence even if super intelligence stuff is extremely compelling cuz people people want to see people.
+
+**Tim Pool:**
+I I I I do extend but but here the issue that I see with it is like I call it like the McDonald's problem, right? Are people happy with the quality of the food they get at McDonald's? No, but they will get it anyway. It's cheap, it's fast, you know what you're going to get.
+
+**Elon Musk:**
+Guys, we should order some McDonald's. [laughter]
+
+**Tim Pool:**
+I mean you know what you're getting.
+
+**Elon Musk:**
+You know, I think they've improved their quality cuz they, they, they, they competition got like, like, like, I could, you know, like McDonald's, like I think the quality dived. And then they got like their ass kicked somewhat by, you know In N, Out and and and a bunch of others, and then they, they put some effort into improving their quality. I think it's actually gone up in recent years.
+
+**Tim Pool:**
+That's that's that that is true. Uh they they there there was a big story about how they had to
+
+**Elon Musk:**
+What do you guys want for dinner?
+
+**Tim Pool:**
+Shift backwards. I mean I love Taco Bell. I know what it is.
+
+**Elon Musk:**
+I love Taco Bell. I think I think Taco Bell's got the the best uh breakfast food of any fast Yeah.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+I've not had it.
+
+**Tim Pool:**
+Uh it's it's the I forget what's it called? It's like where where they like grill you you like get get like a steak and egg [laughter] uh thing and and you you grill it and you have the hot sauce. Oh that stuff is like crack, man. I I I just stop eating it. It was making me fat.
+
+**Elon Musk:**
+Oh dude, me too. Yeah. [laughter]
+
+**Tim Pool:**
+Well but it it's it's actually really good. It's it's a breakfast Crunch Wrap. [laughter] Best fast food
+
+**Elon Musk:**
+You're not going to sell Taco Bell, man.
+
+**Tim Pool:**
+Taco Bell ads here.
+
+**Elon Musk:**
+I know I love it.
+
+**Tim Pool:**
+Um I should get like a you know whatever at all. Throw me throw me a give me some free tacos or something, you know.
+
+**Elon Musk:**
+Everybody in my company knows when uh [laughter]
+
+**Tim Pool:**
+I endorse Taco Bell's Crunch Wrap.
+
+**Elon Musk:**
+Everybody everybody everybody in my company knows when my wife is like they they they know my wife is busy or something cuz I order Taco Bell for everybody.
+
+**Tim Pool:**
+Yeah yeah.
+
+**Elon Musk:**
+They're like oh you know Tim's wife must be you know running errands or something today cuz
+
+**Tim Pool:**
+Not underrated, I agree.
+
+**Elon Musk:**
+But so, so here, here's the concern that I have as with my company. Uh, I think that people will always choose the junk food option and uh
+
+**Tim Pool:**
+I don't think I think like if people overstate the the the nature of of of food junk food being junk, you know. Like like take a Nobody is still be a a McDonald's salesman here. Um, but like like let's let's say you have a burger and the burger's got like lettuce, tomato, onion, uh sesame seed bun, and and and a beef patty. Oh man.
+
+**Elon Musk:**
+Secret sauce.
+
+**Tim Pool:**
+hungry. Yeah, leave them out in the sun. [laughter] And the secret sauce.
+
+**Elon Musk:**
+I guess what I mean is
+
+**Tim Pool:**
+But I mean it's it's it's actually kind of like you've got a basically a salad. You you got you got everything. You got you you you know, you've got like you know, lettuce, tomato, onion, and uh you know, the bun and the whatever, the meat. And it's it like it's actually not that far from a balanced meal actually. Um
+
+**Elon Musk:**
+I I don't disagree, but I but I think when it comes to consumption of information, people are going to uh we know that anger gets more shares than any other emotion. So people
+
+**Tim Pool:**
+Really?
+
+**Elon Musk:**
+It does, yes. Uh
+
+**Tim Pool:**
+Well, I mean should we should we take this in a more angry direction or something?
+
+**Elon Musk:**
+So [laughter] if if if
+
+**Tim Pool:**
+want to lack for views for
+
+**Elon Musk:**
+If I sat here yelling at you
+
+**Tim Pool:**
+angry, you know.
+
+**Elon Musk:**
+if I said things like you're you're stealing from people and you're exploiting people
+
+**Tim Pool:**
+Damn you, Tim.
+
+**Elon Musk:**
+Is right. [laughter] The the clips would go viral. They'd be like you tell him. Even though it's like not real.
+
+**Tim Pool:**
+Okay.
+
+**Elon Musk:**
+Uh so this is, you know, cuz I I I I used to work for uh
+
+**Tim Pool:**
+Like Rage Bait.
+
+**Elon Musk:**
+Absolutely.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+So I had I had I I was sitting down with the marketing executive. This is 10 years ago. And he explained that uh the best way to get views is to piss off moms. Because women women share more than men and anger results in the most amount of shares.
+
+**Tim Pool:**
+with my friends. I'm constantly like like my my sort of group chats with my my buddies are all like memes and
+
+**Elon Musk:**
+Yeah, that's Yeah.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+Well, for [laughter] for
+
+**Tim Pool:**
+It's non-stop.
+
+**Elon Musk:**
+For a media company though, they said how do we piss off middle-aged women?
+
+**Tim Pool:**
+Okay.
+
+**Elon Musk:**
+And so they end up making Orange Man Bad, you know, and they they make a bunch of injustice videos. And I think this is a component of why it's like uh there's a group of people oppressing you content. That that that's my concern [laughter] is that.
+
+**Tim Pool:**
+Help, help, I'm being oppressed.
+
+**Elon Musk:**
+I'm not going to but it is.
+
+**Tim Pool:**
+Yeah, do you know Monty Python?
+
+**Elon Musk:**
+Of course.
+
+**Tim Pool:**
+Yeah, it's amazing. I love it.
+
+**Elon Musk:**
+when he explains distributing swords is no basis for a system of governance.
+
+**Tim Pool:**
+How are you governed? We're governed by a anarcho-syndicalist commune that meets every four weeks except on alternate Saturdays and then we meet every two weeks. I was like, shut up. [laughter] I don't want to hear it. It's so boring. And then and then he like taps me on the shoulder says, see he's oppressing me. See the violence inherent in the system?
+
+**Elon Musk:**
+But isn't it funny how old that was and it represents what we see today?
+
+**Tim Pool:**
+Yeah, yeah, yeah. Um at this point I'm like social science think like basically some fossilized democratic ceremony with women distributing swords might actually be a good form of governance. [laughter]
+
+**Elon Musk:**
+To be honest.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+Well, I mean you have a lot of people. [laughter] Like the ideology ideological split because of the choice of content is to this point where you have people now young Gen Z saying they want monarchy. Not even young Gen Z. You got people on the right who want monarchy.
+
+**Tim Pool:**
+to look better all the time.
+
+**Elon Musk:**
+Do you really think so?
+
+**Tim Pool:**
+Let's just say I I'm I'm less convinced of that that that I I'm still my bias is still towards democracy but but
+
+**Elon Musk:**
+Not me.
+
+**Tim Pool:**
+over time I'm I'm like I don't know, you know. Maybe monarchy's actually underrated.
+
+**Elon Musk:**
+I don't know. I I I I I hear what you're saying there.
+
+**Tim Pool:**
+the monarch I suppose, you know.
+
+**Elon Musk:**
+Exactly. Exactly. You you you get a you get a philosopher king who is wise and fair and everybody's happy, you know what I mean?
+
+**Tim Pool:**
+Yeah. if you had a really super confident king it would be awesome. Right, that's that would be the best system.
+
+**Elon Musk:**
+Yeah. I'm I'm not a fan of democracy and and I think most people don't know what democracy is when they defend it.
+
+**Tim Pool:**
+Right, like like we we have like a partial democracy. It's not like a a full like a proper democracy. Um and this I I don't think that I think they they're pretty far from democracies in in in Europe. I mean basically like like like modern most modern advanced so-called democracies are um I think some degree an illusion. Like it's they're actually bureaucracies, not democracies.
+
+**Elon Musk:**
+I agree. I I think that's what we have.
+
+**Tim Pool:**
+Yeah. Yeah, it's it's rule of the the bureaucracy as opposed to like um you know like the the federal bureaucracy is is is like massive. Um and when there's an election, there's like a thin veneer of political um you know senators, congressmen, whatever and uh and and like political appointees, but the the vast federal bureaucracy is remains largely unchanged.
+
+**Elon Musk:**
+The deep state as it were. It's the the permanent government as opposed to
+
+**Tim Pool:**
+giant bureaucracy. Yeah. Um
+
+**Elon Musk:**
+Do you I mean I I was a big fan of the uh of DOGE.
+
+**Tim Pool:**
+Exactly.
+
+**Elon Musk:**
+Did you do you got do you feel like you succeeded?
+
+**Tim Pool:**
+I I think we made some um I think we yeah overall we we we did I think net net good. Obviously some people will disagree with that. Um but our goal is just to um go in there and identify uh areas where there's like the fraud or or waste um and stop spending taxpayer money on that. That's that's really that that was just that that was the goal of DOGE. Now now some of the stuff we did was was like so obvious and basic um but I think it's it's probably so saving the taxpayer 100 or 200 billion dollars a year. Um like um like one one you know I think again these these things sound sound so simple, but um the um [clears throat] for the for the the the main payments payments accounts master there's there's there's a computer called PAM. Um I think I think it's called I think it stands for payment accounts master or something like that. Uh there there are like we last like we count I think like 14 or 15 what I call magic money computers. They they they just issue money um kind of open loop. And the biggest one is PAM. And um the when it was issuing payments, the uh congressional appropriation code was optional and the comment code the the explanation uh field was was optional. So there were just vast numbers of payments going through that had no con- congressional payment code associated with them and no explanation.
+
+**Elon Musk:**
+Could you imagine being like a a Northern Virginia bureaucrat getting a couple hundred thousand a year for no reason and then they find out Elon Musk took their money away?
+
+**Tim Pool:**
+Well, there were a lot of people just just getting money. And and in fact, if if if the contract administrator or or or whoever was responsible for turning the money on if if it's a recurring payment if if they changed jobs, retired, you know, died, or whatever, um, the money would just keep flowing. Like just like leaving the the tap running. If you leave the house and just leave the tap running.
+
+**Elon Musk:**
+And then other people don't know what it is, so they just ignore it.
+
+**Tim Pool:**
+I I don't know how you would turn the money off.
+
+**Elon Musk:**
+Wow.
+
+**Tim Pool:**
+Uh like this happened to a a friend of mine where like he he had he built some like Section 8 housing and they sold it and and the government kept sending him money and and he's like he was tried for a year to get the government to stop sending him money. Is and you're showing me all the emails back and forth. They don't know how to turn it off.
+
+**Elon Musk:**
+Wow.
+
+**Tim Pool:**
+Now so that what what one of the things we did was uh we made the congressional appropriation code and the comment field mandatory. So now you can't have no appropriation code and no explanation. Doesn't mean that like you can actually have the wrong professional
+
+**Elon Musk:**
+Right.
+
+**Tim Pool:**
+You you're going to have it be wrong, but it just can't be empty. Uh that that that change took took a few months, but but I think that change alone my my guess is you know, saved a hundred or two hundred billion dollars a year.
+
+**Elon Musk:**
+Why were they trying to stop you from doing that?
+
+**Tim Pool:**
+Well, you know, people who are receiving uh waste and fraud wish to continue receiving it. Um and they get very upset if you if you stop sending them free money. Um and and and they don't they don't then go on TV and say, hey, I was committing fraud and doing something or doing something completely wasteful that in no way benefited the taxpayer. Uh they're going to going to come up with the most uh like the saddest story imaginable. You know, so they'll they'll say like, well, you know, Elon Musk cut off uh money for for for food for kids in Africa. Which they've they've said many times. And I'm like uh that is completely false. Um the at at at Doge our our requirement was simply we we we wish to be uh put in touch with the recipients of the funds um and and to have some information about the end recipients. Um now you could send us fake stuff. Uh you just have to send us something at all. Um but but what what what we weren't going to do is just is wire a whole bunch of money to an accounting firm in DC.
+
+**Elon Musk:**
+And that's what's That's I I mean it's still largely happening now, isn't it?
+
+**Tim Pool:**
+Yes. But we did stop at least some of it.
+
+**Elon Musk:**
+I know. I that that's why I'm like I I think
+
+**Tim Pool:**
+I just want to be clear like the standard for sending money out was not a high standard. It was literally please give us the contact information of the end recipients in Africa or anywhere else so we can call them. Uh that's now they they could have easily just if they just put a little effort into the fraud, they could have easily gotten some Nigerian scammer or whatever to say yeah I'm in Africa I'm you know just just pretend you're just you're a star starving kid. Find some skinny kid and you know take a picture of him type of thing. That that's all it would have taken. Basically just the the amount of effort that would have been required to get the Doge to release the money was tiny and easy. Um they weren't even willing to do that.
+
+**Elon Musk:**
+Well the scary thing is that waste fraud and abuse that's being sent out in the US, those people that are getting it and don't want it turned off can allocate it towards political causes to stop you from doing it.
+
+**Tim Pool:**
+Yes. I mean um you have like the quality leering center of Minnesota,
+
+**Elon Musk:**
+Right.
+
+**Tim Pool:**
+you know with no kids and they literally could not spell learning on the sign on the outside of the building.
+
+**Elon Musk:**
+It's perfect irony. It it it's like a fire truck on fire. A leering center spelled wrong.
+
+**Tim Pool:**
+Yeah. Like this is like truth is stranger than fiction.
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+Um quality leering center. [laughter]
+
+**Elon Musk:**
+Extra irony. You know. But that what what was
+
+**Tim Pool:**
+what was the that was that was
+
+**Elon Musk:**
+What a delayering set. I'm like Wow.
+
+**Tim Pool:**
+You know, this is one of the funny things cuz like my concern with the AI stuff is that when when there's a large portion of people getting free money
+
+**Elon Musk:**
+Yes.
+
+**Tim Pool:**
+and there's a large portion of people working, there's going to be a lot of anger. But then I But it's actually happening now and there's a lot of anger, but also not a lot of action like direct daily action. There's political action, there's complaints. But these fraudsters like quality leering
+
+**Elon Musk:**
+quality quality leering
+
+**Tim Pool:**
+leering got exposed. But now we're hearing they've got it in Washington and Ohio and California.
+
+**Elon Musk:**
+it's all over the country. California is the worst by far.
+
+**Tim Pool:**
+What percentage of our economy do you think is fraudulent government expenditures?
+
+**Elon Musk:**
+Well, if you say like uh waste and fraud like like waste meaning just money is spent but not no good comes of it. Um uh fraud being like not only does no good come of it, somebody is enriching themselves.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+Um my guess is that's at least one or two trillion.
+
+**Tim Pool:**
+That's that's like 20 was that 20% or what?
+
+**Elon Musk:**
+Well, the I'm not sure what the federal spending will be. 70 yeah, it's it keeps increasing. It's one trillion would be one say 1/7 two trillion would be two two sevenths. If you say like what's wasteful what what's either wasteful or fraudulent is probably equal to the entire deficit like roughly two trillion.
+
+**Tim Pool:**
+Can we fix it?
+
+**Elon Musk:**
+Uh no. [laughter]
+
+**Tim Pool:**
+Maybe that's like
+
+**Elon Musk:**
+You hoping for a different answer, but I do have a solution. [laughter]
+
+**Tim Pool:**
+There maybe maybe the solution was for one of Mars, we're starting over.
+
+**Elon Musk:**
+Um
+
+**Tim Pool:**
+All right, let's go.
+
+**Elon Musk:**
+Uh, this is why so this is why I think basically, if... if we don't have super intelligence and... and robots, my conclusion was at the end of the day, like, uh, at... at the end of the day the, the reality is, um, even if you deleted all of the fraud and waste, would you have a... a economy in the future in America or Europe. The answer is no.
+
+**Tim Pool:**
+Mm.
+
+**Elon Musk:**
+Because the birth rate has been too low.
+
+**Tim Pool:**
+Right.
+
+**Elon Musk:**
+So, you just, just with senior citizen entitlements, you would go bankrupt even if you eliminated all waste and fraud. So, that that means that the the the only solution to not going bankrupt is super intelligence robots.
+
+**Tim Pool:**
+Maximizing productivity to match the requirements of an aging population, I guess?
+
+**Elon Musk:**
+Yeah. Um I mean, this is a huge problem they have in Japan and and Korea and Hong Kong. Like they're just a little further along, but we'll have the same issue here in America. So, like the like the only the only path basically the only the only solution to the national debt that doesn't involve like total societal collapse and and bankruptcy is super intelligence robots. So, that's that that that's like maybe you know, I'm not exactly sure if that's a white pill or not, but um but that that it is literally the the the only path is super intelligence robots. And I think the most likely outcome, I really do, is is universal high high income where someone in the future will be have more resources than I do.
+
+**Tim Pool:**
+I agree, but I would I would I would describe it a different way, right? So, like a poor you said a poor person today has better healthcare than say someone 100 years ago than like the oil baron.
+
+**Elon Musk:**
+Like we didn't have antibiotics [laughter] 100 years ago. So, like like you know, you you could get like cut on your finger and die.
+
+**Tim Pool:**
+What do you think if what happened if you posted an X right now that people in the United States who make $15,000 a year are high income high income people? Like the average person is going to be like you're insane, they're poor, even though their standard of living is way higher. So, I agree the standard of living is going to increase dramatically due to the low cost of labor.
+
+**Elon Musk:**
+Yes.
+
+**Tim Pool:**
+But I do think that the psyche of many people I I think there's a lot of people who look at you or anybody successful and they think I deserve what they have.
+
+**Elon Musk:**
+Uh yeah. [sighs] I mean, my mind is a storm and it's not always a happy storm. So, like people should really uh I I most people wouldn't want to be me to be honest. Uh, like the stress of, it may seem like they're like they'd want some part of it, but like then it's like oh, also you have like a mountain of responsibilities, like insane stress every day. Uh,
+
+**Tim Pool:**
+I I've got I think 30 employees and we're pulling in here and I'm like no way. Like how does how does he do it? It's it's hard enough and and not just you, but every CEO who's managing 30,000 plus multiple companies, I'm like ain't for me, man. You know, I'll complain on the internet for money.
+
+**Elon Musk:**
+Yeah. Um, I I I honestly think most it's very few people would actually want to be me if they if they knew what that what that actually
+
+**Tim Pool:**
+But these are people who suffer
+
+**Elon Musk:**
+meant.
+
+**Tim Pool:**
+Indeed, but these are people who suffer the misconceptions. Uh, they they see you on TV and they I mean these people genuinely think you don't work.
+
+**Elon Musk:**
+Uh, yeah. I I I work every waking hour pretty much.
+
+**Tim Pool:**
+They so I I I I I think that you know as you mentioned people who who grew up with money they they're the ones critical of wealth.
+
+**Elon Musk:**
+Yes.
+
+**Tim Pool:**
+I think that even when we dramatically increase the standard of living through dramatically reducing the cost of labor, there are going to be people who think the grass is always greener. They're going to they're going to they're they're going to be they're going to have access to food whenever they want almost free of charge, high-speed transport, and they're going to see you in a spaceship and say I deserve that.
+
+**Elon Musk:**
+Well, actually I think anyone will be able to go on a spaceship in the future.
+
+**Tim Pool:**
+But you're going to have the good spaceship.
+
+**Elon Musk:**
+Uh.
+
+**Tim Pool:**
+I mean like you're going to have you're going to have better things than everybody else even when we get to that point.
+
+**Elon Musk:**
+Not no, I think there'll be fewer and fewer there'll be less and less that I have that anyone else cannot have. Um, I mean if you take say uh, phones like I I can't really get a better phone than somebody else.
+
+**Tim Pool:**
+Yeah. Yeah.
+
+**Elon Musk:**
+Um, I can't get a better video game than somebody else. Um, so
+
+**Tim Pool:**
+the
+
+**Elon Musk:**
+you know there's like lots of things that I I can't really do better than better than
+
+**Tim Pool:**
+I I
+
+**Elon Musk:**
+anyone else.
+
+**Tim Pool:**
+Yeah, I I see what you're saying.
+
+**Elon Musk:**
+be more and more.
+
+**Tim Pool:**
+I I think my vision of true AGI after the the singu- like when the singularity is complete, I genuinely think that you'll be able to pull up Grok and say design for me a jetpack. And they'll go and to give you the schematic just
+
+**Elon Musk:**
+and Optimus will make it.
+
+**Tim Pool:**
+Yep. And then it also like
+
+**Elon Musk:**
+Jetpacks are pretty dangerous. I mean, best case scenario you know
+
+**Tim Pool:**
+going to you're going to say I want you to design for me.
+
+**Elon Musk:**
+you go 3D, you know, your probability of death is much higher than if you stay on the ground.
+
+**Tim Pool:**
+Your engine breaks and your car you stop. Your engine breaks in the air and you fall to your death. [laughter]
+
+**Elon Musk:**
+Probability of death with a jetpack is pretty high.
+
+**Tim Pool:**
+But but you know my my vision is once we have like true ASI, it's at that point well beyond us. You can be like I need a car that can get 100 miles to the gallon or you're probably not even using gas at that point.
+
+**Elon Musk:**
+Uh everything all road transport will be electric.
+
+**Tim Pool:**
+Yeah. I I I genuinely think here's another thing that scares me. Actually, I want to I want to walk it back. I'm not scared. I I don't believe in the Terminator scenario and I don't think there's going to be the death of humanity due to misalignment because if the if the artificial intelligence was accurately assessing everything it needs, it needs humans. It needs humans because we're resilient to electromagnetic storms.
+
+**Elon Musk:**
+Yeah, yeah, yeah. You could you could say like we're we're like a backup.
+
+**Tim Pool:**
+Uh it would just need us to operate efficiently and orderly. And so I think the scary thing is the the transition.
+
+**Elon Musk:**
+Yes.
+
+**Tim Pool:**
+But the future so I guess my
+
+**Elon Musk:**
+just start trying to sketch out like like you know a future that's reasonably appealing, you know, um which which is one where somebody can amplify their income greatly by using like Grok bots or using you know owning a bunch of autonomous cars, managing a fleet of autonomous cars or or like let's say you're you're in housing construction and and now you you can get you know 20 Optimus robots to help you build houses. And so instead of having to to sort of you know do with carpentry and plumbing and wiring yourself, it's you're you're you're just managing a team of robots. Not not not your income is like 20 times higher than it would have been before.
+
+**Tim Pool:**
+My my so
+
+**Elon Musk:**
+I think that would be like I'm just trying to sketch out like cuz a lot of times I like ask people like what's the future you want? Um like if you could wave wand and so you can have any future you want, what's the future you want? Um, and think about it carefully. Um, be careful be careful what you be careful what you wish for.
+
+**Tim Pool:**
+a there's a lot of
+
+**Elon Musk:**
+yourself and your friends or that you know that kind of thing. It's it's um what's the best future you can imagine?
+
+**Tim Pool:**
+I don't I mean obviously there's uh having access to healthcare without being scared like getting sick destroying life is miserable.
+
+**Elon Musk:**
+be amazing for that. In fact the only solution.
+
+**Tim Pool:**
+Indeed. And also people need to understand that uh AI access to medical records can find cures for diseases before you come anywhere close to contracting them like genetic or tumors or cancer. It's really amazing, and uh, I was talking to a guy who said they're already doing research on bespoke medication for uh, they take your blood, they run it through the system. The training models can see like, "This guy was healthy, five years later got cancer," and they can find out why. And so that means moving forward they're going to scan you and say, "You're on a track six years from now to develop cancer, take this pill, you're cured," because it gives you the appropriate, you know, recommendations or whatever.
+
+**Elon Musk:**
+There are by the way there are actually uh cancers that you can get cured from with a pill pill today.
+
+**Tim Pool:**
+Oh, yeah.
+
+**Elon Musk:**
+Yeah. Yeah.
+
+**Tim Pool:**
+And then
+
+**Elon Musk:**
+think it'll probably be pretty much everything because
+
+**Tim Pool:**
+you just have you talked with anybody about molecular construction research?
+
+**Elon Musk:**
+Um, well I mean if you're talking about like say synthetic RNAI think I think there's a lot of potential with for that.
+
+**Tim Pool:**
+I was talking to one researcher who said that true ASI is going to it when we map uh molecular construction, DNA, RNA etc. IV therapies to de-age you like the the cure cure for aging uh and all genetic ailments and just there's questions there about how do you have let's let's say we stabilize in 10 years at like 7 billion people but public uh super intelligence cures senescence with an IV therapy. I mean do we just have an immortal population or what
+
+**Elon Musk:**
+Uh, [laughter] not everyone will will choose that.
+
+**Tim Pool:**
+That's true. Yeah, I guess you you'd you'd have like
+
+**Elon Musk:**
+But I mean like if if say like is it possible to to just to cure aging? I I think the answer is definitely.
+
+**Tim Pool:**
+These these are these are these are the things where
+
+**Elon Musk:**
+I do then I ask people when do you want it cured? How soon? And bear in mind if if if there's a widespread cure uh the current power structure stays in place.
+
+**Tim Pool:**
+Yep. This is the
+
+**Elon Musk:**
+So like it now or like it in a year or two? Or three.
+
+**Tim Pool:**
+I I I I don't I What what what happens what what happens when we when we cure aging
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+and uh you can effectively turn someone back to the age of like 28 through
+
+**Elon Musk:**
+Just turn into a baby. That would be pretty funny if you just OD on like anti-aging drugs.
+
+**Tim Pool:**
+Well, I mean the the
+
+**Elon Musk:**
+You just come back and find your buddies like a baby on the floor. It's like damn it bro, you had too much. [laughter] Now we're going to have to give you the antidote and like and like extra age you.
+
+**Tim Pool:**
+Overdosing on the anti-aging. [laughter] But
+
+**Elon Musk:**
+It's like damn I took too much of that rejuvenation serum, you know.
+
+**Tim Pool:**
+But there's a political repercussion to
+
+**Elon Musk:**
+20 instead of one, you know. [laughter] It'd be pretty funny.
+
+**Tim Pool:**
+You we'll have near
+
+**Elon Musk:**
+It's like god damn it I'm 12 years old.
+
+**Tim Pool:**
+Overdosing in it? We're we're going to have [laughter] We're we're
+
+**Elon Musk:**
+Like right now now you can't like buy alcohol or anything or or get a bank account.
+
+**Tim Pool:**
+I think actually I want I want to answer my own question. This is why we have to go to Mars or or beyond because if people are immortal but they also want to have babies sometimes
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+then population growth is
+
+**Elon Musk:**
+Yeah, yeah. Then we just go to other star systems and you know probably have can probably have trillions of people.
+
+**Tim Pool:**
+What's your what's your timeline for uh Mars colonization?
+
+**Elon Musk:**
+Um I I think we'll I think I think it's I don't want to jinx it but I think SpaceX will probably land uh Starship on Mars in within five or six years.
+
+**Tim Pool:**
+I hope so.
+
+**Elon Musk:**
+Not not with not with people initially because we need to make sure the landing system works. Um but for the for the moon um I mean, I'm hopeful we we we do uncrewed landings uh in 2028. But and and and and we've got a decent shot of of doing crude landings in 20 at the end of 28 on the moon. And and then being able to take a shitload of people to the moon. Like anyone who like like I mean, my prediction going back to universal income, and I mean it by use universal income, maybe that's an understatement. Universal epic income.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+That sounds better.
+
+**Tim Pool:**
+I I I think
+
+**Elon Musk:**
+like where anyone can go to the moon or Mars if they if they want to.
+
+**Tim Pool:**
+I think uh
+
+**Elon Musk:**
+that would be cool.
+
+**Tim Pool:**
+I think the companies that you have are doing the most important work uh on the planet at all, period. Um space colonization, I completely agree with you. You make your arguments. I'm like uh make humanity resilient to extinction. Uh electric cars, universal standard. I uh I say this with no with no a disrespect, but you know, a lot of people say your timelines you give are are sometimes like you're off. Like you'll say, oh, it's going to be in 3 years, and then it doesn't happen.
+
+**Elon Musk:**
+Um well, yeah, my rebuttal to that is that I might be late, but I always deliver. Um and uh I've been I've actually been early many times, but the press never reports on when I'm early. They only report on when I'm late.
+
+**Tim Pool:**
+Cuz the cuz the negative sells, you know.
+
+**Elon Musk:**
+The well, the the news is has obviously has a strong negative bias. Um I mean, like the like the like newspapers seem to be basically be trying to answer the question, what's the worst thing that happened on Earth today? Um
+
+**Tim Pool:**
+Yeah. If it bleeds, it leads.
+
+**Elon Musk:**
+And Earth's a big place. There's something terrible that happened somewhere on Earth every day. So you read the newspapers, you'd be like, man, Earth sucks. But actually it doesn't. Go out go out and touch some grass.
+
+**Tim Pool:**
+Indeed.
+
+**Elon Musk:**
+so you know, um maybe late, but I always deliver it. And uh I might just have been early and way ahead of it. And
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+there's no press about that.
+
+**Tim Pool:**
+You know, I I like uh I'll talk to a family member, and they're like, oh, he always says it's going to be a few years. And my response is I don't care. Like there's somebody working on Starship who just caught a skyscraper multiple times.
+
+**Elon Musk:**
+Like the largest flying object um ever made was just caught with a you know
+
+**Tim Pool:**
+Starship for a giant mechanical chopsticks.
+
+**Elon Musk:**
+Star Trek The Next Generation is the greatest show mankind has ever made. It's my favorite show. I will watch I've watched it probably like six times through over and over again. I every few years I come back.
+
+**Tim Pool:**
+Damn, you know the dialogue.
+
+**Elon Musk:**
+Absolutely how much I love the show. And uh there's that scene in the in the remake with Chris Pine I think his name is where he pulls up to the Starbase and he sees the gigantic ships and I'm like I love it. We want more of that.
+
+**Tim Pool:**
+Yeah, yeah, that's cool.
+
+**Elon Musk:**
+So the the last thing I'll say as we're as we're kind of winding up is uh looking at the mass production of content through AI and questioning my future. My attitude was like I'll just take everything put it in Tesla and SpaceX, sit back and let the automation take over and I don't need to own the fleet of cars myself. I'll just you know take a dividend or whatever through the shares and you know be part owner through whatever just sit back and let AI take over and trust that the self-driving cars are going to make money somehow.
+
+**Tim Pool:**
+Um yeah, I [laughter] I think it would you you're not like if you if you put money in SpaceX and Tesla I think the probability of it of it being worth a lot in the future is very high.
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+Certainly has been true thus far.
+
+**Elon Musk:**
+I'll I'll I'll tell you something when when you were buying Twitter the Tesla stock price went down.
+
+**Tim Pool:**
+Yeah, yeah.
+
+**Elon Musk:**
+And and I and I immediately said to I was like sitting sitting in the room and I'm like people are selling because of political or cultural nonsense that has nothing to do with the merit of Tesla so I immediately bought a bunch.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+I am like that's stupid. I was like the dude clearly noticed what he's doing. Getting mad at him for doing something else is dumb.
+
+**Tim Pool:**
+Uh yeah, I mean I mean when I took Tesla public uh you know market cap was about 1 and 1/2 billion. It's now 1,000 times higher. [laughter]
+
+**Elon Musk:**
+Well, I'm I'm happy with it. 1,000's a lot, you know.
+
+**Tim Pool:**
+Yeah. Yeah.
+
+**Elon Musk:**
+Um I'm I'm you know is there is there is there is there anything you think we uh
+
+**Tim Pool:**
+It's pretty good return.
+
+**Elon Musk:**
+Fantastic. I'm happy. Is there anything you think we we we should hit on you hit on one or you wanted to say before we wrap up?
+
+**Tim Pool:**
+Um I think people should be probably err on the side of being optimistic about the future. Um and and they should think about like, you know, put serious thought into, what is the future that you want? Um, and maybe the future you want that you want for yourself and for for everyone and um and then try to make that future real.
+
+**Elon Musk:**
+There's there's a way recently I I said I describe myself as maximalist. Let's just push as fast as we can to get past the transitory period which is tumultuous and get to that 10 to 15 years where then it's kind of just like, well, you know, we have whatever we want.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+Medical treatment, building houses is going to be fast and easy, robots will do it for you, the cost will be minimal. I don't know what that economy looks like, but you know, I I think capitalism the historical capitalism is over and there's some form of capitalism that will exist but it's going to be different.
+
+**Tim Pool:**
+Well, capitalism is just is is just the free market which the free market is just like providing goods and services to people at that they want at prices they can afford. That's that's really it's not much more complicated than that. Um, and that will still be true of of of super intelligence. Um, I I do think long term that the currency that will will not be dollars, it will be measured in energy and and mass um sort of kind of E MC equals MC squared type of thing. It's just it's just like, [laughter] you know, it's it's just going to be like or or you could say like wattage and tonnage type of thing. Um, but uh in terms of of a time frame for let's call it universal epic income uh is it's not that far into the future. I I would say somewhere between five or at most 10 years.
+
+**Elon Musk:**
+I feel like it's faster than that.
+
+**Tim Pool:**
+Uh, okay, great. Well, that's you think you think universal ethic income will be sooner than five years?
+
+**Elon Musk:**
+Yes. Because the rate of improvement of AI 6 months ago I was like
+
+**Tim Pool:**
+Ethic income though.
+
+**Elon Musk:**
+Yes.
+
+**Tim Pool:**
+Okay.
+
+**Elon Musk:**
+Yeah, like [laughter] I I I think this
+
+**Tim Pool:**
+And by ethic you can have anything you want.
+
+**Elon Musk:**
+Yes.
+
+**Tim Pool:**
+In five less than five years, like what? Three or four?
+
+**Elon Musk:**
+Oh, okay, well, like to the absolute extreme end I think we'll be very very close to it. I think it's going to it's going to it's going to it's exponential growth. The the time compression is so quickly. The only constraint is physical reality. The only constraint is how fast can the robots build the facilities to get it to us.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+So then maybe we're in agreement. Like the robots have to build it.
+
+**Tim Pool:**
+I think that like as human intelligence in terms of anything digital is is obviously advancing um extremely fast. But anything physical involves atoms. Like shaping atoms is much harder than moving electrons. Um and much slower. So you've got to build a lot of robots. Um you've got to solve a crazy number of like 10,000 supply chain issues. Um and uh
+
+**Elon Musk:**
+Let SI take over. It'll do it faster.
+
+**Tim Pool:**
+No, it it it has no hands, you know. I'm saying
+
+**Elon Musk:**
+No, no, I know. I'm just saying the management of distribution and all that stuff.
+
+**Tim Pool:**
+will certainly be an amplification um and and and efforts using people, you know, humans as a meat proxy instead of robots. Yeah. Have I been a good meat proxy? You know. Um
+
+**Elon Musk:**
+Yeah. We're we're we're valuable.
+
+**Tim Pool:**
+so agentic. [laughter]
+
+**Elon Musk:**
+It it is pretty crazy. Uh someone just gave me a a Grokbot prompt for uh writing a newspaper every day. I'm just like, oh my god. Like my workload is almost So I I I work like 16 hours a day.
+
+**Tim Pool:**
+It's only going to get better.
+
+**Elon Musk:**
+I know. But it but it also kind of means like I'm looking at obsolescence of myself.
+
+**Tim Pool:**
+Um I'd say like force amplification of yourself is what's happening objectively.
+
+**Elon Musk:**
+It's it's it's ideology though. If everybody knows already, they don't need me to give them the news. They need to explain my views.
+
+**Tim Pool:**
+Your views on the news. You know. Anyone can get the news for free. Just go to Google News like free every day.
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+Um but views on the news that that that has, you know, I think people still value that from you. You know.
+
+**Elon Musk:**
+I've got uh like almost 2.8 million followers.
+
+**Tim Pool:**
+Okay.
+
+**Elon Musk:**
+We post all of our videos. Some of them will get hundreds of thousands. Some will get a couple of million. You are uh X is is I think the second best for us uh based on like viewership and engagement to revenue.
+
+**Tim Pool:**
+Okay.
+
+**Elon Musk:**
+But it is still lower than YouTube.
+
+**Tim Pool:**
+Yeah, yeah. I think we we need
+
+**Elon Musk:**
+to fix that.
+
+**Tim Pool:**
+I was really like when you guys like the like the the the foreign bot problem of exploiting where they were like they would make threads and then all just reply to each other and all that crazy stuff. When that was gone, I was like I was hoping like if X can rival, not even be better than YouTube, I can stop worrying about YouTube. And we can just be like this is the platform where the conversation exists. If we can just match that level of revenue and then do our own external sales. Do you feel like I mean you're going to say yes, I imagine like we're getting we're going to get there. I I was super excited when I uh
+
+**Elon Musk:**
+I hope so. I think we are seeing like um all time highs like um like I'd say almost every week or every other week we see an all time high in terms of user seconds.
+
+**Tim Pool:**
+Awesome.
+
+**Elon Musk:**
+Um and like like A16Z just put out a thing showing that like I think almost every other social network or media whatever YouTube included I think maybe YouTube went up. I don't know, but every like all all I think almost every other social network declined in user seconds and we increased.
+
+**Tim Pool:**
+It's uh because it's it's the only space that matters. And I don't I don't mean YouTube and these other and TikTok whatever. Don't
+
+**Elon Musk:**
+Like like like if like if if you're if you're a smart person like or like and like you know not not not just a social media influencer but but an actual like real world influencer you're you're on X.
+
+**Tim Pool:**
+Yep.
+
+**Elon Musk:**
+Um it's it's where it's where the smart people are. So um you know um like world leaders are not really making their you know uh statements on TikTok. You know that would be cheesy.
+
+**Tim Pool:**
+Right. Isn't it wild how like we're at war with a country and their leader is tweeting I'm sorry not tweeting. X posting.
+
+**Elon Musk:**
+Yeah, yeah. Just posting [laughter] whatever. I'm not sure what the right word is, but just posting.
+
+**Tim Pool:**
+Yeah, yeah. Posting. Yeah. Uh do you I don't know. Is it top of mind for you like the timeline of when like the growth rate of revenue through X for the partner program or whatever creator program is there like a timeline of where we can expect money to be for average people based on views or something? I don't know how to describe it.
+
+**Elon Musk:**
+I mean I mean look we're we're I'd love to have people the company and help solve this problem.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+Um. But I I do think it's you know, that we're we're making progress um with the algorithm and with the the creator program. It's often two steps forward, one step back. Uh so it's not like, you know, constant upward trajectory. So we do dumb stuff all the time. Um one thing I think that is is really important is that we've open sourced our algorithm. Um so you can at least uh you know, you can ask your you ask Grok or Claude or or whatever Gemini to look at the algorithm and to and say what's about it, you know.
+
+**Tim Pool:**
+There's there's there's pros and cons to that though, right? Like, you know, I I have a
+
+**Elon Musk:**
+We do change it a lot. So like it's not staying the same. So when when issues are identified, then we we we try to fix them. Um.
+
+**Tim Pool:**
+I I just I fear a world where influencers just say, hey Grok, what should I post? And it's like, this will do well. And they go, okay. And it's not
+
+**Elon Musk:**
+will give Grok will actually quite be quite good. I mean Grok is the best uh at at X because it's trained on X. And it's it's the only one that it's the only AI that's allowed to be trained on X. The other ones you know, aren't allowed to.
+
+**Tim Pool:**
+Is that the you you know what you know what I don't understand is like
+
+**Elon Musk:**
+I mean I like debating with Grok on on X, you better bring your A game.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+It's I mean Grok is really good with that. Uh you know.
+
+**Tim Pool:**
+the only one that's not
+
+**Elon Musk:**
+It it says like people like say blah blah blah. I never said this and then Grok will look it up. Actually, you did say this and the following on this date uh on this you know, on you said it on Reddit and you said it on X and you said it on YouTube and then and these are exactly words used. [laughter] It's like this this arguing with Grok is hard.
+
+**Tim Pool:**
+Where where does OpenAI and Anthropic get their data from?
+
+**Elon Musk:**
+Um uh like they I guess they scan the internet. Um. I mean you could you you can like pay Reddit whatever like 50 50 or 60 million dollars a year and get their content which OpenAI has done. Um.
+
+**Tim Pool:**
+The worst data set to train off of.
+
+**Elon Musk:**
+Yeah yeah. Um it's it's also like undermined I think Reddit's like long-term value. You know. So um because if if all the AIs can train on Reddit, why do you need to go to Reddit?
+
+**Tim Pool:**
+You uh X is the best data set. I I so this is what I've been saying for a long time. Uh, and you can tell me if me wrong.
+
+**Elon Musk:**
+I don't know if it's the best, but it's it's pretty great. I think YouTube, YouTube in my in my opinion, YouTube is the best data set.
+
+**Tim Pool:**
+Really?
+
+**Elon Musk:**
+Yeah, because the most amount of content.
+
+**Tim Pool:**
+Yeah. But uh in terms of what's happening in the world in real time, nobody can compete with X. So my my opinion is I I I always say I don't think I don't think you bought Twitter because of free speech issue. I think that played a role, but I think
+
+**Elon Musk:**
+was a That was I would say the number one issue actually.
+
+**Tim Pool:**
+Yeah?
+
+**Elon Musk:**
+Well, why else would I buy it? Because of amazing financial return.
+
+**Tim Pool:**
+The best data set for AI training. It's the best.
+
+**Elon Musk:**
+literally was not I wasn't thinking about that at all.
+
+**Tim Pool:**
+Wow. That's my prediction. I'm like because
+
+**Elon Musk:**
+I hope it I hope it turns out I I hope that that turns out to be true. Uh
+
+**Tim Pool:**
+Real-time photo, video, and thought on worldly events from world leaders from from the from
+
+**Elon Musk:**
+do think I do think it's it's it it is an ace in our hands. Uh um I I don't I think Google's got a better hand of aces than we do, to be clear. I I'm trying to just be realistic. Um
+
+**Tim Pool:**
+touch any of their stuff, you know what I mean? Like I I hear that they're benchmarking really well, but I'm like I've tried it and it just doesn't land for me.
+
+**Elon Musk:**
+Uh YouTube is a a massive massive asset that Google has. Um they've they've got Gmail. Um
+
+**Tim Pool:**
+Oh, wow. Yeah.
+
+**Elon Musk:**
+So
+
+**Tim Pool:**
+you know I go to uh like I'll ask all of the different models like show me how you like what works on YouTube and what doesn't. And Google gave me the stupidest advice imaginable. Like I I heard it was benchmarking really well and it it effectively told me to be Mr. Mr. Beast. And I'm like but I do news. Like I don't [laughter] What? Like just start going on my channel and giving out money and running contests. It's like Mr. Beast does real well. And I'm like sure, I guess. I go on uh
+
+**Elon Musk:**
+your style.
+
+**Tim Pool:**
+And it it it doesn't understand.
+
+**Elon Musk:**
+It needs to look up your style and and and suggest things that are good given that that would make sense for you.
+
+**Tim Pool:**
+Yeah. Grok gives me all news, politics, and culture and like tells me what world leaders are saying. It it generally it it looks at my account and understands the things that I'm interested in.
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+You know?
+
+**Elon Musk:**
+Um Grok's I think the upcoming Grok versions are going to be like very very good. Yeah.
+
+**Tim Pool:**
+I suppose if we're just kind of chilling and we have a couple more questions, I mean the only thing I could ask is uh
+
+**Elon Musk:**
+You could order some McDonald's or something.
+
+**Tim Pool:**
+Yeah, I would say like Taco Bell.
+
+**Elon Musk:**
+Why don't you guys just start yelling at each other for the clickbait? [laughter] Rip your mic off.
+
+**Tim Pool:**
+I just can't pretend to be mad about things that are so fake.
+
+**Elon Musk:**
+I know.
+
+**Tim Pool:**
+So it's like you know uh let me let me ask you this. If you wanted to would you be legally or contractually able to just liquidate your shares in all your companies?
+
+**Elon Musk:**
+Uh in theory I could do that, yeah. Um but I mean people would probably be a little puzzled as to why I'm doing that and
+
+**Tim Pool:**
+But wouldn't it just
+
+**Elon Musk:**
+the the the share prices would tank.
+
+**Tim Pool:**
+It would destroy the like functionally it would destroy the value of the shares you're trying to sell.
+
+**Elon Musk:**
+Yeah, yeah. It would market cap would decline massively. If I if I if if I tried to liquidate all my shares that would be nuts. I mean people would be like oh he has no faith in the future of the companies.
+
+**Tim Pool:**
+Yeah.
+
+**Elon Musk:**
+Uh that it would cause massive strife if I tried to liquidate my stock.
+
+**Tim Pool:**
+But even even for like the value of SpaceX if you were going to if they say we're going to wealth tax you 10% if you had to liquidate 10% of your shares it would cause a cascade failure.
+
+**Elon Musk:**
+Yeah. Um it it would it would be bad um certainly. Um yeah, yeah, yeah, yeah. Um but yeah. We should just order
+
+**Tim Pool:**
+to say robots are super intelligent will make this all moot um because like everyone will have as much stuff as they want. Universal epic income in 5 to 10 years is my prediction.
+
+**Elon Musk:**
+Don't don't you think some people will just gorge themselves though? You know? They'll sort they'll be like Taco Bell's free. I'll take 50.
+
+**Tim Pool:**
+I mean Taco Bell's very affordable. I mean [laughter] you you you you you could you could I mean I don't know if like you'd have to be a pretty big human to eat like three burritos like in a row.
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+I mean those things like they're hefty.
+
+**Elon Musk:**
+I think uh
+
+**Tim Pool:**
+like the share
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+volume and mass of a Taco Bell burrito is uh
+
+**Elon Musk:**
+But it doesn't make you feel full.
+
+**Tim Pool:**
+wow this is a hefty thing.
+
+**Elon Musk:**
+I can eat probably like 10 tacos.
+
+**Tim Pool:**
+Tacos sure but burritos I mean
+
+**Elon Musk:**
+I'd like to order some. Let's just order Taco Bell.
+
+**Tim Pool:**
+Done.
+
+**Elon Musk:**
+Shall we shall we shall we eat or whatever?
+
+**Tim Pool:**
+What are what are you guys yeah sure what what are you guys doing late tonight?
+
+**Elon Musk:**
+Nothing.
+
+**Tim Pool:**
+Nothing? You want to hang out here? Yeah, sure.
+
+**Elon Musk:**
+All right. What's uh what does Elon do for fun?
+
+**Tim Pool:**
+Uh
+
+**Elon Musk:**
+I mean aside from riding around those little cyber things, that was awesome. [laughter]
+
+**Tim Pool:**
+Yeah, you guess you could hang out all night if you want.
+
+**Elon Musk:**
+Hell yeah. You play poker?
+
+**Tim Pool:**
+No.
+
+**Elon Musk:**
+Ah, all right. [laughter]
+
+**Tim Pool:**
+No, I mean the problem's like I don't want to play a game where I have to put like the the time investment I have to put into poker would be very high in order for me not to suck.
+
+**Elon Musk:**
+Indeed.
+
+**Tim Pool:**
+So
+
+**Elon Musk:**
+Indeed. I I I think actually you could you could you'd end up being one of the better players in the world if you studied. You're a smart guy. You'd it's it's
+
+**Tim Pool:**
+Yeah, sure. I'm sure I could do well at poker.
+
+**Elon Musk:**
+Yeah. Poker exists as a game because they're
+
+**Tim Pool:**
+But yeah. I I mean it would mean like Tesla and SpaceX would do less well because I would be like playing time in poker.
+
+**Elon Musk:**
+I got a buddy and he believes the only reason he's not rich is because he doesn't kiss ass and because uh nepotism and if only he had the money and I'm just like none of that's true.
+
+**Tim Pool:**
+Not true, yeah.
+
+**Elon Musk:**
+You know if if if you're a young guy and you're working on a project you're doing it because you want to do it. I think poker exists as a game because there are people of that mentality where they're just like sure I understand you can be good at the game, but it's just luck. And it's like you come you come and sit down with a studied player who's doing math and probabilities for luck. Nah, you're going to get you're going to get roasted. Uh that being said, should we eat like real food?
+
+**Tim Pool:**
+Uh sure. What do you want to eat?
+
+**Elon Musk:**
+Uh I don't know.
+
+**Tim Pool:**
+Sure, anything.
+
+**Elon Musk:**
+Yeah.
+
+**Tim Pool:**
+I don't know what's around here.
+
+**Elon Musk:**
+I try to
+
+**Tim Pool:**
+Uh we can get anything.
+
+**Elon Musk:**
+I really do appreciate you sitting down with me, man. It's uh it's been an absolute pleasure. I love what you do. Uh do do you want to shout anything out? I mean I kind of feel like you don't need to [laughter]
+
+**Tim Pool:**
+Uh not really. It's sounds fine. I have the degree. Stepped on any nuclear you know
+
+**Elon Musk:**
+Yeah, no. I mean like there's the war angle or
+
+**Tim Pool:**
+land mine. Think of that. [laughter]
+
+**Elon Musk:**
+All right. Everybody
+
+**Tim Pool:**
+One step and it's a mushroom cloud.
+
+**Elon Musk:**
+That's right. Uh you can follow me on X and Instagram at Timcast. Thanks for watching the show. Make Make sure you subscribe. We're doing more of these all the time and we'll be back next week of course. Then we'll see you all then. Have a good one. source: https://www.youtube.com/watch?v=JtqP8AufO64 Please correct errors in this speech-to-text YouTube transcript; use the full text, and skip any sponsor messages, if any. Thanks!
