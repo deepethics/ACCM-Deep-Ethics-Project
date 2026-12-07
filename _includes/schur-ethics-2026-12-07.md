@@ -79,6 +79,13 @@ That makes this transcript a useful **worked specimen** for [Meta Template Signa
 
 **Source precision note, outside the preserved response:** At 08:20, Schur says he had sent a check. The response above says the driver “receives payment”; the transcript specifically establishes Schur’s report that payment was sent. The new page analysis uses that narrower description.
 
+<a id="schur-video"></a>
+### Watch: How Ethics Can Help You Make Better Decisions
+
+{% include youtube-embed.html id="BAswj8evFZk" title="How Ethics Can Help You Make Better Decisions | Michael Schur | TED" caption="Michael Schur · TED2022 (April 2022). Selected by John Kuhles for the Constructivism and Value Trajectory™ comparison; the complete supplied transcript appears below; the attributed response appears above." %}
+
+[Open the video on YouTube](https://www.youtube.com/watch?v=BAswj8evFZk) · [Original TED talk](https://www.ted.com/talks/michael_schur_how_ethics_can_help_you_make_better_decisions) · [Back to this source record](#schur-source-record).
+
 <a id="schur-full-transcript"></a>
 ### Complete supplied transcript
 
@@ -296,9 +303,3 @@ Thank you&#46;
 
 </div>
 
-<a id="schur-video"></a>
-### Watch: How Ethics Can Help You Make Better Decisions
-
-{% include youtube-embed.html id="BAswj8evFZk" title="How Ethics Can Help You Make Better Decisions | Michael Schur | TED" caption="Michael Schur · TED2022 (April 2022). Selected by John Kuhles for the Constructivism and Value Trajectory™ comparison; the complete supplied transcript and attributed response appear above." %}
-
-[Open the video on YouTube](https://www.youtube.com/watch?v=BAswj8evFZk) · [Original TED talk](https://www.ted.com/talks/michael_schur_how_ethics_can_help_you_make_better_decisions) · [Back to this source record](#schur-source-record).
