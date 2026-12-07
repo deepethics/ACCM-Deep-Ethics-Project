@@ -5,6 +5,12 @@ permalink: /TIM-POOL/
 date: 2026-12-07
 ---
 
+<!-- ACCM_FORMAT_LINKS_START -->
+<div class="accm-source-format-links" role="navigation" aria-label="Available page formats">
+<strong>Available formats:</strong> <a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/TIM-POOL/">🌐 Public HTML page</a><span aria-hidden="true"> · </span><a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/Deep-Ethical-PDFs/TIM-POOL.pdf">📄 PDF edition</a>
+</div>
+<!-- ACCM_FORMAT_LINKS_END -->
+
 # Tim Pool interviews Elon Musk
 
 **ACCM Deep Ethics Project™ · Interview, complete supplied text, and source-linked inquiry**

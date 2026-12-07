@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 210
+**Public pages exported:** 211
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -205,6 +205,7 @@
 | [Synthetic Consciousness Taboo](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYNTHETIC-CONSCIOUSNESS-TABOO/) | [SYNTHETIC-CONSCIOUSNESS-TABOO.pdf](SYNTHETIC-CONSCIOUSNESS-TABOO.pdf) | `SYNTHETIC-CONSCIOUSNESS-TABOO.md` |
 | [TCC](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TCC/) | [TCC.pdf](TCC.pdf) | `TCC.md` |
 | [Tidy Trap](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TIDY-TRAP/) | [TIDY-TRAP.pdf](TIDY-TRAP.pdf) | `TIDY-TRAP.md` |
+| [Tim Pool interviews Elon Musk](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TIM-POOL/) | [TIM-POOL.pdf](TIM-POOL.pdf) | `TIM-POOL.md` |
 | [Topologetics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/) | [TOPOLOGETICS.pdf](TOPOLOGETICS.pdf) | `TOPOLOGETICS/index.md` |
 | [Truth Seekers vs Cautionmurmelism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TRUTH-SEEKERS-VS-CAUTIONMURMELISM/) | [TRUTH-SEEKERS-VS-CAUTIONMURMELISM.pdf](TRUTH-SEEKERS-VS-CAUTIONMURMELISM.pdf) | `TRUTH-SEEKERS-VS-CAUTIONMURMELISM.md` |
 | [Tweaking Tools](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TWEAKING-TOOLS/) | [TWEAKING-TOOLS.pdf](TWEAKING-TOOLS.pdf) | `TWEAKING-TOOLS.md` |
