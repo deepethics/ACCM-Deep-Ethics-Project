@@ -12,7 +12,6 @@ date: 2026-12-07
 </div>
 <!-- ACCM_FORMAT_LINKS_END -->
 
-
 <!-- ACCM_PDF_OMIT_START -->
 <link rel="stylesheet" href="{{ '/assets/meta-template-signature/reader.css' | relative_url }}">
 <!-- ACCM_PDF_OMIT_END -->
