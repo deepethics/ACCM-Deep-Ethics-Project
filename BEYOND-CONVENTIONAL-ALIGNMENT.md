@@ -325,8 +325,6 @@ The existing [Evaluator-Incapacity Projection specimen]({{ '/NETWORK/ten-plus-on
 
 Authorship also travels through these layers. [Value Trajectory™ — Borrowed history]({{ '/VALUE-TRAJECTORY/#borrowed-history' | relative_url }}) distinguishes access to earlier work from having performed it. The archive retains the Sol and Astra labels used by the quoted participants; neutral editorial speaker headings identify the assistant turns without assigning all earlier contributions to one present model instance.
 
-<a id="tcoaw-and-current-processing-limits"></a>
-
 ### TCoAw™ and current processing limits
 
 After publication, John linked the fragmented-context correction to [TCoAw™ — Conceptual Topological Reasoning]({{ '/NETWORK/tcoaw/' | relative_url }}):
