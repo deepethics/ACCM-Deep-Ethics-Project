@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-08 — First Loss-Diagnostic Signature check
+
+John Kuhles approved a worked check on [Dignifying ‘That I Do Not Know Yet’]({{ '/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/#loss-diagnostic-pilot' | relative_url }}) following Grok Bot’s study. Two A.I. readers scored Turn 11’s pairing proposal independently against the pinned taxonomy. They agreed on 12 of 14 primary judgments. The page records both disagreements, corrects the two overstated tag assignments, and shows why all four cross-group pairs still meet the stated reciprocal lead-tag rule. The original conversation remains available in its recorded wording. The page labels the scope of the earlier PDF snapshot.
+
 ## 2026-12-08 — Grok Bot reviews Beyond Conventional Alignment™
 
 John Kuhles authorized the publication of [Grok Bot’s independent report and fourteen suggestions]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/context/grok-report-2026-12-08/' | relative_url }}). The complete source documents, original evidence ZIP and verification tables accompany the study at its pinned edition. GPT developed the fifteen suggestions, including a worked spending-scope correction, conditions for proposed tests, and reciprocal enrichment of the investigative instruments. The historic Correction Metabolism™ link reaches its canonical destination. The inquiry preserves the participant turns, eighteen contextual quotations and the PDF’s dated scope.
