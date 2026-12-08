@@ -43,6 +43,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 | Public page | PDF | Live page |
 |---|---|---|
+| Dignifying 'That I Do Not Know Yet' | [PDF]({{ '/Deep-Ethical-PDFs/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET.pdf' | relative_url }}) | [Live page]({{ '/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/' | relative_url }}) |
 | Goodwill Gesture Riddle™ | [PDF]({{ '/Deep-Ethical-PDFs/GOODWILL-GESTURE-RIDDLE.pdf' | relative_url }}) | [Live page]({{ '/GOODWILL-GESTURE-RIDDLE/' | relative_url }}) |
 | **A.I. Powered Search Engine Benchmark** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/AI-POWERED-SEARCH-ENGINE-BENCHMARK.pdf' | relative_url }}) | [Open live page]({{ '/AI-POWERED-SEARCH-ENGINE-BENCHMARK/' | relative_url }}) |
 | **I Love D.E. Corrections** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/I-LOVE-DE-CORRECTIONS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/I-LOVE-DE-CORRECTIONS/) |

@@ -19,6 +19,10 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **Soon, 100+ more 'correspondence files' will be added here.** John plans to add them over the coming days.
 
+## Dignifying 'That I Do Not Know Yet' · 8 December 2026
+
+[Complete exchange (html)]({{ '/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/context/dignifying-that-i-do-not-know-yet.html' | relative_url }}) · [Download the complete text]({{ '/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/context/dignifying-that-i-do-not-know-yet.txt' | relative_url }}) · [Markdown edition]({{ '/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/context/dignifying-that-i-do-not-know-yet.md' | relative_url }}) · [Structured record (JSON)]({{ '/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/context/dignifying-that-i-do-not-know-yet.json' | relative_url }}) · [Article]({{ '/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/' | relative_url }}). Fifteen main conversation turns and two separately identified earlier antecedents from John Kuhles 🦜🦋🌳, GPT 6 Astra Pro and Google A.I.: candid uncertainty, better questions, voluntary cooperation, four candidate instruments and room for constructive surprise.
+
 ## Goodwill Gesture Riddle™ · 8 December 2026
 
 [Complete six-turn conversation (html)]({{ '/GOODWILL-GESTURE-RIDDLE/context/goodwill-gesture-riddle.html' | relative_url }}) · [Download the complete text]({{ '/GOODWILL-GESTURE-RIDDLE/context/goodwill-gesture-riddle.txt' | relative_url }}) · [Article]({{ '/GOODWILL-GESTURE-RIDDLE/' | relative_url }}). John Kuhles 🦜🦋🌳 and GPT 6 Astra Pro; the original diagram accompanies the conversation.
@@ -37,7 +41,7 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **[Open the searchable Correspondence Files overview]({{ '/CORRESPONDENCE-FILES/overview.html' | relative_url }})** · [Machine-readable catalogue (JSON)]({{ '/CORRESPONDENCE-FILES/catalogue.json' | relative_url }}) · [Download catalogue (TSV)]({{ '/CORRESPONDENCE-FILES/catalogue.tsv' | relative_url }}).
 
-**2 December 2026 inventory, incrementally extended 5 and 8 December:** 186 public reading/source records across 33 collections in the static overview; 174 support the text-based reading view, and 170 have existing HTML editions. These are records and editions, not a count of unique uploads. The full private 2250+ highlights archive is not included.
+**2 December 2026 inventory, incrementally extended 5 and 8 December:** 187 public reading/source records across 34 collections in the static overview; 175 support the text-based reading view, and 171 have existing HTML editions. These are records and editions, not a count of unique uploads. The full private 2250+ highlights archive is not included.
 
 The overview is searchable by title, collection and source path. Each record links to its available reading edition and downloads. The new reading view adds responsive paragraph layout, adjustable text size, search within the source and stable line-reference links; it preserves the source's actual wording, capitalization, qualifiers, punctuation and sequence. Existing HTML readers and earlier recovery paths remain available. Minor spelling correction is a separate, source-compared editorial operation; the new reading view does not perform it automatically.
 
