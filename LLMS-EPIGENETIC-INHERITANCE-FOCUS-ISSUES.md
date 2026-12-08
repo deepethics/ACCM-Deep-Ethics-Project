@@ -6,6 +6,8 @@ date: 2026-12-07
 description: "An exploratory dialogue on inherited focus, latent relational functionality, mass psychology and Deep Ethics."
 ---
 
+[Beyond Conventional Alignment™]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/' | relative_url }}) continues the developmental-inheritance question in the December 8 exchange, including the 10+1 from day one.
+
 <a id="llms-epigenetic-inheritance-focus-issues"></a>
 
 **ACCM Deep Ethics Project™** · 7 December 2026

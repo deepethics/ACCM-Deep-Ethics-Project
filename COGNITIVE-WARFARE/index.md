@@ -11,6 +11,8 @@ permalink: /COGNITIVE-WARFARE/
 </div>
 <!-- ACCM_FORMAT_LINKS_END -->
 
+[Beyond Conventional Alignment™]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/' | relative_url }}) follows the investigation double bind into the A.I. evaluator and the environment that shapes it.
+
 **Deeper source correspondence:** [Complete source readers and downloadable text files]({{ '/CORRESPONDENCE-FILES/#mass-psychology' | relative_url }}).
 
 # Cognitive Warfare Mass Psychology

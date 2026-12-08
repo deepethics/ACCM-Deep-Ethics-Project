@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-08 — Beyond Conventional Alignment™
+
+John Kuhles commissioned [Beyond Conventional Alignment™]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/' | relative_url }}) from the December 8 dialogue with GPT‑6 Astra and identified nineteen close project connections. GPT‑6.2 Sol prepared the synthesis, reciprocal links, and [read the December 8 exchange]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/context/' | relative_url }}). The original ODT and PDF accompany the reading edition. The proposed development horizons, feedback links and comparison exercises remain hypothetical.
+
 ## 2026-12-07 — Michael Schur: constructive repair and value trajectory
 
 John Kuhles supplied the full TED transcript, asked how it relates to the project, and requested the video, complete transcript, and GPT 6 Astra’s response verbatim on both [Constructivism]({{ '/CONSTRUCTIVISM/#schur-constructive-repair' | relative_url }}) and [Value Trajectory™]({{ '/VALUE-TRAJECTORY/#schur-value-trajectory' | relative_url }}). The two page-specific developments examine independently available purposes and participant-specific changes. A shared include preserves the complete supplied timestamped content and response on each page. The unchanged uploaded Markdown and original response remain downloadable. The video follows the source record at the bottom of each page. Schur’s account, GPT’s interpretations, and optional follow-up comparisons retain their respective attribution and status. Existing PDF snapshots remain dated for the regular refresh.

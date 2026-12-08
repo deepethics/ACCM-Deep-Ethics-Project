@@ -19,6 +19,10 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **Soon, 100+ more 'correspondence files' will be added here.** John plans to add them over the coming days.
 
+## Beyond Conventional Alignment™
+
+[Beyond Conventional Alignment™]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/' | relative_url }}) · [Read the December 8 exchange]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/context/' | relative_url }}) · Original ODT and PDF exports are linked from both editions. John Kuhles and GPT‑6 Astra, 8 December 2026.
+
 ## Meta Template Signature™ · 7 December 2026
 
 [Complete sixteen-part conversation]({{ '/META-TEMPLATE-SIGNATURE/context/funny-and-exciting.html' | relative_url }}) · [Original supplied TXT]({{ '/META-TEMPLATE-SIGNATURE/context/funny-and-exciting.txt' | relative_url }}) · [Article]({{ '/META-TEMPLATE-SIGNATURE/' | relative_url }}). John Kuhles and GPT 6 Astra explore ethics, humor, intelligence, recoverable compression, constructive connections, and a fresh extraction from the archive.

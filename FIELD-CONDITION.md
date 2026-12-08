@@ -12,6 +12,8 @@ date: 2026-10-19
 </div>
 <!-- ACCM_FORMAT_LINKS_END -->
 
+[Beyond Conventional Alignment™]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/' | relative_url }}) asks how conditions for reciprocal correction affect development across repeated human–A.I. interactions.
+
 <p><strong>Recovery routes:</strong> <a href="https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/main/FIELD-CONDITION.md">GitHub source</a> · <a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/Deep-Ethical-PDFs/FIELD-CONDITION.pdf">PDF edition</a> · <a href="{{ '/DECISION-LEDGER/' | relative_url }}#field-condition-working-concept-2026-10-19">Decision Ledger record</a>.</p>
 
 # Field Condition

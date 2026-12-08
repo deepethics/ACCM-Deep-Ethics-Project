@@ -11,6 +11,8 @@ permalink: /EPISTEMOLOGY-2-0/
 </div>
 <!-- ACCM_FORMAT_LINKS_END -->
 
+[Beyond Conventional Alignment™]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/' | relative_url }}) asks whether a correction can reach the systems that evaluate inquiry and govern its scope.
+
 <p class="epistemology-status"><strong>Early BETA · Draft · Trial &amp; Error</strong> · Working proposal and dated correspondence specimen · 1 December 2026</p>
 
 **Deep Ethical Epistemology V2.0** examines what happens to a claim and its corrections as they move between people, artificial intelligence systems, and institutions. The guiding question is simple. **What happened to the object while we were processing it?** An *object* here can be a claim, a source, a question, a person's account, or a proposed correction.
