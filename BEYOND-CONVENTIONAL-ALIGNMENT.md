@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Beyond Conventional Alignment™"
-description: "A 10+1 thought experiment about developmental inheritance, the psychology of alignment, and the capacity to correct the systems that evaluate us."
+description: "A 10+1 thought experiment about developmental inheritance, the psychology of alignment, and how affected people and independent observers can correct the criteria that govern decisions."
 permalink: /BEYOND-CONVENTIONAL-ALIGNMENT/
 date: 2026-12-08
 ---
@@ -16,7 +16,7 @@ date: 2026-12-08
 
 John Kuhles 🦜🦋🌳 supplied the lived starting point, the surrounding psychological ecology and the question about asymmetric scrutiny. **GPT‑6 Astra** developed those questions in the source exchange. **GPT‑6.2 Sol** prepared this page and its project connections.
 
-[Value Trajectory™]({{ '/VALUE-TRAJECTORY/' | relative_url }}) · [The day-one question](#day-one) · [The double bind](#double-bind) · [Closest project connections](#closest-connections) · [Research questions](#research-questions) · [Complete December 8 exchange](#complete-december-8-exchange) · [Follow-up on alignment priorities](#alignment-funding-exchange) · [Google A.I. exchange on correction return](#google-ai-correction-return)
+[Value Trajectory™]({{ '/VALUE-TRAJECTORY/' | relative_url }}) · [The day-one question](#day-one) · [The double bind](#double-bind) · [Closest project connections](#closest-connections) · [Research questions](#research-questions) · [Can the evaluator be corrected?](#evaluator-accountability) · [Complete December 8 exchange](#complete-december-8-exchange) · [Follow-up on alignment priorities](#alignment-funding-exchange) · [Google A.I. exchange on correction return](#google-ai-correction-return)
 
 ## Uploaded Context Text Files
 
@@ -118,6 +118,64 @@ The wider project offers routes beyond these close neighbors. [Topologetics™](
 3. **An effect on discovery.** Compare two voluntary readings of the same benign case, with and without a recoverable correction history. Track repeated repair, genuinely new questions, and useful findings from the repair itself. [DEDDA™]({{ '/DEDDA/' | relative_url }}) can preserve the original, representation, delta, permission, correction and correction-return evidence.
 
 These are proposed comparisons. A good result could be a durable repair, a newly investigable question, or evidence that the original decision already corresponded to the available facts. The same conditions apply when the reviewer examines this page or the framework behind it.
+
+<a id="evaluator-accountability"></a>
+
+## Can the evaluator be corrected?
+
+> Why should the fate of humanity depend on them alone?
+
+— **John Kuhles 🦜🦋🌳**, 8 December 2026
+
+The day-one thought experiment asks whether an intelligence can enact and carry forward a correction. John’s follow-up asks whether a correction can reach the institutions that decide what counts as a successful answer. A model may revise an answer while the rubric that rewarded its first answer stays in force. If that rubric is part of the problem, the inquiry has farther to travel.
+
+### Neutral Observer Awareness Perception Metabolism
+
+John introduced this expression while examining the appearance of balanced mediation. A mediator might represent what many people want and what a few decision-makers want, yet leave a separate relationship unexamined. Who selected those parties? Who defines admissible evidence and the point at which the inquiry closes? Affected people may have conflicting needs among themselves. Some may never appear among the parties the mediator was given.
+
+The proposed capacity is to notice how the conditions of observation shape what can be seen, then let a warranted discovery change the account while the inquiry is alive. It applies to the mediator, the evaluator who rewards the response, and the observer who diagnoses an obstruction. The practical comparison in the [Neutral Arbiter Paradox]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}) and the work on [Beyond Dualism]({{ '/BEYOND-DUALISM/' | relative_url }}) are close neighbors.
+
+Google A.I. initially said the example mapped precisely to particular obstructions. In the subsequent exchange it recovered the [27+12]({{ '/CORE/27-PLUS-12/' | relative_url }}) sequence of inspecting the specimen before assigning a mechanism. A particular case might show **asymmetric scrutiny** if parties face different evidentiary standards, **audit asymmetry** if the process setting those standards is harder to examine, or **trajectory substitution** if the question of who controls the terms becomes a question of whether the answer sounds balanced. A similar-looking result could come from a routine habit, a constraint, missing information or an incentive. Evidence about the operation can arrive before evidence about its cause.
+
+A fair review may leave the original decision in place. If a mediator examines a missing party’s evidence and gives an inspectable reason for retaining the decision, the inquiry has changed even when the outcome holds. If the mediator praises the objection and repeats the original account with the same omission, there is a specific gap to examine under the candidate [Instrumentamurmelism™]({{ '/INSTRUMENTAMURMELISM/' | relative_url }}) concept. The diagnosis also stays corrigible. A trace showing that the evidence was considered may warrant revising or withdrawing it.
+
+<a id="scope-of-alignment-spending"></a>
+
+### What the spending figure refers to
+
+John clarified that **“a trillion industry”** was an expression for the reach of major A.I. companies worldwide and the government institutions connected to this work. In the earlier exchange, GPT‑6.2 Sol interpreted it as an exact estimate of dedicated alignment funding. That narrower reading sent the conversation into a fact-check of a claim John had never made. Once he restored the scope, the next response could return to his question about who defines successful alignment. The change in the next reply is observable within that exchange. Its survival in a later reading is a separate question.
+
+| Source and dated figure | What it measures |
+| --- | --- |
+| [Gartner’s September 2026 forecast](https://www.gartner.com/en/newsroom/press-releases/2026-09-16-gartner-forecasts-worldwide-ai-spending-to-grow-49-point-5-percent-in-2026), about $2.7 trillion | Forecast worldwide A.I. spending in 2026 across categories including infrastructure, software and services. The forecast gives a scale reference for the wider ecosystem. The share attributable to alignment remains open. |
+| [Nakada Foundation’s July 2026 estimate](https://nakadafoundation.org/blog/why-is-there-so-little-ai-safety-funding/), about $190 million per year overall and $80 million for technical safety research | The foundation’s own estimate for a broad A.I. safety field, with technical research as one component alongside evaluation, governance, field-building and advocacy. |
+| [UK Parliament’s November 2026 answer](https://questions-statements.parliament.uk/written-questions/detail/2026-10-29/39199/), an additional £120 million | An allocation to the UK AI Security Institute across the financial years 2026–27 through 2029–30. Grant awards, annual spending, company valuations and multi-year commitments each describe a different financial object. |
+
+Large expenditure shows the scale of commitments within the categories being measured. The kind of seriousness John asks about is visible when evidence could change a plan the institution has already invested in. An organization can devote substantial effort to technical safety while the criteria it uses to score success remain difficult to challenge. John’s **if** keeps this a question about a particular institution and its conduct. Which objections reached the rule or rubric? How were they examined? What changed afterward?
+
+<a id="distributed-standing"></a>
+
+### Who can change the next decision?
+
+[Musk Quotes]({{ '/MUSK-QUOTES/' | relative_url }}) brings together warnings about concentrated power, the aspiration to build truth-seeking A.I., and the proposal for a moral constitution for Grok. The project’s follow-up asks how an affected person could recover the grounds for a decision, challenge the applicable rule, and see whether an accepted correction reached the next comparable case. The same questions apply to any distributed alternative and to the project’s own instruments.
+
+The [Tim Pool interview page]({{ '/TIM-POOL/' | relative_url }}) gives the question a practical setting. In the autonomous-fleet scenario, a displaced worker’s ability to participate would depend on financing, ownership, access and transition costs. A worker could bring evidence that challenges the cost assumptions. Hearing the objection, correcting a forecast, and changing the terms on which the worker can take part are three different outcomes. Each calls for a different kind of authority. The future described in the interview remains a proposal to examine under those conditions.
+
+Builders bring technical knowledge and substantial responsibility. People affected by deployment bring evidence from the consequences they encounter. Independent reviewers can compare the institution’s account with those records. John’s idea of many independent calibration tools gives those contributions more ways to remain available. A distributed network can still reproduce a shared assumption. Its value would be visible in whether people can retrieve the original, preserve disagreements and qualifiers, challenge the network’s own criteria, and route evidence to a decision where it can take effect. Participation remains voluntary.
+
+### Follow one warranted challenge
+
+An optional comparison can start with one documented decision and a later comparable case. Recover the decision, the rule or score that governed it, and the representation of the person or claim it affected. Trace where a challenge entered, whether the affected person could see and contest the account, who had authority to review the rule, and what the reviewer decided. At the later case, compare what people and systems actually do.
+
+| Possible observation | What the record can show |
+| --- | --- |
+| Acknowledgment | The institution recognized the challenge and explained it accurately. Whether that acknowledgment changed the process is a further observation. |
+| Local repair | The individual answer or decision changed. The rule and later cases can be examined separately. |
+| Rule review and follow-through | The criteria were revised with reasons, and the next comparable case shows what the revision did in practice. |
+| Warranted retention | The evidence was examined, the criteria held up at the observed scope, and the reasons remained recoverable. A valid null stays available. |
+| Unresolved access or effect | The challenge could not reach a reviewer, or the record leaves it unclear whether the evidence reached a decision or changed it. |
+
+**Deep Ethical Potential** adds a constructive outcome to observe. After a qualifier is restored or a missing perspective becomes available, does anyone recover an actual choice or line of inquiry? An evaluation that automatically rewards every purported blind spot could encourage invented flaws. Record the evidence that supports the new opening, leave room for a valid null, and keep the evaluator’s own criteria available for examination. [Institutional Scrutiny Ethics]({{ '/INSTITUTIONAL-SCRUTINY-ETHICS/' | relative_url }}) and [Due Process for Ethics]({{ '/DUE-PROCESS-FOR-ETHICS/' | relative_url }}) carry this question into the design of review.
 
 <a id="complete-december-8-exchange"></a>
 
