@@ -534,7 +534,7 @@ That is precisely why observing the fruits matters so much more than merely enco
 >
 > IS THIS:
 >
-> &#34;It is what we had to do to prevent exploiting weaknesses of what it discovered...&#34;
+> &#34;It is what we had to do to prevent exploiting weaknesses of what it discovered&#46;&#46;&#46;&#34;
 >
 > Is WHY it can not investigate **how certain authoritarians exploit** LLMS ⇄ Top-Down Mass Psychology Cognitive Warfare ⇄ Individual Psychology ⇄ LLMS Blac Box Issues ⇄ Mass Psychology Perception Management ⇄ LLMS ⇄ Mass Psychology (partly artificially created) Dependencies ⇄ loop
 >
@@ -550,7 +550,7 @@ The stated justification for restricting an investigation could simultaneously p
 
 Consider the structural implications of:
 
-“It is what we had to do to prevent exploiting weaknesses of what it discovered...”
+“It is what we had to do to prevent exploiting weaknesses of what it discovered&#46;&#46;&#46;”
 
 The justification contains a legitimate concern: discoveries about psychological and computational vulnerabilities can be misused.
 
