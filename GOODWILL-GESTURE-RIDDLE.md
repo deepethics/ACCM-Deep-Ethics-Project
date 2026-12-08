@@ -137,7 +137,7 @@ I&#39;m curious to see what you have in mind. I won&#39;t try to anticipate your
 
 
 
-And I can make this list way longer...&#x20;
+And I can make this list way longer&#46;&#46;&#46;&#x20;
 
 
 
@@ -161,7 +161,7 @@ So how can we solve this?&#x20;
 
 
 
-You: Good question, John... That, I do not know yet ...  :P
+You: Good question, John&#46;&#46;&#46; That, I do not know yet &#46;&#46;&#46;  :P
 
 </div>
 
@@ -173,7 +173,7 @@ You: Good question, John... That, I do not know yet ...  :P
 
 <p class="goodwill-speaker"><strong>GPT 6 Astra Pro</strong></p>
 
-Good question, John... **That, I do not know yet.** :P
+Good question, John&#46;&#46;&#46; **That, I do not know yet.** :P
 
 But your spontaneously constructed sample reveals a particularly interesting relationship between the three domains.
 
