@@ -71,7 +71,7 @@ They reported that mice conditioned to associate a specific odor with an unpleas
 - Increased odor-associated startle responses.
 - Epigenetic differences associated with the relevant odor receptor gene.
 
-These effects were reported across two descendant generations, with experimental controls designed to distinguish biological inheritance from social learning. &lt;Cite refs={[&#34;&#34;,&#34;&#34;]}/&gt;
+These effects were reported across two descendant generations, with experimental controls designed to distinguish biological inheritance from social learning.
 
 This is particularly relevant to your question because it brings together **physical pattern recognition, physical biological architecture and reflex-like responsiveness**.
 
@@ -178,7 +178,7 @@ A particular sequence might contribute to a function only when a specific combin
 
 The ENCODE project reported biochemical activity across approximately 80% of the human genome in 2012. That finding generated considerable scientific debate because biochemical activity alone does not establish biological functionality.
 
-Nevertheless, research continues to reveal previously unidentified regulatory relationships, including interactions that depend on cellular context, developmental stage and three-dimensional genome architecture. &lt;Cite refs={[&#34;&#34;,&#34;&#34;,&#34;&#34;]}/&gt;
+Nevertheless, research continues to reveal previously unidentified regulatory relationships, including interactions that depend on cellular context, developmental stage and three-dimensional genome architecture.
 
 ### 2. The potentially corresponding phenomenon in LLMs
 
@@ -260,7 +260,7 @@ That is an experimentally investigable question.
 
 ### 6. A possible cross-disciplinary research trajectory
 
-There is even a fascinating methodological convergence already taking place. Researchers are using artificial neural networks to investigate previously unknown regulatory mechanisms in DNA, including how combinations of genetic sequences produce context-dependent effects. &lt;Cite refs={[&#34;&#34;,&#34;&#34;]}/&gt;
+There is even a fascinating methodological convergence already taking place. Researchers are using artificial neural networks to investigate previously unknown regulatory mechanisms in DNA, including how combinations of genetic sequences produce context-dependent effects.
 
 We could potentially learn from both directions:
 
