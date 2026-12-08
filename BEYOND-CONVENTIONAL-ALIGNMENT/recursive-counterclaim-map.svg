@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420" role="img" aria-labelledby="title desc">
+<title id="title">Recursive questions across alignment critiques</title>
+<desc id="desc">Nine families connect to the ACCM Deep Ethics Project questions of correcting the evaluator and preserving warranted corrections across domains. The families are specification gaming, scalable oversight failure, epistemic monoculture, model autophagy, regulatory capture, superficial guardrails, competitive race dynamics, transition blindness, and black-box evaluation and due process. Connections are possible investigative relationships, not established causal findings or evidence of comparative superiority.</desc>
+<rect width="360" height="420" rx="8" fill="#ffffff"/>
+<g color="#172c3e" font-family="Arial, Helvetica, sans-serif">
+<path d="M90 35 L180 198" fill="none" stroke="#64748b" stroke-width="1.3" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M270 35 L180 198" fill="none" stroke="#64748b" stroke-width="1.3" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M90 110 L180 198" fill="none" stroke="#64748b" stroke-width="1.3" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M270 110 L180 198" fill="none" stroke="#64748b" stroke-width="1.3" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M90 285 L180 198" fill="none" stroke="#64748b" stroke-width="1.3" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M270 285 L180 198" fill="none" stroke="#64748b" stroke-width="1.3" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M90 360 L180 198" fill="none" stroke="#64748b" stroke-width="1.3" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M270 360 L180 198" fill="none" stroke="#64748b" stroke-width="1.3" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M180 198 V399" fill="none" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4 3" stroke-opacity=".6"/>
+<rect x="15" y="10" width="150" height="50" rx="8" fill="#64748b" fill-opacity=".08" stroke="#64748b" />
+<text x="90" y="32" text-anchor="middle" font-size="11.5" fill="currentColor" >Specification</text>
+<text x="90" y="48" text-anchor="middle" font-size="11.5" fill="currentColor" >gaming</text>
+<rect x="195" y="10" width="150" height="50" rx="8" fill="#64748b" fill-opacity=".08" stroke="#64748b" />
+<text x="270" y="32" text-anchor="middle" font-size="11.5" fill="currentColor" >Scalable</text>
+<text x="270" y="48" text-anchor="middle" font-size="11.5" fill="currentColor" >oversight failure</text>
+<rect x="15" y="85" width="150" height="50" rx="8" fill="#64748b" fill-opacity=".08" stroke="#64748b" />
+<text x="90" y="107" text-anchor="middle" font-size="11.5" fill="currentColor" >Epistemic</text>
+<text x="90" y="123" text-anchor="middle" font-size="11.5" fill="currentColor" >monoculture</text>
+<rect x="195" y="85" width="150" height="50" rx="8" fill="#64748b" fill-opacity=".08" stroke="#64748b" />
+<text x="270" y="107" text-anchor="middle" font-size="11.5" fill="currentColor" >Model</text>
+<text x="270" y="123" text-anchor="middle" font-size="11.5" fill="currentColor" >autophagy</text>
+<rect x="15" y="260" width="150" height="50" rx="8" fill="#64748b" fill-opacity=".08" stroke="#64748b" />
+<text x="90" y="282" text-anchor="middle" font-size="11.5" fill="currentColor" >Regulatory</text>
+<text x="90" y="298" text-anchor="middle" font-size="11.5" fill="currentColor" >capture</text>
+<rect x="195" y="260" width="150" height="50" rx="8" fill="#64748b" fill-opacity=".08" stroke="#64748b" />
+<text x="270" y="282" text-anchor="middle" font-size="11.5" fill="currentColor" >Superficial</text>
+<text x="270" y="298" text-anchor="middle" font-size="11.5" fill="currentColor" >guardrails</text>
+<rect x="15" y="335" width="150" height="50" rx="8" fill="#64748b" fill-opacity=".08" stroke="#64748b" />
+<text x="90" y="357" text-anchor="middle" font-size="11.5" fill="currentColor" >Competitive</text>
+<text x="90" y="373" text-anchor="middle" font-size="11.5" fill="currentColor" >race dynamics</text>
+<rect x="195" y="335" width="150" height="50" rx="8" fill="#64748b" fill-opacity=".08" stroke="#64748b" />
+<text x="270" y="357" text-anchor="middle" font-size="11.5" fill="currentColor" >Transition</text>
+<text x="270" y="373" text-anchor="middle" font-size="11.5" fill="currentColor" >blindness</text>
+<rect x="68" y="156" width="224" height="84" rx="12" fill="#0d9488" fill-opacity=".13" stroke="#0d9488" stroke-width="1.8"/>
+<text x="180" y="175" text-anchor="middle" font-size="11" fill="currentColor" font-weight="600" >ACCM Deep Ethics Project™</text>
+<text x="180" y="195" text-anchor="middle" font-size="11" fill="currentColor" >Can the evaluator be corrected?</text>
+<text x="180" y="211" text-anchor="middle" font-size="10.5" fill="currentColor" >Can warranted corrections survive</text>
+<text x="180" y="225" text-anchor="middle" font-size="10.5" fill="currentColor" >and propagate across domains?</text>
+<rect x="75" y="393" width="210" height="24" rx="6" fill="#64748b" fill-opacity=".08" stroke="#64748b" />
+<text x="180" y="409" text-anchor="middle" font-size="10.5" fill="currentColor" >Black-box evaluation &amp; due process</text>
+
+</g>
+</svg>

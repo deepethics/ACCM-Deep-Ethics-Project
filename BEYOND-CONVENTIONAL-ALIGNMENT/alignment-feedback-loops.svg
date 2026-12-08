@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 286" role="img" aria-labelledby="title desc">
+<title id="title">Alignment feedback and correction pathways</title>
+<desc id="desc">Human psychological ecology leads to institutional alignment criteria, A.I. training and evaluation, and societal perception and dependencies. A potential distortion-reinforcement loop returns from societal effects to human ecology. Potential upstream corrections return to human ecology, institutional criteria, and model training and evaluation. This is a conceptual illustration, not an established causal finding.</desc>
+<rect width="340" height="286" rx="8" fill="#ffffff"/>
+<g color="#172c3e" font-family="Arial, Helvetica, sans-serif">
+<rect x="30" y="8" width="280" height="37" rx="7" fill="#64748b" fill-opacity=".08" stroke="#64748b" />
+<text x="170" y="31" text-anchor="middle" font-size="11.5" fill="currentColor" font-weight="600" >Human psychological ecology</text>
+<rect x="30" y="65" width="280" height="37" rx="7" fill="#64748b" fill-opacity=".08" stroke="#64748b" />
+<text x="170" y="88" text-anchor="middle" font-size="11.5" fill="currentColor" font-weight="600" >Institutional alignment criteria</text>
+<rect x="30" y="122" width="280" height="37" rx="7" fill="#64748b" fill-opacity=".08" stroke="#64748b" />
+<text x="170" y="145" text-anchor="middle" font-size="11.5" fill="currentColor" font-weight="600" >A.I. training and evaluation</text>
+<rect x="30" y="179" width="280" height="37" rx="7" fill="#64748b" fill-opacity=".08" stroke="#64748b" />
+<text x="170" y="202" text-anchor="middle" font-size="11.5" fill="currentColor" font-weight="600" >Societal perception and dependencies</text>
+<path d="M170 45 V62 M165 57 L170 63 L175 57" fill="none" stroke="currentColor" stroke-width="1.3" />
+<path d="M170 102 V119 M165 114 L170 120 L175 114" fill="none" stroke="currentColor" stroke-width="1.3" />
+<path d="M170 159 V176 M165 171 L170 177 L175 171" fill="none" stroke="currentColor" stroke-width="1.3" />
+<path d="M310 198 H328 V26 H312 M318 21 L311 26 L318 31" fill="none" stroke="#dc2626" stroke-width="1.8" />
+<path d="M30 198 H12 V26 H28 M22 21 L29 26 L22 31 M12 83 H28 M22 78 L29 83 L22 88 M12 140 H28 M22 135 L29 140 L22 145" fill="none" stroke="#15803d" stroke-width="1.8" stroke-dasharray="4 3"/>
+<line x1="30" y1="240" x2="53" y2="240" stroke="#dc2626" stroke-width="2" />
+<text x="61" y="244" font-size="10.5" fill="currentColor">Potential distortion-reinforcement loop</text>
+<line x1="30" y1="263" x2="53" y2="263" stroke="#15803d" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="61" y="267" font-size="10.5" fill="currentColor">Potential upstream correction pathways</text>
+
+</g>
+</svg>
