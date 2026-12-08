@@ -237,7 +237,7 @@ Field, phase, flux, and jurisdiction. These pages describe what the core does wh
 - **[When ACCM Becomes the Flag — Reference Compression and Context Loss](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/accm-reference-compression/)**
 - **[Perception Processes (P01–P12)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/Perception-Processes-P01-P12/)**
 - **[Human Insecurity, LLMs, Psychology and Mass Psychology](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMAN-INSECURITY/)**
-- **[Beyond Conventional Alignment™]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/' | relative_url }})** — the 10+1 from day one, human–A.I. psychological feedback, and reciprocal scrutiny of the conditions that govern investigation.
+- **[Beyond Conventional Alignment™]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/' | relative_url }})** — the 10+1 from day one, reciprocal evaluation, Grok Bot’s independent study, and a worked correction case with proposed transfer tests.
 - **[Goodwill Gesture Riddle™]({{ '/GOODWILL-GESTURE-RIDDLE/' | relative_url }})** — the complete six-turn exchange between John Kuhles and GPT 6 Astra Pro, with its diagram and standalone HTML and text reading editions.
 - **[Dignifying 'That I Do Not Know Yet']({{ '/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/' | relative_url }})** — candid uncertainty, better metacognitive questions and mutual dignity; the original fifteen-turn exchange, two earlier antecedents and a same-day continuation on improving the inquiry together.
 - **[Cognitive Warfare Mass Psychology](https://deepethics.github.io/ACCM-Deep-Ethics-Project/COGNITIVE-WARFARE/)**

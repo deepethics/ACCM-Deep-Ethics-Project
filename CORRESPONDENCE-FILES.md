@@ -33,6 +33,9 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 [Quotations that deepen Beyond Conventional Alignment™ (html)]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/context/quote-extraction-2026-12-08.html' | relative_url }}) · [Download the complete Markdown]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/context/quote-extraction-2026-12-08.md' | relative_url }}) · [Structured selection (JSON)]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/context/quote-extraction-2026-12-08.json' | relative_url }}). Eighteen source-linked quotations across fourteen project pages, with originating contexts, attributions, developmental connections and the complete 8 December 2026 extraction.
 
+[Grok Bot’s complete report and suggestions]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/context/grok-report-2026-12-08/' | relative_url }}) · [Original evidence ZIP]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/context/grok-report-2026-12-08/Beyond-Conventional-Alignment-Report.zip' | relative_url }}). Both documents retain their original Markdown and HTML. The reader also provides the pinned source context, claims ledger and quotation verification table.
+
+
 ## Meta Template Signature™ · 7 December 2026
 
 [Complete sixteen-part conversation]({{ '/META-TEMPLATE-SIGNATURE/context/funny-and-exciting.html' | relative_url }}) · [Original supplied TXT]({{ '/META-TEMPLATE-SIGNATURE/context/funny-and-exciting.txt' | relative_url }}) · [Article]({{ '/META-TEMPLATE-SIGNATURE/' | relative_url }}). John Kuhles and GPT 6 Astra explore ethics, humor, intelligence, recoverable compression, constructive connections, and a fresh extraction from the archive.

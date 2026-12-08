@@ -1,0 +1,84 @@
+Quote check of Beyond-Conventional-Alignment-Report.md
+Segments in straight or curly double quotes, 6+ characters (curly quotes and HTML entities normalised; ** removed); "..." or "…" splits a quote into parts checked separately.
+Sources: page-md, page-live-text, comparative-txt, gartner, uk-parliament, nakada, commits, commits-repo and the 14 pinned source files at c72b5613.
+Segments: 79  Not found: 0
+
+OK 	a proposed relationship to investigate	page-md|page-live-text
+OK 	These are proposed comparisons, not experiments reported as completed by this page	page-md|page-live-text
+OK 	supplies no worldwide ranking, established uniqueness finding, or result showing ten complete architectures outperforming the project.	page-md|page-live-text
+OK 	Quotations that deepen this inquiry	page-md|page-live-text
+OK 	A bounded comparison someone could actually run	page-md|page-live-text
+OK 	The page PDF retains its earlier 8 December 2026 edition.	page-md|page-live-text
+OK 	Refresh weekly public-page PDFs	commits-repo
+OK 	GPT-6 Astra developed those questions	page-md|page-live-text
+OK 	GPT-6.2 Sol prepared this page	page-md|page-live-text
+OK 	first fruits	page-md|page-live-text
+OK 	Causal attribution requires more evidence.	page-md|page-live-text
+OK 	A warranted restriction can stand after review.	page-md|page-live-text
+OK 	source checking	page-md|page-live-text
+OK 	The taxpayer-funded dimension	page-md|page-live-text
+OK 	My corrected position	page-md|page-live-text|comparative-txt
+OK 	what conditions help intelligences enlarge one another's capacity to discover while preserving each participant's agency?	page-md|page-live-text
+OK 	the first fruits could become visible within the very first interaction.	page-md|page-live-text
+OK 	Astra's hundred- and thousand-interaction horizons illustrate possibilities. The session supplies no measured thresholds.	page-md|page-live-text
+OK 	Matching behaviors across people and models can give a reason to compare them. Causal attribution requires more evidence.	page-md|page-live-text
+OK 	A warranted restriction can stand after review.	page-md|page-live-text
+OK 	Why should the fate of humanity depend on them alone?	page-md|page-live-text
+OK 	while the rubric that rewarded its first answer stays in force.	page-md|page-live-text
+OK 	Inspectability ≠ Jurisdiction.	page-md|page-live-text|pinned:VALIDATION-PARADOX.md
+OK 	can reduce the work still needed	page-md|page-live-text
+OK 	Credit records what a contribution made possible. Evidence decides what still holds.	page-md|page-live-text|pinned:VALIDATION-PARADOX.md
+OK 	Present access is a property of the current evaluation.	page-md|page-live-text
+OK 	(which can change in upcoming months!)	page-md|page-live-text
+OK 	reasoned retention	page-md|page-live-text
+OK 	DUHHHH! correspondence archive	page-md|page-live-text
+OK 	candidate	page-md|page-live-text|comparative-txt
+OK 	a provisional name I am introducing for consideration, without claiming novelty	page-md|page-live-text|comparative-txt
+OK 	my proposed analytical extension of your question, rather than an already validated taxonomy	page-md|page-live-text
+OK 	Inspectability ≠ Jurisdiction.	page-md|page-live-text|pinned:VALIDATION-PARADOX.md
+OK 	Present access is a property of the current evaluation.	page-md|page-live-text
+OK 	a proposed relationship to investigate	page-md|page-live-text
+OK 	proposed comparisons	page-md|page-live-text
+OK 	within the very first interaction	page-md|page-live-text
+OK 	(which can change in upcoming months!)	page-md|page-live-text
+OK 	hyper-inflection point	page-md|page-live-text|comparative-txt
+OK 	remains open	page-md|page-live-text|comparative-txt
+OK 	no promised timetable	page-md|page-live-text
+OK 	more than 1,800 datasets	page-md|page-live-text
+OK 	Nature+2	page-md|page-live-text
+OK 	125 paragraphs across 124 distinct project pages	page-md|page-live-text|pinned:ALIENATING-REAL-ETHICS.md
+OK 	125 vectors	page-md|page-live-text|comparative-txt
+OK 	14 coded labels	page-md|page-live-text
+OK 	11 candidate clusters across 10 core missions	page-md|page-live-text
+OK 	all 44 project goals	page-md|page-live-text
+OK 	In a provisional research shortlist: yes.	page-md|page-live-text|comparative-txt
+OK 	In a definitive, evidence-weighted global ranking: I do not know yet.	page-md|page-live-text|comparative-txt
+OK 	36+ years of lived practice	page-md|page-live-text
+OK 	The change in the next reply is observable within that exchange. Its survival in a later reading is a separate question.	page-md|page-live-text
+OK 	Worldwide spending on AI is forecast to total $2.7 trillion in 2026	gartner
+OK 	remains open	page-md|page-live-text|comparative-txt
+OK 	Roughly $190 million per year as of 2024-2025	nakada
+OK 	roughly $80 million per year goes to technical safety research	nakada
+OK 	Global investment in AI capabilities is now about $1 trillion a year	nakada
+OK 	trillion	page-md|page-live-text|comparative-txt
+OK 	GPT 6.2 Astra A.I.	page-md|page-live-text|pinned:WHY-BOTHER.md
+OK 	Grok 4.6 Expert Build	page-md|page-live-text|pinned:NETWORK__1888.md
+OK 	GPT, as attributed in the source	page-md|page-live-text
+OK 	found that assisted people outperformed both the model and unaided people on the studied tasks	page-md|page-live-text
+OK 	avoided collapse in their tested settings	page-md|page-live-text
+OK 	benefits from making it deeper	page-md|page-live-text
+OK 	Alignment research almost exclusively ignores human and systemic consequences	page-md|page-live-text
+OK 	can operate without requiring coordinated malicious intent	page-md|page-live-text
+OK 	An evaluation that automatically rewards every purported blind spot could encourage invented flaws.	page-md|page-live-text
+OK 	warnings about concentrated power, the aspiration to build truth-seeking A.I., and the proposal for a moral constitution for Grok	page-md|page-live-text
+OK 	a proposal to examine under those conditions	page-md|page-live-text
+OK 	Named researchers in Google's original list retain their attributed place in that quotation	page-md|page-live-text
+OK 	Evidence and scope	page-md|page-live-text
+OK 	document how an interpretation travelled through this exchange	page-md|page-live-text
+OK 	correspondence records	page-md|page-live-text
+OK 	GPT-6.2 Sol	page-md|page-live-text|comparative-txt
+OK 	GPT 6.2 Sol	page-md|page-live-text|pinned:YOUTUBE-TRANSCRIPTS.md
+OK 	GPT-6 Astra	page-md|page-live-text|comparative-txt
+OK 	GPT 6.2 Astra A.I.	page-md|page-live-text|pinned:WHY-BOTHER.md
+OK 	GPT-6 Astra Pro	page-md|page-live-text
+OK 	GPT 6.1 Sol Pro A.I.	page-md|page-live-text|pinned:NETWORK__1888.md

@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-08 — Grok Bot reviews Beyond Conventional Alignment™
+
+John Kuhles authorized the publication of [Grok Bot’s independent report and fourteen suggestions]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/context/grok-report-2026-12-08/' | relative_url }}). The complete source documents, original evidence ZIP and verification tables accompany the study at its pinned edition. GPT developed the fifteen suggestions, including a worked spending-scope correction, conditions for proposed tests, and reciprocal enrichment of the investigative instruments. The historic Correction Metabolism™ link reaches its canonical destination. The inquiry preserves the participant turns, eighteen contextual quotations and the PDF’s dated scope.
+
 ## 2026-12-08 — Dignifying 'That I Do Not Know Yet': continuing the inquiry
 
 At John Kuhles’s request, expanded [Dignifying 'That I Do Not Know Yet']({{ '/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/' | relative_url }}) and its [source reader]({{ '/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/context/dignifying-that-i-do-not-know-yet.html' | relative_url }}) with two further Google A.I. quotations and a same-day editorial continuation. The addition examines non-exclusive observations, mutually improved questions, specificity alongside openness, and contributions that exceed an initially assigned role. The two later assistant contributions are represented by clearly identified editorial recaps, because their complete original wording was unavailable during this update. The original fifteen-turn commissioning sequence, two antecedents, four illustrations and established anchors remain intact. Updated the existing discovery descriptions and HTML, TXT, Markdown and structured source editions. The published PDF retains its actual snapshot for the regular weekly refresh.

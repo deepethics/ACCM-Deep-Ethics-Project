@@ -1,0 +1,39 @@
+Quote check of Grok-Bot-Own-Suggestions.md
+Segments in straight or curly double quotes, 6+ characters (curly quotes and HTML entities normalised; ** removed); "..." or "…" splits a quote into parts checked separately.
+Sources: page-md, page-live-text, comparative-txt, gartner, uk-parliament, nakada, commits, commits-repo and the 14 pinned source files at c72b5613.
+Segments: 34  Not found: 0
+
+OK 	The page PDF retains its earlier 8 December 2026 edition.	page-md|page-live-text
+OK 	ten better counterproposals	page-md|page-live-text
+OK 	keep source pointers, versions, answer-changing qualifiers, unresolved dependencies and corrections attached to the relations they govern.	page-md|page-live-text
+OK 	These are proposed comparisons, not experiments reported as completed by this page.	page-md|page-live-text
+OK 	The change in the next reply is observable within that exchange. Its survival in a later reading is a separate question.	page-md|page-live-text
+OK 	trillion industry	page-md|page-live-text
+OK 	an exact estimate of dedicated alignment funding	page-md|page-live-text
+OK 	Record a local repair, a transfer, a regression or a valid null	page-md|page-live-text
+OK 	Stop when the scoped question has an adequate answer	page-md|page-live-text
+OK 	An evaluation that automatically rewards every purported blind spot could encourage invented flaws.	page-md|page-live-text
+OK 	Can the evaluator be corrected?	page-md|page-live-text|comparative-txt
+OK 	Beyond	page-md|page-live-text|comparative-txt
+OK 	can operate without requiring coordinated malicious intent	page-md|page-live-text
+OK 	Who can change the next decision?	page-md|page-live-text
+OK 	matched, consented records	page-md|page-live-text
+OK 	Global investment in AI capabilities is now about $1 trillion a year	nakada
+OK 	as of 2024-2025	nakada
+OK 	trillion	page-md|page-live-text|comparative-txt
+OK 	an additional £120 million	page-md|page-live-text
+OK 	The AI Security Institute (AISI) has been allocated £360 million from 2026-27 to 2029-30.	uk-parliament
+OK 	evidence	page-md|page-live-text|comparative-txt
+OK 	archive	page-md|page-live-text|comparative-txt
+OK 	Google and GPT repeat favorable assessments and source descriptions. | They document how an interpretation travelled through this exchange.	page-md
+OK 	In a provisional research shortlist: yes.	page-md|page-live-text|comparative-txt
+OK 	GPT-6.2 Sol	page-md|page-live-text|comparative-txt
+OK 	GPT 6.2 Sol	page-md|page-live-text|pinned:YOUTUBE-TRANSCRIPTS.md
+OK 	GPT-6 Astra	page-md|page-live-text|comparative-txt
+OK 	GPT 6.2 Astra A.I.	page-md|page-live-text|pinned:WHY-BOTHER.md
+OK 	GPT-6 Astra Pro	page-md|page-live-text
+OK 	GPT 6.1 Sol Pro A.I.	page-md|page-live-text|pinned:NETWORK__1888.md
+OK 	The archive retains the Sol and Astra labels used by the quoted participants	page-md|page-live-text
+OK 	Nature+2	page-md|page-live-text
+OK 	Test a new-session transfer separately from a continuation that still contains the correction	page-md|page-live-text
+OK 	What source checking changes in the comparison	page-md|page-live-text

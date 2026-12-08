@@ -13,6 +13,8 @@ SOURCE = "deepethical.ai"
 REPO = "/deepethics/ACCM-Deep-Ethics-Project"
 ATTR = re.compile(r"""(\s+href\s*=\s*)(["'])(.*?)\2""", re.I | re.S)
 LEGACY = re.compile(r"(?<=[?&])utm_source=(?:chatgpt\.com|deepethial\.ai)(?=[&#]|$)", re.I)
+ARCHIVE_START = "ACCM_PRESERVE_ARCHIVE_LINKS_START"
+ARCHIVE_END = "ACCM_PRESERVE_ARCHIVE_LINKS_END"
 
 def tag(url):
     before, sep, fragment = url.partition("#")
@@ -50,11 +52,19 @@ class Links(HTMLParser):
         self.page_url, self.root = page_url, root
         self.offsets = [0, *(m.end() for m in re.finditer(r"\n", source))]
         self.edits = []
+        self.preserve_archive_links = False
         self.feed(source)
         self.close()
 
+    def handle_comment(self, data):
+        marker = data.strip()
+        if marker == ARCHIVE_START:
+            self.preserve_archive_links = True
+        elif marker == ARCHIVE_END:
+            self.preserve_archive_links = False
+
     def handle_starttag(self, name, attrs):
-        if name not in ("a", "area"):
+        if self.preserve_archive_links or name not in ("a", "area"):
             return
         raw = self.get_starttag_text()
         def rewrite(m):
@@ -102,6 +112,12 @@ def self_test():
         assert tag("x?a=1&utm_source=old&utm_source=duplicate#f") == "x?a=1&utm_source=deepethical.ai#f"
         assert tag("x#f") == "x?utm_source=deepethical.ai#f"
         assert not eligible("https://deepethics.github.io/OtherProject/", page, root)
+        archived = '<a href="text.txt?x=1&amp;utm_source=chatgpt.com#y">Archive</a>'
+        editorial = '<a href="text.txt?x=1#y">Editorial</a>'
+        source = f'<!-- {ARCHIVE_START} -->\n{archived}\n<!-- {ARCHIVE_END} -->\n{editorial}'
+        new, count = transform(source, page, root)
+        assert count == 1 and archived in new
+        assert 'text.txt?x=1&amp;utm_source=deepethical.ai#y' in new
 
 def main():
     parser = argparse.ArgumentParser()

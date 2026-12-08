@@ -1,0 +1,13 @@
+Verification log — Beyond Conventional Alignment™ study (Grok Bot, Tue 8 Dec 2026, times CET)
+
+1. Live page: HTML fetched 19:39:53 (281,524 bytes) and re-fetched 19:44:32: byte-identical (cmp). The Last-Modified header moved from 19:24:12 to 19:43:10 (site rebuild); the content did not change.
+2. Repo HEAD for BEYOND-CONVENTIONAL-ALIGNMENT.md re-queried at about 19:46: still fdb68fef (19:22:50).
+3. Page PDF sha256 5b7bd054650129aa34887e322ba011fb2cd172cb009bb7004aed092219af0813 = the repo's Deep-Ethical-PDFs/SHA256SUMS.txt entry at fdb68fef. PDF CreationDate 14:25:19; last PDF commit 274d4e97 (14:27:15). The page notes the PDF is the earlier edition.
+4. PDF coverage: 74 level-2/3 headings in page.md; 44 have no exact match in the pdftotext output. 19 of these are synthesis headings added after 274d4e97; the rest are mainly archive headings (several are emoji speaker headings, which pdftotext may render differently).
+5. Supplied files: 17, all HTTP 200. The context JSON and MD are byte-identical to the repo at fdb68fef. context/index.html and quote-extraction HTML differ only by deploy-added ?utm_source=deepethical.ai (sources/derived/deploy-utm-diff.txt); in one verbatim link this replaced utm_source=chatgpt.com.
+6. Q01–Q18: all 18 quotations found verbatim on their pinned source lines at c72b5613 and on the page (data/q01-q18-verification.csv).
+7. Link check (verification/scripts/linkcheck.py → data/link-check.csv): 222 links / 119 unique URLs; 32/32 in-page anchors present; 46/46 cross-page fragment ids found; 1 broken project link (/CORRECTION-METABOLISM/ 404, inside verbatim GPT turn 7); 1 favicon export artifact (404); 5×403 + 1×202 from sites that refuse automated fetches (Gartner and UK Parliament read through the web reader; SSRN and OpenReview not read).
+8. Internal counts (125/124/125 vectors/14/11/10/44) match the descriptions on the linked Attributes Taxonomy™ and Candidate Clusters pages as fetched.
+9. External figures: Gartner $2.7 trillion (2026 forecast), Nakada $190M/yr and $80M technical (article dated 4 Jul 2026, figures "as of 2024-2025"), UK Parliament additional £120M (total £360M): each matches the page's wording.
+10. Claims ledger: 43 verbatim quotes, each found in page.md by script (verification/scripts/claims.py).
+11. Quote check of the report and suggestions: see quote-check-report.txt and quote-check-suggestions.txt (0 not found in each). Proposed wording in the suggestions is set in italics, not quotation marks, so that it cannot be read as a quotation.
