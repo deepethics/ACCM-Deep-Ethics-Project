@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 310" width="340" height="310">
+    <circle cx="170" cy="94" r="73" fill="#64748b" fill-opacity=".08" stroke="#64748b"/>
+    <circle cx="111" cy="178" r="73" fill="#0d9488" fill-opacity=".08" stroke="#0d9488"/>
+    <circle cx="229" cy="178" r="73" fill="#8b5cf6" fill-opacity=".08" stroke="#8b5cf6"/>
+    <text x="170" y="52" text-anchor="middle" font-size="13" font-weight="600" fill="currentColor">Ethics</text>
+    <text x="170" y="68" text-anchor="middle" font-size="10" fill="currentColor">Values · consequences</text>
+    <text x="88" y="177" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor">Philosophy</text>
+    <text x="87" y="192" text-anchor="middle" font-size="9" fill="currentColor">Meaning · grounds</text>
+    <text x="251" y="174" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor">Psychology</text>
+    <text x="251" y="189" text-anchor="middle" font-size="9" fill="currentColor">Interpretation</text>
+    <text x="251" y="201" text-anchor="middle" font-size="9" fill="currentColor">Mannerisms</text>
+    <circle cx="170" cy="141" r="24" fill="#0d9488" fill-opacity=".15" stroke="#0d9488"/>
+    <text x="170" y="138" text-anchor="middle" font-size="10" font-weight="600" fill="currentColor">Emergent</text>
+    <text x="170" y="151" text-anchor="middle" font-size="10" font-weight="600" fill="currentColor">TCoAw™</text>
+    <path d="M170 253 V270 M165 265 L170 271 L175 265" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+    <text x="170" y="286" text-anchor="middle" font-size="11" font-weight="600" fill="currentColor">Evolving developmental possibilities</text>
+    <text x="170" y="301" text-anchor="middle" font-size="10" fill="currentColor">Including possibilities not yet recognized</text>
+  </svg>

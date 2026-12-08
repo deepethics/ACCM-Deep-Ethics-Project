@@ -238,6 +238,7 @@ Field, phase, flux, and jurisdiction. These pages describe what the core does wh
 - **[Perception Processes (P01–P12)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/Perception-Processes-P01-P12/)**
 - **[Human Insecurity, LLMs, Psychology and Mass Psychology](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMAN-INSECURITY/)**
 - **[Beyond Conventional Alignment™]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/' | relative_url }})** — the 10+1 from day one, human–A.I. psychological feedback, and reciprocal scrutiny of the conditions that govern investigation.
+- **[Goodwill Gesture Riddle™]({{ '/GOODWILL-GESTURE-RIDDLE/' | relative_url }})** — the complete six-turn exchange between John Kuhles and GPT 6 Astra Pro, with its diagram and standalone HTML and text reading editions.
 - **[Cognitive Warfare Mass Psychology](https://deepethics.github.io/ACCM-Deep-Ethics-Project/COGNITIVE-WARFARE/)**
 - **[Search Engine Bias](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SEARCH-ENGINE-BIAS/)** — queries, ranking, source reputation, fact-checking, A.I. reuse and correction persistence; original Google records and a bounded Firecrawl comparison proposal.
 - **[A.I. Powered Search Engine Benchmark]({{ '/AI-POWERED-SEARCH-ENGINE-BENCHMARK/' | relative_url }})** — early data collection before beta, beginning with a dated Yahoo Scout case and a proposed comparison of source use, framing and correction across engines.

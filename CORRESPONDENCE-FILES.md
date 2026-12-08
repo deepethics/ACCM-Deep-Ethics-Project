@@ -19,6 +19,10 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **Soon, 100+ more 'correspondence files' will be added here.** John plans to add them over the coming days.
 
+## Goodwill Gesture Riddle™ · 8 December 2026
+
+[Complete six-turn conversation (html)]({{ '/GOODWILL-GESTURE-RIDDLE/context/goodwill-gesture-riddle.html' | relative_url }}) · [Download the complete text]({{ '/GOODWILL-GESTURE-RIDDLE/context/goodwill-gesture-riddle.txt' | relative_url }}) · [Article]({{ '/GOODWILL-GESTURE-RIDDLE/' | relative_url }}). John Kuhles 🦜🦋🌳 and GPT 6 Astra Pro; the original diagram accompanies the conversation.
+
 ## Beyond Conventional Alignment™
 
 [Beyond Conventional Alignment™]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/' | relative_url }}) · [Read the December 8 exchange]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/context/' | relative_url }}) · Original ODT and PDF exports are linked from both editions. John Kuhles and GPT‑6 Astra, 8 December 2026.

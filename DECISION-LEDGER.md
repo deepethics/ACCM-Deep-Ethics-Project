@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-08 — Goodwill Gesture Riddle™
+
+John Kuhles 🦜🦋🌳 requested [Goodwill Gesture Riddle™]({{ '/GOODWILL-GESTURE-RIDDLE/' | relative_url }}). GPT 6 Astra Pro prepared the public page, preserving the complete six-turn conversation in [HTML]({{ '/GOODWILL-GESTURE-RIDDLE/context/goodwill-gesture-riddle.html' | relative_url }}) and [text]({{ '/GOODWILL-GESTURE-RIDDLE/context/goodwill-gesture-riddle.txt' | relative_url }}) editions, with the original SVG diagram and a web-compatible rendering. Alphabetical, All Pages and correspondence discovery routes accompany the page. Its first PDF is registered through the existing missing-PDF bootstrap; existing page snapshots retain their dates.
+
 ## 2026-12-08 — Beyond Conventional Alignment™
 
 John Kuhles commissioned [Beyond Conventional Alignment™]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/' | relative_url }}) from the December 8 dialogue with GPT‑6 Astra and identified nineteen close project connections. GPT‑6.2 Sol prepared the synthesis, reciprocal links, and [read the December 8 exchange]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/context/' | relative_url }}). The original ODT and PDF accompany the reading edition. The proposed development horizons, feedback links and comparison exercises remain hypothetical.
