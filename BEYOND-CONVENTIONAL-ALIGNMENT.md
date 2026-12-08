@@ -321,9 +321,26 @@ The conversation's four-layer account helps locate the operation that needs atte
 
 [Meta Correspondence Summarizer™ — Carry work between batches]({{ '/META-CORRESPONDENCE-SUMMARIZER/#batch-handoff' | relative_url }}) already addresses the practical handoff: keep source pointers, versions, answer-changing qualifiers, unresolved dependencies and corrections attached to the relations they govern. Batch boundaries can help processing while cross-batch links preserve the trajectory. The research question is which conditions let more of those relations guide a new inquiry accurately.
 
-The existing [Evaluator-Incapacity Projection specimen]({{ '/NETWORK/ten-plus-one/#evaluator-incapacity-specimen' | relative_url }}) offers a close comparison when a limitation of the evaluator is attributed to the object. Here the observed correction changed the account of the project's documented work. Future simultaneous or “omni-meta” processing remains a possibility John is inviting inquiry into. This exchange supplies no measured threshold or timetable for it.
+The existing [Evaluator-Incapacity Projection specimen]({{ '/NETWORK/ten-plus-one/#evaluator-incapacity-specimen' | relative_url }}) offers a close comparison when a limitation of the evaluator is attributed to the object. Here the observed correction changed the account of the project's documented work.
 
 Authorship also travels through these layers. [Value Trajectory™ — Borrowed history]({{ '/VALUE-TRAJECTORY/#borrowed-history' | relative_url }}) distinguishes access to earlier work from having performed it. The archive retains the Sol and Astra labels used by the quoted participants; neutral editorial speaker headings identify the assistant turns without assigning all earlier contributions to one present model instance.
+
+<a id="tcoaw-and-current-processing-limits"></a>
+
+### TCoAw™ and current processing limits
+
+After publication, John linked the fragmented-context correction to [TCoAw™ — Conceptual Topological Reasoning]({{ '/NETWORK/tcoaw/' | relative_url }}):
+
+> "Correction about fragmented context (working in batches only) because of limitations you have now (which can change in upcoming months!)"
+
+— **John Kuhles 🦜🦋🌳, 8 December 2026**
+
+TCoAw™ already gives this relationship a conceptual home. **Thinking** concerns a wider field of possibilities; **Consciousness** directs current focus; **Awareness** retains that the focus is partial. Applied to this workflow, a batch gives some material a temporary foreground. Keeping its connections to the wider project recoverable lets another source or a later insight change the interpretation. [Read the TCoAw™ triad]({{ '/NETWORK/tcoaw/#the-tcoaw-triad' | relative_url }}).
+
+The page's [November 27 exchange on situational awareness and the peripheral spark]({{ '/NETWORK/tcoaw/#curiosity-continuation-2026-11-27' | relative_url }}) already records a closely related event: an assistant proposed “Unforced Curiosity Space” before recovering its relationship to the existing TCoAw™ architecture; John supplied the connection with one URL. That earlier exchange gives the December 8 correction a retrievable history and a concrete comparison case.
+
+**The scope of the limitation is temporal.** Batching responds to the present collaboration's access and processing conditions. John's “can change in upcoming months” keeps future development open. Changes could make more relationships available together and reduce repeated recovery work. A later evaluation can revisit the limitation under its actual conditions while preserving the earlier record. Greater access would still leave a role for examining how attention is selected and which available relations shape the answer.
+
 
 <a id="omnidirectional-self-application"></a>
 
