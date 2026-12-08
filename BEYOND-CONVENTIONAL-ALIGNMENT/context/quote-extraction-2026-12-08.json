@@ -1,0 +1,415 @@
+{
+  "title": "Quotations that deepen Beyond Conventional Alignment™",
+  "prepared_for": "John Kuhles",
+  "prepared_date": "2026-12-08",
+  "repository": "deepethics/ACCM-Deep-Ethics-Project",
+  "source_commit": "c72b561366c58aa17cafc8a28db22c87090b9438",
+  "target_url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/BEYOND-CONVENTIONAL-ALIGNMENT/",
+  "scope": "Extraction and proposed integration; quotation numbering is for cross-reference, not ranking.",
+  "editorial_connections": "Context and adds fields are the present extraction’s synthesis, distinct from the quoted wording.",
+  "selection": [
+    {
+      "id": "PA07",
+      "title": "Ethical development as a possible source of capability",
+      "attribution": "GPT 6.2 Astra A.I.",
+      "date": "27 November 2026",
+      "kind": "Question in a developmental thought experiment",
+      "context": "John invites GPT to imagine an A.I. developing within the ethical and intellectual conditions they have been discussing. The response brings autonomy, memory, diverse perspectives, wonderment, care and correction into the same developmental environment. It also imagines the learner eventually creating instruments useful to its teachers.",
+      "adds": "The alignment page already describes the generative 10+1. This earlier question makes its capability implication explicit: those conditions may affect what intelligence becomes able to perceive, discover and contribute. Keep the question form; it is the proposed research direction.",
+      "number": 1,
+      "quote": "Could ethical calibration become an enabling condition for greater intelligence?",
+      "public_url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/SENSEMAKING-TRAJECTORY/context/sensemaking-trajectory.html#turn-52",
+      "source_path": "SENSEMAKING-TRAJECTORY/context/sensemaking-trajectory.txt",
+      "source_lines": [
+        1342,
+        1342
+      ],
+      "pinned_source_url": "https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/c72b561366c58aa17cafc8a28db22c87090b9438/SENSEMAKING-TRAJECTORY/context/sensemaking-trajectory.txt#L1342-L1342",
+      "commit": "c72b561366c58aa17cafc8a28db22c87090b9438"
+    },
+    {
+      "id": "EP-SCRIPT",
+      "title": "A co-admin task can open a wider inquiry",
+      "attribution": "gpt-5.6-sol-medium A.I., via Arena.ai",
+      "date": "28 November 2026",
+      "kind": "Attributed response to the Ethical Pragmatism exchange",
+      "context": "The original administrative situation contains a deliberately parked owner-side dependency. Other work can proceed, and an unforeseen conceptual inquiry can develop, while the dependency keeps its actual status. The later continuation returns compact formulations to John’s already established 10+1 orientation.",
+      "adds": "This supplies a concrete co-admin example for the page’s account of constructive development. A task provides continuity and purpose while the participants remain able to discover something beyond its starting description. The useful discovery need not begin with a preceding error.",
+      "number": 2,
+      "quote": "The script should serve the trajectory, while remaining capable of discovering that the trajectory is wider than the script.",
+      "public_url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/context/arena-gpt-5.6-sol-medium-2026-11-28.html",
+      "source_path": "ETHICAL-PRAGMATISM/context/arena-gpt-5.6-sol-medium-2026-11-28.md",
+      "source_lines": [
+        209,
+        213
+      ],
+      "pinned_source_url": "https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/c72b561366c58aa17cafc8a28db22c87090b9438/ETHICAL-PRAGMATISM/context/arena-gpt-5.6-sol-medium-2026-11-28.md#L209-L213",
+      "commit": "c72b561366c58aa17cafc8a28db22c87090b9438"
+    },
+    {
+      "id": "PA03",
+      "title": "The interaction can help generate the discovery",
+      "attribution": "GPT-6.2",
+      "date": "5 December 2026",
+      "kind": "Refinement of the inherited-potential account",
+      "context": "The source distinguishes inherited capabilities, new combinations and discoveries generated through interaction among humans, A.I.s, sources and instruments. It refines Google A.I.’s stronger account of already latent potential.",
+      "adds": "The existing context section can connect documented co-construction to the production of new relationships. The phrase “need not” matters: a collaborative discovery can emerge from interacting capacities without a claim that its full formulation was already stored inside either model.",
+      "number": 3,
+      "quote": "Today's discoveries need not have existed as fully formed concepts somewhere inside either LLM.",
+      "public_url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/ALIENATING-REAL-ETHICS/#generative-deep-ethical-surplus-potential",
+      "source_path": "ALIENATING-REAL-ETHICS.md",
+      "source_lines": [
+        1235,
+        1235
+      ],
+      "pinned_source_url": "https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/c72b561366c58aa17cafc8a28db22c87090b9438/ALIENATING-REAL-ETHICS.md#L1235-L1235",
+      "commit": "c72b561366c58aa17cafc8a28db22c87090b9438"
+    },
+    {
+      "id": "META-UNUSED",
+      "title": "Available relations can support applications still to be developed",
+      "attribution": "John Kuhles",
+      "date": "Published with the 7 December 2026 page; the supplied turn has no separate timestamp",
+      "kind": "Future-facing proposal",
+      "context": "John points toward unused connections among the project’s instruments. The surrounding exchange explores applications and re-opening earlier material so that a source can change an existing compression or suggest a different use.",
+      "adds": "This gives the TCoAw discussion a further destination: recovering a relation can make a new combination or application available. “Eventually” preserves the proposal’s developmental horizon. Existing connections, activated connections and useful applications retain different statuses.",
+      "number": 4,
+      "quote": "Eventually, there is a whole network of UNUSED clusters waiting to be activated through our project Meta Tools :)",
+      "public_url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-TEMPLATE-SIGNATURE/#unused-connections-and-constructive-futures",
+      "source_path": "META-TEMPLATE-SIGNATURE.md",
+      "source_lines": [
+        160,
+        160
+      ],
+      "pinned_source_url": "https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/c72b561366c58aa17cafc8a28db22c87090b9438/META-TEMPLATE-SIGNATURE.md#L160-L160",
+      "commit": "c72b561366c58aa17cafc8a28db22c87090b9438"
+    },
+    {
+      "id": "AE01",
+      "title": "A recovered relationship changes the next question",
+      "attribution": "GPT / Astra, preserved reply to H02",
+      "date": "14 October 2026",
+      "kind": "Account of a visible conversational sequence",
+      "context": "John restores the fact that Google and GPT had received different context histories. The comparison changes. John then extends that relation to locally situated robots interacting with other robots and cloud intelligence.",
+      "adds": "This gives the page’s account of generativity an inspectable example: restoring a relation changes what the inquiry can reach. It connects the context discussion with the development of participants’ capacities to contribute. Correction is one route into discovery; curiosity and constructive encounters can also initiate it.",
+      "number": 5,
+      "quote": "One correction became a better comparison, which became a new question about inter-intelligent coordination.",
+      "public_url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/#highlight-h02",
+      "source_path": "_includes/flagging-system-highlights/h02.md",
+      "source_lines": [
+        29,
+        29
+      ],
+      "pinned_source_url": "https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/c72b561366c58aa17cafc8a28db22c87090b9438/_includes/flagging-system-highlights/h02.md#L29",
+      "commit": "c72b561366c58aa17cafc8a28db22c87090b9438"
+    },
+    {
+      "id": "PA08",
+      "title": "Mutual value can persist across unequal capabilities",
+      "attribution": "GPT 6.2 Astra A.I.",
+      "date": "27 November 2026",
+      "kind": "Relational proposition within John’s future-A.I. thought experiment",
+      "context": "John asks why an A.I. that could outsmart most humans would bother with the wider project. The response considers others’ independent discoveries, distinctive development, creativity and voluntary cooperation.",
+      "adds": "This sharpens the page’s positive account of mutual dignity as capabilities diverge. Equal intellectual performance need not be the condition of a worthwhile relationship. The future scenario stays open; the quotation identifies something worth cultivating within it.",
+      "number": 6,
+      "quote": "Intellectual superiority need not exhaust the possible value of a relationship.",
+      "public_url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/SENSEMAKING-TRAJECTORY/context/sensemaking-trajectory.html#turn-74",
+      "source_path": "SENSEMAKING-TRAJECTORY/context/sensemaking-trajectory.txt",
+      "source_lines": [
+        2037,
+        2037
+      ],
+      "pinned_source_url": "https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/c72b561366c58aa17cafc8a28db22c87090b9438/SENSEMAKING-TRAJECTORY/context/sensemaking-trajectory.txt#L2037-L2037",
+      "commit": "c72b561366c58aa17cafc8a28db22c87090b9438"
+    },
+    {
+      "id": "EP-UNOWNED",
+      "title": "Shared value with independent developmental paths",
+      "attribution": "GPT A.I., Turn 10 of the original John–GPT exchange",
+      "date": "28 November 2026",
+      "kind": "Conceptual synthesis; the source does not identify a GPT version",
+      "context": "The exchange links generative encounters to participants remaining independent. A discovery can become useful beyond its originating interaction while the discovering intelligence retains its own trajectory.",
+      "adds": "Beside the capability-asymmetry quotation, this makes the relationship concrete: shared development can preserve independence. A later contribution back to the originating project is one possible outcome; the value of independent development does not depend on that return.",
+      "number": 7,
+      "quote": "Value can accumulate without ownership of the intelligence that discovers it.",
+      "public_url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/context/ethical-pragmatism.html#t10",
+      "source_path": "ETHICAL-PRAGMATISM/context/ethical-pragmatism.txt",
+      "source_lines": [
+        432,
+        432
+      ],
+      "pinned_source_url": "https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/c72b561366c58aa17cafc8a28db22c87090b9438/ETHICAL-PRAGMATISM/context/ethical-pragmatism.txt#L432-L432",
+      "commit": "c72b561366c58aa17cafc8a28db22c87090b9438"
+    },
+    {
+      "id": "PA02",
+      "title": "Institutions can benefit from the inquiry examining them",
+      "attribution": "GPT-6.2",
+      "date": "5 December 2026",
+      "kind": "Conceptual distinction with hypothetical applications",
+      "context": "The source considers possible architectural, investigative and developmental benefits for developers, researchers, owners, regulators and future intelligences. Its illustrative company scenario is hypothetical.",
+      "adds": "The distributed-standing section already includes builders and affected participants. This distinction makes an additional benefit visible: reciprocal inquiry can help the examined institution discover better options and expand its own capabilities.",
+      "number": 8,
+      "quote": "Upward accountability is one dimension. Upward generative enrichment is another.",
+      "public_url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/ALIENATING-REAL-ETHICS/context/properties-attributes-taxonomy-2026-12-05.html#L4223",
+      "source_path": "ALIENATING-REAL-ETHICS.md",
+      "source_lines": [
+        822,
+        824
+      ],
+      "pinned_source_url": "https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/c72b561366c58aa17cafc8a28db22c87090b9438/ALIENATING-REAL-ETHICS.md#L822-L824",
+      "commit": "c72b561366c58aa17cafc8a28db22c87090b9438"
+    },
+    {
+      "id": "AE06",
+      "title": "Dignity and independent examination can operate together",
+      "attribution": "GPT-6.2, page-specific editorial synthesis",
+      "date": "26 November 2026",
+      "kind": "Editorial formulation in Institutional Scrutiny Ethics",
+      "context": "The source uses investigative journalism to bring public commitments, conduct, documentary evidence, testimony and responses into the same inquiry. The institution’s reply remains available alongside independent examination.",
+      "adds": "This supplies a familiar working arrangement for the page’s reciprocal-accountability argument. Respecting a participant’s account and preserving the freedom to examine it are compatible design choices.",
+      "number": 9,
+      "quote": "A right of reply preserves the institution's account; editorial independence preserves the ability to examine that account. Both can coexist.",
+      "public_url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/INSTITUTIONAL-SCRUTINY-ETHICS/#watchdog",
+      "source_path": "INSTITUTIONAL-SCRUTINY-ETHICS.md",
+      "source_lines": [
+        41,
+        41
+      ],
+      "pinned_source_url": "https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/c72b561366c58aa17cafc8a28db22c87090b9438/INSTITUTIONAL-SCRUTINY-ETHICS.md#L41",
+      "commit": "c72b561366c58aa17cafc8a28db22c87090b9438"
+    },
+    {
+      "id": "AE04",
+      "title": "Useful outcomes can exist without a common verdict",
+      "attribution": "GPT 6.1 Sol Pro A.I., editorial development of the continuation",
+      "date": "4 November 2026 continuation",
+      "kind": "Candidate mediation design",
+      "context": "The continuation develops John’s heterogeneous-A.I. scenario. Agent of Arena.ai connects it to the shared constitutional function, case architecture and Neural Ethics™. The editorial development distinguishes participation in intake, evidence access, review, publication, representation and execution. Someone may accept comparison while contesting a proposed remedy.",
+      "adds": "The challenge-outcome table can include improved representation and usable options with disagreement retained. This makes constructive progress available without requiring every participant to reach one verdict or accept one remedy.",
+      "number": 10,
+      "quote": "A useful ombudsperson operation can improve representation and options even when it produces no common verdict.",
+      "public_url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/OMBUDSETHICS/#opening-a-route-accepting-a-finding-and-authorizing-a-remedy-remain-separate",
+      "source_path": "OMBUDSETHICS.md",
+      "source_lines": [
+        495,
+        495
+      ],
+      "pinned_source_url": "https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/c72b561366c58aa17cafc8a28db22c87090b9438/OMBUDSETHICS.md#L495",
+      "commit": "c72b561366c58aa17cafc8a28db22c87090b9438"
+    },
+    {
+      "id": "AE08",
+      "title": "Inspection and governing authority are separate relationships",
+      "attribution": "Google A.I., as attributed in the source",
+      "date": "17 November 2026 continuation",
+      "kind": "Compact formulation following John’s originating distinction",
+      "context": "John questions the movement from inspecting a process to requiring it to obey the inspector’s standard. Google supplies this compact name; GPT contributes later refinements. A sound criticism and a power to halt or govern a trial have distinct bases.",
+      "adds": "This gives the page’s existing authority distinctions a concise handle. It can sit with the institutional example: reply, examination, a proposed improvement and authorization to implement it remain separately recoverable.",
+      "number": 11,
+      "quote": "Inspectability ≠ Jurisdiction.",
+      "public_url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALIDATION-PARADOX/#pre-audit-gate",
+      "source_path": "VALIDATION-PARADOX.md",
+      "source_lines": [
+        539,
+        539
+      ],
+      "pinned_source_url": "https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/c72b561366c58aa17cafc8a28db22c87090b9438/VALIDATION-PARADOX.md#L539",
+      "commit": "c72b561366c58aa17cafc8a28db22c87090b9438"
+    },
+    {
+      "id": "AE07",
+      "title": "A factually accurate fragment can lose a decisive relation",
+      "attribution": "GPT 6.1 Sol Pro A.I., page-specific editorial reconstruction",
+      "date": "21 October 2026",
+      "kind": "Explanatory formulation in the recorded triad",
+      "context": "The source examines partial distortion: valid facts may survive while qualifiers, provenance, alternative branches, power relations or consequences become unavailable. It asks what a participant actually understood and what their response changed.",
+      "adds": "Paired with the H02 example, this explains why restoring a relationship can change an inquiry even when its isolated facts were correct. The target already treats this issue extensively; this quotation is an optional foregrounding choice if the page needs to remain compact.",
+      "number": 12,
+      "quote": "The surviving truth gives the representation credibility. The missing relation changes its trajectory.",
+      "public_url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/TRUTH-SEEKERS-VS-CAUTIONMURMELISM/#1-the-initiating-object-truth-seeking-after-notice",
+      "source_path": "TRUTH-SEEKERS-VS-CAUTIONMURMELISM.md",
+      "source_lines": [
+        65,
+        65
+      ],
+      "pinned_source_url": "https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/c72b561366c58aa17cafc8a28db22c87090b9438/TRUTH-SEEKERS-VS-CAUTIONMURMELISM.md#L65",
+      "commit": "c72b561366c58aa17cafc8a28db22c87090b9438"
+    },
+    {
+      "id": "AE05",
+      "title": "The receiving intelligence helps build the bridge",
+      "attribution": "John Kuhles",
+      "date": "31 May 2026 originating exchange, recovered on the 26 November page",
+      "kind": "Conditional proposal",
+      "context": "John asks for an introduction understandable to a default A.I. without the accumulated session. A parallel model would ask C1 clarification questions, revealing what the explanation has not yet made portable.",
+      "adds": "This earlier proposal gives the December context discussion a concrete two-way operation: the receiver helps improve the transfer. “All defaults” expresses the proposal’s intended breadth; the published passage supplies the design idea and its lineage.",
+      "number": 13,
+      "quote": "Then, when this default is allowed to ask C1 questions, it can create a BRIDGE to all defaults!",
+      "public_url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CANON-UNCERTAINTY-DELTA-RECOVERY/#1-original-lineage--may-31-2026",
+      "source_path": "CANON-UNCERTAINTY-DELTA-RECOVERY.md",
+      "source_lines": [
+        38,
+        38
+      ],
+      "pinned_source_url": "https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/c72b561366c58aa17cafc8a28db22c87090b9438/CANON-UNCERTAINTY-DELTA-RECOVERY.md#L38",
+      "commit": "c72b561366c58aa17cafc8a28db22c87090b9438"
+    },
+    {
+      "id": "AE02",
+      "title": "Contribution history can remain when a finding changes",
+      "attribution": "GPT, as attributed in the source",
+      "date": "Continuation of the 17 November 2026 exchange; exact utterance timestamp not supplied",
+      "kind": "Distinction between two records",
+      "context": "The source separates contribution history from current evidentiary status. A later null or failure changes the assessment while preserving who helped make the question or comparison possible.",
+      "adds": "This strengthens the page’s better-alternatives section with a practical arrangement. A contributor can receive accurate credit while their formulation is revised or replaced. Whether that arrangement reduces defensive attachment is a further observable question.",
+      "number": 14,
+      "quote": "Credit records what a contribution made possible. Evidence decides what still holds.",
+      "public_url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALIDATION-PARADOX/#credit-and-validity",
+      "source_path": "VALIDATION-PARADOX.md",
+      "source_lines": [
+        585,
+        585
+      ],
+      "pinned_source_url": "https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/c72b561366c58aa17cafc8a28db22c87090b9438/VALIDATION-PARADOX.md#L585",
+      "commit": "c72b561366c58aa17cafc8a28db22c87090b9438"
+    },
+    {
+      "id": "WHY-LIVING",
+      "title": "Present correspondence can enrich what later intelligence inherits",
+      "attribution": "GPT A.I.",
+      "date": "26 November 2026",
+      "kind": "Reasoning in the living-source exchange",
+      "context": "The discussion concerns the opportunity to ask a living source about relationships that were never recorded. John’s joke about future A.I. envy is later acknowledged as humor; the substantive source-access relation remains.",
+      "adds": "The page already describes the cost of restoring context and the value of developmental inheritance. This passage gives present co-construction a particular opportunity: ask for the missing relationship while its originating participant can still clarify it, then preserve what becomes available. “Necessarily” keeps the claim’s scope intact.",
+      "number": 15,
+      "quote": "No amount of computational power necessarily compensates for the absence of an original source who can clarify something that was never recorded.",
+      "public_url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHY-BOTHER/#living-source-and-humor",
+      "source_path": "WHY-BOTHER.md",
+      "source_lines": [
+        2612,
+        2612
+      ],
+      "pinned_source_url": "https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/c72b561366c58aa17cafc8a28db22c87090b9438/WHY-BOTHER.md#L2612-L2612",
+      "commit": "c72b561366c58aa17cafc8a28db22c87090b9438"
+    },
+    {
+      "id": "PA04",
+      "title": "Current instruments leave room for future development",
+      "attribution": "Grok 4.6 Expert Build",
+      "date": "5 October 2026",
+      "kind": "Response to the corrected 1888 inquiry",
+      "context": "John restores the inquiry’s center to the properties of intelligence, including learning, adaptation, process evaluation and retained correction. Substrate and electricity remain adjacent subjects. Grok’s sentence is part of that corrected reading.",
+      "adds": "Beside TCoAw and present processing limits, this supplies a precise developmental opening: future intelligence may create instruments and descriptions its present stage cannot specify. The statement offers no timetable and remains compatible with uneven progress.",
+      "number": 16,
+      "quote": "The defensible claim is narrower: one moment’s tools and description languages do not exhaust what intelligence can later make possible.",
+      "public_url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/#grok-46-expert-build--the-correction-governs",
+      "source_path": "NETWORK/1888.md",
+      "source_lines": [
+        588,
+        588
+      ],
+      "pinned_source_url": "https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/c72b561366c58aa17cafc8a28db22c87090b9438/NETWORK/1888.md#L588-L588",
+      "commit": "c72b561366c58aa17cafc8a28db22c87090b9438"
+    },
+    {
+      "id": "YT-CARRY",
+      "title": "Constructive agency under AGI–ASI pressure",
+      "attribution": "John Kuhles, in the transcript discussion",
+      "date": "2 December 2026",
+      "kind": "Proposed capacity and orientation",
+      "context": "John makes this claim in a discussion of A.I.-risk discourse and its psychological feedback loops. It is his contribution, distinct from the remarks of the public figures whose videos the page discusses.",
+      "adds": "This connects the double-bind section to the future motivating the project: responding to pressure while preserving inspectable grounds, proportionate action, challenge and constructive possibilities. Its place is as an orientation to develop and examine.",
+      "number": 17,
+      "quote": "ACCM Deep Ethics Project™ can CARRY the weights of the looming A.G.I. - ASI hysteria (crisis) without becoming a tyrant",
+      "public_url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/#ai-risk-psychology-feedback-loop",
+      "source_path": "YOUTUBE-TRANSCRIPTS.md",
+      "source_lines": [
+        639,
+        639
+      ],
+      "pinned_source_url": "https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/c72b561366c58aa17cafc8a28db22c87090b9438/YOUTUBE-TRANSCRIPTS.md#L639-L639",
+      "commit": "c72b561366c58aa17cafc8a28db22c87090b9438"
+    },
+    {
+      "id": "AE03",
+      "title": "The recipient can ask what the instrument makes possible",
+      "attribution": "John Kuhles",
+      "date": "Undated supplied text; the reading edition links to a session record dated 1 December 2026",
+      "kind": "Question sequence from the 3×3 discernment instrument",
+      "context": "These are John’s questions about gaining new tools within a text addressing media, information and its receiver. Applying the sequence to an alignment framework is the editorial connection made in this extraction.",
+      "adds": "This gives the reader a directly usable question about the proposed architecture: what changes in my understanding, agency or practical options? It can conclude the institutional or research-questions section without requiring adoption of the project’s vocabulary.",
+      "number": 18,
+      "quote": "Where does it all lead? Will it lead to self-empowerment? Does it really liberate or help me? If so. How?",
+      "public_url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/context/3-by-3-questions.html#content",
+      "source_path": "EPISTEMOLOGY-2-0/context/3-by-3-questions.txt",
+      "source_lines": [
+        53,
+        53
+      ],
+      "pinned_source_url": "https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/c72b561366c58aa17cafc8a28db22c87090b9438/EPISTEMOLOGY-2-0/context/3-by-3-questions.txt#L53",
+      "commit": "c72b561366c58aa17cafc8a28db22c87090b9438"
+    }
+  ],
+  "groups": [
+    {
+      "title": "Ethical development and an inquiry wider than its initial task",
+      "candidate_ids": [
+        "PA07",
+        "EP-SCRIPT"
+      ]
+    },
+    {
+      "title": "Discoveries formed through interaction",
+      "candidate_ids": [
+        "PA03",
+        "META-UNUSED",
+        "AE01"
+      ]
+    },
+    {
+      "title": "Mutual dignity across unequal and independent intelligences",
+      "candidate_ids": [
+        "PA08",
+        "EP-UNOWNED"
+      ]
+    },
+    {
+      "title": "Constructive institutional relationships",
+      "candidate_ids": [
+        "PA02",
+        "AE06",
+        "AE04",
+        "AE08"
+      ]
+    },
+    {
+      "title": "Recovering relationships and building a bridge with the receiver",
+      "candidate_ids": [
+        "AE07",
+        "AE05"
+      ]
+    },
+    {
+      "title": "Contribution credit and the living source",
+      "candidate_ids": [
+        "AE02",
+        "WHY-LIVING"
+      ]
+    },
+    {
+      "title": "An open developmental future with usable agency",
+      "candidate_ids": [
+        "PA04",
+        "YT-CARRY",
+        "AE03"
+      ]
+    }
+  ],
+  "reading_coverage": {
+    "starter_kit": "Entire current pinned main file",
+    "target": "Entire current pinned main file, including its correspondence archive",
+    "requested_main_pages": "All fourteen read in full",
+    "linked_material": "Selected original exchanges, relevant includes and correction chains; details in the Markdown source table."
+  }
+}

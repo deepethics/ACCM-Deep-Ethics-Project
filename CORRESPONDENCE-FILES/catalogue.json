@@ -2,7 +2,7 @@
   "schema_version": 1,
   "inventory_date": "2026-12-02",
   "source_tree": "c27ca035c5552cb1d1ed84e2b36c021d90a4a888",
-  "scope": "Public source/reading records, not a count of unique uploads. Raw originals retained, not promoted. Incremental additions on 5 December 2026: Alienating Real Ethics? session and reciprocal audit source records; original full inventory source_tree retained. Incremental addition on 7 December 2026: Meta Template Signature™ conversation. Incremental addition on 7 December 2026: Michael Schur transcript and GPT 6 Astra response, rendered in full on Constructivism and Value Trajectory™. Incremental addition on 8 December 2026: Goodwill Gesture Riddle™ complete six-turn John–GPT conversation.",
+  "scope": "Public source/reading records, not a count of unique uploads. Raw originals retained, not promoted. Incremental additions on 5 December 2026: Alienating Real Ethics? session and reciprocal audit source records; original full inventory source_tree retained. Incremental addition on 7 December 2026: Meta Template Signature™ conversation. Incremental addition on 7 December 2026: Michael Schur transcript and GPT 6 Astra response, rendered in full on Constructivism and Value Trajectory™. Incremental addition on 8 December 2026: Goodwill Gesture Riddle™ complete six-turn John–GPT conversation. Incremental addition on 8 December 2026: complete eighteen-quotation extraction for Beyond Conventional Alignment™, with unchanged Markdown and structured JSON companion.",
   "records": [
     {
       "id": "NETWORK/intent-resonator/context/context-01",
@@ -1865,6 +1865,17 @@
       },
       "title": "Goodwill Gesture Riddle™ — complete six-turn exchange",
       "collection": "Goodwill Gesture Riddle™"
+    },
+    {
+      "id": "BEYOND-CONVENTIONAL-ALIGNMENT/context/quote-extraction-2026-12-08",
+      "group": "BEYOND-CONVENTIONAL-ALIGNMENT",
+      "formats": {
+        "html": "BEYOND-CONVENTIONAL-ALIGNMENT/context/quote-extraction-2026-12-08.html",
+        "markdown": "BEYOND-CONVENTIONAL-ALIGNMENT/context/quote-extraction-2026-12-08.md",
+        "json": "BEYOND-CONVENTIONAL-ALIGNMENT/context/quote-extraction-2026-12-08.json"
+      },
+      "title": "Quotations that deepen Beyond Conventional Alignment™",
+      "collection": "Beyond Conventional Alignment™"
     }
   ],
   "last_incremental_update": "2026-12-08"

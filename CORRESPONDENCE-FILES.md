@@ -27,6 +27,8 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 [Beyond Conventional Alignment™]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/' | relative_url }}) · [Read the December 8 exchange]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/context/' | relative_url }}) · Original ODT and PDF exports are linked from both editions. John Kuhles and GPT‑6 Astra, 8 December 2026.
 
+[Quotations that deepen Beyond Conventional Alignment™ (html)]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/context/quote-extraction-2026-12-08.html' | relative_url }}) · [Download the complete Markdown]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/context/quote-extraction-2026-12-08.md' | relative_url }}) · [Structured selection (JSON)]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/context/quote-extraction-2026-12-08.json' | relative_url }}). Eighteen source-linked quotations across fourteen project pages, with originating contexts, attributions, developmental connections and the complete 8 December 2026 extraction.
+
 ## Meta Template Signature™ · 7 December 2026
 
 [Complete sixteen-part conversation]({{ '/META-TEMPLATE-SIGNATURE/context/funny-and-exciting.html' | relative_url }}) · [Original supplied TXT]({{ '/META-TEMPLATE-SIGNATURE/context/funny-and-exciting.txt' | relative_url }}) · [Article]({{ '/META-TEMPLATE-SIGNATURE/' | relative_url }}). John Kuhles and GPT 6 Astra explore ethics, humor, intelligence, recoverable compression, constructive connections, and a fresh extraction from the archive.
@@ -35,7 +37,7 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **[Open the searchable Correspondence Files overview]({{ '/CORRESPONDENCE-FILES/overview.html' | relative_url }})** · [Machine-readable catalogue (JSON)]({{ '/CORRESPONDENCE-FILES/catalogue.json' | relative_url }}) · [Download catalogue (TSV)]({{ '/CORRESPONDENCE-FILES/catalogue.tsv' | relative_url }}).
 
-**2 December 2026 inventory, incrementally extended 5 December:** 184 public reading/source records across 31 collections; 172 support the text-based reading view, and 168 have existing HTML editions. These are records and editions, not a count of unique uploads. The full private 2250+ highlights archive is not included.
+**2 December 2026 inventory, incrementally extended 5 and 8 December:** 186 public reading/source records across 33 collections in the static overview; 174 support the text-based reading view, and 170 have existing HTML editions. These are records and editions, not a count of unique uploads. The full private 2250+ highlights archive is not included.
 
 The overview is searchable by title, collection and source path. Each record links to its available reading edition and downloads. The new reading view adds responsive paragraph layout, adjustable text size, search within the source and stable line-reference links; it preserves the source's actual wording, capitalization, qualifiers, punctuation and sequence. Existing HTML readers and earlier recovery paths remain available. Minor spelling correction is a separate, source-compared editorial operation; the new reading view does not perform it automatically.
 

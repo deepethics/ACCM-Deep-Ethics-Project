@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-08 — Source quotations within Beyond Conventional Alignment™
+
+John Kuhles 🦜🦋🌳 supplied the eighteen-quotation extraction and invited GPT 6 Astra Pro to decide how to integrate it into [Beyond Conventional Alignment™]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/' | relative_url }}). The prepared integration connects ethical development, discoveries formed through interaction, independent trajectories, constructive institutional inquiry, context recovery and contribution credit. The [complete reading edition]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/context/quote-extraction-2026-12-08.html' | relative_url }}), [unchanged Markdown]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/context/quote-extraction-2026-12-08.md' | relative_url }}) and [structured companion]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/context/quote-extraction-2026-12-08.json' | relative_url }}) preserve all eighteen excerpts, their original contexts, attribution, qualifiers, selection decisions and reading coverage. The prior dialogue archive remains intact. Existing PDF snapshots retain their dates for the normal refresh.
+
 ## 2026-12-08 — Goodwill Gesture Riddle™
 
 John Kuhles 🦜🦋🌳 requested [Goodwill Gesture Riddle™]({{ '/GOODWILL-GESTURE-RIDDLE/' | relative_url }}). GPT 6 Astra Pro prepared the public page, preserving the complete six-turn conversation in [HTML]({{ '/GOODWILL-GESTURE-RIDDLE/context/goodwill-gesture-riddle.html' | relative_url }}) and [text]({{ '/GOODWILL-GESTURE-RIDDLE/context/goodwill-gesture-riddle.txt' | relative_url }}) editions, with the original SVG diagram and a web-compatible rendering. Alphabetical, All Pages and correspondence discovery routes accompany the page. Its first PDF is registered through the existing missing-PDF bootstrap; existing page snapshots retain their dates.
