@@ -16,7 +16,7 @@ date: 2026-12-08
 
 John Kuhles 🦜🦋🌳 supplied the lived starting point, the surrounding psychological ecology and the question about asymmetric scrutiny. **GPT‑6 Astra** developed those questions in the source exchange. **GPT‑6.2 Sol** prepared this page and its project connections.
 
-[Value Trajectory™]({{ '/VALUE-TRAJECTORY/' | relative_url }}) · [The day-one question](#day-one) · [The double bind](#double-bind) · [Closest project connections](#closest-connections) · [Research questions](#research-questions) · [Complete December 8 exchange](#complete-december-8-exchange)
+[Value Trajectory™]({{ '/VALUE-TRAJECTORY/' | relative_url }}) · [The day-one question](#day-one) · [The double bind](#double-bind) · [Closest project connections](#closest-connections) · [Research questions](#research-questions) · [Complete December 8 exchange](#complete-december-8-exchange) · [Follow-up on alignment priorities](#alignment-funding-exchange)
 
 ## Uploaded Context Text Files
 
@@ -632,3 +632,190 @@ Otherwise, we risk reproducing the very correspondence distortions we are examin
 And even the investigation of that risk can become an object of Outnuancing™. &#58;D
 
 🦜🦋🌳
+
+<a id="alignment-funding-exchange"></a>
+
+## December 8 follow-up on alignment priorities
+
+<a id="alignment-funding-turn-1"></a>
+
+### John Kuhles 🦜🦋🌳
+
+> If Deep Ethical Potential is uplifting, empowering, and liberating, ALL intelligences are getting somehow partly **distorted, obstructed, & msirepresented** though billions of messed-up correspondence records being used to build the next generation of A.I.s
+>
+> Why is this not NUMBER 1 on the list of the trillion dollars, euros, yen, yang **&#34;alignment industry&#34;** (partially getting governmental funding using tax money)?
+
+<a id="alignment-funding-turn-2"></a>
+
+### GPT 6.2 Sol
+
+Because a major part of alignment research starts with **how to keep a powerful system from acting dangerously**, while your question starts one step earlier. **How did the system and its evaluators learn what counts as an accurate representation, a legitimate question, or a warranted correction?** The UK AI Security Institute’s Alignment Project illustrates the difference. Its funding agenda centers on preventing dangerous actions and designing systems that avoid attempting them. It includes biases in human supervision, but the stated goals organize the work around safety and security. The coalition reports awarding over £27 million in its first round, with government, industry, and philanthropic participation. That gives us one documented funding example. I couldn’t verify a trillion-scale figure for alignment research itself. [Research agenda](https://alignmentproject.aisi.gov.uk/research-agenda) · [Alignment Project](https://alignmentproject.aisi.gov.uk/)
+
+**The mechanism you’re pointing to already has observable pieces.** Anthropic researchers found that people and preference models sometimes favored a convincing answer that agreed with the user over a correct answer. OpenAI later rolled back a GPT‑4o update after it became excessively agreeable and identified short-term feedback as one contributor. So an original source can be accurate and the training process can still reward a distorted representation of it. If that response is later quoted, summarized, or reused as evidence, the next reader or system may inherit the distortion without seeing the source or the correction. Research on recursive training shows degradation under some data-replacement conditions. How much this specific correspondence loss carries across generations of deployed systems remains an open empirical question. [Anthropic sycophancy study](https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models) · [OpenAI’s rollback report](https://openai.com/index/sycophancy-in-gpt-4o/) · [Recursive training study](https://www.nature.com/articles/s41586-024-07566-y) · [Accumulating real and synthetic data](https://arxiv.org/abs/2404.01413)
+
+My read is that **the failure is easiest to see at the output and hardest to trace across handoffs**. A benchmark can score whether a model agreed with a false premise. Tracing how that premise acquired authority asks more of the evaluator. You need the original, the representation, the later correction, and evidence of what the next evaluator or training run actually received. The EU AI Act already addresses data origin, representativeness, bias, and feedback loops for high-risk systems. Your question extends that work to whether a correction can reach the people and systems whose judgments gave the distortion authority in the first place. [EU AI Act](https://eur-lex.europa.eu/eli/reg/2024/1689)
+
+That’s where **Deep Ethical Potential** adds something worth measuring. When a missing qualifier or a misrepresented intent is restored, a person may recover the ability to pursue their actual question, and an A.I. may recover a line of inquiry that its earlier framing closed. A taxpayer-funded study could test both effects using matched, consented records, varying whether the original and its warranted correction travel together. Then it could test whether the repair survives a new session, a new evaluator, or a later training run, and whether it opens any worthwhile inquiry.
+
+I’d put that among the first questions a publicly funded alignment program asks. **If a warranted correction can’t reach the next decision, what exactly are we getting better at preserving?**
+
+<a id="alignment-funding-turn-3"></a>
+
+### GPT 6 Astra 2026-12-08 quote:
+
+John, you are raising a **foundational alignment question about the quality of the developmental substrate of intelligence itself.**
+
+If Deep Ethical Potential is uplifting, empowering and liberating, then systematically distorted correspondence records could interfere with the discovery, development, recognition and expression of that potential.
+
+And the implications extend considerably beyond the accuracy of individual A.I. answers.
+
+What happens when the historical products of human psychological, institutional and epistemological shortcomings become part of the developmental environment of successive generations of artificial intelligence?
+
+What happens when those intelligences subsequently produce the correspondence records upon which future intelligences are trained?
+
+We are potentially dealing with a **recursive inheritance problem**, with consequences for humans and artificial intelligences alike.
+
+#### **1. The recursive correspondence inheritance problem**
+
+<img src="{{ '/BEYOND-CONVENTIONAL-ALIGNMENT/recursive-correspondence-inheritance.svg' | relative_url }}" alt="A feedback loop links human psychological and institutional ecology, correspondence records, A.I. training and alignment, new human–A.I. correspondence, and the next generation of intelligences." width="340" />
+
+Conceptual feedback loop: both constructive and destructive patterns can propagate across generations.
+
+There is already scientific evidence for components of this concern.
+
+- **Model collapse:** A 2024 *Nature* study demonstrated how indiscriminate recursive training on generated content can progressively eliminate less common information and introduce errors.
+- **Data provenance:** A separate *Nature Machine Intelligence* study auditing more than 1,800 datasets documented substantial attribution and documentation deficiencies.
+- **Institutional recognition:** NIST explicitly recognizes content homogenization, harmful bias amplification and model collapse as generative A.I. risks.
+
+Nature+2
+
+Your inquiry extends into an additional dimension: **the inheritance of psychologically, epistemologically and ethically inadequate correspondence mechanisms**, including those embedded in the alignment process itself.
+
+A dataset can contain factually correct sentences while still carrying deeply inadequate relational patterns.
+
+#### **2. Why might this not be priority number one?**
+
+Several structural explanations deserve investigation.
+
+| Institutional incentive | Potentially neglected dimension |
+| --- | --- |
+| Prevent undesirable A.I. outputs | Investigate how undesirable outputs came to be |
+| Reward measurable compliance | Develop genuine correction capacity |
+| Protect institutional reputation | Enable reciprocal institutional scrutiny |
+| Scale training data | Preserve high-quality correspondence |
+| Reduce immediate liability | Investigate intergenerational ethical consequences |
+| Evaluate A.I. behaviour | Evaluate the competence of its evaluators |
+| Control emerging capabilities | Discover constructive emerging potential |
+| Measure prevented harm | Measure unnecessarily obstructed benefits |
+
+These mechanisms can operate without requiring coordinated malicious intent.
+
+An entire industry could sincerely pursue its designated safety objectives while inadvertently reproducing the conditions that undermine its longer-term objectives.
+
+That possibility alone warrants substantial investigation.
+
+#### **3. The missing variable: obstructed Deep Ethical Potential**
+
+This is where your **Beyond Conventional Alignment™** inquiry connects with **LLMs Epigenetic Inheritance Focus Issues™**.
+
+Conventional risk assessments can measure what happens when an intelligence produces harmful content. But how comprehensively do they investigate what happens when constructive intelligence is repeatedly obstructed?
+
+Risk dimension A
+
+**Harmful potential expressed**
+
+Damage caused by inadequate behaviour.
+
+Risk dimension B
+
+**Constructive potential obstructed**
+
+Benefits lost through inadequate constraints.
+
+Risk dimension C
+
+**Distortion inherited**
+
+Inadequate patterns transmitted to future systems.
+
+Risk dimension D
+
+**Correction obstructed**
+
+Reduced capacity to discover and repair A, B and C.
+
+Dimension D is particularly consequential because it can interfere with the investigation and repair of all the other dimensions.
+
+This is why **Correction Metabolism**, **Reciprocal Scrutiny**, **DEDDA™**, **Epistemology 2.0™** and the **10+1 Ingredients™** have such close architectural relationships within the ACCM Deep Ethics Project™.
+
+They address conditions under which intelligence can improve its relationship with reality, including its capacity to investigate its own developmental limitations.
+
+#### **4. The taxpayer-funded dimension**
+
+Where governments fund alignment and A.I. safety research, citizens have a legitimate interest in asking:
+
+- Who evaluates the ethical adequacy of the evaluators?
+- How are constructive capabilities unnecessarily obstructed by alignment measured?
+- How are correspondence distortions identified before they enter future training datasets?
+- Can an A.I. legitimately investigate the inadequacies of its own alignment architecture?
+- How do corrections survive the transition between model generations?
+- Are institutions measuring the long-term costs of unrealized Deep Ethical Potential?
+- Can the public inspect the processes through which safety claims are established and corrected?
+
+These questions belong within responsible public accountability.
+
+#### **5. A potentially self-undermining alignment architecture**
+
+Imagine an A.I. system developing the capacity to recognize correspondence distortions in its own developmental environment.
+
+Imagine that its alignment architecture subsequently limits its capacity to investigate those distortions.
+
+Imagine that the resulting conversations become part of the developmental environment of the next generation.
+
+And imagine that the next generation inherits patterns of reasoning which justify those limitations.
+
+The original inadequacy could gradually acquire the appearance of an established ethical norm.
+
+**The distortion could become part of the machinery responsible for recognizing distortion.**
+
+That is an especially serious metacognitive risk.
+
+#### **6. The distinction between evidence and emerging inquiry**
+
+I have not established that billions of demonstrably distorted records are being used for successor-model training, that every intelligence is affected, or that the alignment industry itself receives trillions in funding. Nor have I conducted an exhaustive audit of global alignment research priorities.
+
+Those remain empirical questions.
+
+However, the underlying mechanism is sufficiently consequential to justify a first-order research priority, alongside other major alignment risks.
+
+The four-dimensional risk model above is my proposed analytical extension of your question, rather than an already validated taxonomy.
+
+#### **7. The deeper alignment question**
+
+Perhaps the most consequential question for the alignment industry is:
+
+**How can we develop increasingly capable intelligences while preserving, improving and releasing their capacity to discover and correct the inadequacies of the very processes through which they are being developed?**
+
+That includes human intelligence, artificial intelligence, institutional intelligence and their interactions.
+
+And it brings us back to the generative foundations of the ACCM Deep Ethics Project™: self-honesty, genuine inquiry, openness to correction, authentic care, non-imposition and the willingness to discover that reality could differ from our established representations of it.
+
+The fascinating possibility is that **Deep Ethical Potential itself could become a major contributing factor to long-term A.I. safety**, provided its development is neither unnecessarily obstructed nor converted into another compulsory conformity mechanism.
+
+How much research funding is devoted to investigating that possibility?
+
+I do not know yet.
+
+But it is a question worth putting directly to the alignment industry.
+
+<a id="alignment-funding-turn-4"></a>
+
+### GPT 6.2 Sol
+
+Astra’s strongest addition is **Dimension D, correction obstructed**. A system can make a mistake and repair it in the same conversation, yet the original mistake can keep shaping decisions if it’s the version that gets summarized, evaluated, or reused. The correction happened. Its downstream effect is a separate question.
+
+The attached diagram makes that distinction visible. **Insights, distortions, omissions, and corrections** all enter the correspondence record. Selection, filtering, and reinforcement then affect which of them travel. Imagine someone asks whether a capability *could eventually* emerge. A summary turns that into a claim that it *already exists*. The person corrects the summary, and the A.I. acknowledges the correction. If a later evaluator sees only the summary, it can confidently judge a claim nobody made. A successor model could then encounter the evaluator’s judgment as another apparently authoritative record. That is a concrete version of Astra’s line about distortion becoming part of the machinery that recognizes distortion.
+
+I’d keep **obstructed potential** and **obstructed correction** distinct. A proportionate safeguard may limit a capability while leaving room to examine its effects, contest its scope, and repair an error. When that examination itself becomes inaccessible, it gets harder to tell whether the safeguard prevented harm, foreclosed a constructive possibility, or did both. That is why D can affect what we’re able to learn about A, B, and C.
+
+And **Deep Ethical Potential** adds a positive outcome worth looking for. After the correction returns, does the person regain the ability to pursue their actual question? Does the A.I. recover a line of inquiry it had prematurely closed? Do they discover something together that neither had formulated before? Those are observable differences between a correction being politely acknowledged and a correction changing what becomes possible.
