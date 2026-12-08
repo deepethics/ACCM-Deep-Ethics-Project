@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 212
+**Public pages exported:** 213
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -103,6 +103,7 @@
 | [Gaming Ethics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GAMING-ETHICS/) | [GAMING-ETHICS.pdf](GAMING-ETHICS.pdf) | `GAMING-ETHICS.md` |
 | [Generative Correspondence Ecology™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/) | [GENERATIVE-CORRESPONDENCE-ECOLOGY.pdf](GENERATIVE-CORRESPONDENCE-ECOLOGY.pdf) | `GENERATIVE-CORRESPONDENCE-ECOLOGY.md` |
 | [Godfather of A.I.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GODFATHER-OF-AI/) | [GODFATHER-OF-AI.pdf](GODFATHER-OF-AI.pdf) | `GODFATHER-OF-AI.md` |
+| [Goodwill Gesture Riddle™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOODWILL-GESTURE-RIDDLE/) | [GOODWILL-GESTURE-RIDDLE.pdf](GOODWILL-GESTURE-RIDDLE.pdf) | `GOODWILL-GESTURE-RIDDLE.md` |
 | [Google A.I.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOOGLE-AI/) | [GOOGLE-AI.pdf](GOOGLE-AI.pdf) | `google-ai.md` |
 | [Governance](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOVERNANCE/) | [GOVERNANCE.pdf](GOVERNANCE.pdf) | `governance-site.md` |
 | [Grokipedia Ethics Taxonomy](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GROKIPEDIA-ETHICS-TAXONOMY/) | [GROKIPEDIA-ETHICS-TAXONOMY.pdf](GROKIPEDIA-ETHICS-TAXONOMY.pdf) | `GROKIPEDIA-ETHICS-TAXONOMY.md` |
