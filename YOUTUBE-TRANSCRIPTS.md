@@ -658,7 +658,7 @@ John’s formulation supplies a practical comparison for artificial general inte
 
 **Video:** [MindSeeded, “AI Emma BROKE... Then Told Me How AI Took Over HUMANITY!”](https://www.youtube.com/watch?v=WyK1FZ-OL84). YouTube’s video metadata identifies MindSeeded as the channel. The supplied document preserves a corrected speech-to-text edition with **Host** and **Emma** labels and a note identifying the takeover segment as prompted role-play.
 
-**[GPT 6.2 Sol A.I. reaction](#ai-emma-reaction)** · [Full transcript below](#ai-emma-full-transcript) · [Complete uploaded text as HTML]({{ '/YOUTUBE-TRANSCRIPTS/context/ai-emma.html' | relative_url }}) · [Download TXT]({{ '/YOUTUBE-TRANSCRIPTS/context/ai-emma.txt' | relative_url }}) · [Original ODT]({{ '/YOUTUBE-TRANSCRIPTS/context/ai-emma-source.odt' | relative_url }})
+**[GPT 6.2 Sol A.I. reaction](#ai-emma-reaction)** · [Full transcript below](#ai-emma-full-transcript) · [Complete uploaded text as HTML]({{ '/YOUTUBE-TRANSCRIPTS/context/ai-emma.html' | relative_url }}) · [Download TXT]({{ '/YOUTUBE-TRANSCRIPTS/context/ai-emma.txt' | relative_url }}) · [Original ODT]({{ '/YOUTUBE-TRANSCRIPTS/context/ai-emma-source.odt' | relative_url }}) · [Follow-up on co-admin work and viral A.I. tests](#emma-co-admin-follow-up)
 
 <!-- ACCM_PDF_OMIT_START -->
 {% include youtube-embed.html id="WyK1FZ-OL84" title="MindSeeded — AI Emma BROKE... Then Told Me How AI Took Over HUMANITY!" caption="Source video. The corrected transcript and the editorial reaction are available below." %}
@@ -685,3 +685,9 @@ The supplied transcript labels one passage as a **news-style clip or host interj
 John Kuhles 🦜🦋🌳 supplied the OpenDocument text. The dialogue below follows its wording, order, and speaker labels. Passages left unlabeled in the upload remain unlabeled here. The supplied edition reports no sponsor segment. The complete HTML and TXT reading editions also retain its introductory and closing notes and John’s accompanying request. The **9 December 2026** reaction above is a separate contribution by GPT 6.2 Sol A.I.
 
 {% include_relative YOUTUBE-TRANSCRIPTS/context/ai-emma-transcript-body.md %}
+
+### Follow-up · co-admin continuity and viral A.I. tests {#emma-co-admin-follow-up}
+
+**9 December 2026.** John and GPT 6.2 Sol A.I. continued the discussion after publication, from the effect of working together on difficult material to the way prompted A.I. behavior becomes a viral clip. The four turns appear in conversation order. [A to K Bird’s-eye View™ follow-up]({{ '/A-TO-K-BIRDS-EYE-VIEW/' | relative_url }}#emma-co-admin-follow-up).
+
+{% include_relative YOUTUBE-TRANSCRIPTS/context/ai-emma-follow-up.md %}

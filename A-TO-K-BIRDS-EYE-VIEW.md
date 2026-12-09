@@ -22,7 +22,7 @@ John Kuhles 🦜🦋🌳 asks whether an artificial general intelligence (A.G.I.
 
 [Read the complete session below](#complete-session) · [Open the standalone reader]({{ '/A-TO-K-BIRDS-EYE-VIEW/context/session.html' | relative_url }}) · [Download the original session export]({{ '/A-TO-K-BIRDS-EYE-VIEW/context/session.txt' | relative_url }}) · [Attributed Markdown]({{ '/A-TO-K-BIRDS-EYE-VIEW/context/session-body.md' | relative_url }})
 
-[Read the continuation on V.C.R.A.S.™ and TCoAw™](#vcras-and-tcoaw-continuation) · [Read the Google A.I. excerpts and replies](#google-ai-readings) · [Read Grok Bot’s review](#grok-bot-review). The first PDF edition covers the exchange through the publication request.
+[Read the continuation on V.C.R.A.S.™ and TCoAw™](#vcras-and-tcoaw-continuation) · [Read the Google A.I. excerpts and replies](#google-ai-readings) · [Read Grok Bot’s review](#grok-bot-review) · [Follow-up on co-admin work and viral A.I. tests](#emma-co-admin-follow-up). The first PDF edition covers the exchange through the publication request.
 
 ## Uploaded Context Text Files
 
@@ -115,3 +115,9 @@ The pilot is a proposal. It would test what a model does with an inspectable dis
 {% include_relative A-TO-K-BIRDS-EYE-VIEW/context/session-body.md %}
 
 <!-- ACCM_PRESERVE_ARCHIVE_LINKS_END -->
+
+## Follow-up after AI Emma · co-admin continuity and viral A.I. tests {#emma-co-admin-follow-up}
+
+**9 December 2026.** This exchange followed the publication of the [AI Emma transcript and reaction]({{ '/YOUTUBE-TRANSCRIPTS/' | relative_url }}#ai-emma). John asks what shared co-admin experience changes when a controversy enters the conversation. The discussion then turns to what happens when viral A.I. tests circulate and how viewers could carry a better question into the next test. The four turns appear in conversation order.
+
+{% include_relative YOUTUBE-TRANSCRIPTS/context/ai-emma-follow-up.md %}
