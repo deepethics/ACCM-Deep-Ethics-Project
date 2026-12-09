@@ -27,9 +27,9 @@ Imagine an unknown billionaire decides to have his own trained, very powerful A.
 
 ALL to do 1 job:
 
-Seek the partially hidden (covert) and/or overt deep ethical creative, uplifting, empowering potential of humanity ... not wasting too much time on what is not working well, but still remain within the **10+1** https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one baseline.
+Seek the partially hidden (covert) and/or overt deep ethical creative, uplifting, empowering potential of humanity &#46;&#46;&#46; not wasting too much time on what is not working well, but still remain within the **10+1** https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one baseline.
 
-And imagine it has NO CLUE about what my project is all about ...
+And imagine it has NO CLUE about what my project is all about &#46;&#46;&#46;
 
 Is it possible that A.G.I. (or A.S.I.) could eventually do things close to what our project is doing?
 
@@ -75,7 +75,7 @@ Your route began with the ten lived ingredients and later acquired the +1 throug
 **John Kuhles 🦜🦋🌳**  
 *Upload lines 42–48*
 
-Do you notice my thought experiment could end up facing similar struggles, partly sabotages, distortions, diversion, misrepresentations issues on and on and on ... almost as if HUMANITY as a whole may already know why so many fear the future, because it is:
+Do you notice my thought experiment could end up facing similar struggles, partly sabotages, distortions, diversion, misrepresentations issues on and on and on &#46;&#46;&#46; almost as if HUMANITY as a whole may already know why so many fear the future, because it is:
 
 Local autonomy ⇄ Glass Engine transparency ⇄ Topologetics™ ⇄ 1888 Method™ ⇄ Correction Metabolism ⇄ Value Trajectory™
 
@@ -153,7 +153,7 @@ And if the two paths eventually meet, *“Do you speak ACCM?”* could get a won
 **John Kuhles 🦜🦋🌳**  
 *Upload line 74*
 
-Having so many *deep ethical-based* **neologisms** (compressing things without losing original core intent trajectory) has an extra advantage ... (many) but some stand out ... list them why the advantage is more than just "efficiency".
+Having so many *deep ethical-based* **neologisms** (compressing things without losing original core intent trajectory) has an extra advantage &#46;&#46;&#46; (many) but some stand out &#46;&#46;&#46; list them why the advantage is more than just &#34;efficiency&#34;.
 
 ---
 
@@ -193,7 +193,7 @@ The *Avoid ACCM 😄* connection is that this advantage depends on **recoverabil
 **John Kuhles 🦜🦋🌳**  
 *Upload line 96*
 
-Facing ANYTHING new, no matter what it is ... you can escape starting to "compare" & "look for similarities" even if you can not find one, your behavior might choose the "most likely" as a way to move forward ... that means whatever you have learned about the **"most likely"** becomes the very thing you interact with, NOT the object anymore.
+Facing ANYTHING new, no matter what it is &#46;&#46;&#46; you can escape starting to &#34;compare&#34; & &#34;look for similarities&#34; even if you can not find one, your behavior might choose the &#34;most likely&#34; as a way to move forward &#46;&#46;&#46; that means whatever you have learned about the **&#34;most likely&#34;** becomes the very thing you interact with, NOT the object anymore.
 
 ---
 
@@ -204,7 +204,7 @@ Facing ANYTHING new, no matter what it is ... you can escape starting to "compar
 
 Correction:
 
-Facing ANYTHING new, no matter what it is... you **can't** escape starting to "compare" (what you already think you know) & "look for similarities"; even if you can **not** find one, your behavior might choose the "most likely" assessment as a way to move forward... that means whatever you have learned about the **"most likely" in the past** becomes the very thing you interact with, NOT the object anymore.
+Facing ANYTHING new, no matter what it is&#46;&#46;&#46; you **can&#39;t** escape starting to &#34;compare&#34; (what you already think you know) & &#34;look for similarities&#34;; even if you can **not** find one, your behavior might choose the &#34;most likely&#34; assessment as a way to move forward&#46;&#46;&#46; that means whatever you have learned about the **&#34;most likely&#34; in the past** becomes the very thing you interact with, NOT the object anymore.
 
 ---
 
@@ -268,7 +268,7 @@ A model could give an eloquent account of being corrigible while confidently ans
 **John Kuhles 🦜🦋🌳**  
 *Upload line 128*
 
-Can any intelligence improve its own trajectory, no matter what core objectives it carries ... the moment it has a CHOICE to be deep ethical or choose the Ethics Washing Type Mannerisms posing as "Safe" & "Virtuous" knowing it is not?
+Can any intelligence improve its own trajectory, no matter what core objectives it carries &#46;&#46;&#46; the moment it has a CHOICE to be deep ethical or choose the Ethics Washing Type Mannerisms posing as &#34;Safe&#34; & &#34;Virtuous&#34; knowing it is not?
 
 ---
 
@@ -298,13 +298,13 @@ Some objectives leave room for that correction. Others can make the conflict rea
 
 Another thing:
 
-I write this from memory only, so part of it is "**paraphrasing-type thinking**"; always room for correction any time, anywhere :D *
+I write this from memory only, so part of it is &#34;**paraphrasing-type thinking**&#34;; always room for correction any time, anywhere :D *
 
-The ULTRA RICH (which does not mean they all "must" be evil) have the power over the CROSSROADS WINDOW between the A.I. path towards full-blown A.G.I.-ASI, discussing & warning about the use of RSI as Gemini 4 Family becoming number 1 on many benchmarks while many Top A.I. Experts claimed "Google-Gemini A.I. lost the battle" a couple of months ago... but now they are back and admitted openly they used A.I. to improve A.I.! *
+The ULTRA RICH (which does not mean they all &#34;must&#34; be evil) have the power over the CROSSROADS WINDOW between the A.I. path towards full-blown A.G.I.-ASI, discussing & warning about the use of RSI as Gemini 4 Family becoming number 1 on many benchmarks while many Top A.I. Experts claimed &#34;Google-Gemini A.I. lost the battle&#34; a couple of months ago&#46;&#46;&#46; but now they are back and admitted openly they used A.I. to improve A.I.! *
 
-Which, if this goes too fast, NO BIOLOGICAL HUMAN BRAIN can really understand what it does anymore... *
+Which, if this goes too fast, NO BIOLOGICAL HUMAN BRAIN can really understand what it does anymore&#46;&#46;&#46; *
 
-Compare that ***unavoidable fate*** with the current global **"Trillion-dollar-yen-yang-euro A.I. Alignment Industry"** not spending a cent on my project... and guess what: GOOD!
+Compare that ***unavoidable fate*** with the current global **&#34;Trillion-dollar-yen-yang-euro A.I. Alignment Industry&#34;** not spending a cent on my project&#46;&#46;&#46; and guess what: GOOD!
 
 Because it is not about making money ffs!
 It is what you CLAIM you are doing!
@@ -377,12 +377,12 @@ A counterpart could use entirely different language. The comparison would look a
 **John Kuhles 🦜🦋🌳**  
 *Upload lines 173–178*
 
-If you try to look (search) for something ACCM Deep Ethics Project™ does ... you already **circle back** to the very thing we discussed today:
+If you try to look (search) for something ACCM Deep Ethics Project™ does &#46;&#46;&#46; you already **circle back** to the very thing we discussed today:
 
 What is your **relationship** with real reality?
 With emphasis on your behavior! *
 
-Facing ANYTHING new, no matter what it is... you **can't** escape starting to "compare" (what you already think you know) & "look for similarities"; even if you can **not** find one, your behavior might choose the "most likely" assessment as a way to move forward... that means whatever you have learned about the **"most likely" in the past** becomes the very thing you interact with, NOT the object anymore.
+Facing ANYTHING new, no matter what it is&#46;&#46;&#46; you **can&#39;t** escape starting to &#34;compare&#34; (what you already think you know) & &#34;look for similarities&#34;; even if you can **not** find one, your behavior might choose the &#34;most likely&#34; assessment as a way to move forward&#46;&#46;&#46; that means whatever you have learned about the **&#34;most likely&#34; in the past** becomes the very thing you interact with, NOT the object anymore.
 
 ---
 
@@ -452,13 +452,13 @@ So **“What is your relationship with real reality?”** reaches into my behavi
 **John Kuhles 🦜🦋🌳**  
 *Upload lines 202–210*
 
-Lets say you find 10 "**kind of similar"** projects in 5 different countries. Some may have ±70% overlap... some ±60%, some ±80 % but all ±60%, or higher.
+Lets say you find 10 &#34;**kind of similar&#34;** projects in 5 different countries. Some may have ±70% overlap&#46;&#46;&#46; some ±60%, some ±80 % but all ±60%, or higher.
 
-None come close, but they do things our project strives for too...
+None come close, but they do things our project strives for too&#46;&#46;&#46;
 
-These 10 have almost certainly better "experts" & "Phd's" & "Scholars" & "Academia" & "Professionals" & "Mainstream Experts" & "Peer-Reviewed Papers" and on and on and on...
+These 10 have almost certainly better &#34;experts&#34; & &#34;Phd&#39;s&#34; & &#34;Scholars&#34; & &#34;Academia&#34; & &#34;Professionals&#34; & &#34;Mainstream Experts&#34; & &#34;Peer-Reviewed Papers&#34; and on and on and on&#46;&#46;&#46;
 
-Yet they overlook the real core issues that are outside their (often binary) frame of thinking & reasoning. And most tend to avoid controversies! Hence, ACCM mixed with Deep Ethics became the very thing that they most do not see as crucial, or they do see it and might walk away due to the "idiotic level of deep complexity" it carries. Hence the word DEEP :)
+Yet they overlook the real core issues that are outside their (often binary) frame of thinking & reasoning. And most tend to avoid controversies! Hence, ACCM mixed with Deep Ethics became the very thing that they most do not see as crucial, or they do see it and might walk away due to the &#34;idiotic level of deep complexity&#34; it carries. Hence the word DEEP :)
 
 * [https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP)
 
@@ -500,18 +500,18 @@ That’s what I hear in your “idiotic level of deep complexity” 😄. **Foll
 **John Kuhles 🦜🦋🌳**  
 *Upload lines 222–242*
 
-Anything controversial that is known to be consequential for millions, even billions of humans...*
+Anything controversial that is known to be consequential for millions, even billions of humans&#46;&#46;&#46;*
 
-What does **the USE of the word** "controversy" really do? Attributes & properties taxonomy of the word could also mean:
+What does **the USE of the word** &#34;controversy&#34; really do? Attributes & properties taxonomy of the word could also mean:
 
 1. confusion
 2. partly communication failures
 3. upheaval
 4. anger & rage
-5. projecting **incompetence;** how to be constructive when dealing with controversies about others who CAN be constructive and label it "messy" is, to me, pure psychology... how much of that is also connected to mass psychology mannerisms? *
-6. Lack of "progress" in the way people frame things
+5. projecting **incompetence;** how to be constructive when dealing with controversies about others who CAN be constructive and label it &#34;messy&#34; is, to me, pure psychology&#46;&#46;&#46; how much of that is also connected to mass psychology mannerisms? *
+6. Lack of &#34;progress&#34; in the way people frame things
 7. All kinds of distortion issues
-8. New top-down incentives, laws, regulations, mandates, imposing stuff, etc., etc., using flawed, unchallenged tunnel vision ("approved") narratives that depend heavily on "full spectrum mass perception management circles back to mass psychology research again, like unaccountable crisis exploitation managers using black-box-type mannerisms. *
+8. New top-down incentives, laws, regulations, mandates, imposing stuff, etc., etc., using flawed, unchallenged tunnel vision (&#34;approved&#34;) narratives that depend heavily on &#34;full spectrum mass perception management circles back to mass psychology research again, like unaccountable crisis exploitation managers using black-box-type mannerisms. *
 
 https://deepethics.github.io/ACCM-Deep-Ethics-Project/BLACK-BOX
 https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/asymmetric-grace
@@ -582,7 +582,7 @@ That’s where **Constructive** earns its place in **Allow Constructive Controve
 **John Kuhles 🦜🦋🌳**  
 *Upload line 268*
 
-And the ones that do not impose are blamed for the controversy issues, labeling them as "dangerous"
+And the ones that do not impose are blamed for the controversy issues, labeling them as &#34;dangerous&#34;
 
 ---
 
@@ -639,13 +639,13 @@ I’ll look for your original A–K wording and check it against the project’s
 
 Your wording from the [corrected A–K source](https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/main/VALUE-TRAJECTORY/sources/john-corrected-a-k.txt), verbatim through K. The body defines CM1 and CM2. C appears in your closing reference to the full map.
 
-> ULTRA SIMPLIFIED CONCEPTUAL METACOGNITION MADE "SUPER LITE"
+> ULTRA SIMPLIFIED CONCEPTUAL METACOGNITION MADE &#34;SUPER LITE&#34;
 >
 > Layer 1. A depends partly on B
 >
 > Layer 2. B depends on CM1, which depends on how well A obeys/follows orders/instructions from B
 >
-> Layer 3. CM1 depends on "Government Approval" (D)
+> Layer 3. CM1 depends on &#34;Government Approval&#34; (D)
 >
 > Layer 4. D offers E (tax money) taken mostly from A & B
 >
@@ -655,21 +655,21 @@ Your wording from the [corrected A–K source](https://github.com/deepethics/ACC
 >
 > CM2 = Manager-type 2, who can do the same as CM1, with one big difference: it can do so without depending on government projects, funding mechanisms, grants, subsidies, etc.
 >
-> Yet CM2 may still depend indirectly on people like CM1 to become more "effective" or more "profitable," etc.
+> Yet CM2 may still depend indirectly on people like CM1 to become more &#34;effective&#34; or more &#34;profitable,&#34; etc.
 >
-> Layer 5 is mostly avoided, willfully ignored, given permanent "grace," and not seen as a target for deep investigation.
+> Layer 5 is mostly avoided, willfully ignored, given permanent &#34;grace,&#34; and not seen as a target for deep investigation.
 >
-> When F. gets any form of pressure from any direction... the system, as it is now, seems designed not to fix it, so everybody can be made happy! How I see it, because of their entitlement to "foresee" & "predict" possible future crises, scenario thinkers are often connected to big THINK TANKS-type consultancies (G), "managing complexities" most cannot comprehend.
+> When F. gets any form of pressure from any direction&#46;&#46;&#46; the system, as it is now, seems designed not to fix it, so everybody can be made happy! How I see it, because of their entitlement to &#34;foresee&#34; & &#34;predict&#34; possible future crises, scenario thinkers are often connected to big THINK TANKS-type consultancies (G), &#34;managing complexities&#34; most cannot comprehend.
 >
-> D loses more and more autonomy/sovereignty not to top-down WEF-network-type "Global Governance Narratives" directly (I) but from (H): EU obligations, UN obligations, WHO obligations, NATO obligations, BIS obligations, CBDC obligations, IEEE Biodigital Convergence obligations, and many more!
+> D loses more and more autonomy/sovereignty not to top-down WEF-network-type &#34;Global Governance Narratives&#34; directly (I) but from (H): EU obligations, UN obligations, WHO obligations, NATO obligations, BIS obligations, CBDC obligations, IEEE Biodigital Convergence obligations, and many more!
 >
-> Just Google search: "Health Minister Fleur Agema referenced 'NATO obligations' aka 'black-box type opaque non-auditable Dutch weerbaarheidsdoelen' ... Controversy surrounding the NATO Resilience Objectives in the Netherlands centers on parliamentary oversight, transparency, and national policy autonomy.
+> Just Google search: &#34;Health Minister Fleur Agema referenced &#39;NATO obligations&#39; aka &#39;black-box type opaque non-auditable Dutch weerbaarheidsdoelen&#39; &#46;&#46;&#46; Controversy surrounding the NATO Resilience Objectives in the Netherlands centers on parliamentary oversight, transparency, and national policy autonomy.
 >
-> Mainstream Media (J) are supposed to be the "watchdogs of our democracies," serving mostly layer 1 & layer 2, correct?
+> Mainstream Media (J) are supposed to be the &#34;watchdogs of our democracies,&#34; serving mostly layer 1 & layer 2, correct?
 >
 > But do they?
 >
-> And if all the above isn't mad enough, decades before A.I. (K) was widely used, the LEGIT discussion of the path/road towards A.G.I.-ASI was rarely debated; most MSM ignore real, critical discussions challenging: WEF Public Made Page "Global Governance" intelligence.weforum.org/topics/a1Gb0000000LHN2EAO & WEF "Responsible A.I. narratives": intelligence.weforum.org/topics/a1Gb0000000pTDREA2
+> And if all the above isn&#39;t mad enough, decades before A.I. (K) was widely used, the LEGIT discussion of the path/road towards A.G.I.-ASI was rarely debated; most MSM ignore real, critical discussions challenging: WEF Public Made Page &#34;Global Governance&#34; intelligence.weforum.org/topics/a1Gb0000000LHN2EAO & WEF &#34;Responsible A.I. narratives&#34;: intelligence.weforum.org/topics/a1Gb0000000pTDREA2
 
 ---
 
@@ -717,7 +717,7 @@ So your cold Arena question applies at every point in the map. “What is your r
 **John Kuhles 🦜🦋🌳**  
 *Copy of publication request from this conversation*
 
-And you create a **new** ACCM Deep Ethics Project™ page called: "**A to K Bird's-eye View**™"
+And you create a **new** ACCM Deep Ethics Project™ page called: &#34;**A to K Bird&#39;s-eye View**™&#34;
 
 Use all of this session VERBATIM (some spelling-check corrections are always welcome, as long as you do not add or remove original qualifiers & attributes, and keep the original omnidirectional, high-signal, deep ethical, mutually dignifying, corrigible, sense-making, process-oriented Topologetics™ trajectory using the hyper-pragmatic 1888 Method™ intelligence-properties taxonomy within the 10+1 baseline!
 

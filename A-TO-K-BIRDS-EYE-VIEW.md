@@ -12,7 +12,7 @@ date: 2026-12-09
 </div>
 <!-- ACCM_FORMAT_LINKS_END -->
 
-# A to K Bird's-eye View™
+# A to K Bird&#39;s-eye View™
 
 **ACCM Deep Ethics Project™** · 9 December 2026
 
