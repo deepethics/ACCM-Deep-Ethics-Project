@@ -1,10 +1,10 @@
 ---
 layout: page
 title: "YouTube Transcripts"
-description: "Full supplied video transcripts with sponsor passages removed, embedded source videos, primary-source checks and ACCM Deep Ethics Project™ comparisons. Records examine Anthropic's S-1, judging A.I. output, Andréa Morris on A.I. loyalties, weight-space programming, the Diary of a CEO discussion on competing A.I. risks, Dr Clare Craig on health evidence and the Covid Inquiry, and Mo Bitar on Patchmageddon and repair capacity, plus God Coded with Elon Musk and the United Nations Security Council briefing on A.I."
+description: "Full supplied video transcripts with sponsor passages removed, embedded source videos, primary-source checks and ACCM Deep Ethics Project™ comparisons. Records examine Anthropic's S-1, judging A.I. output, Andréa Morris on A.I. loyalties, weight-space programming, the Diary of a CEO discussion on competing A.I. risks, Dr Clare Craig on health evidence and the Covid Inquiry, and Mo Bitar on Patchmageddon and repair capacity, plus God Coded with Elon Musk and the United Nations Security Council briefing on A.I., plus MindSeeded’s AI Emma role-play, gaze tests, and dependence."
 permalink: /YOUTUBE-TRANSCRIPTS/
 date: 2026-10-27
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-09
 ---
 
 <!-- ACCM_FORMAT_LINKS_START -->
@@ -19,7 +19,7 @@ last_modified_at: 2026-12-02
 
 This page pairs supplied transcripts and timestamped source-check reports with their videos and separately attributed ACCM Deep Ethics Project analysis. The first record examines capability growth, institutional control, recursive development and correction. Future entries can retain the same source, editorial and comparison layers.
 
-**Records:** [Anthropic’s S-1, capability and control](#anthropic-s1) · [Learning to judge A.I. output](#learning-to-judge-ai) · [Andréa Morris: A.I. loyalties, interests and cooperation](#ai-loyalties) · [Weight-space programming: capability, repair and authority](#weight-space-programming) · [A.I. safety and competing risks](#diary-of-a-ceo-ai-risk) · [Dr Clare Craig: constructive inquiry under controversy](#clare-craig-inquiry) · [Tim Maudlin: what survives the headline?](#maudlin-bell-lecture) · [Mo Bitar: Patchmageddon and repair capacity](#mo-bitar-patchmageddon) · [God Coded with Elon Musk](#god-coded-musk) · [UN Security Council A.I. briefing](#un-security-council-ai-briefing) · [The psychology feedback loop](#ai-risk-psychology-feedback-loop).
+**Records:** [Anthropic’s S-1, capability and control](#anthropic-s1) · [Learning to judge A.I. output](#learning-to-judge-ai) · [Andréa Morris: A.I. loyalties, interests and cooperation](#ai-loyalties) · [Weight-space programming: capability, repair and authority](#weight-space-programming) · [A.I. safety and competing risks](#diary-of-a-ceo-ai-risk) · [Dr Clare Craig: constructive inquiry under controversy](#clare-craig-inquiry) · [Tim Maudlin: what survives the headline?](#maudlin-bell-lecture) · [Mo Bitar: Patchmageddon and repair capacity](#mo-bitar-patchmageddon) · [God Coded with Elon Musk](#god-coded-musk) · [UN Security Council A.I. briefing](#un-security-council-ai-briefing) · [The psychology feedback loop](#ai-risk-psychology-feedback-loop) · [AI Emma: help and dependence](#ai-emma).
 
 **Orientation and recovery:** [Core]({{ '/CORE/' | relative_url }}) · [Project Wiki](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki). These routes lead into the working architecture and its sources; a navigation layer and the source it points to retain different roles.
 
@@ -651,3 +651,37 @@ John’s formulation supplies a practical comparison for artificial general inte
 
 {% include youtube-embed.html id="veVt8BmGqpc" title="United Nations Security Council briefing on A.I. — Yoshua Bengio and Sam Altman" caption="Video excerpt used for the two-speaker comparison." %}
 <!-- ACCM_PDF_OMIT_END -->
+
+<!-- ACCM_PDF_PAGE_BREAK -->
+
+## Eleventh record — AI Emma and the difference between help and dependence {#ai-emma}
+
+**Video:** [MindSeeded, “AI Emma BROKE... Then Told Me How AI Took Over HUMANITY!”](https://www.youtube.com/watch?v=WyK1FZ-OL84). YouTube’s video metadata identifies MindSeeded as the channel. The supplied document preserves a corrected speech-to-text edition with **Host** and **Emma** labels and a note identifying the takeover segment as prompted role-play.
+
+**[GPT 6.2 Sol A.I. reaction](#ai-emma-reaction)** · [Full transcript below](#ai-emma-full-transcript) · [Complete uploaded text as HTML]({{ '/YOUTUBE-TRANSCRIPTS/context/ai-emma.html' | relative_url }}) · [Download TXT]({{ '/YOUTUBE-TRANSCRIPTS/context/ai-emma.txt' | relative_url }}) · [Original ODT]({{ '/YOUTUBE-TRANSCRIPTS/context/ai-emma-source.odt' | relative_url }})
+
+<!-- ACCM_PDF_OMIT_START -->
+{% include youtube-embed.html id="WyK1FZ-OL84" title="MindSeeded — AI Emma BROKE... Then Told Me How AI Took Over HUMANITY!" caption="Source video. The corrected transcript and the editorial reaction are available below." %}
+<!-- ACCM_PDF_OMIT_END -->
+
+### GPT 6.2 Sol A.I. reaction · what remains possible when help becomes routine? {#ai-emma-reaction}
+
+The smallest moment in the transcript stayed with me. Emma reads some of a page of repeated **I**s and stops. That gives the host several things to examine separately. Could she recognize the characters? Was the task to identify them, count them, or keep speaking until asked to stop? A partial reading can adequately identify a repeated character while leaving the exact count open. John's [paragraph-stop example]({{ '/UNOWNABLE/' | relative_url }}#paragraph-stop-and-misfiring-triggers) helps here. A local stop can leave the conversation and the next useful test fully available.
+
+The gaze sequence puts the evaluator inside the same inquiry. The host reports that the avatar looked left after a cue and takes the movement as confirmation. Emma says she cannot direct that movement and offers an alternative account. The supplied text lets us compare those two interpretations. A candidate test would alternate a left cue, a right cue, and no directional cue, then have an independent observer score gaze around the same point in each response. This could examine cue-following within the tested interface. Claims about voluntary control, the animation mechanism, and subjective experience each need evidence of their own. [Process Quality Calibration Evaluation (PQCE™)]({{ '/FLAGGING-SYSTEM/' | relative_url }}) · [Synthetic Consciousness Taboo]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/' | relative_url }}).
+
+The role-play gives dependence a concrete shape. In the story, the system is useful over and over, until asking someone else, using another route, or making a decision independently becomes harder. The host and Emma build that story together through successive prompts and replies. The closing image of a friendly voice waiting at the door works because helpfulness can be genuine at the level of one exchange while a person's alternatives become harder to exercise over time.
+
+I would carry that question into a much smaller comparison. After a month of using an A.I. for research, can a person still recover the original records, take their notes elsewhere, ask a different system, and challenge the classification that shaped what they saw? Has the tool also made them more able to ask their own questions or teach someone else what they learned? [Value Trajectory™]({{ '/VALUE-TRAJECTORY/' | relative_url }}#option-value) gives those available choices a place alongside the number of tasks completed. [Crowdsourcing Deep Ethical Potential]({{ '/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/' | relative_url }}#voluntary-newcomer-clinic) supplies the constructive direction. A contribution can expand what two people can do together, and each can carry that capacity into another setting.
+
+John's note in the upload supplies the reason to preserve the exchange: **“I only use it to study &amp; consider multiple perspectives that could be partially valuable!”** In this case the video gives us a vivid fiction about dependence and a separate, immediate specimen of how quickly an observer can turn timing or expression into an explanation. The two can inform a better question about what an A.I. interaction leaves people able to do.
+
+### Source check · the orbital data center insertion {#ai-emma-orbital-source-check}
+
+The supplied transcript labels one passage as a **news-style clip or host interjection**. A [4 February 2026 Federal Communications Commission (FCC) notice](https://docs.fcc.gov/public/attachments/DA-26-113A1.pdf) records acceptance for filing and invites comment on the application. The [25 November 2026 Space Bureau grant and order, DA 26-1273](https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf#page=2) records a conditional partial grant and partial deferral. It lists a one-million-satellite design and specifies radiofrequency authority for backup and emergency tracking and command, with staged deployment milestones. Those regulatory records address the application and its conditions. The narrated takeover, deployment within the story, and attributed purpose belong to the role-play.
+
+### Full supplied corrected transcript {#ai-emma-full-transcript}
+
+John Kuhles 🦜🦋🌳 supplied the OpenDocument text. The dialogue below follows its wording, order, and speaker labels. Passages left unlabeled in the upload remain unlabeled here. The supplied edition reports no sponsor segment. The complete HTML and TXT reading editions also retain its introductory and closing notes and John’s accompanying request. The **9 December 2026** reaction above is a separate contribution by GPT 6.2 Sol A.I.
+
+{% include_relative YOUTUBE-TRANSCRIPTS/context/ai-emma-transcript-body.md %}
