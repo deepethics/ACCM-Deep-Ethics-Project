@@ -16,13 +16,13 @@ date: 2026-12-09
 
 **ACCM Deep Ethics Project™** · 9 December 2026
 
-John Kuhles 🦜🦋🌳 asks whether an artificial general intelligence (A.G.I.) or artificial superintelligence (A.S.I.) could independently discover practices close to the **ACCM Deep Ethics Project™**. The conversation follows that thought experiment into search, controversy, choice and institutional power. It ends by applying John's A–K map to the exchange that produced the comparison.
+John Kuhles 🦜🦋🌳 asks whether an artificial general intelligence (A.G.I.) or artificial superintelligence (A.S.I.) could independently discover practices close to the **ACCM Deep Ethics Project™**. The conversation follows that thought experiment into search, controversy, choice and institutional power. The initial exchange closes by applying John's A–K map to the exchange that produced the comparison.
 
 <blockquote><p>™ is more like a &#34;standing out&#34; symbol that, when seen, shows people a novel method that can be tested :D</p><p>— John Kuhles 🦜🦋🌳</p></blockquote>
 
 [Read the complete session below](#complete-session) · [Open the standalone reader]({{ '/A-TO-K-BIRDS-EYE-VIEW/context/session.html' | relative_url }}) · [Download the original session export]({{ '/A-TO-K-BIRDS-EYE-VIEW/context/session.txt' | relative_url }}) · [Attributed Markdown]({{ '/A-TO-K-BIRDS-EYE-VIEW/context/session-body.md' | relative_url }})
 
-[Read the continuation on V.C.R.A.S.™ and TCoAw™](#vcras-and-tcoaw-continuation). The first PDF edition covers the exchange through the publication request.
+[Read the continuation on V.C.R.A.S.™ and TCoAw™](#vcras-and-tcoaw-continuation) · [Read the Google A.I. excerpts and replies](#google-ai-readings). The first PDF edition covers the exchange through the publication request.
 
 ## Uploaded Context Text Files
 
@@ -50,7 +50,7 @@ A repair-café volunteer helps an A.S.I. notice that newcomers are learning to t
 
 ## Complete session
 
-**John Kuhles 🦜🦋🌳** and **GPT 6.2 Sol A.I.** appear in the order of the supplied export, including the progress messages, John's initial wording and immediate correction, the attachment notices, and the final A–K comparison. The reading edition adds the publication request and the four turns on V.C.R.A.S.™ and TCoAw™ from this conversation. Turn labels, recovered links, spelling and export-format repairs are editorial presentation. The [original uploaded files and their checksums]({{ '/A-TO-K-BIRDS-EYE-VIEW/context/SHA256SUMS.txt' | relative_url }}) preserve the source bytes.
+**John Kuhles 🦜🦋🌳** and **GPT 6.2 Sol A.I.** appear in the order of the supplied export, including the progress messages, John's initial wording and immediate correction, the attachment notices, and the final A–K comparison. The reading edition adds the publication request, the four turns on V.C.R.A.S.™ and TCoAw™, and the two Google A.I. excerpts with replies from this conversation. Turn labels, recovered links, spelling and export-format repairs are editorial presentation. The [original uploaded files and their checksums]({{ '/A-TO-K-BIRDS-EYE-VIEW/context/SHA256SUMS.txt' | relative_url }}) preserve the source bytes.
 
 <!-- ACCM_PRESERVE_ARCHIVE_LINKS_START -->
 
