@@ -456,6 +456,11 @@ This is where [**C1 before C2**]({{ '/NETWORK/c1-c2/' | relative_url }}) matters
 
 A system can comply with its own rules while those rules are poorly calibrated. Conversely, being accused unfairly does not validate every counter-inference about the system. The test remains reciprocal: **what evidence supports the category, how was it produced, what would disconfirm it, who can appeal, and what changes after notice?**
 
+
+<p id="reciprocal-evidence-request"></p>
+
+A reciprocal evidence request can begin with “Can we see the original?” Its purpose and revision conditions can become clearer as the parties examine the object. As a judgment gains consequences, ask which question the evidence can answer, what it could change in the requester's account, and where that change would become visible. The same questions apply to the person requesting proof and to the one offering a correction. [3x3™ and the comparison baseline]({{ '/EPISTEMOLOGY-2-0/' | relative_url }}#comparison-baseline-pqce) · [The paragraph-stop specimen]({{ '/UNOWNABLE/' | relative_url }}#paragraph-stop-and-misfiring-triggers).
+
 ### Source editing can become another steering mechanism
 
 John described a separate publication concern in the same session: improving his Dutch-to-English spelling or presentation was authorized, while inserting **“it is good to demand”** as though it were his position was **not** a spelling correction. *Good* supplies an endorsement and *demand* supplies a behavioral orientation absent from a merely mechanical edit. The specific disputed upload and rendered HTML were **not independently compared for this continuation**, so the historical editing defect remains John's reported observation. The authorization boundary, however, is explicit.

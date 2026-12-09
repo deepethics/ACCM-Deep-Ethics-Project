@@ -80,6 +80,11 @@ The **36 Truth Distortion Vectors / Nodes** begin with John's question about how
 
 Both sources help the receiver exercise independent judgment. The new connection proposed in this exchange follows that judgment back upstream. **Can the receiver's correction reach the source or messenger, and what would show that it changed the next version someone receives? Did it arrive while the decision was still open?**
 
+
+<p id="comparison-baseline-pqce"></p>
+
+The last of the [3x3™ questions]({{ '/EPISTEMOLOGY-2-0/context/3-by-3-questions.html' | relative_url }}) makes an assumed neutral comparison condition available to examination. A narrower question, such as whether a quotation lost a qualifier, can be checked directly against the source. [Reciprocal PQCE™ evidence requests]({{ '/FLAGGING-SYSTEM/' | relative_url }}#reciprocal-evidence-request) follows how the scope of the request and its possible effect on the next judgment can become clearer during inquiry.
+
 ## Where the Correction Held and the Overclaim Returned
 
 John reported that Google Search made it *seem* as though **“Epistemology 2.0”** was hardly considered *“possible”* and ended with a laugh. Google A.I. and ChatGPT then compared how the label, the search results, and the project's definition had been interpreted. The following observations came from their dated outputs. [Read the exchange in sequence]({{ '/EPISTEMOLOGY-2-0/context/session-2026-12-01.html' | relative_url }})

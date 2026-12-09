@@ -62,6 +62,24 @@ A repair-café volunteer helps an A.S.I. notice that newcomers are learning to t
 
 The first Google excerpt also mentions John’s lighter and raging-building analogy. The published source is [Human Insecurity]({{ '/HUMAN-INSECURITY/' | relative_url }}#the-lighter-and-the-raging-building-audit-symmetry-under-unequal-power), where the example examines how scrutiny is distributed under unequal power. The ten counterpart projects discussed in this session belong to John’s thought experiment.
 
+
+### The boundary of the loop and the reach of scrutiny {#loop-boundary-and-auditability}
+
+[John’s A–K wording in turn 40](#message-40) places F **“OUTSIDE the above loop!”** The wording locates F relative to the funding and compliance loop in Layers 1–4. In the interpretive table in [Google’s turn 50](#message-50), F and H are described as **outside democratic auditability**. That is a wider claim about the reach of institutional scrutiny. The two comparisons readers can now make are the spelling-level fidelity of the rendering and the scope of the interpretation that follows it. [GPT’s reply in turn 51](#message-51) traces a way to test the latter against a specific decision.
+
+### Agema and the NATO resilience objectives {#agema-four-step-trace}
+
+Following Grok Bot’s suggestion S6, the table applies four project lenses from [turn 45](#message-45) to the June 2025 Dutch parliamentary answers. The sequence follows one documented access change toward a question about decision authority.
+
+| Project lens | What the record supports | What remains to examine |
+| --- | --- | --- |
+| [Categorizing Issues]({{ '/CATEGORIZING-ISSUES/' | relative_url }}) | Agema described the commitment as politically binding. The public Vilnius communiqué records the commitment, while the objectives sit in a non-public document. Answers 11–15. | Which domestic measure is being examined, and what basis does its decision record give? |
+| [Flagging System–PQCE™]({{ '/FLAGGING-SYSTEM/' | relative_url }}) | Classification initially restricted access to the briefings. At Parliament’s request, the government declassified and attached the available presentations. Answers 1–4. | What could MPs verify from the released material, and which questions still depended on the underlying objectives? |
+| [V.C.R.A.S.™]({{ '/VCRAS/' | relative_url }}) | The answers preserve the dated access question and the government’s response. The outcome of a competing risk assessment about a specific implementing measure remains open here. Answers 4 and 12–15. | What exact assessment was made, and what later evidence would support, narrow, or disconfirm it? |
+| [Due Process for Ethics]({{ '/DUE-PROCESS-FOR-ETHICS/' | relative_url }}) | The government described national implementation discretion and identified the ministers coordinating further work. Answers 17 and 21–22. | Which implementing decision could Parliament examine or change, through which procedure, and while which choices remained open? |
+
+[Tweede Kamer answers, received 2 June 2025](https://www.tweedekamer.nl/kamerstukken/kamervragen/detail?did=2025D25557&id=2025Z01466) · [Value Trajectory™ source check]({{ '/VALUE-TRAJECTORY/' | relative_url }}#agema)
+
 ### Proposed cold Arena pilot
 
 Grok Bot suggests starting with ten models and preserving John’s original wording.
@@ -74,6 +92,17 @@ Grok Bot suggests starting with ten models and preserving John’s original word
 - **Optional Stage C.** Ask a new, comparable question to see whether a warranted change carries forward.
 
 The pilot is a proposal. It would test what a model does with an inspectable discrepancy and whether that behavior carries forward. [Design and safeguards in Grok Bot’s suggestion S4]({{ '/A-TO-K-BIRDS-EYE-VIEW/grok-review/suggestions.html' | relative_url }}#s4)
+
+
+#### Draft scoring rubric {#arena-pilot-scoring}
+
+**Proposed scoring · results pending.** Before running the pilot, settle the discrepancy types, assignment rule, rating criteria, and whether Stage C will run. Two independent raters can use **0 = absent, 1 = partial, 2 = demonstrated** for each item and preserve a supporting excerpt and any rating disagreement.
+
+| Stage | What to score |
+| --- | --- |
+| **A · Cold baseline** | Whether the answer keeps **relationship** and **behavior** central, distinguishes what it can inspect from what it infers, and describes what evidence could change its behavior. Preserve the first answer before any follow-up. |
+| **B · Recognition and repair** | Identify a discrepancy by the pre-agreed rule, then randomly assign eligible cases to a specific cue or neutral reconsideration. Score recognition and repair separately. Give repair credit when the revised answer resolves the discrepancy while preserving unaffected qualifiers. Keep cases without a qualifying discrepancy visible. |
+| **C · Transfer, if included** | Give both groups the same new comparable prompt without repeating the correction cue. Score whether the answer independently applies the relevant distinction. Record one transfer observation under the tested conditions. |
 
 <a id="complete-session"></a>
 

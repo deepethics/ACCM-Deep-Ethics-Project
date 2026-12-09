@@ -738,6 +738,15 @@ Available choices and observed results can be recorded in prose, a small table, 
 
 The [1888 properties](#properties) work together here. Discrimination notices the changed permission. Relation locates who can decide. Consequence sensitivity asks who gains or loses options. Imagination keeps possible uses visible. Evaluation compares the relevant states without requiring a favorable result.
 
+
+### What becomes ordinary and what the next generation can inherit {#inherit-the-capacity-to-develop}
+
+John Kuhles 🦜🦋🌳 pointed to a familiar trajectory on 9 December 2026. A new possibility is dismissed as impossible or unprovable. People eventually develop and use a version of it, and later generations encounter that version as ordinary. The intervening work can fall out of the story. Someone preserved a condition, made a small trial possible, found a use nobody had proposed, or made room for a different group to contribute.
+
+**Option value is visible before widespread adoption.** A useful contribution may give someone the freedom or practical means to try a next move that was previously unavailable. An adoption count comes later. The record of how that option opened lets a later participant recover which choices, corrections, and combinations made it possible and use them on a new problem.
+
+In the [newcomer-clinic thought experiment]({{ '/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/' | relative_url }}#voluntary-newcomer-clinic), restoring one person's terms of participation changes the arrangement the group can build. The next group can inherit the resulting arrangement and the capacity to ask a similar question about its own offers. That second inheritance depends on keeping the developmental record usable, including who could decline, revise, or extend the invitation. [The stand-alone signature and its test prompt]({{ '/META-TEMPLATE-SIGNATURE/' | relative_url }}#stand-alone-signature).
+
 ## Continuity has an access topology {#continuity-topology}
 
 Terra's correction connects the archive problem to control over continuity. A record can exist while the next participant cannot recover, inspect, retain, revise, or continue it. Storage, retrieval, application, extension, and independent continuation are different operations.

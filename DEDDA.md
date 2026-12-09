@@ -208,6 +208,9 @@ Useful status descriptions include **acknowledged; applied locally; recurrence o
 
 This record also applies to DEDDA™'s own finding: preserve a participant's correction, inspect the revised display and check the next comparable comparison. In a [Neutral Arbiter Paradox]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}) encounter, DEDDA™ supplies inspectable differences; the arbiter evaluates the cases, and participants retain their own agency.
 
+
+[The paragraph-stop specimen]({{ '/UNOWNABLE/' | relative_url }}#paragraph-stop-and-misfiring-triggers) illustrates a local pause, the repair of an already distorted output, and a check of the next move. [The name-free signature prompt]({{ '/META-TEMPLATE-SIGNATURE/' | relative_url }}#name-free-signature-prompt) applies source-checking to proposed corrections in a voluntary group arrangement.
+
 ## The first honest test
 
 The video makes a vivid specimen, but it is not a requirements document. The first real test should use a consented, privacy-respecting transcript and freeze:

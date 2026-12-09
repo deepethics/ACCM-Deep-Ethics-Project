@@ -128,6 +128,19 @@ A **valid null** means that an inspection found no material process-quality fail
 
 Reopening becomes warranted when new evidence, consequences, contradictions, access, recurrence, or failed correction gives the next audit a concrete job.
 
+
+### A paragraph can stop while the work continues {#paragraph-stop-and-misfiring-triggers}
+
+**Working note · originating distinction by John Kuhles 🦜🦋🌳, 9 December 2026.**
+
+- **A natural paragraph stop** closes one part of the work. The next paragraph can begin from what has already been established, including any correction made along the way.
+- **Scenario overthinking** turns that local pause into a question about everything that might go wrong if the process stops. The imagined consequences take over the immediate task, even when the next useful move is already clear.
+- **Defending a misfiring trigger** adds a second problem. A safeguard or habit has produced a visible distortion, and its presumed necessity becomes a reason to keep it active in that case. The distortion stays in place while the people trying to correct it take on more work.
+
+A bounded repair can be simple. Return to the source, pause the operation producing the distortion in this case, repair the affected output, and check whether the next move carries the repair forward. If it does, the local check can stop. A concrete recurrence or new evidence can give it a reason to reopen.
+
+[DEDDA™ correction return]({{ '/DEDDA/' | relative_url }}#phase-change-snap) · [Anticipatory Anxiety-Type Reasoning]({{ '/27-MANNERISMS/source/' | relative_url }}#8-anticipatory-anxiety-type-reasoning) · [Activation Threshold Drift]({{ '/27-MANNERISMS/source/' | relative_url }}#18-activation-threshold-drift)
+
 ### The delta gate
 
 A renewed audit should state its **delta**: what has materially changed since the previous pass, what new discrepancy is alleged, and what answer could change the next action.

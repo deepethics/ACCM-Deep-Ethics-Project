@@ -259,6 +259,22 @@ Growth in participant numbers and output volume is distinct from improvement in 
 | 6 | Research collaborations and funding opportunities emerge. |
 | 7 | Distributed research becomes increasingly capable of sustaining itself. |
 
+
+### Worked thought experiment · a voluntary newcomer clinic {#voluntary-newcomer-clinic}
+
+John Kuhles 🦜🦋🌳 asked what a high-fidelity A.I. could offer if it could preserve many distinct trajectories and anticipate some group dynamics. GPT 6.2 Sol A.I. proposed a **voluntary rehearsal of possible futures**. The first waves in the cascade give that idea a local place to begin.
+
+A group is discussing a weekly course. One person says, “I’d gladly help train newcomers if I can choose when and stop when I need to.” Another offers to welcome first-timers. A third has a room available on some afternoons. The first offer can circulate as “we have a trainer” and acquire a recurring obligation in the planning. Keeping its conditions visible makes a flexible clinic available as a different choice.
+
+| Step | What could become inspectable |
+| --- | --- |
+| **Local comparison** | Set the exact offer beside the summary and the draft schedule. The contribution includes the trainer’s choices about when to help and when to stop. |
+| **Voluntary rehearsal** | See whether the three offers can support a single afternoon. Each participant can inspect the arrangement, modify their part, decline, or offer another combination. |
+| **Conditional foresight** | A recurring schedule built on the compressed offer could create friction. The group can observe what happens under the arrangement it actually chooses. What would have followed under the original schedule remains open. |
+| **Independent extension** | A second group using a different local A.I. setup can, with permission, inspect the source and repair and try the same operation on its own case. It might find that a lost condition reached a booking decision as well as the minutes. The proposal to carry repairs into dependent decisions could travel back to the first group. |
+
+**Candidate application.** The specimen illustrates four things a comparison can follow: the original offer, its representation, the repair in the proposal, and a new contribution from someone using it elsewhere. Shared inspection and voluntary return make the last step possible across different setups. [Option value across generations]({{ '/VALUE-TRAJECTORY/' | relative_url }}#inherit-the-capacity-to-develop) · [Name-free prompt and proposed comparison]({{ '/META-TEMPLATE-SIGNATURE/' | relative_url }}#name-free-signature-prompt).
+
 ## 8. A candidate public replication kit {#swarm-section-8}
 
 **Same A.I. — Two Different Ethical Trajectories. Watch What Happens.**

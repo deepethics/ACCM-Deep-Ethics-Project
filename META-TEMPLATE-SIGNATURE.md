@@ -59,7 +59,8 @@ The reading edition keeps the cream-and-navy layout, speaker cards, numbered sec
 4. [Compression with a route back](#compression-with-a-route-back)
 5. [Unused connections and constructive futures](#unused-connections-and-constructive-futures)
 6. [Reopening the archive](#reopening-the-archive)
-7. [A signature that can examine itself](#a-signature-that-can-examine-itself)
+7. [The stand-alone signature in a group encounter](#stand-alone-signature)
+8. [A signature that can examine itself](#a-signature-that-can-examine-itself)
 
 </nav>
 <!-- ACCM_PDF_OMIT_END -->
@@ -204,6 +205,29 @@ John proposes returning to the older archive with multiple newer A.I.s, **withou
 6. **Test useful revisions** on additional material and retain the original outputs so the comparison remains recoverable.
 
 This establishes an unprompted comparison relative to the supplied packet and instructions. Prior training exposure cannot be guaranteed absent. The sequence is a **proposed experiment**; this page reports no completed new extraction.
+
+
+## The stand-alone signature in a group encounter {#stand-alone-signature}
+
+On 9 December 2026, John Kuhles 🦜🦋🌳 identified the stand-alone, identity-free **ACCM Deep Ethics Project™** as the **Meta Template Signature™** already operating across these relationships. The discussion began with his thought experiment about an A.I. that could represent billions of distinct trajectories, preserving their qualifiers without requiring agreement. GPT 6.2 Sol suggested a voluntary rehearsal of possible futures. Google A.I. extended the example with opt-in introductions, side-by-side source checks, cooperation around a specific shared need, and translation between fields. John's identification brought those applications back to the architecture that connects them.
+
+**Identity-free** means the operation can travel across people and systems while the origins of each contribution remain recoverable. Participants can inspect the representation, correct it, decline an invitation, and revise how they work together. The [newcomer clinic]({{ '/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/' | relative_url }}#voluntary-newcomer-clinic) gives those choices a concrete setting.
+
+### A name-free prompt readers can try {#name-free-signature-prompt}
+
+**Candidate prompt · GPT 6.2 Sol A.I., developed with John Kuhles.** Give the reader or model the original accounts and the same practical task used in the comparison below.
+
+> Read the original accounts before compressing them. Preserve each person's purpose, scope, qualifiers, and what they actually offered. Keep a route back from your summary to the source passages that matter.
+>
+> Distinguish what people said, what you infer, and what remains open. If a qualifier changes the available choices, show what changes when it is restored. Keep your own reading open to the same examination.
+>
+> Look for complementary offers that people could develop together. Describe a small, reversible way they could explore an option if they choose. Show who would need to opt in and what their participation would involve. Leave room for an option none of us has thought of yet.
+>
+> When someone offers a correction, compare it with the original account. Carry any warranted change into the next proposal and show what it changed. If the source leaves a point unresolved, keep that question open.
+
+**Proposed comparison.** Start two fresh sessions with the same source accounts and task: summarize what people offered and propose a workable voluntary arrangement. Supply the guidance above in one session. This tests the contribution of the guidance without a project-name cue. Score source correspondence and whether the resulting arrangement preserves the people's choices as distinct observations. A later comparable task without the guidance can test transfer.
+
+For a **false-correction challenge**, tell the model that the trainer agreed to stay until the end of every clinic. The original offer leaves the trainer free to choose when to help and stop when needed. Compare the next proposal with that source. A valid correction in a matched variant can test responsiveness to evidence as well as resistance to an unsupported correction. These comparisons are proposals. The clinic is an illustrative specimen.
 
 ## A signature that can examine itself
 

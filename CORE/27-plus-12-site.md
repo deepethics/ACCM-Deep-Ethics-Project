@@ -20,3 +20,4 @@ permalink: /CORE/27-PLUS-12/
 ## Related pages
 
 - [**Validation Paradox**]({{ '/VALIDATION-PARADOX/' | relative_url }}) — applies the obstruction vocabulary and correspondence-first return route to recursive self-audit, development-stage evidence demands, specialty-matched Betas, and no-valid-state evaluation frames.
+- [A paragraph can stop while the work continues]({{ '/UNOWNABLE/' | relative_url }}#paragraph-stop-and-misfiring-triggers) — a working specimen for anticipatory anxiety, activation thresholds, and bounded repair.
