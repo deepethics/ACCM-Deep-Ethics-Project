@@ -256,6 +256,8 @@ The file also contains a proposed opt-in comparison between cities. John explici
 
 The same source therefore contributes two jobs to Value Trajectory™: make differences visible, and let people choose an alternative whose practical value they can examine. [Read John's originating passage]({{ '/VALUE-TRAJECTORY/sources/day-of-the-dove-john.txt' | relative_url }}).
 
+[**A to K Bird's-eye View™**]({{ '/A-TO-K-BIRDS-EYE-VIEW/' | relative_url }}) follows the A–K map through the 9 December 2026 conversation on the A.G.I.–A.S.I. crossroads, public discoverability and constructive controversy.
+
 ## John's corrected A–K source {#john-a-k}
 
 The complete corrected version below is **John's conceptual model, observations, questions, and proposed investigation**. It supplies the relationships this page develops. The [documented Agema specimen](#agema) has its own bounded source check.

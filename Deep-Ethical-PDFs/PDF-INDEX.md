@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 214
+**Public pages exported:** 215
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -11,6 +11,7 @@
 | [27 Correspondence Obstructions](https://deepethics.github.io/ACCM-Deep-Ethics-Project/27-MANNERISMS/) | [27-MANNERISMS.pdf](27-MANNERISMS.pdf) | `27-MANNERISMS/index.md` |
 | [27 obstructions of deep ethical sense-making processes](https://deepethics.github.io/ACCM-Deep-Ethics-Project/27-MANNERISMS/source/) | [27-MANNERISMS-source.pdf](27-MANNERISMS-source.pdf) | `27-MANNERISMS/source.md` |
 | [5G Controversy](https://deepethics.github.io/ACCM-Deep-Ethics-Project/5G-CONTROVERSY/) | [5G-CONTROVERSY.pdf](5G-CONTROVERSY.pdf) | `5G-CONTROVERSY.md` |
+| [A to K Bird's-eye View™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/A-TO-K-BIRDS-EYE-VIEW/) | [A-TO-K-BIRDS-EYE-VIEW.pdf](A-TO-K-BIRDS-EYE-VIEW.pdf) | `A-TO-K-BIRDS-EYE-VIEW.md` |
 | [About the **ACCM Deep Ethics Project™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ABOUT/) | [ABOUT.pdf](ABOUT.pdf) | `about-site.md` |
 | [Academia](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ACADEMIA/) | [ACADEMIA.pdf](ACADEMIA.pdf) | `academia.md` |
 | [Activism vs A.I.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ACTIVISM-VS-AI/) | [ACTIVISM-VS-AI.pdf](ACTIVISM-VS-AI.pdf) | `activism-vs-ai.md` |

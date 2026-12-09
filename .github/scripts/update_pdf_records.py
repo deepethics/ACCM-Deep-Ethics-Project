@@ -17,6 +17,7 @@ PDF_DIR = ROOT / "Deep-Ethical-PDFs"
 BASE = "https://deepethics.github.io/ACCM-Deep-Ethics-Project"
 PROJECT_TITLE = re.compile(r"ACCM Deep Ethics Project(?:™)?(?![\w™]| (?:Lite|Admin)\b)")
 ADDITIONS = [
+    ("A to K Bird's-eye View™", f"{BASE}/A-TO-K-BIRDS-EYE-VIEW/", "A-TO-K-BIRDS-EYE-VIEW.pdf", "A-TO-K-BIRDS-EYE-VIEW.md"),
     ("Dignifying 'That I Do Not Know Yet'", f"{BASE}/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/", "DIGNIFYING-THAT-I-DO-NOT-KNOW-YET.pdf", "DIGNIFYING-THAT-I-DO-NOT-KNOW-YET.md"),
     ("Goodwill Gesture Riddle™", f"{BASE}/GOODWILL-GESTURE-RIDDLE/", "GOODWILL-GESTURE-RIDDLE.pdf", "GOODWILL-GESTURE-RIDDLE.md"),
     ("Beyond Conventional Alignment™", f"{BASE}/BEYOND-CONVENTIONAL-ALIGNMENT/", "BEYOND-CONVENTIONAL-ALIGNMENT.pdf", "BEYOND-CONVENTIONAL-ALIGNMENT.md"),

@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-09 — A to K Bird's-eye View™
+
+John Kuhles 🦜🦋🌳 commissioned [A to K Bird's-eye View™]({{ '/A-TO-K-BIRDS-EYE-VIEW/' | relative_url }}) and requested GPT 6.2 Sol A.I. attribution for the assistant turns. The page keeps the full supplied exchange in order, adds John's publication request, and links the three original TXT exports, their checksums and public readers. The inquiry connects the A–K map to the billionaire thought experiment, first comparison, search, non-imposition and how a correction can reach a decision. Added discovery through the alphabetical index, All Pages, Correspondence Files and the existing Value Trajectory source.
+
 ## 2026-12-08 — First Loss-Diagnostic Signature check
 
 John Kuhles approved a worked check on [Dignifying ‘That I Do Not Know Yet’]({{ '/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/#loss-diagnostic-pilot' | relative_url }}) following Grok Bot’s study. Two A.I. readers scored Turn 11’s pairing proposal independently against the pinned taxonomy. They agreed on 12 of 14 primary judgments. The page records both disagreements, corrects the two overstated tag assignments, and shows why all four cross-group pairs still meet the stated reciprocal lead-tag rule. The original conversation remains available in its recorded wording. The page labels the scope of the earlier PDF snapshot.

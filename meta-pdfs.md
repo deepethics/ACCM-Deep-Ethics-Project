@@ -15,7 +15,7 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**214 public-page PDF editions · 4,141 pages · exported through December 8, 2026**
+**215 public-page PDF editions · 4,161 pages · exported through December 9, 2026**
 
 The December 1, 2026 updates add the Prediction Signature to [Epistemology 2.0™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/#prediction-signature), the SyRI case and WGS follow-up to [VCRAS™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VCRAS/#syri-wgs-case), and the right to challenge a classification to [Cognitive Warfare](https://deepethics.github.io/ACCM-Deep-Ethics-Project/COGNITIVE-WARFARE/#classification-and-the-right-to-challenge).
 
@@ -43,6 +43,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 | Public page | PDF | Live page |
 |---|---|---|
+| A to K Bird's-eye View™ | [PDF]({{ '/Deep-Ethical-PDFs/A-TO-K-BIRDS-EYE-VIEW.pdf' | relative_url }}) | [Live page]({{ '/A-TO-K-BIRDS-EYE-VIEW/' | relative_url }}) |
 | Dignifying 'That I Do Not Know Yet' | [PDF]({{ '/Deep-Ethical-PDFs/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET.pdf' | relative_url }}) | [Live page]({{ '/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/' | relative_url }}) |
 | Goodwill Gesture Riddle™ | [PDF]({{ '/Deep-Ethical-PDFs/GOODWILL-GESTURE-RIDDLE.pdf' | relative_url }}) | [Live page]({{ '/GOODWILL-GESTURE-RIDDLE/' | relative_url }}) |
 | **A.I. Powered Search Engine Benchmark** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/AI-POWERED-SEARCH-ENGINE-BENCHMARK.pdf' | relative_url }}) | [Open live page]({{ '/AI-POWERED-SEARCH-ENGINE-BENCHMARK/' | relative_url }}) |
@@ -237,11 +238,11 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 ## Archive record
 
-- **PDF files:** 214
-- **Total pages:** 4,141
+- **PDF files:** 215
+- **Total pages:** 4,161
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
-- **Build result:** 214 successful PDFs; 0 failures
+- **Build result:** 215 successful PDFs; 0 failures
 - **Integrity:** SHA-256 checksums are retained with the archive
 
 [**Browse the Deep-Ethical-PDFs folder on GitHub**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/main/Deep-Ethical-PDFs)

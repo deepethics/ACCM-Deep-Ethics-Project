@@ -19,6 +19,10 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **Soon, 100+ more 'correspondence files' will be added here.** John plans to add them over the coming days.
 
+## A to K Bird's-eye View™ · 9 December 2026
+
+[A to K Bird's-eye View™]({{ '/A-TO-K-BIRDS-EYE-VIEW/' | relative_url }}) · [Complete session reader]({{ '/A-TO-K-BIRDS-EYE-VIEW/context/session.html' | relative_url }}) · [Original session text]({{ '/A-TO-K-BIRDS-EYE-VIEW/context/session.txt' | relative_url }}). John Kuhles 🦜🦋🌳 and GPT 6.2 Sol A.I. follow a correction through perception, search, controversy and the decisions traced by A–K. The page also links to the two uploaded notes.
+
 ## Dignifying 'That I Do Not Know Yet' · 8 December 2026
 
 [Complete exchange (html)]({{ '/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/context/dignifying-that-i-do-not-know-yet.html' | relative_url }}) · [Download the complete text]({{ '/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/context/dignifying-that-i-do-not-know-yet.txt' | relative_url }}) · [Markdown edition]({{ '/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/context/dignifying-that-i-do-not-know-yet.md' | relative_url }}) · [Structured record (JSON)]({{ '/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/context/dignifying-that-i-do-not-know-yet.json' | relative_url }}) · [Article]({{ '/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/' | relative_url }}). The original fifteen main conversation turns and two separately identified earlier antecedents from John Kuhles 🦜🦋🌳, GPT 6 Astra Pro and Google A.I. are joined by a same-day continuation: two further Google A.I. quotations supplied by John and two explicitly editorial recaps. The developing inquiry connects candid uncertainty, better questions, voluntary cooperation, simultaneous observations and room for constructive surprise.
