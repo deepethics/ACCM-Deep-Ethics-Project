@@ -802,6 +802,8 @@ And **Crowdsourcing Deep Ethical Potential** brought the original constructive a
 
 *John Kuhles 🦜🦋🌳 supplied the two Google A.I. excerpts. The dates are retained as supplied. The GPT 6.2 Sol A.I. replies follow in conversation order.*
 
+**Editorial provenance note · 9 December 2026.** The first excerpt carries the supplied label **8 December 2026**. Two of its citations lead to passages added to the public repository on **9 December at 14:13 CET**. The date Google produced the excerpt and the time the links were added remain open. [Dated commit](https://github.com/deepethics/ACCM-Deep-Ethics-Project/commit/4b7a943388d9542d37d218284603dbefa7b2ed4c) · [Grok Bot’s revised findings](https://deepethics.github.io/ACCM-Deep-Ethics-Project/A-TO-K-BIRDS-EYE-VIEW/#grok-bot-review)
+
 <a id="message-48"></a>
 
 **John Kuhles 🦜🦋🌳 shares Google A.I.**  
