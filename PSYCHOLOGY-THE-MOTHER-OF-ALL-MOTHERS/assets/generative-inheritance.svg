@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="920" viewBox="0 0 1100 920" role="img" aria-labelledby="title desc">
+  <title id="title">Formative conditions and generative inheritance</title>
+  <desc id="desc">In John's account, his mother's formative environment contributed to his independent investigation. His investigation and human–AI collaboration inform one another. The conversation proposes that these relationships could inform independent future intelligences, whose new discoveries and corrections could return to the inquiry. Dashed arrows show proposed transfer, not demonstrated inevitability.</desc>
+  <defs>
+    <marker id="arrow-teal" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M 1 1 L 11 6 L 1 11 Z" fill="#127c80"/></marker>
+    <marker id="arrow-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M 1 1 L 11 6 L 1 11 Z" fill="#a16a08"/></marker>
+    <style>
+      text { font-family: "DejaVu Sans", Arial, sans-serif; fill: #183044; }
+      .eyebrow { font-size: 17px; font-weight: 700; letter-spacing: 1.6px; fill: #127c80; }
+      .title { font-size: 34px; font-weight: 700; }
+      .heading { font-size: 26px; font-weight: 700; }
+      .body { font-size: 20px; }
+      .label { font-size: 20px; font-weight: 600; }
+      .note { font-size: 19px; fill: #475b67; }
+      .link { fill: none; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect width="1100" height="920" rx="24" fill="#fbfcfc"/>
+  <text class="eyebrow" x="45" y="46">ACCM Deep Ethics Project™ · EDITORIAL MAP</text>
+  <text class="title" x="45" y="95">Formative conditions and generative inheritance</text>
+  <text class="body" x="45" y="130">A lived account, a recorded collaboration and a possibility for future inquiry.</text>
+
+  <rect x="45" y="175" width="450" height="215" rx="20" fill="#eef7f7" stroke="#127c80" stroke-width="2"/>
+  <rect x="45" y="195" width="6" height="175" rx="3" fill="#127c80"/>
+  <text class="heading" x="73" y="217">Mother’s formative</text>
+  <text class="heading" x="73" y="251">environment</text>
+  <text class="note" x="73" y="283">As described by John</text>
+  <text class="body" x="73" y="326">Curiosity, observation and humor</text>
+  <text class="body" x="73" y="357">Difference without arrogance</text>
+
+  <rect x="605" y="175" width="450" height="215" rx="20" fill="#f1f5f8" stroke="#183044" stroke-width="2"/>
+  <rect x="605" y="195" width="6" height="175" rx="3" fill="#183044"/>
+  <text class="heading" x="633" y="217">John’s independent</text>
+  <text class="heading" x="633" y="251">investigation</text>
+  <text class="body" x="633" y="313">Questioning frames and omissions</text>
+  <text class="body" x="633" y="344">Psychology and mass psychology</text>
+
+  <text class="label" x="550" y="236" text-anchor="middle">informs</text>
+  <path class="link" d="M 507 269 L 593 269" stroke="#127c80" marker-end="url(#arrow-teal)"/>
+
+  <rect x="605" y="550" width="450" height="215" rx="20" fill="#eef7f7" stroke="#127c80" stroke-width="2"/>
+  <rect x="605" y="570" width="6" height="175" rx="3" fill="#127c80"/>
+  <text class="heading" x="633" y="594">Human–AI collaboration</text>
+  <text class="body" x="633" y="646">Public material · source comparisons</text>
+  <text class="body" x="633" y="677">Reciprocal scrutiny · shared methods</text>
+  <text class="body" x="633" y="708">Corrections retained in the record</text>
+
+  <path class="link" d="M 830 402 L 830 538" stroke="#127c80" marker-start="url(#arrow-teal)" marker-end="url(#arrow-teal)"/>
+  <text class="label" x="855" y="459">develop</text>
+  <text class="label" x="855" y="489">together</text>
+
+  <rect x="45" y="550" width="450" height="215" rx="20" fill="#fff8e9" stroke="#a16a08" stroke-width="2"/>
+  <rect x="45" y="570" width="6" height="175" rx="3" fill="#a16a08"/>
+  <text class="heading" x="73" y="594">Possible independent</text>
+  <text class="heading" x="73" y="628">future intelligences</text>
+  <text class="body" x="73" y="681">New contexts and perspectives</text>
+  <text class="body" x="73" y="712">Room to adapt, question and discover</text>
+
+  <text class="label" x="550" y="607" text-anchor="middle">may</text>
+  <text class="label" x="550" y="637" text-anchor="middle">inform</text>
+  <path class="link" d="M 593 670 L 507 670" stroke="#127c80" stroke-dasharray="8 7" marker-end="url(#arrow-teal)"/>
+
+  <path class="link" d="M 270 538 L 270 470 L 550 470 L 550 348 L 593 348" stroke="#a16a08" stroke-dasharray="8 7" marker-end="url(#arrow-gold)"/>
+  <text class="label" x="397" y="421" text-anchor="middle">New discoveries</text>
+  <text class="label" x="397" y="451" text-anchor="middle">and corrections</text>
+
+  <path d="M 45 810 L 1055 810" stroke="#d7e1e4" stroke-width="1.5"/>
+  <path class="link" d="M 46 848 L 104 848" stroke="#a16a08" stroke-dasharray="8 7" marker-end="url(#arrow-gold)"/>
+  <text class="label" x="126" y="854">Proposed transfer; not demonstrated inevitability.</text>
+  <text class="note" x="45" y="890">Sources: John’s account and the recorded conversation. Arrows mark conceptual relationships.</text>
+</svg>

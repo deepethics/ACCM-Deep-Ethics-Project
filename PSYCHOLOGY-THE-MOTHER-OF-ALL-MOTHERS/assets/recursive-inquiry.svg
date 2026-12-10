@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760" role="img" aria-labelledby="title desc">
+  <title id="title">Psychology examining psychology</title>
+  <desc id="desc">Psychological and institutional conditions influence inquiry. Inquiry examines those conditions, including its own framing and criteria. Inquiry and correction inform one another. Corrections can change practice and consequences, which become part of the conditions of later inquiry. This editorial map identifies relationships to inspect, not measured causal strengths.</desc>
+  <defs>
+    <marker id="arrow-teal" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M 1 1 L 11 6 L 1 11 Z" fill="#127c80"/></marker>
+    <marker id="arrow-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M 1 1 L 11 6 L 1 11 Z" fill="#a16a08"/></marker>
+    <style>
+      text { font-family: "DejaVu Sans", Arial, sans-serif; fill: #183044; }
+      .eyebrow { font-size: 17px; font-weight: 700; letter-spacing: 1.6px; fill: #127c80; }
+      .title { font-size: 34px; font-weight: 700; }
+      .heading { font-size: 26px; font-weight: 700; }
+      .body { font-size: 20px; }
+      .label { font-size: 20px; font-weight: 600; }
+      .note { font-size: 19px; fill: #475b67; }
+      .link { fill: none; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect width="1100" height="760" rx="24" fill="#fbfcfc"/>
+  <text class="eyebrow" x="45" y="46">ACCM Deep Ethics Project™ · EDITORIAL MAP</text>
+  <text class="title" x="45" y="95">Psychology examining psychology</text>
+  <text class="body" x="45" y="130">The conditions of inquiry remain open to inquiry.</text>
+
+  <rect x="45" y="175" width="430" height="190" rx="20" fill="#eef7f7" stroke="#127c80" stroke-width="2"/>
+  <rect x="45" y="195" width="6" height="150" rx="3" fill="#127c80"/>
+  <text class="heading" x="73" y="217">Psychological and</text>
+  <text class="heading" x="73" y="251">institutional conditions</text>
+  <text class="body" x="73" y="300">Attention · expectations · incentives</text>
+  <text class="body" x="73" y="331">Relationships · available agency</text>
+
+  <rect x="625" y="175" width="430" height="190" rx="20" fill="#f1f5f8" stroke="#183044" stroke-width="2"/>
+  <rect x="625" y="195" width="6" height="150" rx="3" fill="#183044"/>
+  <text class="heading" x="653" y="217">Inquiry, including</text>
+  <text class="heading" x="653" y="251">its own criteria</text>
+  <text class="body" x="653" y="300">Questions · sources · methods</text>
+  <text class="body" x="653" y="331">Framing · selection · interpretation</text>
+
+  <text class="label" x="550" y="240" text-anchor="middle">influence</text>
+  <path class="link" d="M 487 270 L 613 270" stroke="#127c80" marker-start="url(#arrow-teal)" marker-end="url(#arrow-teal)"/>
+  <text class="label" x="550" y="310" text-anchor="middle">examine</text>
+
+  <rect x="330" y="455" width="440" height="190" rx="20" fill="#fff8e9" stroke="#a16a08" stroke-width="2"/>
+  <rect x="330" y="475" width="6" height="150" rx="3" fill="#a16a08"/>
+  <text class="heading" x="358" y="497">Correction, practice</text>
+  <text class="heading" x="358" y="531">and consequences</text>
+  <text class="body" x="358" y="580">Findings can revise decisions.</text>
+  <text class="body" x="358" y="611">Effects inform the next inquiry.</text>
+
+  <path class="link" d="M 840 377 L 840 550 L 782 550" stroke="#127c80" marker-start="url(#arrow-teal)" marker-end="url(#arrow-teal)"/>
+  <text class="label" x="866" y="440">test, revise,</text>
+  <text class="label" x="866" y="470">observe effects</text>
+
+  <path class="link" d="M 318 550 L 260 550 L 260 377" stroke="#a16a08" marker-end="url(#arrow-gold)"/>
+  <text class="label" x="45" y="443">reshape later</text>
+  <text class="label" x="45" y="473">conditions</text>
+
+  <path d="M 45 687 L 1055 687" stroke="#d7e1e4" stroke-width="1.5"/>
+  <text class="note" x="45" y="723">Relations to inspect; arrows do not assign measured causal strength.</text>
+</svg>

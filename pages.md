@@ -231,6 +231,7 @@ Field, phase, flux, and jurisdiction. These pages describe what the core does wh
 - **[11+1 Version 2 — Mass-Psychology Topology](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/eleven-plus-one/)**
 - **[Origins of 11+1 Mass Psychology Clusters — full report](https://deepethics.github.io/ACCM-Deep-Ethics-Project/REPORTS/)** — the HTML door to the long PDF: original architecture, later refinements, and the correction history. The PDF is not a replacement for the corrigible pages.
 - **[Psy Pioneer — AlphaZero-Style Metapsychology](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/psy-pioneer/)**
+- **[Psychology The Mother of all Mothers™]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/' | relative_url }})** — John Kuhles’s cross-domain question follows psychology through personal judgment, institutions, public influence and human–A.I. feedback. The complete session HTML, his mother's account, and Grok Bot’s report and suggestions preserve the source relationships.
 - **[Deep Ethical Stack — Advocate, Arbiter, Overseer](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/deep-ethical-stack/)**
 - **[INTENT RESONATOR](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/)**
 - **[6 INTENT MECHANICS](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics)**

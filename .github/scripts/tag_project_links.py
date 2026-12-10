@@ -129,6 +129,9 @@ def main():
         raise SystemExit("Missing rendered site index.html")
     files = changed = links = 0
     for p in sorted(root.rglob("*.html")):
+        # Preserve the supplied complete-session archive byte for byte.
+        if p.relative_to(root).as_posix() == "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/Top-10-Viral-Videos-ACCM-Deep-Ethics-Project-Complete-Extended.html":
+            continue
         files += 1
         source = p.read_bytes().decode("utf-8")
         page_url = ORIGIN + BASE + "/" + quote(p.relative_to(root).as_posix())
