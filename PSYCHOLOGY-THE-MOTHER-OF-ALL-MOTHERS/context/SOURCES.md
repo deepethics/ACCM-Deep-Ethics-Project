@@ -33,3 +33,7 @@ The original condensed Google files and the older pasted Grok attachment are not
 John Kuhles supplied the initiating inquiry, personal account and materials, identified omissions and commissioned the new page. The full conversation preserves its supplied GPT, Grok and Google A.I. labels. Grok Bot authored the report and recommendations. GPT constructed the new synthesis and presentation. Publication preserves claim status; source/quotation checks do not independently establish every reported event.
 
 [All file checksums](SHA256SUMS.txt) · [Mother-reader transformation record](my-mother-was-among-others.manifest.json) · [Suggestion dispositions](report-suggestions-disposition.md)
+
+## WordPress archive mirror packaging
+
+The full standalone conversation HTML above retains its original embedded images. The WordPress reading copy uses eleven separately served image files because the host rejected the larger POST payload. The four SVG and seven GIF files under `mirror-assets/` are exact decoded copies of the original data URLs. This presentation adaptation preserves their image bytes, the full conversation body, inline diagrams, tables, source anchors and calculator. The checksums below include these companion files.
