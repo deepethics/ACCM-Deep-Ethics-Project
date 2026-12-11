@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Europe/Amsterdam",
+  "scope": "These are the eleven available follow-up turn records after the original page was created, followed through the current publication request. John’s pasted Google A.I. responses remain attributed quotations. The complete latest GPT response is preserved. Earlier original assistant replies are not available in this recovered record; no replacement replies have been invented. One earlier GPT passage is separately recovered from the text embedded in a Google search link supplied by John. Historical model labels, dates, claims and unresolved citation markers such as [0.1…] retain their supplied status. Public reader links replace private attachment links in the displayed response; citation icons are rendered as ordinary source links. Wording, qualifiers and speaker boundaries are retained; spacing, table alignment and heading levels serve readability.",
+  "record_count": 11,
+  "records": [
+    {
+      "number": 1,
+      "id": "followup-turn-01",
+      "file": "01-john-andrew-ng.md",
+      "author": "John Kuhles 🦜🦋🌳",
+      "title": "Andrew Ng and the use of safety arguments",
+      "source_bytes": 203,
+      "source_sha256": "1569c9d630b5247c71e4654bb907c4d257d224086f464448ccc779f80b272e3d",
+      "source_words": 37,
+      "visible_word_correspondence": true,
+      "derived_supplement": false
+    },
+    {
+      "number": 2,
+      "id": "followup-turn-02",
+      "file": "02-john-google-ng-comparison.md",
+      "author": "John Kuhles 🦜🦋🌳, quoting Google A.I.",
+      "title": "Cold and contextual Google readings of Andrew Ng",
+      "source_bytes": 10937,
+      "source_sha256": "10576b8af5869dc5dc92d8ae17d9c3e5eea36c2211b961ad21912e8e692105d6",
+      "source_words": 632,
+      "visible_word_correspondence": true,
+      "derived_supplement": true
+    },
+    {
+      "number": 3,
+      "id": "followup-turn-03",
+      "file": "03-john-google-framework-and-reaction-speed.md",
+      "author": "John Kuhles 🦜🦋🌳, quoting Google A.I.",
+      "title": "Framework mapping, provenance audit and response speed",
+      "source_bytes": 8181,
+      "source_sha256": "c9362d0670a57d8d016557afaae2216c8d075531838a97cb9b2e0a6bd5d637d4",
+      "source_words": 887,
+      "visible_word_correspondence": true,
+      "derived_supplement": false
+    },
+    {
+      "number": 4,
+      "id": "followup-turn-04",
+      "file": "04-john-google-search-and-hosting.md",
+      "author": "John Kuhles 🦜🦋🌳, quoting Google A.I.",
+      "title": "Search presentation and the temporary host",
+      "source_bytes": 2567,
+      "source_sha256": "b3b011a85d892983080248a377c188e16653e54a067cd3a61e6b5028dcabe7a2",
+      "source_words": 374,
+      "visible_word_correspondence": true,
+      "derived_supplement": false
+    },
+    {
+      "number": 5,
+      "id": "followup-turn-05",
+      "file": "05-john-temporary-site-retirement.md",
+      "author": "John Kuhles 🦜🦋🌳",
+      "title": "The temporary project location will close",
+      "source_bytes": 108,
+      "source_sha256": "0bfa7d870b06f6510a98fc3cef68328ed1c871a9c7e10262356dd95e7b0810b9",
+      "source_words": 6,
+      "visible_word_correspondence": true,
+      "derived_supplement": false
+    },
+    {
+      "number": 6,
+      "id": "followup-turn-06",
+      "file": "06-john-original-hosting-purpose.md",
+      "author": "John Kuhles 🦜🦋🌳",
+      "title": "The original purpose of temporary hosting",
+      "source_bytes": 491,
+      "source_sha256": "6aae9a60ddd06c00ef3fda380d5de8957c1efa29b4ebde835cb8587234893903",
+      "source_words": 53,
+      "visible_word_correspondence": true,
+      "derived_supplement": false
+    },
+    {
+      "number": 7,
+      "id": "followup-turn-07",
+      "file": "07-john-constructive-controversy.md",
+      "author": "John Kuhles 🦜🦋🌳",
+      "title": "Constructive controversy and faithful representation",
+      "source_bytes": 505,
+      "source_sha256": "124bce3accc161016cd8b84d80a1fb47a33a8a6e39a5e5d28edcad290f40ac30",
+      "source_words": 66,
+      "visible_word_correspondence": true,
+      "derived_supplement": false
+    },
+    {
+      "number": 8,
+      "id": "followup-turn-08",
+      "file": "08-john-record-the-rationale.md",
+      "author": "John Kuhles 🦜🦋🌳",
+      "title": "Preserving the reason for the decision",
+      "source_bytes": 259,
+      "source_sha256": "3196118e14487c03ce79a731a8c369cceacd6e206e5ce3196a7c1227b1739865",
+      "source_words": 23,
+      "visible_word_correspondence": true,
+      "derived_supplement": false
+    },
+    {
+      "number": 9,
+      "id": "followup-turn-09",
+      "file": "09-john-psychology-paradox.md",
+      "author": "John Kuhles 🦜🦋🌳",
+      "title": "Psychological complexity and clarity",
+      "source_bytes": 1540,
+      "source_sha256": "89d1d4ed2be01cfecab8c8ac6ae0040e530c1ff53b98bcdd12d653f678852d37",
+      "source_words": 143,
+      "visible_word_correspondence": true,
+      "derived_supplement": false
+    },
+    {
+      "number": 10,
+      "id": "followup-turn-10",
+      "file": "10-gpt-psychology-paradox.md",
+      "author": "GPT — response in this ChatGPT session",
+      "title": "The complete response on complexity, clarity and correction",
+      "source_bytes": 22636,
+      "source_sha256": "33c804e3cc36f95b90feba2f95053b094b41e11c41fa3a63430a5df6b7c8780c",
+      "source_words": 2991,
+      "visible_word_correspondence": true,
+      "derived_supplement": false
+    },
+    {
+      "number": 11,
+      "id": "followup-turn-11",
+      "file": "11-john-loops-and-publication.md",
+      "author": "John Kuhles 🦜🦋🌳",
+      "title": "The two relational sequences, DUHHH! and publication request",
+      "source_bytes": 1585,
+      "source_sha256": "e821db7c8eeee45d5dc0d848a825bf0d7690833bd5d38291fffbc3c781b1cf62",
+      "source_words": 138,
+      "visible_word_correspondence": true,
+      "derived_supplement": false
+    }
+  ],
+  "presentation_changes": [
+    "Private attachment link destinations replaced by corresponding public source readers; visible labels unchanged.",
+    "ChatGPT citation icons rendered as ordinary source hyperlinks.",
+    "Heading levels, unique IDs, spacing, table alignment and semantic layout adapted for reader and parent page.",
+    "Raw source records retain original supplied citation labels and attachment destinations."
+  ],
+  "unavailable": "Original earlier assistant replies between the available user follow-ups are absent. They were not reconstructed.",
+  "derived_supplement": {
+    "file": "02a-gpt-text-embedded-in-google-link.md",
+    "source": "Text embedded in supplied Google search URL q parameter",
+    "historical_label": "GPT 6.2 Astra Pro Max A.I. 2026-12-11, quote",
+    "independent_original_turn": false
+  },
+  "outputs": [
+    {
+      "path": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/session-follow-up-2026-12-11-include.html",
+      "bytes": 69244,
+      "sha256": "0b728679987d414151bee4c907e230be0564be48d8559261c381b6546ebc9387"
+    },
+    {
+      "path": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/session-follow-up-2026-12-11.html",
+      "bytes": 71139,
+      "sha256": "d2fd4ccb88ac147b3732f41123250224da55b86c82239e0eeadc825ede56d404"
+    },
+    {
+      "path": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/session-follow-up-2026-12-11.md",
+      "bytes": 56248,
+      "sha256": "2639d552225e57e2d1ebb931c995e5fc0d28efbda1427a1db103e69fa7d42f14"
+    },
+    {
+      "path": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/session-follow-up-2026-12-11.txt",
+      "bytes": 56248,
+      "sha256": "2639d552225e57e2d1ebb931c995e5fc0d28efbda1427a1db103e69fa7d42f14"
+    }
+  ]
+}

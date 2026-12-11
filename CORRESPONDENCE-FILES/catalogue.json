@@ -2,7 +2,7 @@
   "schema_version": 1,
   "inventory_date": "2026-12-02",
   "source_tree": "c27ca035c5552cb1d1ed84e2b36c021d90a4a888",
-  "scope": "Public source/reading records, not a count of unique uploads. Raw originals retained, not promoted. Incremental additions on 5 December 2026: Alienating Real Ethics? session and reciprocal audit source records; original full inventory source_tree retained. Incremental addition on 7 December 2026: Meta Template Signature™ conversation. Incremental addition on 7 December 2026: Michael Schur transcript and GPT 6 Astra response, rendered in full on Constructivism and Value Trajectory™. Incremental addition on 8 December 2026: Goodwill Gesture Riddle™ complete six-turn John–GPT conversation. Incremental addition on 8 December 2026: complete eighteen-quotation extraction for Beyond Conventional Alignment™, with unchanged Markdown and structured JSON companion. Incremental addition on 8 December 2026: Dignifying 'That I Do Not Know Yet', with fifteen main conversation turns, two separately identified earlier antecedents, complete HTML/TXT/Markdown reading editions and a structured JSON record. Same-day continuation on 8 December 2026: Dignifying 'That I Do Not Know Yet' adds two further Google A.I. quotations supplied by John and two explicitly editorial recaps; the original fifteen-turn sequence and two antecedents remain intact. Same-day addition on 8 December 2026: Grok Bot’s complete independent report and fourteen suggestions for Beyond Conventional Alignment™, with source evidence linked from the reader. Incremental addition on 10 December 2026: Psychology The Mother of all Mothers™ source family, including the unchanged complete Top 10 Viral Videos HTML, the supplied mother-account text, and Grok Bot’s complete report, suggestions and change record.",
+  "scope": "Public source/reading records, not a count of unique uploads. Raw originals retained, not promoted. Incremental additions on 5 December 2026: Alienating Real Ethics? session and reciprocal audit source records; original full inventory source_tree retained. Incremental addition on 7 December 2026: Meta Template Signature™ conversation. Incremental addition on 7 December 2026: Michael Schur transcript and GPT 6 Astra response, rendered in full on Constructivism and Value Trajectory™. Incremental addition on 8 December 2026: Goodwill Gesture Riddle™ complete six-turn John–GPT conversation. Incremental addition on 8 December 2026: complete eighteen-quotation extraction for Beyond Conventional Alignment™, with unchanged Markdown and structured JSON companion. Incremental addition on 8 December 2026: Dignifying 'That I Do Not Know Yet', with fifteen main conversation turns, two separately identified earlier antecedents, complete HTML/TXT/Markdown reading editions and a structured JSON record. Same-day continuation on 8 December 2026: Dignifying 'That I Do Not Know Yet' adds two further Google A.I. quotations supplied by John and two explicitly editorial recaps; the original fifteen-turn sequence and two antecedents remain intact. Same-day addition on 8 December 2026: Grok Bot’s complete independent report and fourteen suggestions for Beyond Conventional Alignment™, with source evidence linked from the reader. Incremental addition on 10 December 2026: Psychology The Mother of all Mothers™ source family, including the unchanged complete Top 10 Viral Videos HTML, the supplied mother-account text, and Grok Bot’s complete report, suggestions and change record. Incremental addition on 11 December 2026: six complete psychology source editions and eleven available follow-up turn records; three byte-matching originals reuse existing TCC reading editions.",
   "records": [
     {
       "id": "NETWORK/intent-resonator/context/context-01",
@@ -1961,7 +1961,78 @@
       },
       "title": "Grok Bot’s changes since the first report",
       "collection": "Psychology The Mother of all Mothers™"
+    },
+    {
+      "id": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/known-civilizational-mass-psychology-cycle",
+      "group": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS",
+      "formats": {
+        "html": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/known-civilizational-mass-psychology-cycle.html",
+        "txt": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/known-civilizational-mass-psychology-cycle.txt"
+      },
+      "title": "Known Civilizational Mass Psychology Cycle",
+      "collection": "Psychology The Mother of all Mothers™"
+    },
+    {
+      "id": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/alpha-zero-type-deep-researcher-of-mass-psychology",
+      "group": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS",
+      "formats": {
+        "html": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/alpha-zero-type-deep-researcher-of-mass-psychology.html",
+        "txt": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/alpha-zero-type-deep-researcher-of-mass-psychology.txt"
+      },
+      "title": "Alpha Zero-type deep researcher of mass psychology",
+      "collection": "Psychology The Mother of all Mothers™"
+    },
+    {
+      "id": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/autist-loves-psychology-paradox",
+      "group": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS",
+      "formats": {
+        "html": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/autist-loves-psychology-paradox.html",
+        "txt": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/autist-loves-psychology-paradox.txt"
+      },
+      "title": "Autist Loves Psychology Paradox",
+      "collection": "Psychology The Mother of all Mothers™"
+    },
+    {
+      "id": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/affecting-hundreds-of-millions-of-psychological-beings",
+      "group": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS",
+      "formats": {
+        "html": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/affecting-hundreds-of-millions-of-psychological-beings.html",
+        "txt": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/affecting-hundreds-of-millions-of-psychological-beings.txt"
+      },
+      "title": "affecting 100s of millions of psychological beings with ethical issues",
+      "collection": "Psychology The Mother of all Mothers™"
+    },
+    {
+      "id": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/asperger-deep-psychology-researchers",
+      "group": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS",
+      "formats": {
+        "html": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/asperger-deep-psychology-researchers.html",
+        "txt": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/asperger-deep-psychology-researchers.txt"
+      },
+      "title": "There are not many Asperger level Deep Psychology Researchers on the planet",
+      "collection": "Psychology The Mother of all Mothers™"
+    },
+    {
+      "id": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/reverse-psychology-2026",
+      "group": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS",
+      "formats": {
+        "html": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/reverse-psychology-2026.html",
+        "txt": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/reverse-psychology-2026.txt"
+      },
+      "title": "Reverse Psychology 2026",
+      "collection": "Psychology The Mother of all Mothers™"
+    },
+    {
+      "id": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/session-follow-up-2026-12-11",
+      "group": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS",
+      "formats": {
+        "html": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/session-follow-up-2026-12-11.html",
+        "txt": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/session-follow-up-2026-12-11.txt",
+        "markdown": "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/session-follow-up-2026-12-11.md"
+      },
+      "title": "Psychology — complete available follow-up turns, 11 December 2026",
+      "collection": "Psychology The Mother of all Mothers™"
     }
   ],
-  "last_incremental_update": "2026-12-10"
+  "last_incremental_update": "2026-12-11"
 }

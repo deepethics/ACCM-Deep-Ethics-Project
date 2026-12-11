@@ -19,6 +19,11 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **Soon, 100+ more 'correspondence files' will be added here.** John plans to add them over the coming days.
 
+## Psychology follow-up and nine source files · 11 December 2026
+
+[The expanded psychology page]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/' | relative_url }}) now brings its [psychology page guide]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/#psychology-page-guide' | relative_url }}) close to the top, alongside [nine complete psychology and mass-psychology texts]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/#psychology-context-2026-12-11' | relative_url }}). Six new HTML/TXT editions retain the supplied texts; three matching originals reuse established TCC™ readers. The [complete available follow-up reader]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/session-follow-up-2026-12-11.html' | relative_url }}) preserves eleven available turn records, the full latest GPT response, John's two relational sequences, and the links to DUHHHH! and Reverse Milgram. [Source text]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/session-follow-up-2026-12-11.txt' | relative_url }}).
+
+
 ## Psychology The Mother of all Mothers™ · 10 December 2026
 
 [Conceptual page]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/' | relative_url }}) · [Complete unchanged Top 10 Viral Videos session HTML]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/Top-10-Viral-Videos-ACCM-Deep-Ethics-Project-Complete-Extended.html' | relative_url }}) · [My mother was among others — complete reader]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/my-mother-was-among-others.html' | relative_url }}) · [Source TXT]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/my-mother-was-among-others.txt' | relative_url }}). The page also carries Grok Bot’s complete report and suggestions. The supplied December 10 mother-account edition remains distinct from the earlier [Correspondence Files edition]({{ '/CORRESPONDENCE-FILES/my-mother-was-among-others.html' | relative_url }}).
@@ -52,7 +57,7 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **[Open the searchable Correspondence Files overview]({{ '/CORRESPONDENCE-FILES/overview.html' | relative_url }})** · [Machine-readable catalogue (JSON)]({{ '/CORRESPONDENCE-FILES/catalogue.json' | relative_url }}) · [Download catalogue (TSV)]({{ '/CORRESPONDENCE-FILES/catalogue.tsv' | relative_url }}).
 
-**2 December 2026 inventory, incrementally extended through 10 December:** 197 public reading/source records across 37 collections in the static overview; 185 support the text-based reading view, and 181 have existing HTML editions. These are records and editions, not a count of unique uploads. The full private 2250+ highlights archive is not included.
+**2 December 2026 inventory, incrementally extended through 11 December:** 204 public reading/source records across 37 collections in the static overview; 192 support the text-based reading view, and 188 have existing HTML editions. These are records and editions, not a count of unique uploads. The full private 2250+ highlights archive is not included.
 
 The overview is searchable by title, collection and source path. Each record links to its available reading edition and downloads. The new reading view adds responsive paragraph layout, adjustable text size, search within the source and stable line-reference links; it preserves the source's actual wording, capitalization, qualifiers, punctuation and sequence. Existing HTML readers and earlier recovery paths remain available. Minor spelling correction is a separate, source-compared editorial operation; the new reading view does not perform it automatically.
 
