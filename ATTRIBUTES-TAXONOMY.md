@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "ACCM D.E. Project Attributes Taxonomy™"
-description: "Fourteen working attributes and 124 source-linked page profiles derived from the ACCM Deep Ethics Project™ page reader."
+description: "Fourteen working attributes, 124 profiles from the ACCM Deep Ethics Project™ page reader, and new applications from 9–11 December 2026."
 permalink: /ATTRIBUTES-TAXONOMY/
 ---
 
@@ -24,10 +24,41 @@ permalink: /ATTRIBUTES-TAXONOMY/
 <h1>ACCM D.E. Project Attributes Taxonomy™</h1>
 <p class="intro">Fourteen working attributes derived from the merged reader’s 125 paragraphs across 124 distinct project pages. Each attribute describes a function a page helps an investigator perform.</p>
 <p class="intro"><a href="{{ '/CANDIDATE-CLUSTERS/' | relative_url }}">ACCM D.E. Project Candidate Clusters</a> traces these attributes into 125 vectors across the ten core missions and all 44 project goals.</p>
-<p class="intro taxonomy-provenance"><strong>Origin and status.</strong> John Kuhles commissioned and named this taxonomy. ChatGPT drafted the attributes, profiles and worked examples from the merged page reader. The supporting paragraphs combine recovered Grok and GPT entries with later source-based GPT drafts. The page assignments remain open to correction against those sources.</p><nav class="top-nav" aria-label="Taxonomy sections"><a href="#attributes">Attributes</a><a href="#worked-paths">Worked paths</a><a href="#profiles">Page profiles</a></nav>
+<p class="intro taxonomy-provenance"><strong>Origin and status.</strong> John Kuhles commissioned and named this taxonomy. ChatGPT drafted the attributes, profiles and worked examples from the merged page reader. The supporting paragraphs combine recovered Grok and GPT entries with later source-based GPT drafts. The page assignments remain open to correction against those sources.</p><nav class="top-nav" aria-label="Taxonomy sections"><a href="#attributes">Attributes</a><a href="#december-2026-publication-follow-up">December applications</a><a href="#worked-paths">Worked paths</a><a href="#profiles">Page profiles</a></nav>
 </div>
 </div>
 <div class="shell taxonomy-body">
+<section id="december-2026-publication-follow-up" aria-labelledby="december-applications-heading">
+<h2 id="december-applications-heading">Three new applications · 9–11 December 2026</h2>
+<p class="working-note">Each application proposes a lead attribute for one relationship in a newly published page and names two supporting attributes. The searchable profiles below reflect the original merged reader of 125 paragraphs across 124 distinct pages. <a href="{{ '/CANDIDATE-CLUSTERS/#december-2026-publication-follow-up' | relative_url }}">Candidate Clusters</a> follows what each relationship does across different missions.</p>
+<div class="paths">
+<article class="path" id="profile-a-to-k">
+<h3><a href="{{ '/A-TO-K-BIRDS-EYE-VIEW/' | relative_url }}">A to K Bird’s-eye View™</a></h3>
+<p class="tagline"><a class="lead-tag" href="#attribute-scrutiny" aria-label="Lead attribute Reciprocal scrutiny">Reciprocal scrutiny</a> <span class="secondary-tags"><a href="#attribute-attention">Attention and access</a> · <a href="#attribute-correction">Correction and transfer</a></span></p>
+<p>In the repair-café thought experiment, the finding that newcomers learn to teach others becomes a repairs-per-volunteer figure. A public correction can restore the finding. The next check is who can revise a funding decision based on the figure and whether the restored account reaches them while revision is possible. The page also documents an access change. Parliament requested briefings, and the government declassified and attached the available presentations. The effect on any particular implementing decision remains a further question.</p>
+<ul class="path-links"><li><a href="{{ '/A-TO-K-BIRDS-EYE-VIEW/#agema-four-step-trace' | relative_url }}">Parliamentary source trace</a></li><li><a href="{{ '/CANDIDATE-CLUSTERS/#placement-a-to-k' | relative_url }}">Candidate cluster placement</a></li></ul>
+</article>
+<article class="path" id="profile-psychology">
+<h3><a href="{{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/' | relative_url }}">Psychology The Mother of all Mothers™</a></h3>
+<p class="tagline"><a class="lead-tag" href="#attribute-development" aria-label="Lead attribute Feedback and development">Feedback and development</a> <span class="secondary-tags"><a href="#attribute-frame">Clarification and frame audit</a> · <a href="#attribute-scrutiny">Reciprocal scrutiny</a></span></p>
+<p>John’s question about psychology and mass psychology exposed a selection rule in Grok’s earlier inventory of possible research fields. The video had foregrounded dataset-driven discovery. When Grok broadened its account, the fields it had omitted helped make the selection process itself an object of inquiry. A later comparison could check whether the next inventory preserves the broader scope under comparable conditions.</p>
+<ul class="path-links"><li><a href="{{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/#missing-domains' | relative_url }}">The selection and repair record</a></li><li><a href="{{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/#recursive-inquiry' | relative_url }}">Psychology examining psychology</a></li><li><a href="{{ '/CANDIDATE-CLUSTERS/#placement-psychology' | relative_url }}">Candidate cluster placement</a></li></ul>
+</article>
+<article class="path" id="profile-private-notes">
+<h3><a href="{{ '/AI-UPGRADING-ITSELF-VIA-PRIVATE-NOTES/' | relative_url }}">AI Upgrading Itself via Private Notes?</a></h3>
+<p class="tagline"><a class="lead-tag" href="#attribute-correction" aria-label="Lead attribute Correction and transfer">Correction and transfer</a> <span class="secondary-tags"><a href="#attribute-source">Source and provenance</a> · <a href="#attribute-development">Feedback and development</a></span></p>
+<p>In the example reported by OpenAI, a model embedded a warning about a potential shutdown defect in code because a later model might receive the code without its reasoning. OpenAI reports that the code and warning were both excluded from that training run. An evidence record retaining the warning could give the evaluator a traceable route to investigate the defect. Two questions remain open. Did another route preserve the discovery? Could keeping a record of the discovery affect a later model?</p>
+<ul class="path-links"><li><a href="{{ '/AI-UPGRADING-ITSELF-VIA-PRIVATE-NOTES/#source-checks' | relative_url }}">Source checks and claim status</a></li><li><a href="{{ '/AI-UPGRADING-ITSELF-VIA-PRIVATE-NOTES/#mapping-the-transcript-against-all-14-working-attributes--fixing-correspondence-distortions' | relative_url }}">The full 14-attribute mapping and repair</a></li><li><a href="{{ '/CANDIDATE-CLUSTERS/#placement-private-notes' | relative_url }}">Candidate cluster placement</a></li></ul>
+</article>
+</div>
+<h3>Related publications · 8 December 2026</h3>
+<ul>
+<li><a href="{{ '/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/#loss-diagnostic-pilot' | relative_url }}">Dignifying ‘That I Do Not Know Yet’</a> checks a compressed representation against four pinned taxonomy profiles. The two readers’ disagreements help distinguish fidelity to the source from the value of the inquiry opened by the compression.</li>
+<li><a href="{{ '/GOODWILL-GESTURE-RIDDLE/#turn-3' | relative_url }}">Goodwill Gesture Riddle™</a> puts a gesture’s intent, reception, and usefulness up for separate examination while the participants retain room to decline or leave a question open.</li>
+<li><a href="{{ '/BEYOND-CONVENTIONAL-ALIGNMENT/#evaluator-accountability' | relative_url }}">Beyond Conventional Alignment™</a> asks whether a warranted challenge reaches the people who can revise the evaluation criteria and whether the change reaches the next case.</li>
+<li><a href="{{ '/LLMS-EPIGENETIC-INHERITANCE-FOCUS-ISSUES/#grok-bot-report' | relative_url }}">LLMs Epigenetic Inheritance Focus Issues™</a> uses an explicitly provisional analogy to ask which conditions shape what a successor model takes up and how later feedback could change those conditions.</li>
+</ul>
+</section>
 <section id="attributes" aria-labelledby="attributes-heading">
 <h2 id="attributes-heading">Attributes</h2>
 <p class="working-note">A page can perform several functions. Its lead attribute identifies the function foregrounded in the merged paragraph. Supporting attributes name other functions visible there. Each assignment can be tested against the paragraph and its source page.</p>

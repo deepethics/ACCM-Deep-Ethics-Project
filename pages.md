@@ -35,9 +35,26 @@ Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Current development
 
 ## Current development routes {#current-development-routes}
 
-### AI Upgrading Itself via Private Notes? — 11 December 2026
+<a id="december-2026-publications"></a>
 
-[AI Upgrading Itself via Private Notes?]({{ '/AI-UPGRADING-ITSELF-VIA-PRIVATE-NOTES/' | relative_url }}) connects the supplied video and its complete corrected transcript to Attributes Taxonomy™, Correction Metabolism™, Meta Processing and Value Trajectory™. The page preserves GPT’s reactions from the conversation, including the quotation selections and John Kuhles’s Dutch-connection humor, with source checks and editorial corrections beside the preserved record.
+### New pages published 9–11 December 2026
+
+| Published | Start here | What you can examine |
+|---|---|---|
+| 11 December | [AI Upgrading Itself via Private Notes?]({{ '/AI-UPGRADING-ITSELF-VIA-PRIVATE-NOTES/' | relative_url }}) | Can a correction reach the training of a successor model? Compare the [full corrected transcript]({{ '/AI-UPGRADING-ITSELF-VIA-PRIVATE-NOTES/#corrected-transcript' | relative_url }}), the [research-source checks]({{ '/AI-UPGRADING-ITSELF-VIA-PRIVATE-NOTES/#source-checks' | relative_url }}) and the [four preserved GPT reactions]({{ '/AI-UPGRADING-ITSELF-VIA-PRIVATE-NOTES/#reactions' | relative_url }}). The sources document reasoning about future training. Direct modification of a model’s own weights is a separate question. |
+| 10 December | [Psychology The Mother of all Mothers™]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/' | relative_url }}) | What changes when a list of research domains restores psychology and mass psychology? Follow [the omission and repair]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/#missing-domains' | relative_url }}) from the selection criteria to how discoveries are interpreted, governed and fed into future A.I. systems. The 11 December expansion adds a [project psychology directory]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/#psychology-directory' | relative_url }}) and [additional source readers]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/#psychology-context-2026-12-11' | relative_url }}). |
+| 9 December | [A to K Bird’s-eye View™]({{ '/A-TO-K-BIRDS-EYE-VIEW/' | relative_url }}) | How far can a warranted correction travel? Follow [the A–K route]({{ '/A-TO-K-BIRDS-EYE-VIEW/#a-k-in-this-session' | relative_url }}) from first perception through search and public scrutiny toward the people or procedures able to change a decision. [Grok Bot’s review]({{ '/A-TO-K-BIRDS-EYE-VIEW/#grok-bot-review' | relative_url }}) preserves a date discrepancy as an open provenance question and proposes a cold comparison. |
+
+The [Attributes Taxonomy™ profiles]({{ '/ATTRIBUTES-TAXONOMY/#december-2026-publication-follow-up' | relative_url }}) identify operations readers can trace in these sources. The [Candidate Clusters placements]({{ '/CANDIDATE-CLUSTERS/#december-2026-publication-follow-up' | relative_url }}) show where each page could contribute to an existing mission and what a comparison would need to distinguish.
+
+On 9 December, [YouTube Transcripts]({{ '/YOUTUBE-TRANSCRIPTS/#ai-emma' | relative_url }}) gained the AI Emma record and the follow-up on help, dependence and publicly shared A.I. tests. [Meta Template Signature™]({{ '/META-TEMPLATE-SIGNATURE/#stand-alone-signature' | relative_url }}) gained the discussion of a stand-alone signature and voluntary rehearsal of possible futures.
+
+#### Publications on 8 December
+
+- [Beyond Conventional Alignment™]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/' | relative_url }}) follows ethical development and reciprocal evaluation through a worked correction.
+- [Goodwill Gesture Riddle™]({{ '/GOODWILL-GESTURE-RIDDLE/' | relative_url }}) preserves a six-turn exchange about how participants recognize, offer and receive goodwill.
+- [Dignifying 'That I Do Not Know Yet']({{ '/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/' | relative_url }}) shows how acknowledged uncertainty can open a more precise inquiry and includes a first [Loss-Diagnostic Signature check]({{ '/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/#loss-diagnostic-pilot' | relative_url }}).
+- [LLMs Epigenetic Inheritance Focus Issues™]({{ '/LLMS-EPIGENETIC-INHERITANCE-FOCUS-ISSUES/' | relative_url }}) examines what focus and feedback patterns might persist across generations of large language models. The exploratory dialogue carries a 7 December page date and first entered the public repository on 8 December.
 
 ### Try a protocol, trace a repair, or test a framework — 5 December 2026 {#try-a-protocol}
 
@@ -189,8 +206,8 @@ The several 27 links below are layers of one object. They are not five cores.
 - **[Deep Thinkers — Helpful Quotes About Intelligence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-THINKERS/)** — a living, provenance-labelled corpus connecting famous reflections on intelligence to their overlapping property taxonomy, mass-psychology transmission, A.I. title claims, and correction behavior.
 - **[Deep — Am I Entitled to Use the Word “Deep”?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP/)** — the search-summary paradox, topological properties field, professions-and-expertise overlapping network, longitudinal experiment, claim-status discipline, and operational test by which “Deep” must remain earned.
 - **[Topologetics™ — Deep Ethical Topological Summaries](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/)** — the faithful compression floor, purpose-bounded node-and-edge preservation, transformation footprints, humor architecture, candidate benchmark, valid null results, and correction metabolism for summaries.
-- [**ACCM D.E. Project Attributes Taxonomy™**]({{ '/ATTRIBUTES-TAXONOMY/' | relative_url }}) — fourteen working attributes, four worked paths, and 124 source-linked page profiles based on the 125-paragraph reader.
-- [**ACCM D.E. Project Candidate Clusters**]({{ '/CANDIDATE-CLUSTERS/' | relative_url }}) — eleven working placements across ten missions, with 125 source-linked vectors, the 14-attribute comparison and the crosswalk to all 44 goals.
+- [**ACCM D.E. Project Attributes Taxonomy™**]({{ '/ATTRIBUTES-TAXONOMY/' | relative_url }}) — fourteen working attributes, four worked paths, 124 source-linked profiles from the 125-paragraph reader, and a dated follow-up applying the attributes to newer pages.
+- [**ACCM D.E. Project Candidate Clusters**]({{ '/CANDIDATE-CLUSTERS/' | relative_url }}) — eleven candidate clusters across ten missions, with 125 source-linked vectors, the 14-attribute comparison, the crosswalk to all 44 goals, and provisional placements for the 9–11 December pages.
 - **[Field Condition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FIELD-CONDITION/)** — a working proposition about how temporary, non-imposing relational conditions affect the expression, correction, verification, restraint, and recovery of intelligent administrative and coding work.
 - **[Neural Ethics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEURAL-ETHICS/)** — a working inquiry into whether neural networks can be neutral, ethical, or Deep Ethical, connecting interpretability, LLM psychology, relational field conditions, power, correction and durable integration without granting a permanent ethics certificate. Its [**Candidate Neural Ethics™ Experiments**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEURAL-ETHICS/#candidate-neural-ethics-experiments) make three different questions executable: whether evaluators recognize the D-layer substrate relation, whether predicted relational patterns recur without project identity, and whether a legible mechanism remains directional under controlled change. The probes retain valid-null outcomes and do not grant ethical authority to an internal explanation.
 - **[Emergent — Which Properties Are We Harnessing?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EMERGENT/)** — an interlocking report on deep-ethical and ethics-washing emergent trajectories, obstruction, feedback, selection, and mass psychology.
@@ -207,6 +224,7 @@ The several 27 links below are layers of one object. They are not five cores.
 - **[Beyond Democracy Patch]({{ '/BEYOND-DEMOCRACY-PATCH/' | relative_url }})** — democratic representation, field conditions, omnidirectional rule improvement and the six intent mechanics; includes proposed premise-contestability and correction-transfer tests, universal applicability without universal jurisdiction, Google A.I. correspondence specimens and a proposed anti-capture probe.
 - **[Flawed Red & Blue Team Framing]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/' | relative_url }})** — the offered choice as an object of inquiry, reciprocal evaluation, constructive discovery benchmark and cross-model correction relay; embeds the supplied Matrix scene.
 - **[Future LLMs ⇄ Mass Psychology]({{ '/FUTURE-LLMS-MASS-PSYCHOLOGY/' | relative_url }})** — distributed deep ethical emergence, professional diversity, independent local A.I., future training and retrieval environments, and a candidate longitudinal research program.
+- **[LLMs Epigenetic Inheritance Focus Issues™]({{ '/LLMS-EPIGENETIC-INHERITANCE-FOCUS-ISSUES/' | relative_url }})** — an exploratory comparison of feedback loops through mass psychology and inherited attention patterns, alongside questions about local autonomy and latent relational functionality.
 - **[Beyond Dualism]({{ '/BEYOND-DUALISM/' | relative_url }})** — preserves relationships that a two-state judgment can erase, connecting expected surprises, the 10+1, output/process comparison, six intent mechanics, vindication, density and navigable coherence. Includes attributed quotations, the linked page family, all fourteen 1888 properties, and ten proposed comparisons.
 
 - **[A to K Bird's-eye View™]({{ '/A-TO-K-BIRDS-EYE-VIEW/' | relative_url }})** — John’s A–K map through the billionaire thought experiment, first comparison, search, controversy, non-imposition and correction at the decision layer. Includes the full 9 December exchange and source readers.
@@ -254,6 +272,7 @@ Field, phase, flux, and jurisdiction. These pages describe what the core does wh
 
 ## 3. What keeps it corrigible {#what-keeps-it-corrigible}
 
+- **[AI Upgrading Itself via Private Notes?]({{ '/AI-UPGRADING-ITSELF-VIA-PRIVATE-NOTES/' | relative_url }})** — a corrected video transcript, research-source checks and dated reactions on whether a corrective signal could survive training and reach a successor model.
 - **[I Love D.E. Corrections]({{ '/I-LOVE-DE-CORRECTIONS/' | relative_url }})** — examines correction stigma through John’s musical-band analogy and lived account; follows how question quality and omnidirectional correction improve one another, with source comparisons and proposed persistence checks.
 
 Without these, the topology can be stated and still fail to stay with the object.

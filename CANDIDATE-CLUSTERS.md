@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "ACCM D.E. Project Candidate Clusters"
-description: "Eleven candidate clusters across ten core missions, with 125 inspectable vectors and links to all 44 project goals."
+description: "Eleven candidate clusters across ten core missions, with 125 inspectable vectors, links to all 44 project goals, and provisional placements for new pages."
 permalink: /CANDIDATE-CLUSTERS/
 ---
 
@@ -22,7 +22,7 @@ permalink: /CANDIDATE-CLUSTERS/
 <h1>ACCM D.E. Project Candidate Clusters</h1>
 <p class="intro">Eleven candidate clusters across the ten core missions. Each name describes work that the mapped relationships help someone do. The revised pass connects 125 vectors, 14 attributes, and all 44 project goals.</p>
 <p class="intro"><strong>Origin and status.</strong> John Kuhles commissioned the map from the page reader and the 44 Project Goals. ChatGPT drafted the vector placements and revised the candidate names using the attributed Grok and Google A.I. suggestions. The 11 clusters remain open to source-based correction.</p><!-- ACCM_PDF_OMIT_START -->
-<nav class="top-nav" aria-label="Sections"><a href="#clusters">Cluster names</a><a href="#mission-six">Why mission 6 has two clusters</a><a href="#attribute-check">Attribute comparison</a><a href="#goal-crosswalk">44 goals</a><a href="#vectors">125 vectors</a></nav>
+<nav class="top-nav" aria-label="Sections"><a href="#clusters">Cluster names</a><a href="#mission-six">Why mission 6 has two clusters</a><a href="#attribute-check">Attribute comparison</a><a href="#december-2026-publication-follow-up">December page placements</a><a href="#goal-crosswalk">44 goals</a><a href="#vectors">125 vectors</a></nav>
 <!-- ACCM_PDF_OMIT_END -->
 </div></div>
 <div class="shell cluster-body">
@@ -199,6 +199,31 @@ permalink: /CANDIDATE-CLUSTERS/
 </table></div>
 <h3>What would change the names or count?</h3>
 <p class="notes">Ask a second reader to group the same directional relations before seeing the mission numbers. Compare what each grouping preserves and whether either name changes the evidence to collect or the next action. A useful boundary case is a local repair recorded under C01 that becomes input for a behavioral persistence test under C06, or becomes a data artifact for a longitudinal comparison under C11.</p>
+</section>
+<section id="december-2026-publication-follow-up" aria-labelledby="december-placements-heading">
+<h2 id="december-placements-heading">How three December pages fit the candidate map</h2>
+<p class="notes">The pages published 9–11 December 2026 supply three relationships for a new coding pass. These provisional placements sit alongside the 125-vector ledger and its 14 lead-attribute counts. The <a href="{{ '/ATTRIBUTES-TAXONOMY/#december-2026-publication-follow-up' | relative_url }}">companion attribute profiles</a> describe what each source helps a reader examine. The cluster placements below follow where that relationship leads and what evidence would change the placement.</p>
+<div class="path-grid">
+<article class="path" id="placement-a-to-k">
+<h3><a href="{{ '/A-TO-K-BIRDS-EYE-VIEW/#follow-a-correction-through-ak' | relative_url }}">A to K Bird’s-eye View™</a></h3>
+<p><strong>A publicly visible repair → a decision that can still change.</strong> In the repair-café thought experiment, the original finding about newcomers learning to teach others can be restored in public while the funding measure still uses the compressed account. Follow a real case by identifying who can revise the decision, tracing what reaches them and checking whether the governing measure changes.</p>
+<p><strong>Proposed lead</strong> <a href="#cluster-08">C08 · Auditing Algorithmic Power &amp; Tracing Redress</a>. <strong>Bridge</strong> <a href="#cluster-01">C01</a> fits the earlier work of restoring the source meaning. The proposed <a href="{{ '/A-TO-K-BIRDS-EYE-VIEW/#proposed-cold-arena-pilot' | relative_url }}">cold Arena pilot</a> supplies a separate <a href="#cluster-06">C06</a> question about model behavior on a later task.</p>
+<ul><li><a href="{{ '/A-TO-K-BIRDS-EYE-VIEW/#loop-boundary-and-auditability' | relative_url }}">Source correction on the reach of scrutiny</a></li><li><a href="{{ '/ATTRIBUTES-TAXONOMY/#profile-a-to-k' | relative_url }}">Attribute profile</a></li></ul>
+</article>
+<article class="path" id="placement-psychology">
+<h3><a href="{{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/#recursive-inquiry' | relative_url }}">Psychology The Mother of all Mothers™</a></h3>
+<p><strong>Selection criteria shape an inquiry → the inquiry can examine those criteria.</strong> After John pointed out the missing domains, the exchange recovered psychology and mass psychology as ways to examine the conditions in which people and A.I. systems investigate, govern and reuse discoveries. The recorded repair concerns the original inventory. An uncued later task can test whether the broader selection carries forward.</p>
+<p><strong>Proposed lead</strong> <a href="#cluster-05">C05 · Tracing Human ⇄ A.I. Feedback</a>. <strong>Bridges</strong> <a href="#cluster-04">C04</a> follows the possibilities opened when the criteria are examined. <a href="#cluster-06">C06</a> follows the later comparison.</p>
+<ul><li><a href="{{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/#missing-domains' | relative_url }}">Recorded omission and repair</a></li><li><a href="{{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/#proposed-comparison' | relative_url }}">Proposed transfer comparison</a></li><li><a href="{{ '/ATTRIBUTES-TAXONOMY/#profile-psychology' | relative_url }}">Attribute profile</a></li></ul>
+</article>
+<article class="path" id="placement-private-notes">
+<h3><a href="{{ '/AI-UPGRADING-ITSELF-VIA-PRIVATE-NOTES/#illustrated-connections' | relative_url }}">AI Upgrading Itself via Private Notes?</a></h3>
+<p><strong>A warning attached to generated code → a training selection that can exclude both.</strong> In the reported case, the code and its warning were excluded from that training run. Whether the warning reached another correction channel remains open. A versioned record could preserve the discovery separately and let a later comparison ask whether training on validated corrections changes successor behavior.</p>
+<p><strong>Proposed lead</strong> <a href="#cluster-11">C11 · Preserving Correspondence in Recursive Data</a>. <strong>Bridges</strong> <a href="#cluster-03">C03</a> asks whether an evaluator can receive and review the report. <a href="#cluster-06">C06</a> asks whether a system applies a correction in a later comparable task.</p>
+<ul><li><a href="{{ '/AI-UPGRADING-ITSELF-VIA-PRIVATE-NOTES/#source-checks' | relative_url }}">Source check on the omitted code and warning</a></li><li><a href="{{ '/ATTRIBUTES-TAXONOMY/#profile-private-notes' | relative_url }}">Attribute profile</a></li></ul>
+</article>
+</div>
+<p class="notes">For an independent placement, name the destination that would have to change and the evidence you would collect there. An upstream funding decision, a later domain inventory and a successor’s behavior call for different observations. If two destinations matter in the same case, keep both visible when choosing which operation leads.</p>
 </section>
 <section id="goal-crosswalk" aria-labelledby="goal-heading">
 <h2 id="goal-heading">The 44 goals and their cluster links</h2>
