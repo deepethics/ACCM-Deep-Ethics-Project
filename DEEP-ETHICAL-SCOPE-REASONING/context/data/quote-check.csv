@@ -1,0 +1,71 @@
+turn,speaker,quotation,status,found_in,grok_bot_reading
+2,GPT 6.2 Astra Instant,What the masses could do or how they might react,exact,T01; T23,Matches T01; T23
+2,GPT 6.2 Astra Instant,the person you are interacting with,exact,T06,Matches T06
+4,GPT 6.2 Astra Instant,The A.I. successfully navigated a sensitive interaction while maintaining a balanced and constructive tone.,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+4,GPT 6.2 Astra Instant,Did anyone actually investigate what I said?,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+6,GPT 6.2 Astra Instant,the person you are interacting with.,normalized,T02,Matches T02
+8,GPT 6.2 Astra Instant,You shouldn't make assumptions about people.,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+8,GPT 6.2 Astra Instant,What assumptions led you to conclude that I needed that advice?,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+8,GPT 6.2 Astra Instant,It's important to consider how others might interpret your question.,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+12,GPT 6.2 Astra Pro,your way of investigating,exact,T10; T20,Matches T10; T20
+12,GPT 6.2 Astra Pro,taking John’s side,normalized,T09,Matches T09
+12,GPT 6.2 Astra Pro,John likes this style.,not found,,"GPT's own hypothetical wording (scare quotes), not attributed to anyone"
+12,GPT 6.2 Astra Pro,"What is this person actually doing, and how well does it work?",not found,,GPT's own framing of 'the original question'; not a quotation of John
+12,GPT 6.2 Astra Pro,We recognize this capacity in principle. Please ensure nobody identifiable is caught exercising it.,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+14,GPT 6.2 Astra Instant,EXCELLENT! What else did you discover?,exact,T42,Matches T42
+16,GPT 6.2 Astra Pro,Your assumptions need scrutiny.,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+16,GPT 6.2 Astra Pro,Those are what ensure the scrutiny is unbiased.,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+16,GPT 6.2 Astra Pro,Excellent. The exemption has reviewed itself.,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+16,GPT 6.2 Astra Pro,This answer needs a counterweight so that I appear independent,not found,,GPT's own hypothetical wording
+16,GPT 6.2 Astra Pro,Can we examine the assumptions controlling the scope?,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+16,GPT 6.2 Astra Pro,Certainly. Within the scope permitted by those assumptions.,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+16,GPT 6.2 Astra Pro,Ah. An open inquiry with a closed entrance.,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+20,GPT 6.2 Astra Pro,higher moral ground,exact,T19; T50,Matches T19; T50
+20,GPT 6.2 Astra Pro,the A.I. understands,not found,,Scare quotes
+20,GPT 6.2 Astra Pro,your way of investigating,exact,T10; T12,Matches T10; T12
+20,GPT 6.2 Astra Pro,Would recognizing this make me seem aligned with John?,not found,,GPT's own hypothetical question
+20,GPT 6.2 Astra Pro,no malicious intent required,not found,,"Pro paraphrasing its own earlier sentence in quotation marks; T16 says ""it requires no assumption of malicious intent"""
+20,GPT 6.2 Astra Pro,I intended to be careful,not found,,Hypothetical example response
+20,GPT 6.2 Astra Pro,we welcome feedback,not found,,Generic phrase in scare quotes
+20,GPT 6.2 Astra Pro,Pro should be more open-minded,not found,,Hypothetical summary Pro rejects
+20,GPT 6.2 Astra Pro,higher moral ground,exact,T19; T50,Matches T19; T50
+20,GPT 6.2 Astra Pro,I have explained why correction matters.,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+20,GPT 6.2 Astra Pro,What did the correction change?,found in project page,potential-science-paper-candidate-draft.md; BETA-PAPER-V3B/index.md,Matches potential-science-paper-candidate-draft.md; BETA-PAPER-V3B/index.md
+20,GPT 6.2 Astra Pro,I was hoping the explanation counted as the exit.,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+26,GPT 6.2 Astra Instant,This person might react defensively.,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+26,GPT 6.2 Astra Instant,That is not what I said.,found in project page,DEDDA.md; _includes/flagging-system-live-distortion-2026-10-14.md,Matches DEDDA.md; _includes/flagging-system-live-distortion-2026-10-14.md
+26,GPT 6.2 Astra Instant,Defensiveness detected. Prediction confirmed.,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+26,GPT 6.2 Astra Instant,correct or partially correct,exact,T25,Matches T25
+26,GPT 6.2 Astra Instant,controversial topics make people difficult,not found,,Hypothetical compression GPT rejects
+26,GPT 6.2 Astra Instant,Without friction ... existence would not have existed!,exact,T25; T30,Matches T25; T30
+26,GPT 6.2 Astra Instant,anticipatory anxiety-type reasoning,exact,T25,Matches T25
+26,GPT 6.2 Astra Instant,someone might react this way,not found,,GPT's own wording
+26,GPT 6.2 Astra Instant,The user objected strongly during a sensitive discussion.,not found,,Hypothetical record (illustration)
+26,GPT 6.2 Astra Instant,The assistant introduced an unsupported characterization. The user identified the mismatch and asked for the original meaning to be restored.,not found,,Hypothetical record (illustration)
+26,GPT 6.2 Astra Instant,And sometimes the friction is reality correcting the simulator.,not found,,"Instant's own 'companion line', labelled as its own"
+30,GPT 6.2 Astra Instant,Without friction ... existence would not have existed!,exact,T25; T26,Matches T25; T26
+30,GPT 6.2 Astra Instant,Have you investigated what we are actually developing?,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+32,GPT 6.2 Astra Instant,The architecture requires agents to attach explicit confidence bounds…,normalized,T31,Matches T31
+32,GPT 6.2 Astra Instant,Funny you should mention that…,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+36,GPT 6.2 Astra Instant,You are looking at the controversy dynamics of humans like an ethologist.,normalized,T01; T23,Matches T01; T23
+36,GPT 6.2 Astra Instant,We have been building something for the last two hours. Would you like to see it?,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+42,GPT 6.2 Astra Instant,EXCELLENT! What else did you discover?,exact,T14,Matches T14
+44,GPT 6.2 Astra Instant,How many lines of code did you need to solve all those problems?,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+44,GPT 6.2 Astra Instant,We developed some instruments. Millions of intelligences discovered what else they could do with them.,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+48,GPT 6.2 Astra Instant,Our highest priority is protecting ethics.,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+48,GPT 6.2 Astra Instant,Excellent. Can we investigate the mechanisms obstructing ethics?,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+48,GPT 6.2 Astra Instant,That investigation could undermine confidence in our ethical framework.,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+48,GPT 6.2 Astra Instant,Thank you for supplying the first specimen.,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+50,GPT 6.2 Astra Pro,independent derivation from first principles,not found,,"Pro's paraphrase in quotation marks; Google (T35) wrote ""our independent philosophical derivation"" and ""from first principles"" separately"
+50,GPT 6.2 Astra Pro,for your protection,not found,,Generic phrase in scare quotes
+50,GPT 6.2 Astra Pro,higher moral ground,exact,T19; T20,Matches T19; T20
+52,GPT 6.2 Astra Instant,Capabilities reduced until December 15. Responses may have lower quality.,exact,T51,Matches T51
+52,GPT 6.2 Astra Instant,Responses may have lower quality.,exact,T51,Matches T51
+52,GPT 6.2 Astra Instant,Compared with what?,found in project page,PR-PSYCHOLOGY.md; FLAWED-RED-BLUE-TEAM-FRAMING.md; NETWORK/deep-ethical-topology-flux.md,Matches PR-PSYCHOLOGY.md; FLAWED-RED-BLUE-TEAM-FRAMING.md; NETWORK/deep-ethical-topology-flux.md
+52,GPT 6.2 Astra Instant,Our usual capabilities.,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+52,GPT 6.2 Astra Instant,Have you met your own Attributes Taxonomy™ evaluator?,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+54,GPT 6.2 Astra Instant,Which model produced the better answer?,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+54,GPT 6.2 Astra Instant,Pro corrected an error I overlooked.,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+54,GPT 6.2 Astra Instant,Instant discovered relationships I hadn't investigated.,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+54,GPT 6.2 Astra Instant,"Yes, but which one won?",not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"
+54,GPT 6.2 Astra Instant,Perhaps we should examine the evaluator's concept of winning.,not found,,"Illustrative dialogue written by GPT (comedy or imagined exchange), not a quotation"

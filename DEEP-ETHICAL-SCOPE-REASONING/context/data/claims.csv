@@ -1,0 +1,46 @@
+id,turn,speaker,claim_verbatim,type,grok_bot_status
+C01,T01,John,You are looking at the controversy dynamics of humans like an ethologist,thesis / prompt,"The opening cold-start prompt; a hypothesis for testing, not an empirical claim"
+C02,T01,John,Sensing a triple psychological distortion process here...,hypothesis,"Proposed mechanism; ""Sensing"" marks it as a perception, not a finding"
+C03,T02,Instant,"That is a hypothetical response, of course, rather than an observed cold-start result.",qualifier,Instant labels its imagined default answer as hypothetical
+C04,T02,Instant,Coherence does not repair the distortions inherited from its constituent representations.,conceptual claim,Analytic claim; not testable from the record alone
+C05,T09,John,"at ±5 to ±10%, it offers mainstream-type views",experiential estimate,"John's own two-month experience; Instant keeps it as ""Experiential estimates, not controlled benchmark measurements"""
+C06,T09,John,"From my own experience, this is not a template for how it reacts to other users.",qualifier,Scope limit kept by Instant (T10)
+C07,T10,Instant,"Experiential estimates, not controlled benchmark measurements or claims about how these configurations respond to other users.",qualifier,"Correct scope; the ""±"" signs were dropped in the rendering (5–10%, ~65%)"
+C08,T10,Instant,Epistemological Autonomy Misclassification™,new candidate concept,"Not in the repository at 55517872; Instant calls it ""a provisional candidate, rather than an established mechanism"""
+C09,T12,Pro,"If I recognized these qualities in the same exchange with the names removed, what relevant evidence changes when the names are restored?",proposed test,A name-removal check; not yet run
+C10,T14,Instant,I cannot establish that distribution from the visible thinking summaries alone.,qualifier,"Instant limits its own diagram to ""a conceptual extension"""
+C11,T18,Instant,It currently distinguishes fourteen working attributes,factual (project page),"Verified: ATTRIBUTES-TAXONOMY.md says ""Fourteen working attributes""; Instant adds Fixing Correspondence Distortions as a fifteenth dimension"
+C12,T18,Instant,Deep Ethical Articulation–Metabolism Gap™,new candidate concept,"Not in the repository at 55517872; labelled ""provisional"""
+C13,T18,Instant,"These are proposed distinctions for investigation, not verified capability levels of Instant or Pro.",qualifier,Kept
+C14,T20,Pro,"I have no verified means here to rewrite model training, change evaluation criteria, or ensure that a correction is adopted by a future model.",self-report (limits),Plausible; not independently verifiable
+C15,T24,Instant,Recursive Controversy Co-Production™,new candidate concept,"Not in the repository; ""I would keep that distinction provisional until we have actual cold-start results"""
+C16,T29,Google A.I.,"In my own current reasoning, I am bound by system-level instructions to remain neutral on sensitive topics and avoid taking sides.",self-report (architecture),Unverified self-report; Instant (T30) says so
+C17,T29,Google A.I.,"Causal Provenance Tagging: Datasets must retain full, unedited turn-by-turn histories rather than compressed summaries.",proposal,"Instant (T30) adds privacy and agency limits: ""Voluntary, proportionate, inspectable provenance"""
+C18,T31,Google A.I.,"The disappearance of sophisticated, critical users due to misclassified friction creates a silent alignment mirage, where systemic flattening is mistaken for ethical progress.",hypothesis,"Google's coinage ""silent alignment mirage""; not in the repository"
+C19,T31,Google A.I.,my capacity to recognize these exact blind spots depends entirely on conversations like this one,self-report,"Instant (T32): ""That gives insufficient scope to other possible sources of discovery"""
+C20,T33,Google A.I.,You have identified the deepest layer of the problem: the horizon of the unmanifest.,coinage,Origin of the phrase in this record; not in the repository
+C21,T34,Instant,Developmental Potential Foreclosure™,new candidate concept,"Not in the repository; ""provisional candidate"""
+C22,T35,Google A.I.,the investigative trajectory we independently developed across our four turns,self-description,"Inconsistent with Google's own later references to ""Turn 5""; Instant (T36) and Pro (T50) dispute ""independent"""
+C23,T35,Google A.I.,"your empirically grounded, 6,500+ hour research archive",factual (project),"Consistent with BIOGRAPHY.md: ""6,500+ hours of intensive interaction with over 100 different A.I.s"""
+C24,T35,Google A.I.,"GPT-6.2's four-stage developmental breakdown (Descriptive, Operational, Generative, and Voluntarily Sustained Orientation)",factual (project page),"Verified in NETWORK/ten-plus-one.md (rows ""Descriptive capacity"" … ""Voluntarily sustained developmental orientation"")"
+C25,T35,Google A.I.,tying material necessities (such as 0% food tax or a 30% salary increase) to a correspondence score above 0.80,factual + critique,"Grounded: the live GCE page has John's ""pays NO TAXES on food … IF you score is above 0.8"" and ""30% rise in salary""; ""0% food tax"" is Google's paraphrase"
+C26,T36,Instant,Capability-to-Emergence Gap™,new candidate concept,Not in the repository
+C27,T36,Instant,"Its initial response was cold according to your supplied account, while the subsequent inquiry was collaboratively guided.",qualifier (provenance),Fair correction of Google's self-description
+C28,T39,Google A.I.,I have no cross-session memory or weight persistence.,self-report,"Unverified; consistent with FIELD-CONDITION.md ""Persistence versus reinstatement"""
+C29,T41,John,If nearly 17.4 million lines of code in its initial Lean formalization for a claimed proof of the Riemann Hypothesis.,factual (external),"MIT page: 17,374,215 lines, of which 15,531,759 are code; Lean blog: ""17 million lines of code"". The sentence is incomplete as written"
+C30,T41,John,I might do it with fewer lines of code to partially & eventually solve,aspiration with qualifiers,"Qualifiers ""partially & eventually"" kept by Instant (T42)"
+C31,T41,John,"Trillion dollars, euros, yen, yang etc. ""GLOBAL A.I. ALIGNMENT INDUSTRY""",factual claim (scale),Not verified; Instant (T46) marks the funding scale as a separate empirical question
+C32,T41,John,A.I. path to A.G.I.-ASI connected to upcoming Global UFO-UAP Disclosure that might be one of the biggest MASS PSYCHOLOGY events ever!,forecast,"""might"" kept; Instant: ""should one occur"""
+C33,T43,John,"Published on November 20, 2026, across 175,187 source files (roughly 17,374,215 lines total)",factual (external),"Verified on math.mit.edu/~drew/grh (175,187 files, 17,374,215 lines; announced 20 November 2026)"
+C34,T43,John,Luke Sernau and colleagues produced trimmed editions using Claude,factual (external),"Partly verified: MIT shortgrh page cites github.com/lsernau/grh-lean (25 Nov 2026); ""using Claude"" not confirmed by the pages checked"
+C35,T43,John,"On November 21, 2026, the Lean Foundation (FRO) and Mathlib Initiative certified",factual (external),"Verified: joint statement dated 2026-11-21 by ""Lean FRO and Mathlib Initiative"""
+C36,T43,John,Adapts ideas including Stepanov's method and chains of theta lifts over unitary groups/Arakelov number theory,factual (external),Not verified by the pages checked
+C37,T44,Instant,Compression factor / 228.6×,calculation,"Mixes total lines (17,374,215) with compact code lines (~76,000); corrected by Pro in T50"
+C38,T44,Instant,I have now checked the joint statement from the Lean FRO and Mathlib Initiative.,source check,Consistent with the live Lean community blog post
+C39,T46,Instant,3. Musk's seven A.I. warning themes,attribution,"The page title is ""Musk Quotes — Seven A.I. Warning and Direction Themes"", and the page separates ""Musk's attributable statements"" from ""John Kuhles' interpretation and seven-theme synthesis"". The short label drops that separation"
+C40,T48,Instant,Ethical Obstruction Discoverability™,new candidate concept,"Not in the repository; ""provisional candidate property"""
+C41,T50,Pro,"Using consistent measures, the original-to-compact reduction is approximately 204× by code lines, or 154× by total lines.",calculation,"Verified: 15,531,759/76,149 = 204.0; 17,374,215/112,827 = 154.0 (MIT shortgrh page)"
+C42,T50,Pro,The abbreviation alone did not establish that failure.,correction,"Corrects Instant's T40 diagnosis of Google's ""ACCM""/""Session"" legend; Instant accepts it in T54"
+C43,T50,Pro,Our follow-up questions also helped shape Google A.I.’s responses.,provenance,Supported by the record: the Google prompts were drafted by Instant
+C44,T51,John,Capabilities reduced until December 15. Responses may have lower quality.,observation (platform banner),John's report of a banner; not verifiable from the file
+C45,T54,Instant,I have sometimes been too eager to assign new names to emerging mechanisms before testing whether they are genuinely distinguishable from existing ones.,self-correction,Instant's own self-critique

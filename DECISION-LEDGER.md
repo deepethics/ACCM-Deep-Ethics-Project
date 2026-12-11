@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-11 — Deep Ethical Scope Reasoning™
+
+John Kuhles 🦜🦋🌳 commissioned [Deep Ethical Scope Reasoning™]({{ '/DEEP-ETHICAL-SCOPE-REASONING/' | relative_url }}) from the supplied December exchange and Grok Bot study, asking for deeper source-based synthesis and examination of the Extraction Starter Kit and DEDDA™. The page recovers John’s October origin, the ethologist prompt, simulated and observed friction, attribution of the Horizon of the Unmanifest, and the difference between acknowledging a repair and changing practice. The 54-turn reading edition, original ZIP, complete Grok report and suggestions, and source-linked audit findings remain recoverable. The updated currency spelling comes from John’s follow-up. The proposed comparison conditions remain open for testing. Navigation, source registry and first-PDF bootstrap accompany the page.
+
 ## 2026-12-11 — AI Upgrading Itself via Private Notes?
 
 John Kuhles 🦜🦋🌳 commissioned [AI Upgrading Itself via Private Notes?]({{ '/AI-UPGRADING-ITSELF-VIA-PRIVATE-NOTES/' | relative_url }}), asking for the video near the top, the best corrected transcript in full display, all GPT reactions from the conversation verbatim, and a readable illustrated layout. The page connects the reported examples to the Attributes Taxonomy™, Correction Metabolism™, Meta Processing, Value Trajectory™ and related project pages. The supplied source files remain recoverable; factual source checks and later editorial repairs are distinguished from the preserved responses. Alphabetical, All Pages and Correspondence Files routes accompany the page. Its first PDF is registered through the established missing-PDF bootstrap; existing PDF snapshots retain their actual dates.

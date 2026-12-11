@@ -19,6 +19,10 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **Soon, 100+ more 'correspondence files' will be added here.** John plans to add them over the coming days.
 
+## Deep Ethical Scope Reasoning™ · 11 December 2026
+
+[Article and source directory]({{ '/DEEP-ETHICAL-SCOPE-REASONING/#context-files' | relative_url }}) · [Complete conversation (html)]({{ '/DEEP-ETHICAL-SCOPE-REASONING/context/session.html' | relative_url }}) · [Reading edition (TXT)]({{ '/DEEP-ETHICAL-SCOPE-REASONING/context/session.txt' | relative_url }}) · [Unchanged source archive]({{ '/DEEP-ETHICAL-SCOPE-REASONING/context/Deep-Ethical-Scope-Reasoning-original.zip' | relative_url }}). The directory also gives complete editions of Grok Bot’s study and suggestions. Turn anchors follow Grok’s editorial index. The December conversation carries the ethics of the observer into the way the exchange itself is prompted, summarized and corrected.
+
 ## AI Upgrading Itself via Private Notes? · 11 December 2026
 
 [Page, corrected transcript and complete reactions]({{ '/AI-UPGRADING-ITSELF-VIA-PRIVATE-NOTES/' | relative_url }}). The video is embedded near the top and the fully corrected reading edition is displayed in full. The supplied transcript files, Grok Bot’s corrections and GPT’s complete reactions preserve their attribution and correction sequence. The page’s Uploaded Context Text Files section provides the original source editions and downloads. Source-checked editorial notes remain separate from the archived replies.
