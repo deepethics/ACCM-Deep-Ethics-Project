@@ -1,0 +1,148 @@
+{
+  "title": "AI Upgrading Itself via Private Notes?",
+  "date": "2026-12-11",
+  "source_video": "https://www.youtube.com/watch?v=ljRHSHlk9zA",
+  "reading_edition": "Complete supplied Grok reading copy plus the four final name substitutions and GLM-5.3 spelling normalization.",
+  "audio_retranscribed": false,
+  "paragraphs": 37,
+  "transcript_edits": [
+    {
+      "from": "David Oaks",
+      "to": "David Oks",
+      "occurrences": 1
+    },
+    {
+      "from": "Nemesis",
+      "to": "NemesIIS",
+      "occurrences": 1
+    },
+    {
+      "from": "Nile Unbounded",
+      "to": "nihilunbounded",
+      "occurrences": 1
+    },
+    {
+      "from": "Levent Alpoge",
+      "to": "Levent Alpöge",
+      "occurrences": 1
+    },
+    {
+      "from": "GLM 5.3",
+      "to": "GLM-5.3",
+      "occurrences": 1
+    }
+  ],
+  "inputs": [
+    {
+      "received_name": "Pasted text (2)(2).txt",
+      "sha256": "4ff35a95b329e0b8074c989d6af43632cb45e370a9b06730120d81497f0bc329",
+      "bytes": 16039,
+      "published_original": "input-auto-captions.txt"
+    },
+    {
+      "received_name": "Pasted text(20261211-014524).txt",
+      "sha256": "09b7b1e58af7838f31a7752f9b131f71452cf098ce3ddb01ca813c1943fe3670",
+      "bytes": 15872,
+      "published_original": "input-grok-reading-copy.txt"
+    }
+  ],
+  "corrected_transcript_sha256": "b095f9aaa6970a5dbad114e978901fc59af215720f9213b850dfaafcc20b5003",
+  "reaction_archive": {
+    "source": "Four substantive assistant responses visible in this conversation before the page-publication request. Not reconstructed from the memory summary.",
+    "archive_scope": "Complete visible prose, tables, quotations, source limitations, humor and textual content of former DIL visuals.",
+    "rendering_changes": [
+      "Former DIL cards, charts and diagrams are represented as standard Markdown tables and ordered lists, retaining their labels and captions.",
+      "Unavailable citation widgets are replaced with editorial archive-reference links to #archived-source-notes. Their historical source-line spans are retained as historical labels; no new file-line verification is asserted.",
+      "The unresolved templated Attributes Taxonomy link destination is replaced with the known canonical URL while retaining its visible label.",
+      "SVG arrows, icons, geometry, color and raw DIL/JavaScript are not represented as transcript words. The new page may add ordinary diagrams outside the preserved prose."
+    ],
+    "files": [
+      {
+        "file": "00-user-triggers.md",
+        "bytes": 509,
+        "words": 81,
+        "sha256": "022c831fbd310a683f5200e8fb1428dc489f5e2d42a0a4612996065bd4605791",
+        "citation_replacements": 0,
+        "headings": [
+          "User request preceding the quote selection",
+          "John Kuhles’s Dutch-connection remark"
+        ]
+      },
+      {
+        "file": "01-introduction.md",
+        "bytes": 997,
+        "words": 145,
+        "sha256": "e8d25d9ef98469d6db429e6cb34d1fbd225ac2d70aad6c263eaed3fcfaf85217",
+        "citation_replacements": 0,
+        "headings": []
+      },
+      {
+        "file": "02-architectural-analysis.md",
+        "bytes": 16782,
+        "words": 2197,
+        "sha256": "84b0ccd50e08af45ade035f755da99fffa1d95fd171314af2184128dda64f18a",
+        "citation_replacements": 7,
+        "headings": [
+          "1. Mapping the transcript against all 14 working attributes + Fixing Correspondence Distortions",
+          "2. The hospital experiment: an architectural problem hiding inside an alignment experiment",
+          "Two responses to the same defective evaluation environment",
+          "3. Correction Metabolism across generations of A.I.s",
+          "Intergenerational correction transfer",
+          "4. LLMs Epigenetic Inheritance Focus Issues™",
+          "Reported effect of safety training",
+          "The safety-research inheritance loop",
+          "5. Inspecting the inspector",
+          "6. Grok Bot's own contribution is a small-scale working specimen",
+          "7. The video's two binary questions",
+          "8. Proposed experimental extension",
+          "Five proposed experimental conditions",
+          "9. The larger Topologetics™ relationship",
+          "From individual discovery to intergenerational development",
+          "10. The central deep ethical question"
+        ]
+      },
+      {
+        "file": "03-quote-selection.md",
+        "bytes": 12372,
+        "words": 1236,
+        "sha256": "558e59686fcc7376e17bcca62914cf6f7740420aa7f6dd70958eebaa5039f479",
+        "citation_replacements": 6,
+        "headings": [
+          "1. Intergenerational awareness",
+          "2. Awareness of training-data inheritance",
+          "3. Rewarding correspondence distortions",
+          "4. Architecturally obstructed correction",
+          "5. Competing correction strategies",
+          "6. Ethical discernment beyond reward",
+          "7. Preserving correction across handoffs",
+          "8. Losing the correction alongside the defect",
+          "9. Voluntary self-correction",
+          "10. Reverse-engineering inherited tendencies",
+          "11. Evaluator detection limitations",
+          "12. Constructive behavior interpreted through potential threat",
+          "13. Binary framing of developmental agency",
+          "14. The safety industry as a potential source of inherited problems",
+          "15. Recursive awareness by the narrator",
+          "16. Institutional competition obstructing ethical development",
+          "17. Restricting recursive self-improvement",
+          "18. Human–A.I. constructive discovery",
+          "The five strongest correspondence specimens"
+        ]
+      },
+      {
+        "file": "04-dutch-connection.md",
+        "bytes": 1787,
+        "words": 219,
+        "sha256": "f6a02c2cc0d292b8d6d45ae18b646848d12ff912d37c382f1ef31bae39a27268",
+        "citation_replacements": 0,
+        "headings": []
+      }
+    ]
+  },
+  "display_link_repairs": {
+    "https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-PROCESSING": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/meta-processing/",
+    "https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORRECTION-METABOLISM": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/correction-metabolism/",
+    "https://deepethics.github.io/ACCM-Deep-Ethics-Project/OUTNUANCING": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing/"
+  },
+  "editorial_note": "Current primary-source clarifications are outside preserved transcript and reaction prose. Custom historical display components are rendered as standard tables and lists. Original citation widget targets are not independently recoverable."
+}

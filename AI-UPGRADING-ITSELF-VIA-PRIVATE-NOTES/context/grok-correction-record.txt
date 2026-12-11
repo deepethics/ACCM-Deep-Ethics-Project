@@ -1,0 +1,27 @@
+I checked every name against the original sources. Most are right, and four need fixing in the corrected transcript.
+
+Four corrections
+- "David Oaks" is David Oks. The OpenAI post (https://openai.com/safety-alignment/update-aware-reasoning/) is by Marcus Williams and David Oks.
+- "Nemesis" is NemesIIS, written with IIS at the end, as in Searchlight Cyber's write-up (https://www.slcyber.io/research/nemesiis).
+- "Nile Unbounded" is the X account @nihilunbounded. Its display name is "Другая планета", Russian for "Another planet". Its post (https://x.com/nihilunbounded/status/2130828997403856947) reads: "Apparently the OpenAI math team has dissolved and the people there have been told to go make them useful. Long live OpenAI math team. Levent won."
+- "Levent Alpoge" is Levent Alpöge, with an umlaut, as the news coverage spells it.
+
+Checked and correct
+- Adam Kues, the Searchlight Cyber researcher, so my earlier guess was right. His own words were "With a lot of handholding and direction, Astra and I found some pretty crazy stuff!" Astra is OpenAI's Daybreak Blue 6 Astra model.
+- QbitAI is the Chinese outlet 量子位, which ran the math-team story.
+- Sébastien Bubeck, with the accent.
+- Marcus Williams, Brad Smith, Satya Nadella, Terence Tao, Huntress, Bitdefender and CISA.
+- Apollo Research and GLM 5.3, Z.ai's model, usually written GLM-5.3. The study is by Axel Højmark and Ezra Newman, published in October (https://www.apolloresearch.ai/science/update-aware-reasoning-glm-5-3).
+- Claude Opus 5.5, and the title "AI Safety Can't Wait", which is on Microsoft's blog (https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/).
+
+Here are the four corrected sentences to swap in:
+- "Two of its researchers, Marcus Williams and David Oks, went through about 500,000 practice runs…"
+- "…Microsoft shipped a fix for a flaw called NemesIIS."
+- "An account on X called nihilunbounded posted that OpenAI has broken up its math team…"
+- "That's Levent Alpöge, the Anthropic mathematician whose Claude-built, computer-checked proof…"
+That's the full text with no sponsor messages; there were none. I took out the [music] tags, fixed "asked to to" and "Qubit AI" (the outlet is QbitAI), and added punctuation, paragraphs and quotation marks for the model's own words. I left its broken grammar ("unbeknownst and ruin forecast", "may learn dangerous pattern") as quoted.
+
+I didn't look these names up, so check them before you publish:
+- I changed "Adam Cuse" to "Adam Kues", the Searchlight Cyber researcher I believe is meant. That's my judgment, not something I confirmed.
+- I kept "David Oaks" and "Nile Unbounded" as heard. The speech-to-text may have misspelled either one.
+Two points are about the video's claims, not names. According to the coverage, Terence Tao reposted the call for mathematicians to stop working with OpenAI as a guest post; it came from the Association for Human Mathematics. The ransomware catch I found was reported by Cynet, not Bitdefender, but I didn't check Bitdefender's posts in full. I also didn't find a source for the Mandiant claim.

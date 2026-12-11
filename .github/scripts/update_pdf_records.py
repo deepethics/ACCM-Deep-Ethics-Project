@@ -17,6 +17,7 @@ PDF_DIR = ROOT / "Deep-Ethical-PDFs"
 BASE = "https://deepethics.github.io/ACCM-Deep-Ethics-Project"
 PROJECT_TITLE = re.compile(r"ACCM Deep Ethics Project(?:™)?(?![\w™]| (?:Lite|Admin)\b)")
 ADDITIONS = [
+    ("AI Upgrading Itself via Private Notes?", f"{BASE}/AI-UPGRADING-ITSELF-VIA-PRIVATE-NOTES/", "AI-UPGRADING-ITSELF-VIA-PRIVATE-NOTES.pdf", "AI-UPGRADING-ITSELF-VIA-PRIVATE-NOTES.md"),
     ("Psychology The Mother of all Mothers™", f"{BASE}/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/", "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS.pdf", "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS.md"),
     ("A to K Bird's-eye View™", f"{BASE}/A-TO-K-BIRDS-EYE-VIEW/", "A-TO-K-BIRDS-EYE-VIEW.pdf", "A-TO-K-BIRDS-EYE-VIEW.md"),
     ("Dignifying 'That I Do Not Know Yet'", f"{BASE}/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/", "DIGNIFYING-THAT-I-DO-NOT-KNOW-YET.pdf", "DIGNIFYING-THAT-I-DO-NOT-KNOW-YET.md"),

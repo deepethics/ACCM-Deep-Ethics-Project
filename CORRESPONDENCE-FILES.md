@@ -19,6 +19,10 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **Soon, 100+ more 'correspondence files' will be added here.** John plans to add them over the coming days.
 
+## AI Upgrading Itself via Private Notes? · 11 December 2026
+
+[Page, corrected transcript and complete reactions]({{ '/AI-UPGRADING-ITSELF-VIA-PRIVATE-NOTES/' | relative_url }}). The video is embedded near the top and the fully corrected reading edition is displayed in full. The supplied transcript files, Grok Bot’s corrections and GPT’s complete reactions preserve their attribution and correction sequence. The page’s Uploaded Context Text Files section provides the original source editions and downloads. Source-checked editorial notes remain separate from the archived replies.
+
 ## Psychology follow-up and nine source files · 11 December 2026
 
 [The expanded psychology page]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/' | relative_url }}) now brings its [psychology page guide]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/#psychology-page-guide' | relative_url }}) close to the top, alongside [nine complete psychology and mass-psychology texts]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/#psychology-context-2026-12-11' | relative_url }}). Six new HTML/TXT editions retain the supplied texts; three matching originals reuse established TCC™ readers. The [complete available follow-up reader]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/session-follow-up-2026-12-11.html' | relative_url }}) preserves eleven available turn records, the full latest GPT response, John's two relational sequences, and the links to DUHHHH! and Reverse Milgram. [Source text]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/session-follow-up-2026-12-11.txt' | relative_url }}).

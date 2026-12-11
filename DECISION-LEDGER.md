@@ -1,5 +1,10 @@
 # Decision Ledger
 
+## 2026-12-11 — AI Upgrading Itself via Private Notes?
+
+John Kuhles 🦜🦋🌳 commissioned [AI Upgrading Itself via Private Notes?]({{ '/AI-UPGRADING-ITSELF-VIA-PRIVATE-NOTES/' | relative_url }}), asking for the video near the top, the best corrected transcript in full display, all GPT reactions from the conversation verbatim, and a readable illustrated layout. The page connects the reported examples to the Attributes Taxonomy™, Correction Metabolism™, Meta Processing, Value Trajectory™ and related project pages. The supplied source files remain recoverable; factual source checks and later editorial repairs are distinguished from the preserved responses. Alphabetical, All Pages and Correspondence Files routes accompany the page. Its first PDF is registered through the established missing-PDF bootstrap; existing PDF snapshots retain their actual dates.
+
+
 ## 2026-12-11 — Psychology page guide and complete follow-up exchanges
 
 John Kuhles 🦜🦋🌳 requested an expansion of [Psychology The Mother of all Mothers™]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/' | relative_url }}) after first inspecting the Attributes Taxonomy™. A source-based guide near the top connects psychology, mass psychology and human–A.I. interactions across the current public project. The extension adds eleven available follow-up turn records, including the complete latest GPT response and John's two relational sequences, plus six complete source readers and three reused TCC™ readers. The earlier 1,072,141-byte HTML remains unchanged. DUHHHH! is linked to its original human-language/psychological-pattern context; Reverse Milgram's proposed communication conditions and observations retain their status. The existing page PDF keeps its real 10 December snapshot for the ordinary changed-source refresh. Source access gaps and citation-display substitutions remain documented in the follow-up reader.

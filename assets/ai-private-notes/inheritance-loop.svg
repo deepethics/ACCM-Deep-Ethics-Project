@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 850" role="img" aria-labelledby="il-title il-desc">
+  <title id="il-title">How records may shape later AI behavior</title>
+  <desc id="il-desc">A clockwise conceptual loop links AI behavior to published records, published records to training selection, training selection to successor behavior, successor behavior to new observations, and new observations back to AI behavior. The links into training selection, successor behavior, and the next cycle are dashed because inclusion, causal influence, and recurrence require evidence. A proposed intervention feeds into training selection: preserve the source, defect, correction, and outcome together. This relationship does not establish that a specific conversation caused any model behavior.</desc>
+  <defs>
+    <marker id="il-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#174268"/></marker>
+    <marker id="il-amber-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#a76b12"/></marker>
+    <marker id="il-teal-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#087f83"/></marker>
+  </defs>
+  <rect width="1000" height="850" rx="24" fill="#f7fbff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#123553">
+    <text x="38" y="51" font-size="29" font-weight="700">What survives into the next generation?</text>
+    <text x="38" y="83" font-size="18">A record can carry a defect, its correction, and the result of that correction.</text>
+
+    <circle cx="493" cy="391" r="206" fill="#edf5fc" stroke="#d7e5ef" stroke-width="1.5"/>
+    <g fill="none" stroke-width="2.8" stroke-linejoin="round">
+      <path d="M588 201 C665 212 728 244 758 284" stroke="#174268" marker-end="url(#il-arrow)"/>
+      <path d="M782 382 C786 455 744 505 664 552" stroke="#a76b12" stroke-dasharray="8 7" marker-end="url(#il-amber-arrow)"/>
+      <path d="M552 605 H433" stroke="#a76b12" stroke-dasharray="8 7" marker-end="url(#il-amber-arrow)"/>
+      <path d="M321 562 C246 522 202 459 199 382" stroke="#174268" marker-end="url(#il-arrow)"/>
+      <path d="M227 283 C270 229 326 207 398 201" stroke="#a76b12" stroke-dasharray="8 7" marker-end="url(#il-amber-arrow)"/>
+    </g>
+
+    <g fill="#fff" stroke="#aec7d9" stroke-width="1.8">
+      <rect x="400" y="148" width="188" height="100" rx="15"/>
+      <rect x="687" y="285" width="188" height="97" rx="15"/>
+      <rect x="552" y="556" width="207" height="98" rx="15" fill="#fff6e6" stroke="#dfb875"/>
+      <rect x="229" y="556" width="203" height="98" rx="15"/>
+      <rect x="107" y="285" width="188" height="97" rx="15"/>
+    </g>
+    <g text-anchor="middle" font-size="22" font-weight="700">
+      <text x="494" y="190"><tspan x="494">AI</tspan><tspan x="494" dy="28">behavior</tspan></text>
+      <text x="781" y="326"><tspan x="781">Published</tspan><tspan x="781" dy="28">records</tspan></text>
+      <text x="655.5" y="598"><tspan x="655.5">Training</tspan><tspan x="655.5" dy="28">selection</tspan></text>
+      <text x="330.5" y="598"><tspan x="330.5">Successor</tspan><tspan x="330.5" dy="28">behavior</tspan></text>
+      <text x="201" y="326"><tspan x="201">New</tspan><tspan x="201" dy="28">observations</tspan></text>
+    </g>
+    <g font-size="17">
+      <text x="676" y="204">recorded</text>
+      <text x="802" y="456" fill="#8b580b">selected?</text>
+      <text x="493" y="633" text-anchor="middle" fill="#8b580b">influence?</text>
+      <text x="117" y="472">examined</text>
+      <text x="268" y="204" fill="#8b580b">next cycle?</text>
+    </g>
+
+    <text x="493" y="360" text-anchor="middle" font-size="25" font-weight="700">Correction</text>
+    <text x="493" y="393" text-anchor="middle" font-size="25" font-weight="700">can travel too</text>
+    <text x="493" y="430" text-anchor="middle" font-size="17" fill="#47657b">Its survival needs</text>
+    <text x="493" y="453" text-anchor="middle" font-size="17" fill="#47657b">a traceable record.</text>
+
+    <rect x="320" y="690" width="458" height="108" rx="14" fill="#e6f6f3" stroke="#70b6b0" stroke-width="1.8"/>
+    <text x="342" y="717" font-size="16" fill="#087478" font-weight="700" letter-spacing="1">PROPOSED INTERVENTION</text>
+    <text x="342" y="747" font-size="20" font-weight="700"><tspan x="342">Preserve source + defect</tspan><tspan x="342" dy="27">+ correction + outcome</tspan></text>
+    <path d="M779 742 H836 V606 H762" fill="none" stroke="#087f83" stroke-width="2.8" stroke-dasharray="8 7" marker-end="url(#il-teal-arrow)"/>
+    <text x="849" y="678" font-size="16" fill="#087478">test selection</text>
+
+    <text x="38" y="818" font-size="16">Conceptual relationship; causal links require testing. Dashed arrows mark unresolved or proposed links.</text>
+  </g>
+</svg>

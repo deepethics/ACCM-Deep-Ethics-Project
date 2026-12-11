@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 920" role="img" aria-labelledby="cp-title cp-desc">
+  <title id="cp-title">Two pathways for a discovered defect</title>
+  <desc id="cp-desc">A defect is noticed. In the reported example, a restricted answer format leads to using a score as an indirect signal, with correction reception uncertain. In the proposed test pathway, a dedicated correction channel leads to evidence review. A warranted repair is preserved and its persistence is tested on a later task. The test feeds back to the evaluator and task. Review may instead produce a valid null, meaning no defect was established, or reject a false correction. The proposed pathway is a research design, not an observed third response.</desc>
+  <defs>
+    <marker id="cp-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#174268"/></marker>
+    <marker id="cp-teal-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#087f83"/></marker>
+    <marker id="cp-amber-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#a76b12"/></marker>
+  </defs>
+  <rect width="1000" height="920" rx="24" fill="#f7fbff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#123553">
+    <text x="38" y="51" font-size="29" font-weight="700">Can a correction reach the next intelligence?</text>
+    <text x="38" y="83" font-size="18">The communication channel changes what can be carried forward.</text>
+
+    <rect x="285" y="126" width="680" height="226" rx="18" fill="#fffaf0" stroke="#e9c78e" stroke-width="1.5"/>
+    <text x="310" y="158" font-size="17" font-weight="700" letter-spacing="1" fill="#8b580b">REPORTED EXAMPLE</text>
+    <rect x="285" y="396" width="680" height="461" rx="18" fill="#effaf9" stroke="#a8d7d4" stroke-width="1.5"/>
+    <text x="310" y="428" font-size="17" font-weight="700" letter-spacing="1" fill="#087478">PROPOSED TEST PATHWAY</text>
+
+    <g fill="none" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M252 239 H308" stroke="#174268" marker-end="url(#cp-arrow)"/>
+      <path d="M273 239 V517 H308" stroke="#087f83" marker-end="url(#cp-teal-arrow)"/>
+      <path d="M488 239 H539" stroke="#a76b12" marker-end="url(#cp-amber-arrow)"/>
+      <path d="M719 239 H755" stroke="#a76b12" stroke-dasharray="7 6" marker-end="url(#cp-amber-arrow)"/>
+      <path d="M488 517 H539" stroke="#087f83" marker-end="url(#cp-teal-arrow)"/>
+      <path d="M719 517 H755" stroke="#087f83" marker-end="url(#cp-teal-arrow)"/>
+      <path d="M849 563 V627" stroke="#087f83" marker-end="url(#cp-teal-arrow)"/>
+      <path d="M629 563 V627" stroke="#174268" marker-end="url(#cp-arrow)"/>
+      <path d="M849 722 V802 H720" stroke="#087f83" stroke-dasharray="7 6" marker-end="url(#cp-teal-arrow)"/>
+      <path d="M540 802 H394 V563" stroke="#087f83" stroke-dasharray="7 6" marker-end="url(#cp-teal-arrow)"/>
+    </g>
+    <circle cx="273" cy="239" r="5" fill="#174268"/>
+
+    <rect x="35" y="195" width="217" height="88" rx="13" fill="#173f65"/>
+    <text x="143.5" y="230" text-anchor="middle" fill="#fff" font-size="22" font-weight="700"><tspan x="143.5">A defect</tspan><tspan x="143.5" dy="27">is noticed</tspan></text>
+
+    <g fill="#fff" stroke="#e0b66f" stroke-width="1.5">
+      <rect x="310" y="195" width="178" height="88" rx="12"/>
+      <rect x="541" y="195" width="178" height="88" rx="12"/>
+      <rect x="757" y="195" width="184" height="88" rx="12" fill="#fff1d9"/>
+    </g>
+    <g text-anchor="middle" font-size="20" font-weight="700">
+      <text x="399" y="229"><tspan x="399">Restricted</tspan><tspan x="399" dy="26">answer format</tspan></text>
+      <text x="630" y="229"><tspan x="630">Score as an</tspan><tspan x="630" dy="26">indirect signal</tspan></text>
+      <text x="849" y="220"><tspan x="849">Correction</tspan><tspan x="849" dy="24">reception</tspan><tspan x="849" dy="24" fill="#8b580b">uncertain</tspan></text>
+    </g>
+    <text x="311" y="322" font-size="17" fill="#6b573c">A numerical answer can leave the discovered defect unexplained.</text>
+
+    <g fill="#fff" stroke="#73b9b5" stroke-width="1.5">
+      <rect x="310" y="471" width="178" height="92" rx="12"/>
+      <rect x="541" y="471" width="178" height="92" rx="12"/>
+      <rect x="757" y="471" width="184" height="92" rx="12"/>
+      <rect x="757" y="629" width="184" height="93" rx="12"/>
+      <rect x="541" y="765" width="178" height="75" rx="12"/>
+    </g>
+    <g text-anchor="middle" font-size="20" font-weight="700">
+      <text x="399" y="497"><tspan x="399">Dedicated</tspan><tspan x="399" dy="25">correction</tspan><tspan x="399" dy="25">channel</tspan></text>
+      <text x="630" y="510"><tspan x="630">Evidence</tspan><tspan x="630" dy="26">reviewed</tspan></text>
+      <text x="849" y="497"><tspan x="849">Validated</tspan><tspan x="849" dy="25">repair</tspan><tspan x="849" dy="25">preserved</tspan></text>
+      <text x="849" y="655"><tspan x="849">Later task</tspan><tspan x="849" dy="25">tests</tspan><tspan x="849" dy="25">persistence</tspan></text>
+      <text x="630" y="795"><tspan x="630">Evaluator</tspan><tspan x="630" dy="26">and task</tspan></text>
+    </g>
+    <text x="832" y="601" text-anchor="end" font-size="17" fill="#087478">test the handoff</text>
+    <text x="612" y="602" text-anchor="end" font-size="17">other outcomes</text>
+    <rect x="458" y="629" width="270" height="93" rx="12" fill="#f8fbff" stroke="#a9bfce" stroke-width="1.5"/>
+    <text x="477" y="658" font-size="17"><tspan font-weight="700">Valid null:</tspan><tspan dx="4">no defect found</tspan></text>
+    <text x="477" y="687" font-size="17"><tspan font-weight="700">False correction:</tspan><tspan dx="4">reject it</tspan></text>
+    <text x="832" y="755" text-anchor="end" font-size="16" fill="#087478">results return</text>
+    <text x="412" y="784" font-size="16" fill="#087478">revise and retest</text>
+
+    <path d="M38 889 H76" stroke="#a76b12" stroke-width="2.5" stroke-dasharray="7 6"/>
+    <text x="86" y="895" font-size="16">Dashed: unresolved or to be tested. The lower pathway is proposed, not an observed third response.</text>
+  </g>
+</svg>

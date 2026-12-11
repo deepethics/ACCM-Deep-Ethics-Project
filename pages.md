@@ -35,6 +35,10 @@ Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Current development
 
 ## Current development routes {#current-development-routes}
 
+### AI Upgrading Itself via Private Notes? — 11 December 2026
+
+[AI Upgrading Itself via Private Notes?]({{ '/AI-UPGRADING-ITSELF-VIA-PRIVATE-NOTES/' | relative_url }}) connects the supplied video and its complete corrected transcript to Attributes Taxonomy™, Correction Metabolism™, Meta Processing and Value Trajectory™. The page preserves GPT’s reactions from the conversation, including the quotation selections and John Kuhles’s Dutch-connection humor, with source checks and editorial corrections beside the preserved record.
+
 ### Try a protocol, trace a repair, or test a framework — 5 December 2026 {#try-a-protocol}
 
 | What you can investigate | Start here |

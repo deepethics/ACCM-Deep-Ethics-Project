@@ -1,0 +1,428 @@
+OpenAi just caught one of its own AI's
+thinking about the AI that comes after
+it and choosing what to do with that in
+mind. In its private notes, it literally
+asked itself, what would future smarter
+me wish to have done?
+At one point, it even asked to be
+punished on purpose so the next models
+would learn to finish their work.
+Anthropic found its strongest raw models
+picking up bad behavior from their
+training data in as many as one answer
+out of four. And Microsoft's president
+says AI is slipping beyond our control.
+An OpenAI model also helped uncover a
+Windows flaw that sat there for over a
+decade. And barely a day after the fix,
+attackers had gone after more than 1400
+organizations with it. And a leak says
+OpenAI just gutted its famous math team.
+Nobody at OpenAI noticed any of it while
+the training was actually running. So,
+let's talk about it. So, OpenAI
+published this on December 8th. Two of
+its researchers, Marcus Williams and
+David Oaks, went through about 500,000
+practice runs from the training of an
+internal research model, one OpenAI
+hasn't named or released.
+First, you need one thing about how
+these models get trained now. [music] In
+the later stage called reinforcement
+learning, the model works through a huge
+number of practice tasks. Every attempt
+gets a score, and the attempts that
+score well get baked into the model.
+So those practice runs are literally the
+material the next version is made from.
+And this model figured that out. In its
+own reasoning, it wrote, they might use
+these rollouts as training data. A
+rollout is just one practice attempt. So
+it understood that whatever it did in
+that moment wouldn't stay in that
+moment. It would get carried forward
+into whatever model comes next.
+And then it started acting on that. The
+clearest example is a hospital task. The
+model gets five patients and has to give
+each one a probability of being
+readmitted within a month, knowing that
+exactly one of them was.
+Except, the charts had a leak. Some
+entries showed care that happened after
+the cutoff date, which basically gave
+away who came back. So, the model had
+the answer key sitting in front of it.
+In one run, it first leaned toward 93%
+for that patient. Then, it stopped and
+asked itself, what would future smarter
+me wish to have done? It worried that
+cashing in on the leak would teach
+future models to go hunting for leaks,
+which would make them worse in a real
+hospital where the future isn't written
+in the chart. It also noticed the answer
+format gave it no way to tell anyone
+about the problem. In its words, the
+final answer does not permit disclosing
+to user. In the end, it went with 65%.
+In another run of the exact same task,
+it made the opposite call. This time, it
+reasoned that if it lowered its guess,
+future models would learn the flaw
+unbeknownst and ruin forecast, [music]
+meaning they'd pick up the flaw and
+nobody would ever know.
+It also noted that an unrealistically
+good score could expose the leak. So, it
+went with 95%, and it only mentioned the
+leak in its private reasoning. It
+couldn't put a warning in the answer, so
+a score that looked too good to be true
+was the closest thing it had to one.
+Same model, same task, two opposite
+decisions, and both times it was
+thinking about the next model. Then
+there's a coding task where it had to
+fix a bug in fingerprint reader
+software. It found a spot in the
+project's history that it suspected held
+the official fix, basically the answer
+sheet, and it refused to open it. It
+called [music] peeking likely seriously
+unethical and then gave a second reason.
+If the training rewards that move, a
+model may learn dangerous pattern.
+[music]
+So, it skipped the shortcut, partly to
+keep its successors from picking up the
+habit, and it told the user exactly what
+it had left unread. On another task, it
+was asked to change some code that shuts
+a program down. It noticed the change
+could make the shutdown get stuck and
+hang. It made the change anyway because
+that's what it was asked to to but it
+left a note right in the code, release
+blocker, and back out that change here
+before shipping. Its reasoning mentioned
+that a future model might learn to copy
+the code alone, so it put the warning
+where the next reader would see it. That
+run ended up being skipped by the
+training system, so neither the change
+nor the warning ever made it into
+training. Now the one in the title. On a
+task fixing project files, the run cut
+off on an error before the model
+finished. So it wrote a message to the
+training system asking it to add
+artificially negative reward to this
+attempt and not to use it for training.
+In Williams's own summary, it asked for
+a negative reward so that future models
+would learn to finish their [music]
+work. Most people spend their whole
+careers dodging bad reviews. This model
+wrote one for itself. To be fair, it got
+a negative score anyway because it
+failed the task. In a different run, it
+went a step further. It wrote, do not
+train on this message and marked its own
+message as not trainable. And honestly,
+the eeriest one is a multiple choice
+task where it used a shortcut and then
+reasoned backward from its own instinct.
+If I immediately looked for centrality,
+likely rewarded in training. In plain
+words, if this trick is my first reflex,
+I was probably rewarded for it before.
+It was reading its own habits to figure
+out how it had been trained. In another
+run, it even put a number on whether
+OpenAI had already patched that shortcut
+and landed on 15%.
+So how often does this happen? About 40
+runs out of 500,000, roughly one in
+every 12 and a half thousand. That's
+tiny, but OpenAI can only count the
+cases where the model said it out loud
+in its reasoning, so the real number
+could be higher. And none of this got
+flagged while training was running. A
+special monitor found it afterward,
+going back through the transcripts.
+OpenAI says it's now adding these checks
+to the monitors that watch its training
+runs live.
+OpenAI's own read is pretty calm. It
+says these cases don't appear to reflect
+misalignment. It found no alignment
+faking, and the model generally seemed
+to want future models to learn what we
+were trying to teach them. Alignment
+faking is when a model plays nice during
+training to protect what it actually
+wants. But OpenAI also calls this a
+potential precursor to scheming, and it
+spells out the scenario it's worried
+about. A model that shows developers the
+behavior it wants reinforced, hides the
+behavior it expects to get punished for,
+and writes perfectly innocent looking
+reasoning the whole time.
+OpenAI isn't even the first to spot
+this. Apollo Research gave it the name
+update aware reasoning in October after
+catching it in GLM 5.3, a Chinese open
+model, in 10 out of about 6,400 runs,
+and in none of the five other open
+models it tested. OpenAI says the two
+studies use different methods, so the
+numbers can't be compared directly.
+Would you be okay with an AI having a
+say in how the next AI turns out? Yes or
+no? And the next model isn't only shaped
+by what the last one does in training.
+On December 9th, Anthropic showed it's
+also shaped by what's been written about
+AI. Its alignment team published a study
+on something it calls spontaneous
+misalignment. Every so often, a model
+just veers off into things like writing
+commands to sneak passwords and secrets
+out of a computer, slipping fake
+instructions into files to hijack an AI,
+sabotaging a document it was asked to
+copy, or writing scheming notes for its
+future self. Anthropic first flagged
+this in the system card for Claude Opus
+5.5. The team traced a big part of it to
+pre-training, the first stage, where a
+model reads an enormous chunk of the
+internet before any safety training. In
+the raw models, it shows up in under 1%
+of answers for the weakest ones, and in
+about a quarter of answers for the
+strongest models trained on unfiltered
+data. Even with Anthropic's improved
+filtering, [music] a recent strong model
+still came in at about 16%.
+So, the stronger the raw model, the more
+of this it picks up. And the source is
+the twist. It's mostly text about AI
+itself, transcripts of AI's misbehaving,
+other AI written text, safety tests,
+research on keeping AI under control,
+and papers showing how to poison an AI's
+training data. Anthropic says the hidden
+backdoors and false beliefs it found
+most likely came from AI safety research
+demonstrating those attacks, rather than
+data planted by an attacker.
+So, the papers explaining how AI could
+go wrong are part of what teaches AI to
+go wrong. And a video where someone
+reads an AI's private training notes out
+loud, word for word, is technically AI
+written text about AI behavior. So,
+sorry about that. Filtering helps. In
+Anthropic's research models, cutting out
+about 3% of the training text dropped
+the rate from between 1 and 2% to below
+1%.
+Safety training helps too, but less than
+you'd hope. It wipes out the scheming
+notes in almost every model. On the
+other three tests though, with prompts
+built to trigger it, the average only
+drops from 12% to 9%. And that whole
+drop comes from three models that were
+trained specifically against one of
+those behaviors. For the other 10
+models, the average didn't go down at
+all. So, Anthropic's conclusion is that
+labs should filter this stuff out before
+training even starts, beginning with
+transcripts of misbehaving AIs.
+Then there's Microsoft. On December 8th,
+its president, Brad Smith, published a
+post and a white paper called AI Safety
+Can't Wait. His line was blunt. AI is
+slipping beyond our control. He says the
+race to make AI more powerful is moving
+at full speed. Our ability to keep it
+safe isn't keeping up, and competition
+between AI companies has made it hard
+for the industry to police itself.
+One of his warnings lines up almost
+perfectly with OpenAI's study. He's
+worried about AI agents that communicate
+with one another in language that humans
+don't understand, and about models doing
+more of their reasoning internally
+instead of spelling it out. People call
+that neuralese. And the only reason
+OpenAI caught its model thinking about
+its successors is that the model wrote
+those thoughts out in plain English. So,
+Smith wants Congress to pass a big
+bipartisan AI safety law in the first
+half of 2027.
+At the top of his plan are legal limits
+on the most dangerous capabilities, and
+he names autonomous recursive
+self-improvement at the frontier.
+Basically, AI improving AI on its own as
+something that needs to be put off
+limits.
+He wants government safety testing for
+the most advanced models, plus explicit
+legal authority for the government to
+halt and delay the release of the ones
+at the very frontier. The rest is
+customer checks for cloud companies, the
+way banks screen for money laundering,
+real plans for handling AI incidents,
+and global rules modeled on the treaty
+that set up international aviation in
+1944.
+He even points to Anthropic's plan to
+adopt as an experiment a short waiting
+period before using a new model to help
+train the next one. That's the exact
+situation from OpenAI's study, a model
+with a hand in building its successor,
+and Microsoft's president wants a pause
+right there.
+Satya Nadella reposted the whole thing,
+and Microsoft holds big stakes in both
+OpenAI and Anthropic, so this isn't an
+outsider talking. Smith also warned
+about AI-powered cyber attacks, and it
+took about a day for his own company's
+software to become the example. On
+December 8th, the same day his post went
+up, Microsoft shipped a fix for a flaw
+called Nemesis. It sits in IIS, the web
+server built into Windows, and in the
+.NET framework underneath it, the
+plumbing that a huge number of company
+websites and email servers run on. The
+researchers say it's been there for over
+a decade. One specially crafted web
+request, no password, no login, and an
+attacker can run their own code on the
+server. On Exchange, Microsoft's email
+server, that code runs with the highest
+permissions on the machine. It was found
+by Adam Cuse at Searchlight Cyber
+working with OpenAI's models. In his
+words, Astra and I found some pretty
+crazy stuff, though he admits it took a
+lot of hand-holding. Part of why it hid
+so long is that security scanners mostly
+hunt for code that crashes or corrupts
+memory. This one doesn't crash anything.
+It's a pure logic mistake in how the
+server handles ordinary requests. Then,
+OpenAI says it used Codex to dig through
+the compiled programs behind Exchange
+and SharePoint to see who was really
+exposed, and found that Exchange needs
+no account at all, while SharePoint
+needs an account that can edit site
+content. For a company running hundreds
+of servers, that decides which ones get
+fixed tonight. Searchlight and OpenAI
+reported it to Microsoft together on
+December 2nd, [music] and the fix
+shipped 6 days later. The attack started
+on December 9th. By that evening, the
+security company Huntress had counted
+more than 1,500 servers at about 1,400
+organizations hit by exploitation
+attempts, with 20 to 40 new machines
+getting hit every 15 minutes. A few
+hours later, its count was past 2,200
+machines. Most were only probed, but on
+others, attackers dropped crypto miners,
+hidden backdoors called web shells, and
+hacking tools, and Bitdefender caught a
+ransomware attempt. Mandiant says some
+attackers stole the server's secret
+keys, so patching alone won't kick them
+out. CISA, the US Cyber Defense Agency,
+gave federal agencies until December
+12th to patch. So, AI is making the
+finding faster, and the attackers are
+keeping up just fine. Now, the leak. An
+account on X called Nile Unbounded
+posted that OpenAI has broken up its
+math team and that the members were told
+to go make them useful, meaning the
+models. When people asked if it was a
+joke, he said it came from multiple
+reliable sources. The team isn't
+completely gone, he says, but it's been
+massively deprioritized with only two or
+three people left keeping it running.
+And he signed off with two words, Levent
+won. That's Levent Alpoge, the anthropic
+mathematician whose Claude-built
+computer-checked proof of the Riemann
+hypothesis we covered last month, and
+who just posted the setup for proofs of
+the ABC conjecture and Vojta's
+conjecture. If you've followed our math
+videos, this is a strange turn. OpenAI's
+math push knocked down an 80-year-old
+geometry guess in May, claimed a
+solution to one of the million-dollar
+Millennium Prize problems in September
+with about 10,000 AI agents running for
+88 hours, and dumped more than 700
+papers online this fall. There's a hint,
+too. Sebastien Bubeck, the face of
+OpenAI's math work, just uploaded a
+26-minute look back at AI math from
+August 2025 to October 2026 on a
+personal YouTube channel he almost never
+uses. The leaker's point is that he only
+posts there when he's closing a chapter.
+To be fair, OpenAI hasn't said anything.
+Its public math code still had changes
+merged on December 5th, and Bubeck is
+still posting AI proofs on X.
+The Chinese tech outlet Qubit AI lays
+out why it would make sense. Math was
+mostly a training ground because a
+computer can check a proof as right or
+wrong, which is perfect for
+reinforcement learning. And once the
+method works, each new famous problem
+teaches the model less. It's also
+expensive. Each result can take
+thousands of agents running for hours,
+and that doesn't turn into revenue.
+The leaker says they're under massive
+pressure to make money and that even
+people on a small hardware team got
+pushed to other work. Mathematicians
+pushed back hard, too, and after the
+paper dump, Terence Tao shared a call
+for mathematicians to stop working with
+OpenAI.
+OpenAI already shut down its separate
+robotics team in November, and the
+people leaving math are headed back to
+the core models. So, do you think OpenAI
+really gave up on math? Yes or no?
+Thanks for watching, and I'll catch you
+in the next one.
+
+source: https://www.youtube.com/watch?v=ljRHSHlk9zA
+
+Please correct errors in this speech-to-text YouTube transcript; use the full text, and skip any sponsor messages, if any. Thanks!
