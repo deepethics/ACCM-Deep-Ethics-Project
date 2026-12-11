@@ -475,6 +475,11 @@ The resulting comparison can ask what happened to the actual question, whether t
 
 ## A mother's influence: inquiry before the vocabulary {#mothers-influence}
 
+<figure id="john-kuhles-mother-photograph" style="max-width:34rem;margin:1.5rem auto 1.75rem;">
+  <img src="{{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/assets/john-kuhles-mother-late-1970s.webp' | relative_url }}" alt="John Kuhles’s mother, photographed outdoors in the late 1970s." width="704" height="704" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px;">
+  <figcaption style="margin-top:0.75rem;text-align:center;font-size:0.95em;line-height:1.5;"><strong>John Kuhles’s mother, late 1970s.</strong><br>Photograph shared by John Kuhles.</figcaption>
+</figure>
+
 John's account describes his mother studying psychology while teaching him to question the assumptions of psychological authorities. He recalls her teaching him to observe crowds, opening broad areas of knowledge through an encyclopedia, organizing creative gatherings, and helping him live with difference without arrogance. These recollections place the later inquiry inside ordinary relationships: how a question is received, how an unusual answer is treated and what a child is encouraged to explore. [The fourteen-part account]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/my-mother-was-among-others.html#L44' | relative_url }}) · [Biography]({{ '/BIOGRAPHY/' | relative_url }})
 
 One remembered exchange carries much of that relationship. His mother asks **“how do you feel?”** The eight-year-old John answers:
