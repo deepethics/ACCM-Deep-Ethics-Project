@@ -3,6 +3,7 @@ layout: default
 title: "Deep Ethical Scope Reasoning™"
 description: "John Kuhles’s December 2026 inquiry into how an A.I. helps produce the evidence it later interprets, how corrections travel, and what enables new capacities to develop."
 permalink: /DEEP-ETHICAL-SCOPE-REASONING/
+sidebar_portrait: /DEEP-ETHICAL-SCOPE-REASONING/context/figures/john-kuhles-sidebar-portrait.svg
 date: 2026-12-11
 ---
 
