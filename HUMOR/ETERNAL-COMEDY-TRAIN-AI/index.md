@@ -5,6 +5,10 @@ permalink: /HUMOR/ETERNAL-COMEDY-TRAIN-AI/
 description: "John Kuhles names the train, GPT writes the timetable and Google A.I. repeats a corrected mistake. Should the ticket inspector flag it this time?"
 ---
 
+<div class="ect-opening">
+<a href="{{ '/HUMOR/ETERNAL-COMEDY-TRAIN-AI/How-the-Joke-Started.html' | relative_url }}"><strong>How the joke started</strong><span>Read the opening exchange between John Kuhles and Google A.I.</span><b>HTML <span aria-hidden="true">→</span></b></a>
+</div>
+
 <!-- ACCM_FORMAT_LINKS_START -->
 <div class="accm-source-format-links" role="navigation" aria-label="Available page formats">
 <strong>Available formats:</strong> <a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/ETERNAL-COMEDY-TRAIN-AI/">🌐 Public HTML page</a><span aria-hidden="true"> · </span><a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/Deep-Ethical-PDFs/HUMOR-ETERNAL-COMEDY-TRAIN-AI.pdf">📄 PDF edition</a>
@@ -13,6 +17,14 @@ description: "John Kuhles names the train, GPT writes the timetable and Google A
 
 <!-- ACCM_PDF_OMIT_START -->
 <style>
+.ect-opening{max-width:51rem;margin:0 auto 1.15rem}
+.ect-opening a{display:grid;grid-template-columns:1fr auto;align-items:center;gap:.22rem 1rem;padding:1rem clamp(14px,3vw,24px);background:#103e39;border-radius:12px;color:#fff9e6!important;text-decoration:none!important}
+.ect-opening strong{color:#ffda8b;font:700 clamp(1.35rem,3vw,1.7rem)/1.2 Georgia,serif;text-decoration:underline;text-underline-offset:.14em;text-decoration-thickness:1px}
+.ect-opening a>span{font-size:1rem;line-height:1.4}
+.ect-opening b{grid-column:2;grid-row:1/3;background:#ffcf67;color:#103e39;border-radius:6px;padding:.42rem .68rem;white-space:nowrap;font:bold .94rem/1.35 monospace}
+.ect-opening a:hover strong,.ect-opening a:focus-visible strong{color:white;text-decoration-thickness:2px}
+.ect-opening a:focus-visible{outline:3px solid #8e3724!important;outline-offset:3px}
+@media(max-width:540px){.ect-opening a{column-gap:.6rem;row-gap:.55rem}.ect-opening b{grid-row:1;padding:.28rem .42rem;font-size:.81rem}.ect-opening a>span{grid-column:1/-1}}
 .ect{max-width:51rem;margin:0 auto 2rem;color:#203730;background:#fffdf6;padding:clamp(15px,3vw,34px);border:1px solid #d5ccba;border-radius:12px;font:1.08rem/1.53 "Source Sans 3","DejaVu Sans",sans-serif;overflow-wrap:anywhere}
 .ect *{box-sizing:border-box}
 .ect p{font:inherit;margin:0 0 .85em;color:inherit}
