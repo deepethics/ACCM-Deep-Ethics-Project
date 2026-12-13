@@ -96,6 +96,10 @@ The remainder of this page examines what would make **Deep Ethics** more than a 
 
 The immediate problem that generated this page was almost humorous: how could a search engine be asked to find anyone doing something similar to the complete ACCM Deep Ethical properties taxonomy when the project crosses so many fields that one short category would replace the object?
 
+Before a search engine can lose any of the connections, the person writing the query may have already left them out.
+
+[See what two quotation marks changed in Search Engine Bias]({{ '/SEARCH-ENGINE-BIAS/#what-two-quotation-marks-changed' | relative_url }}) · [Compare the practices behind the names](#who-else-works-this-way)
+
 The project brings together, among other things:
 
 - mass psychology ⇄ LLMs ⇄ individual psychology ⇄ mass psychology loop
@@ -124,6 +128,48 @@ The shortest faithful search sentence is:
 > **A cross-ideological, non-impositional human–A.I. experiment that maps how reality can become distorted during psychological, institutional, technological, and social processing—and develops distributed methods for detecting, correcting, remembering, and learning from those transformations.**
 
 These are discovery bridges. Neither paragraph replaces the project.
+
+### Who else works this way?
+
+**13 December 2026 · A question about a person exposed a problem with the search.** John Kuhles removed his name from a version of the [3×3™ questions]({{ '/EPISTEMOLOGY-2-0/context/3-by-3-questions.html' | relative_url }}) and related material. The project title and terminology remained visible. He followed the reply from Google’s artificial intelligence (A.I.) with a question.
+
+> Who else talks like that?
+
+In the exchange John supplied, Google A.I. named fourteen people across institutional criticism, writing style and artificial intelligence. ChatGPT added three. Those seventeen names gave the discussion several points of comparison. Neither answer followed one person’s work far enough to demonstrate a close match across the practices John was asking about.
+
+| Google’s comparison | People named in the reply |
+| --- | --- |
+| Institutions and mass psychology | John Taylor Gatto, Noam Chomsky, Edward S. Herman, Jacques Ellul and Ivan Illich |
+| Writing, humor and systems thinking | Buckminster Fuller, Nassim Nicholas Taleb, Robert Anton Wilson and Marshall McLuhan |
+| Artificial intelligence and the way we acquire knowledge | Eliezer Yudkowsky, Nate Soares, Daniel Schmachtenberger, Tristan Harris and Aza Raskin |
+
+John had already named Gatto in the opening text. Google offered Robert Anton Wilson as a parallel for humor and paradox. ChatGPT cited [Heinz von Foerster](https://sites.ufpe.br/ixsimpa/wp-content/uploads/sites/49/2021/10/Ciber-4a-12-e-19-nov-Heinz-Von-Foerster-Understanding-Understanding-Essays-On.pdf#page=221) and [Neil Postman and Charles Weingartner](https://blogs.oregonstate.edu/smedcohort/files/2009/07/Teaching-as-a-Subversive-Activity-Postman.pdf#page=23) when discussing the questions a classroom permits. Those comparisons came from the A.I.s. John was asking how the same investigator might connect mass psychology, personal discernment and the correction of an A.I. that misrepresents either one.
+
+Two clarifications from John changed the comparison. **“NO ONE FINDABLE”** referred to the public examples that search engines and A.I.s had been able to show him. He reported trying hundreds of search engines and more than a hundred A.I.s from different parts of the world. When ChatGPT restated the comparison as a match “in its entirety,” John stressed **“comes close to me!”** In his experience so far, he has yet to be shown one publicly documented near-match. A candidate could differ from him considerably and still merit comparison. The [seven recorded searches]({{ '/SEARCH-ENGINE-BIAS/#seven-searches-five-wordings' | relative_url }}) examine the narrower question of whether an already known project would appear in the results.
+
+#### Three questions a list of names leaves open
+
+| What are we trying to find? | What could a reader inspect? |
+| --- | --- |
+| Who sounds similar? | Two passages in which humor, cadence or a follow-up question does comparable work. Identify any comparison the prompt already suggested. |
+| Who works in a similar way? | A public sequence in which the same investigator traces how a claim changed, questions the institution carrying it, invites scrutiny of their own account and records what they corrected. |
+| Does that practice travel? | A later, unfamiliar case. Does the earlier correction change what the investigator or A.I. does when a preferred explanation is at stake? |
+
+Consider the first result for the quoted phrase in the [search comparison]({{ '/SEARCH-ENGINE-BIAS/#where-the-name-appeared' | relative_url }}). It led back to a discussion of whether a method could operate without John’s name. That gives the searcher two distinct jobs. **Recover the contributor for attribution. Remove the name when testing whether the method travels.** Each job needs a different treatment of identity.
+
+#### A comparison that leaves room for discovery
+
+Start with a relation a reader can follow. In the [school discussion]({{ '/SCHOOL-SYSTEMS/context/education-ai-exchange.html#t53' | relative_url }}), Google A.I. turned a request for studies into a conclusion. GPT spotted the change. In the course of reviewing it, GPT also shortened a quotation in a way that changed its scope. [Read the three turns beside the analysis]({{ '/SEARCH-ENGINE-BIAS/#7-what-deep-and-flagging-system-pqce-contribute' | relative_url }}).
+
+Someone elsewhere might call this *checking the reviewer’s quotation against the source*. A search that requires the phrase [Correction Metabolism]({{ '/NETWORK/correction-metabolism/' | relative_url }}) could miss that person altogether. A search for *critical thinking* could return many people while telling us little about who performs that check.
+
+1. **Find candidates in their own language.** Search for one observable practice at a time. Follow the candidate’s own references to other work, including material under different names or in other languages.
+2. **Reconstruct the connections.** Can a reader follow the question, source, interpretation, challenge, reply and later conduct in the same person’s or group’s public record? Keep a collaboration visible when different people perform different parts.
+3. **Test both directions.** Where is the candidate stronger? Which relation is missing from either account? Would we require the same evidence of John, the reviewing A.I. and someone unfamiliar to us?
+
+A useful report can give a close comparison on one relation, a difference on another and a genuine “I do not know yet” where the record runs out. This also gives [True Collective Consciousness]({{ '/TCC/' | relative_url }}) a practical research question. **Whose contributions become visible only after we learn the words they use for their work?**
+
+*Source note.* John supplied the [Google A.I. exchange of 13 December](https://share.google/aimode/gA04BOYY1M5dAt2K8) and clarified the comparison in conversation with ChatGPT. The account here follows his supplied text. The shared page could not be independently retrieved for this review. Which web sources informed the reply remains open. ChatGPT proposed the comparison above and conducted the [known-project search]({{ '/SEARCH-ENGINE-BIAS/#what-two-quotation-marks-changed' | relative_url }}).
 
 ---
 

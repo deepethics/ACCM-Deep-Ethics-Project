@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Search Engine Bias"
-description: "How queries, ranking, source reputation, fact-checking and A.I. summaries shape discoverability—and how to test correspondence, omissions and correction persistence."
+description: "How two quotation marks changed the first five results in a search without the founder’s name. Trace what survives ranking, attribution, A.I. summaries and correction."
 permalink: /SEARCH-ENGINE-BIAS/
 date: 2026-10-29
 ---
@@ -16,7 +16,13 @@ date: 2026-10-29
 
 **What becomes visible, who becomes credible, and can a correction change the machinery?**
 
-**BETA working report · opened 29 October 2026.** This page connects John Kuhles's search-method research and supplied historical records to original Google trial disclosures, Wikipedia source selection, and a bounded Firecrawl trial. Observations, personal accounts, interpretations and proposed tests remain identifiable throughout.
+**BETA working report · Opened 29 October 2026 · Expanded 13 December 2026**
+
+**13 December 2026 · Can you find the work without the name?** ChatGPT knew which project it was looking for. One English search returned **zero project links in the first five results**. Putting quotation marks around just the first two words brought the project into **all five positions**. How much could a reader learn about the person behind the work from those five results?
+
+[Compare the searches](#what-two-quotation-marks-changed) · [Check the five destinations](#where-the-name-appeared) · [Follow the question into Deep]({{ '/DEEP/#1-the-search-engine-summary-paradox' | relative_url }})
+
+John Kuhles’s search records connect the choice of a query to Google’s ranking disclosures, Wikipedia’s source selection, fact-checking and the reuse of search results by artificial intelligence (A.I.). The [Firecrawl observations](#8-firecrawl-first-observations-open-comparison) include an error in the evaluator’s own search.
 
 A search begins before the first result appears. Someone selects the question, translates it into keywords, chooses a retrieval system, applies filters and decides when enough has been found. Ranking then makes some material easy to encounter and other material costly to recover. A generated answer adds another selection: what the reader will remember as the result of the search.
 
@@ -123,15 +129,79 @@ Some A.I. responses preserved in John's file asserted that Snopes ignored Chines
 
 In the supplied **narrative-control-driven search results** record, John describes an earlier search for Elon Musk's discussion of collective consciousness. The attributed Grok correction reports that requiring several remembered expressions together excluded relevant statements. It withdrew the resulting absence report.
 
-The generalizable operation is inspectable: a recollection is converted into a conjunctive query; relevant paraphrases disappear; the empty result is reported as though the underlying record were absent. Preserve the original recollection, query variants and recovered passages. An exact-quotation search and a semantic-recovery search serve different purposes.
+A searcher can remember the meaning accurately while combining words the speaker never used together. Requiring all those words can exclude the very passage that would resolve the question. Keep the recollection, the exact queries and any recovered passages side by side. First locate candidates by meaning. Then check the exact words against each source.
 
 A useful search sequence can begin with distinctive names and concepts, recover candidate records, then inspect exact wording. Add a restriction when it tests a real distinction. Keep the earlier results so the effect of adding it can be examined.
 
-An absence report should name its perimeter: **not found in these results, using these queries, at this time**. Access failure, indexing failure, a restrictive query and an absent source call for different next moves.
+A useful report of absence identifies which results were inspected, the exact queries and the date. Access failure, indexing failure, a restrictive query and an absent source call for different next moves.
+
+### What two quotation marks changed
+
+**13 December 2026 · One search service, one known project.** John Kuhles had left his name out of a text he gave to artificial intelligence (A.I.) systems. The text still named the ACCM Deep Ethics Project™ and contained distinctive terminology. After reading a response from Google A.I., he asked, “Who else talks like that?” The replies identified parallels in style and subject matter. John wanted to see how closely one person’s working methods came to the combination he described.
+
+ChatGPT suggested turning the question around. **Could a search find John’s own work from a description of what he does?** John pointed back to this page. ChatGPT read it and [the search-engine summary paradox]({{ '/DEEP/#1-the-search-engine-summary-paradox' | relative_url }}), then wrote the following query with the target already in mind.
+
+**A · No project links in the first five**
+
+`mass psychology and AI comparing original questions with summaries and checking whether corrections persist`
+
+**D · Five project links in the first five**
+
+`"mass psychology" and AI comparing original questions with summaries and checking whether corrections persist`
+
+The words and their order stayed the same. Neither query included the founder’s name, a domain or a project label. A searcher who stopped after A would have seen work on psychological assessment, training data, learning and fact-checking. A searcher who stopped after D would have seen five entries from a single project. **The two lists shared no addresses.**
+
+### Where the name appeared
+
+Only the fourth excerpt in D displayed the full name **John Kuhles**. All five pages contained it. The passages play different roles in establishing who contributed what.
+
+<!-- ACCM_PRESERVE_ARCHIVE_LINKS_START -->
+
+| Rank | A · Without quotation marks | D · With quotation marks | What a reader can check on the D page |
+| --- | --- | --- | --- |
+| 1 | [Psychology assessments](https://link.springer.com/article/10.1007/s10805-026-09729-0) | [Conversation on mass psychology](https://accm-deep-ethics-project-043a73.gitlab.io/TCC/context/context-07.html) | A response attributed to GPT-5.6 Sol xhigh in the [September exchange](https://accm-deep-ethics-project-043a73.gitlab.io/TCC/context/context-07.html#line-1375) asks whether a method can work without the founder’s name or specialized vocabulary. |
+| 2 | [Corrections in training data](https://borowiecki.dev/pdf/2610.34379#page=6) | [Psychology The Mother of all Mothers™](https://accm-deep-ethics-project-043a73.gitlab.io/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/) | The account identifies John as the person who opened the inquiry and supplied the conversation. |
+| 3 | [Learning with and without A.I.](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2024512/full) | [All Pages](https://accm-deep-ethics-project-043a73.gitlab.io/PAGES/) | The catalogue identifies contributions across several exchanges. It also provides routes to the underlying records. |
+| 4 | [Fact-checking a language model](https://xchuan-li.github.io/research/fact-checking-study/) | [Before Summarizing](https://deepethics.nl/before-summarizing/) | The [corrected description](https://deepethics.nl/before-summarizing/#corrected-reference-baseline) identifies John as the project initiator and credits the participating A.I.s. |
+| 5 | [Checking a research summary](https://www.itechguides.com/how-to-verify-ai-generated-answers-against-the-original-research-paper/) | [Human Insecurity](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMAN-INSECURITY/) | The report distinguishes John’s working model from A.I. synthesis, neighboring research and proposed tests. |
+
+<!-- ACCM_PRESERVE_ARCHIVE_LINKS_END -->
+
+The first result in D belongs to the archive on **[TCC™]({{ '/TCC/' | relative_url }})** (True Collective Consciousness). The name occurs in a passage about **when a tool should work without invoking that name**. Counting mentions alone would miss the point of the passage. For attribution, the fourth result gives the reader a much more direct answer.
+
+### Seven searches, five wordings
+
+Each request asked for the first five results with the same text budget. The project count includes material on GitHub Pages, the project’s GitLab mirror and DeepEthics.nl. The name count records how many results contained the full name in their excerpts, ignoring capitalization. An original page and its mirror can each occupy a position. In C, two positions led to editions of the same *Questions* page.
+
+| Run | Change from A | Project links | Excerpts with full name |
+| --- | --- | ---: | ---: |
+| A | Original description | 0/5 | 0/5 |
+| B | Added `"Correction Metabolism"` | 5/5 | 0/5 |
+| C | Added `"ACCM Deep Ethics Project"` | 5/5 | 1/5 |
+| D | Put quotation marks around `"mass psychology"` only | 5/5 | 1/5 |
+| E | Added `"correction persistence"` | 3/5 | 0/5 |
+| F | Repeated D | 5/5 | 1/5 |
+| G | Repeated A | 0/5 | 0/5 |
+
+**[Read the original search record]({{ '/SEARCH-ENGINE-BIAS/context/2026-12-13/search-record.txt' | relative_url }})** · **[Download the 35 positions as comma-separated values (CSV)]({{ '/SEARCH-ENGINE-BIAS/context/2026-12-13/search-results.csv' | relative_url }})**
+
+The first batch comprised A, B and C. D and E were exploratory follow-ups. F and G returned the same addresses in the same order as D and A respectively. The seven requests produced 35 positions and 19 distinct addresses. All used the web search available in the same ChatGPT session. No domain, date or region filter was set. Caching could have contributed to the repeat results.
+
+This gives a reader a way to reproduce the **comparison** even if the rankings change. The data show sensitivity to wording in this session. They leave the internal handling of the queries, the reasons for the rankings and performance across other engines or languages open. Requiring an exact phrase can help locate one source and exclude a useful paraphrase elsewhere. The earlier Grok correction in this section shows why both directions matter.
+
+### When publishing a search changes the next search
+
+This page now contains the exact phrases used to find the project. A later search could return this report because it quotes the query. If it does, mark that result separately. Keep its original position, then ask what the reader could still discover through sources that predate the test.
+
+For a fresh comparison, have someone unfamiliar with the project describe the activities in their own words. Save their wording before showing them the project terminology. Check the first five results, open the sources, identify the contributor and record the passage that supports the attribution. If translation changes which sources appear, preserve both language versions. The [A.I. Powered Search Engine Benchmark]({{ '/AI-POWERED-SEARCH-ENGINE-BENCHMARK/#data-collection' | relative_url }}) provides a record for the next comparison.
 
 ## 7. What Deep and Flagging System-PQCE contribute
 
-The [Deep page's search-engine summary paradox]({{ '/DEEP/#1-the-search-engine-summary-paradox' | relative_url }}) already describes a problem with interdisciplinary discovery: a short category can replace the relationships that make a project distinctive. Its layered search fingerprint connects a compact description, neighboring fields, native terminology and intersecting searches. Search can then find partial functional relatives while preserving the fuller object for comparison.
+**What if the search finds the right person and still loses the work?** John’s [3×3™ questions]({{ '/EPISTEMOLOGY-2-0/context/3-by-3-questions.html' | relative_url }}) give a concrete example. In the [school discussion]({{ '/SCHOOL-SYSTEMS/context/education-ai-exchange.html#t53' | relative_url }}), he asks whether anyone can show studies of people in a society completely free of *malevolent* rigging. [Google A.I.]({{ '/SCHOOL-SYSTEMS/context/education-ai-exchange.html#t54' | relative_url }}) reproduces the question, then states, “There is no unrigged control group in recorded modern institutional data.” [GPT’s review]({{ '/SCHOOL-SYSTEMS/context/education-ai-exchange.html#t55' | relative_url }}) catches that change, then quotes Google as saying, “There is no unrigged control group.” Five words disappeared from the sentence used to demonstrate the problem. Google’s closing question makes a broader assumption, which helps explain GPT’s reading. A reader needs both passages to judge the quotation and the interpretation separately.
+
+The [worked comparison in Deep]({{ '/DEEP/#who-else-works-this-way' | relative_url }}) follows the next step. If another researcher uses different language, what evidence would show that they too examine a correction for a fresh distortion and carry the repair into the next case?
+
+The [Deep page’s search-engine summary paradox]({{ '/DEEP/#1-the-search-engine-summary-paradox' | relative_url }}) already describes a problem with interdisciplinary discovery: a short category can replace the relationships that make a project distinctive. Its layered search fingerprint connects a compact description, neighboring fields, native terminology and intersecting searches. Search can then find partial functional relatives while preserving the fuller object for comparison.
 
 Applied here, a search for one convenient label should be supplemented by searches for the actual operations: source admission, citation dependency, ranking feedback, qualifier loss, reputational classification and retained correction. Breadth becomes useful when it exposes an answer-changing relationship.
 
@@ -165,7 +235,7 @@ These were exploratory probes in a continuing conversation. They were not blinde
 
 ## 9. A small, reproducible comparison
 
-**Candidate protocol, awaiting execution.** Begin with three questions and two pages. Freeze the wording and define which known sources should be recoverable before examining the results.
+**Proposed cross-engine comparison.** The [December search record](#seven-searches-five-wordings) applies the first-five check to one service. A comparison of Firecrawl and free search routes under matched conditions remains open. Begin with three questions and two pages. Freeze the wording and define which known sources should be recoverable before examining the results.
 
 1. **Discovery:** run the same three queries through Firecrawl and selected free search routes. Save the first five results in order, plus date, visible settings, errors and actual cost.
 2. **Directed recovery:** supply the same named source or domain constraint to each route. Separate a domain-filtered web search from the site's native search.
@@ -206,9 +276,11 @@ For search, an adequate answer includes what became easy to see, what became har
 
 **John Kuhles:** originating search critique, multi-source comparison direction, personal accounts, historical files, Google-video lead, free/open-source preference, page commission and project architecture. His reported wider archive is 2,250+ text files and 125+ MB of highlights; older numbers inside supplied files remain historical snapshots.
 
-**GPT / Codex, this conversation:** page-specific wording and synthesis, retrieval of the cited public records, identification of the bounded Firecrawl observations, and the candidate comparison protocol. Earlier protocol ideas operationalize existing project principles; they are not a newly invented correction architecture. Attributed responses inside the supplied files remain separate contributions, including their strengthening errors.
+**GPT / Codex, 29 October 2026.** page-specific wording and synthesis, retrieval of the cited public records, identification of the bounded Firecrawl observations, and the candidate comparison protocol. Earlier protocol ideas operationalize existing project principles; they are not a newly invented correction architecture. Attributed responses inside the supplied files remain separate contributions, including their strengthening errors.
 
-**Reading scope:** the supplied 26 October reorganized continuity kit was studied as a continuity object. The six earlier search files and later historical compilation were examined selectively in this conversation; their full archives and every external reference were not independently verified. The public record links above identify what was directly retrieved. The original Facebook content and Wikipedia deletion history remain open recovery tasks.
+**13 December 2026.** John supplied the wording of his exchange with Google A.I., clarified the reach of “NO ONE FINDABLE” and directed attention back to this page. ChatGPT designed and ran the seven searches, checked all five destinations in D for the name and prepared the record. [Deep]({{ '/DEEP/#who-else-works-this-way' | relative_url }}) preserves the distinction between finding a known project and finding a different person whose work comes close.
+
+**Reading scope for the October report.** the supplied 26 October reorganized continuity kit was studied as a continuity object. The six earlier search files and later historical compilation were examined selectively in this conversation; their full archives and every external reference were not independently verified. The public record links above identify what was directly retrieved. The original Facebook content and Wikipedia deletion history remain open recovery tasks.
 
 **Reopening conditions:** recover original wording that changes the attribution finding; identify a missed source or an extraction error; repeat the product probes under matched conditions; find a correction that failed to propagate; or show that this page itself substituted a nearby claim. Any of these can change the account.
 

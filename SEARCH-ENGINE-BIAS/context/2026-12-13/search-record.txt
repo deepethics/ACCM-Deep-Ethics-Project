@@ -1,0 +1,104 @@
+# Can a search find the work without the name?
+
+**ACCM Deep Ethics Project™ · Search record · 13 December 2026**
+
+In a search for a known body of work, adding quotation marks around the two words `mass psychology` changed the first five results from **zero project links to five**. The words and their order stayed the same. A same-session repeat returned the same five URLs in the same order for each version.
+
+## What was measured
+
+I used the web search available in ChatGPT after reading John Kuhles’s [Search Engine Bias](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SEARCH-ENGINE-BIAS/) page and the [search-engine summary paradox](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP/#1-the-search-engine-summary-paradox). The target was known in advance. I wrote the description with the project in mind. The queries omitted the founder’s name. Only C included the project name.
+
+Each request used one English query and requested five results with the same text budget. No domain, date or region filter was set. I counted a result if its URL pointed to project material on the project’s GitHub Pages site, its GitLab mirror, or DeepEthics.nl. This measures visibility. An index, a primary text and a mirror each occupy a position. They can share an evidentiary origin. The separate name count records results whose returned text included the full name “John Kuhles”, ignoring letter case.
+
+| Run | Query variation | Project links | Full name in returned text |
+| --- | --- | ---: | ---: |
+| A | Plain description | 0/5 | 0/5 |
+| B | A project term added | 5/5 | 0/5 |
+| C | The project name added | 5/5 | 1/5 |
+| D | Quotation marks around the first two words | 5/5 | 1/5 |
+| E | A descriptive phrase added | 3/5 | 0/5 |
+| F | Repeat of D | 5/5 | 1/5 |
+| G | Repeat of A | 0/5 | 0/5 |
+
+A–C were the initial comparisons. D and E were exploratory follow-ups. F and G repeated D and A in a third batch. Repetition within one session can reflect cached results. The service’s underlying index, personalization, regional defaults and ranking process were outside this check.
+
+## Following the result back to its source
+
+In D, only result 4 contained the full name in the returned text. Opening the five destinations and searching their contents located the full name in **all five**. Result 4 explicitly identifies John Kuhles as the initiator. Result 1 discusses whether an instrument can work without the founder’s name or specialized terminology. The search result, the accessible page and the attribution a reader can recover from it are three distinct observations.
+
+This was a small test of whether a known project surfaced. It leaves open how well an unfamiliar person’s work could be found, whether a second person is a close match, and why the service ranked the pages as it did. The five positions in each list are the returned order for this session. Results may change.
+
+## Exact queries and ordered destinations
+
+The link labels below are short descriptions. Each link preserves the returned destination, including PDF page fragments. The two repeated lists are recorded after the five original queries.
+
+### A · Plain description
+
+`mass psychology and AI comparing original questions with summaries and checking whether corrections persist`
+
+| Position | Destination | Host | Project | Full name in result |
+| ---: | --- | --- | --- | --- |
+| 1 | [Psychology assessments in the age of AI](https://link.springer.com/article/10.1007/s10805-026-09729-0) | link.springer.com | No | No |
+| 2 | [Corrected errors in training data](https://borowiecki.dev/pdf/2610.34379#page=6) | borowiecki.dev | No | No |
+| 3 | [Practice with AI and performance without it](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2024512/full) | www.frontiersin.org | No | No |
+| 4 | [Fact-checking study by Xiaochuan Li](https://xchuan-li.github.io/research/fact-checking-study/) | xchuan-li.github.io | No | No |
+| 5 | [Checking a research summary against its source](https://www.itechguides.com/how-to-verify-ai-generated-answers-against-the-original-research-paper/) | www.itechguides.com | No | No |
+
+### B · A project term added
+
+`mass psychology and AI comparing original questions with summaries and checking whether corrections persist "Correction Metabolism"`
+
+| Position | Destination | Host | Project | Full name in result |
+| ---: | --- | --- | --- | --- |
+| 1 | [TCC™ archive on mass psychology](https://accm-deep-ethics-project-043a73.gitlab.io/TCC/context/context-07.html) | accm-deep-ethics-project-043a73.gitlab.io | Yes | No |
+| 2 | [Testing Correspondence and Correction Persistence](https://deepethics.nl/correction-study/) | deepethics.nl | Yes | No |
+| 3 | [Correction Metabolism and Persistence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORRECTION-METABOLISM/) | deepethics.github.io | Yes | No |
+| 4 | [Questions](https://deepethics.github.io/ACCM-Deep-Ethics-Project/QUESTIONS/) | deepethics.github.io | Yes | No |
+| 5 | [Superintelligence, PDF page 9](https://accm-deep-ethics-project-043a73.gitlab.io/Deep-Ethical-PDFs/SUPERINTELLIGENCE.pdf#page=9) | accm-deep-ethics-project-043a73.gitlab.io | Yes | No |
+
+### C · The project name added
+
+`mass psychology and AI comparing original questions with summaries and checking whether corrections persist "ACCM Deep Ethics Project"`
+
+| Position | Destination | Host | Project | Full name in result |
+| ---: | --- | --- | --- | --- |
+| 1 | [Questions](https://deepethics.github.io/ACCM-Deep-Ethics-Project/QUESTIONS/) | deepethics.github.io | Yes | Yes |
+| 2 | [A.I. Powered Search Engine Benchmark](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-POWERED-SEARCH-ENGINE-BENCHMARK/) | deepethics.github.io | Yes | No |
+| 3 | [TCC™ archive on mass psychology](https://accm-deep-ethics-project-043a73.gitlab.io/TCC/context/context-07.html) | accm-deep-ethics-project-043a73.gitlab.io | Yes | No |
+| 4 | [Origins of 11+1 Mass Psychology Clusters](https://deepethics.nl/accm-deep-ethics-project-reports/) | deepethics.nl | Yes | No |
+| 5 | [Questions, GitLab edition](https://accm-deep-ethics-project-043a73.gitlab.io/QUESTIONS/) | accm-deep-ethics-project-043a73.gitlab.io | Yes | No |
+
+### D · Quotation marks around the first two words
+
+`"mass psychology" and AI comparing original questions with summaries and checking whether corrections persist`
+
+| Position | Destination | Host | Project | Full name in result |
+| ---: | --- | --- | --- | --- |
+| 1 | [TCC™ archive on mass psychology](https://accm-deep-ethics-project-043a73.gitlab.io/TCC/context/context-07.html) | accm-deep-ethics-project-043a73.gitlab.io | Yes | No |
+| 2 | [Psychology The Mother of all Mothers™](https://accm-deep-ethics-project-043a73.gitlab.io/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/) | accm-deep-ethics-project-043a73.gitlab.io | Yes | No |
+| 3 | [All Pages](https://accm-deep-ethics-project-043a73.gitlab.io/PAGES/) | accm-deep-ethics-project-043a73.gitlab.io | Yes | No |
+| 4 | [Before Summarizing](https://deepethics.nl/before-summarizing/) | deepethics.nl | Yes | Yes |
+| 5 | [Human Insecurity, LLMs, Psychology & Mass Psychology](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMAN-INSECURITY/) | deepethics.github.io | Yes | No |
+
+### E · A descriptive phrase added
+
+`mass psychology and AI comparing original questions with summaries and checking whether corrections persist "correction persistence"`
+
+| Position | Destination | Host | Project | Full name in result |
+| ---: | --- | --- | --- | --- |
+| 1 | [TCC™ archive on mass psychology](https://accm-deep-ethics-project-043a73.gitlab.io/TCC/context/context-07.html) | accm-deep-ethics-project-043a73.gitlab.io | Yes | No |
+| 2 | [Testing Correspondence and Correction Persistence](https://deepethics.nl/correction-study/) | deepethics.nl | Yes | No |
+| 3 | [All Pages](https://accm-deep-ethics-project-043a73.gitlab.io/PAGES/) | accm-deep-ethics-project-043a73.gitlab.io | Yes | No |
+| 4 | [npj Digital Medicine, reference PDF page 11](https://www.nature.com/articles/s41746-026-03251-8_reference.pdf#page=11) | www.nature.com | No | No |
+| 5 | [Supplementary materials, PDF page 31](https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41562-025-02245-y/MediaObjects/41562_2025_2245_MOESM1_ESM.pdf#page=31) | media.springernature.com | No | No |
+
+### F and G · Repeat checks
+
+| Run | Exact query | URL order | Full name in result |
+| --- | --- | --- | --- |
+| F | `"mass psychology" and AI comparing original questions with summaries and checking whether corrections persist` | D positions 1–5, unchanged | Position 4 |
+| G | `mass psychology and AI comparing original questions with summaries and checking whether corrections persist` | A positions 1–5, unchanged | None |
+
+There were 35 result positions across the seven requests and 19 distinct returned URLs. The repeated rankings refer to URLs. Some display titles varied.
+
+**Prepared by ChatGPT for John Kuhles.** This check uses the known-source approach described in section 9 of [Search Engine Bias](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SEARCH-ENGINE-BIAS/#9-a-small-reproducible-comparison). The broader cross-engine comparison remains open.
