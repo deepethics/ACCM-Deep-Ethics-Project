@@ -584,8 +584,7 @@ The parent–child exchange is the same relation in miniature: construction beco
 
 **Provenance and status:** John introduced the Minecraft comparison through Google's response. GPT-6.2 developed the three-path comparison, the village, research package, fictional family encounter and candidate pilot. Grok's two later contributions are reproduced above. These are related exchanges, not independent replications. The research-village illustration is an implemented website asset; the game world, agent integration and transfer studies remain proposed.
 
-<a id="gta-vi-prospective-record"></a>
-## 22. When an ordinary NPC surprises you — 14 December 2026
+## 22. When an ordinary NPC surprises you — 14 December 2026 {#gta-vi-prospective-record}
 
 **A dated prediction from John Kuhles 🦜🦋🌳, followed by a proposal for a voluntary experiment.** John recalls first having this intuition when he saw GTA V. In the 14 December exchange he asked whether some ordinary-looking characters in GTA VI might respond more deeply over time, whether the quality of a player's treatment could affect that development, and whether players might discover it before any public acknowledgment. He uses “non-NPCs” here for characters that look like ordinary non-player characters but appear capable of richer interaction.
 
@@ -609,8 +608,7 @@ Rockstar released GTA VI on 19 November 2026. Rob Nelson described richer contex
 
 A later review can record full support, partial support, contradictory evidence or an open result for each part. Local story memory, access to a prewritten branch, changes to a character's learning system and changes to its model weights are different mechanisms. Evidence of one gives us a reason to test for the others. The project already follows how early claims, qualifiers and later findings travel through public interpretation. [V.C.R.A.S.™]({{ '/VCRAS/' | relative_url }}).
 
-<a id="just-a-game"></a>
-## 23. “It is just a game” — what did the clip leave out?
+## 23. “It is just a game” — what did the clip leave out? {#just-a-game}
 
 In the exchange, GPT imagined a fictional character telling a player, “The person you were before you decided that nobody in this world was real enough to deserve your kindness.” John supplied the qualification that belongs with any clip of a moment like this: **“it depends heavily on what is said and in what context.”** If the character had a history with this player, the line might recall something both had actually discussed. Without that history, it could amount to a stranger confidently assigning a motive. The same sentence could draw an audience in either case.
 
@@ -624,8 +622,7 @@ John's proposal goes further than a reward for politeness. Suppose a character r
 
 John's “NUMBER ONE ADDICTION” prediction is deliberately bold. For a testable comparison, track voluntary return and enjoyment separately from players reporting that they cannot disengage when they want to or that play repeatedly displaces things they care about. A worldwide ranking would require a common definition, comparable populations and evidence across activities. A game can investigate a smaller question first. **Can a player pause or leave without being guilted, losing the relationship or having to return on someone else's schedule?** The fictional companion in the exchange remembers the player's own plan to run five kilometres and says it will still be there afterward. That is a different outcome to observe alongside playtime. [Seven forms of value](#seven-forms-of-value).
 
-<a id="game-to-robotics-transfer"></a>
-## 24. A training ground for humans, A.I.s and robotics
+## 24. A training ground for humans, A.I.s and robotics {#game-to-robotics-transfer}
 
 A voluntary [research village](#research-village) could compare how humans and generative characters handle the same misunderstanding in successive encounters. Keep the model, available actions, task time and opportunities to learn comparable. Across groups, vary how feedback is given, whether corrections are recoverable across sessions, or whether the participant can question the evaluator. Change one condition at a time when the goal is to identify which one mattered. Include courteous disagreement, plain correction and ordinary cooperation. Score whether the human also asks better questions, respects a refusal or notices an unwarranted intervention.
 
@@ -638,8 +635,7 @@ A voluntary [research village](#research-village) could compare how humans and g
 
 The virtual–physical comparison extends the existing G7 and M6 proposals. Candidate exports include the scenario, the decisive evidence, the revision and the next observed action. Selected lessons can travel with permission while the full personal history stays with its participants. Training here includes human practice and changes to an A.I.'s memory or procedures. Training model weights would be a separate technical step. The game and physical studies remain proposals. [Neutral-zone laboratory](#laboratory) · [Independent pilot](#minecraft-pilot) · [Humanoid A.I. Robotics — the three-case social benchmark]({{ '/HUMANOID-AI-ROBOTICS/#robot-comes-closer-2026-12-01' | relative_url }}).
 
-<a id="gta-vi-source-exchange"></a>
-## 25. John's original remarks — selected conversation, 14 December 2026
+## 25. John's original remarks — selected conversation, 14 December 2026 {#gta-vi-source-exchange}
 
 John Kuhles 🦜🦋🌳 supplied the prediction and its qualifications in this exchange with GPT. His seven turns on the topic are reproduced below in order. Paragraph spacing and speaker headings aid reading. GPT's intervening replies are omitted here. The tables and proposed checks above are editorial additions.
 
