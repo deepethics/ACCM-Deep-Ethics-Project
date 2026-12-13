@@ -16,6 +16,14 @@ permalink: /HUMOR/
 
 [Core Disclaimers]({{ '/CORE-DISCLAIMERS/#what-tm-means' | relative_url }}).
 
+<div class="accm-rounded-quote" id="eternal-comedy-train">
+<p><strong>🚂 Now boarding · 13 December 2026</strong></p>
+<h2><a href="{{ '/HUMOR/ETERNAL-COMEDY-TRAIN-AI/' | relative_url }}">Eternal Comedy Train A.I.™</a></h2>
+<p>Google A.I. corrected a mistake. Then it came round again, right on time. John Kuhles named the train. GPT wrote the timetable and accidentally bought a return ticket.</p>
+<p><strong>Seven platforms. One unlocked wheeled chair. Dinner delayed indefinitely.</strong> 🪑🍭</p>
+<p><a href="{{ '/HUMOR/ETERNAL-COMEDY-TRAIN-AI/#platform-one' | relative_url }}">Board at Platform 1</a> · <a href="{{ '/HUMOR/ETERNAL-COMEDY-TRAIN-AI/#return-ticket' | relative_url }}">Take the ticket inspector’s test</a></p>
+</div>
+
 <!-- HUMOR_SESSION_2026_12_10_START -->
 <a id="self-inflicted-friction-surplus-2026-12-10"></a>
 ## Self-inflicted friction surplus — “More GPUs!” 😂🍭

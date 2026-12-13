@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-13 — Eternal Comedy Train A.I.™
+
+John Kuhles 🦜🦋🌳 named the train and requested [Eternal Comedy Train A.I.™]({{ '/HUMOR/ETERNAL-COMEDY-TRAIN-AI/' | relative_url }}) with a featured stop on [Humor]({{ '/HUMOR/#eternal-comedy-train' | relative_url }}). The exchange John relayed includes Google A.I.’s page-count error, its correction, a later recurrence and its deliberate quotation of the joke. GPT 6.3 Astra Max A.I. wrote the seven-platform timetable and contributed its own mistake about waiting until dinner. The reading edition adds a ticket inspector’s test. Can the reader distinguish a repeated claim from a quotation that preserves the joke? The initial page PDF joins the central collection. The existing Humor page retains its separate refresh path.
+
 ## 2026-12-11 — Deep Ethical Scope Reasoning™
 
 John Kuhles 🦜🦋🌳 commissioned [Deep Ethical Scope Reasoning™]({{ '/DEEP-ETHICAL-SCOPE-REASONING/' | relative_url }}) from the supplied December exchange and Grok Bot study, asking for deeper source-based synthesis and examination of the Extraction Starter Kit and DEDDA™. The page recovers John’s October origin, the ethologist prompt, simulated and observed friction, attribution of the Horizon of the Unmanifest, and the difference between acknowledging a repair and changing practice. The 54-turn reading edition, original ZIP, complete Grok report and suggestions, and source-linked audit findings remain recoverable. The updated currency spelling comes from John’s follow-up. The proposed comparison conditions remain open for testing. Navigation, source registry and first-PDF bootstrap accompany the page.
