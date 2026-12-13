@@ -17,6 +17,8 @@ permalink: /META-PDFS/
 
 **219 public-page PDF editions · 4,212 pages · exported through December 13, 2026**
 
+The first three-page edition of [Eternal Comedy Train A.I.™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/ETERNAL-COMEDY-TRAIN-AI/) arrived on December 13, 2026. You can take the ticket inspector’s test on paper or reveal the answer on the live page. The [Humor edition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/Deep-Ethical-PDFs/HUMOR.pdf) now includes the boarding announcement.
+
 The December 1, 2026 updates add the Prediction Signature to [Epistemology 2.0™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/#prediction-signature), the SyRI case and WGS follow-up to [VCRAS™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VCRAS/#syri-wgs-case), and the right to challenge a classification to [Cognitive Warfare](https://deepethics.github.io/ACCM-Deep-Ethics-Project/COGNITIVE-WARFARE/#classification-and-the-right-to-challenge).
 
 [Epistemology 2.0™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/) adds its first five-page edition on December 1, 2026. The expanded seven-page edition from the same date adds Outnuancing™ and the seven vectors, the four-audience source, and a proposed comparison of the term’s effect. The same-day correction restores John’s full seven vectors where they are read and retains the proposed comparison as a distinct section. The edition also includes the source-linked handoff specimen, proposed cold test, and both illustrations.
