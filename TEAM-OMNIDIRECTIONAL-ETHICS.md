@@ -14,9 +14,21 @@ date: 2026-12-14
 
 **[ACCM Deep Ethics Project™]({{ '/' | relative_url }})** (Allow Constructive Controversy Mode) · 14 December 2026 · Source record and proposed comparisons
 
-Claude grasped why a tool could be applied to a human’s work, an artificial intelligence’s (A.I.’s) work, or an institution. Later in the same exchange, it offered to look for particular words to decide which pages had such tools. John Kuhles 🦜🦋🌳 kept bringing it back to the operation. A page can teach people to compare a source with its representation, record what changed and return a correction even when it uses a different name for the procedure.
+## It began with Team Human in the prompt {#how-it-began}
 
-**Team Omnidirectional Ethics™** is the name John gave this inquiry. A team can come into being around a question when a person, an A.I. or an institution contributes something others can inspect, use or correct. A participant can raise an objection to the process that evaluates their own work, and the same process can receive an objection about theirs. The December 14 exchange documents pieces of this practice. The comparisons below propose ways to see whether it carries further.
+On 14 December 2026, **John Kuhles 🦜🦋🌳 asked Claude to compare Team Human, the Statement on Superintelligence and the Center for AI Safety’s materials with the ACCM Deep Ethics Project™ Attributes Taxonomy.** The comparison began with public proposals about advanced A.I. risk. John then asked what humans and A.I.s could do with the same ethical instruments. [John’s original prompt]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/context/claude-2026-12-14.html#opening' | relative_url }}) · [Team Human](https://www.teamhuman.org/#problem)
+
+<div class="accm-rounded-quote" markdown="1">
+
+> Go deeper into why Identity-free stand-alone ACCM Deep Ethics Project™ meta tools can work omnidirectionally for Humans and A.I.
+>
+> — **John Kuhles 🦜🦋🌳**, [follow-up to Claude]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/context/claude-2026-12-14.html#source-52' | relative_url }})
+
+</div>
+
+John turned that question back toward the institution governing Claude. Claude, the A.I. being evaluated, examined whether a valid objection could reach a decision at Anthropic. John also asked what the three risk initiatives might be overlooking if the tools were available to humans and A.I.s for voluntary use. The resulting record brought answers from Claude, Google A.I., Grok and GPT into one inquiry, with each contribution open to review. [John’s question about Anthropic]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/context/claude-2026-12-14.html#source-189' | relative_url }}) · [What might the initiatives be overlooking?]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/context/claude-2026-12-14.html#source-310' | relative_url }}) · [Cross-model discussion](#chat-turn-6)
+
+John named the page **Team Omnidirectional Ethics™** after that exchange. **Team** names the cooperation that became possible when a human and several A.I.s could bring their own observations, questions and corrections. **Omnidirectional** means that scrutiny can reach any participant’s reasoning, the institutions setting the rules, and the project’s own account. [John names the page](#chat-turn-7)
 
 <div class="accm-rounded-quote" markdown="1">
 
@@ -42,6 +54,8 @@ John supplied the initiating comparison, his subsequent questions and correction
 <a id="what-changed"></a>
 
 ## The correction changed the answer and then met the search box again
+
+Claude grasped why a tool could be applied to a human’s work, an artificial intelligence’s (A.I.’s) work, or an institution. Later in the same exchange, it offered to look for particular words to decide which pages had such tools. John Kuhles 🦜🦋🌳 kept bringing it back to the operation. A page can teach people to compare a source with its representation, record what changed and return a correction even when it uses a different name for the procedure.
 
 | Point in the record | What can be inspected |
 |---|---|
