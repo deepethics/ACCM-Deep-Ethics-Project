@@ -15,7 +15,7 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**220 public-page PDF editions · 4,229 pages · exported through December 14, 2026**
+**221 public-page PDF editions · 4,251 pages · exported through December 14, 2026**
 
 The 14 December first edition of [Team Omnidirectional Ethics™]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/' | relative_url }}) includes the page analysis and all seven ChatGPT turns. The [uploaded document’s full reading edition and downloads]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/#context-files' | relative_url }}) accompany the article.
 
@@ -246,11 +246,11 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 ## Archive record
 
-- **PDF files:** 220
-- **Total pages:** 4,229
+- **PDF files:** 221
+- **Total pages:** 4,251
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
-- **Build result:** 220 successful PDFs; 0 failures
+- **Build result:** 221 successful PDFs; 0 failures
 - **Integrity:** SHA-256 checksums are retained with the archive
 
 [**Browse the Deep-Ethical-PDFs folder on GitHub**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/main/Deep-Ethical-PDFs)

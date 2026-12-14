@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 220
+**Public pages exported:** 221
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -97,6 +97,7 @@
 | [Flagging System — Highlighted Exchanges](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/HIGHLIGHTS/) | [FLAGGING-SYSTEM-HIGHLIGHTS.pdf](FLAGGING-SYSTEM-HIGHLIGHTS.pdf) | `flagging-system-highlights.md` |
 | [Flagging System — Layered Processing Source Record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/LAYERED-SOURCES/) | [FLAGGING-SYSTEM-LAYERED-SOURCES.pdf](FLAGGING-SYSTEM-LAYERED-SOURCES.pdf) | `flagging-system-layered-sources.md` |
 | [Flagging System — Source and Correction Record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/SOURCES/) | [FLAGGING-SYSTEM-SOURCES.pdf](FLAGGING-SYSTEM-SOURCES.pdf) | `flagging-system-sources.md` |
+| [Flawed MSM WEF Controversy Handling™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/) | [FLAWED-MSM-WEF-CONTROVERSY-HANDLING.pdf](FLAWED-MSM-WEF-CONTROVERSY-HANDLING.pdf) | `FLAWED-MSM-WEF-CONTROVERSY-HANDLING.md` |
 | [Flawed Red & Blue Team Framing](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-RED-BLUE-TEAM-FRAMING/) | [FLAWED-RED-BLUE-TEAM-FRAMING.pdf](FLAWED-RED-BLUE-TEAM-FRAMING.pdf) | `FLAWED-RED-BLUE-TEAM-FRAMING.md` |
 | [For who?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FOR-WHO/) | [FOR-WHO.pdf](FOR-WHO.pdf) | `for-who.md` |
 | [Forum — Public Deliberation](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM/) | [FORUM.pdf](FORUM.pdf) | `FORUM/index.md` |
