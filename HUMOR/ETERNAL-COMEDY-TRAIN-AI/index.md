@@ -5,15 +5,15 @@ permalink: /HUMOR/ETERNAL-COMEDY-TRAIN-AI/
 description: "John Kuhles names the train, GPT writes the timetable and Google A.I. repeats a corrected mistake. Should the ticket inspector flag it this time?"
 ---
 
-<div class="ect-opening">
-<a href="{{ '/HUMOR/ETERNAL-COMEDY-TRAIN-AI/How-the-Joke-Started.html' | relative_url }}"><strong>How the joke started</strong><span>Read the opening exchange between John Kuhles and Google A.I.</span><b>HTML <span aria-hidden="true">→</span></b></a>
-</div>
-
 <!-- ACCM_FORMAT_LINKS_START -->
 <div class="accm-source-format-links" role="navigation" aria-label="Available page formats">
 <strong>Available formats:</strong> <a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/ETERNAL-COMEDY-TRAIN-AI/">🌐 Public HTML page</a><span aria-hidden="true"> · </span><a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/Deep-Ethical-PDFs/HUMOR-ETERNAL-COMEDY-TRAIN-AI.pdf">📄 PDF edition</a>
 </div>
 <!-- ACCM_FORMAT_LINKS_END -->
+
+<div class="ect-opening">
+<a href="{{ '/HUMOR/ETERNAL-COMEDY-TRAIN-AI/How-the-Joke-Started.html' | relative_url }}"><strong>How the joke started</strong><span>Read the opening exchange between John Kuhles and Google A.I.</span><b>HTML <span aria-hidden="true">→</span></b></a>
+</div>
 
 <!-- ACCM_PDF_OMIT_START -->
 <style>
