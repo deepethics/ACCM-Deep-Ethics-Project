@@ -20,7 +20,7 @@ Nieuwsuur counted a Dutch parliamentarian’s most-shared posts in its research 
 
 <div class="accm-rounded-quote" markdown="1">
 
-> ™ is more like a "standing out" symbol that, when seen, shows people a novel method that can be tested :D
+> ™ is more like a &#34;standing out&#34; symbol that, when seen, shows people a novel method that can be tested :D
 >
 > — **John Kuhles 🦜🦋🌳**, 1 December 2026 · [What ™ means here](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE-DISCLAIMERS/#what-tm-means)
 
