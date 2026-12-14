@@ -19,6 +19,10 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **Soon, 100+ more 'correspondence files' will be added here.** John plans to add them over the coming days.
 
+## Flawed MSM WEF Controversy Handling™ · 14 December 2026
+
+[Article and source directory]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/#context-files' | relative_url }}) · [21 available dialogue turns]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/session.html' | relative_url }}) · [Dialogue TXT]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/session.txt' | relative_url }}) · [lawfare issues]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/lawfare-issues.html' | relative_url }}) · [lawfare connected to free speech]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/lawfare-connected-to-free-speech.html' | relative_url }}). The original lawfare TXT files and the two earlier research readers are linked in the article. The reading edition preserves the conversation and identifies where earlier source material was unavailable.
+
 ## Team Omnidirectional Ethics™ · 14 December 2026
 
 [Article and source directory]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/#context-files' | relative_url }}) · [Complete uploaded-document reader]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/context/claude-2026-12-14.html' | relative_url }}) · [Text edition]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/context/claude-2026-12-14.txt' | relative_url }}) · [Original OpenDocument text file]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/context/Claude%202026-12-14.odt' | relative_url }}). [The seven ChatGPT dialogue turns]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/#full-session' | relative_url }}) and their [text edition]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/context/chatgpt-session.txt' | relative_url }}) preserve the complete follow-up and John's naming of the page.

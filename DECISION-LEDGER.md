@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-14 — Flawed MSM WEF Controversy Handling™
+
+John Kuhles 🦜🦋🌳 supplied the inquiry, related lawfare texts, reciprocal correction about blame and the title [Flawed MSM WEF Controversy Handling™]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/' | relative_url }}). GPT’s research replies and John’s messages appear in [the 21-turn reading edition]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/session.html' | relative_url }}). Its source note records the unavailable earlier wording. The added analysis distinguishes editorial reach, proposal authority, technical enforcement and remedies. It carries the precise scope of the 207-day comparison and asks whether corrections reach the next audience in time. The article enters the PDF registry for the missing-page export.
+
 ## 2026-12-14 — Team Omnidirectional Ethics™
 
 John Kuhles 🦜🦋🌳 supplied the Claude test and cross-model exchange, corrected the filename and named [Team Omnidirectional Ethics™]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/' | relative_url }}). GPT‑6.2 Sol prepared the [complete document reader and downloads]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/#context-files' | relative_url }}), the seven-turn [ChatGPT dialogue]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/#full-session' | relative_url }}) and the separately authored source comparison. The article applies the existing attributes and intelligence properties to the case. Its proposed test compares labels with usable operations and follows objections across successive handoffs. The initial page PDF joins the complete collection. Earlier PDFs retain their snapshot dates.

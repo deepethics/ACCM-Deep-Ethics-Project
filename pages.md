@@ -35,6 +35,8 @@ Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Current development
 
 ## Current development routes {#current-development-routes}
 
+**14 December 2026 · [Flawed MSM WEF Controversy Handling™]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/' | relative_url }})** — Selection, framing and correction in WEF-related reporting. The study compares the published Nieuwsuur record, mBridge coverage, programmable funds and who can challenge a decision.
+
 **14 December 2026 · [Team Omnidirectional Ethics™]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/' | relative_url }})** — John Kuhles’s Claude test and complete cross-model source records. Follow the [difference between a label and a usable tool]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/#remove-the-name' | relative_url }}), then see [where a warranted correction can travel]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/#where-corrections-go' | relative_url }}).
 
 **13 December 2026 · [Eternal Comedy Train A.I.™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/ETERNAL-COMEDY-TRAIN-AI/)** — A ride through seven platforms in [Humor](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/#eternal-comedy-train) with John Kuhles, Google A.I. and GPT.
@@ -322,6 +324,7 @@ Binary hypercautionism and the imported-authority specimen stay in this cluster.
 - **[Ethics Washing — Declaration, Process, and Correction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ethics-washing/)**
 - **[Alienating Real Ethics?]({{ '/ALIENATING-REAL-ETHICS/' | relative_url }})** — genuine ethical practice and possible alienation; the 10+1, 16 Anchor Ethics™ in every direction, weak-point scrutiny and constructive potential.
 - **[Ethical Blind Spots]({{ '/ETHICAL-BLIND-SPOTS/' | relative_url }})** — ethical authority, funding and attention; John’s declared sourcing boundary, documented institutional relationships, A.I. source-certification drift and an application of all fourteen [**1888 Method™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/) intelligence properties.
+- **[Flawed MSM WEF Controversy Handling™]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/' | relative_url }})** — Selection, framing and correction in WEF-related reporting. The study compares the published Nieuwsuur record, mBridge coverage, programmable funds and who can challenge a decision. Includes the available dialogue and linked source editions.
 - **[Worked Specimen — Binary Hypercautionism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/hypercautionism/)**
 - **[Truth Seekers vs Cautionmurmelism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TRUTH-SEEKERS-VS-CAUTIONMURMELISM/)** — a live John–Arena Agent–GPT specimen tracing genuine truth-seeking, partial distortion, courage, limited-scope reasoning, restoration burden, redundant self-sealing caution, the caution-to-agreement pendulum, valid nulls and correction persistence.
 - **[Mutual Fate](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-FATE/)** — a live John–Arena Agent–GPT topology connecting contribution-state reasoning, corrigible explanations, B–A–C delta processing, 10+1 recovery, counterfactual timelines and the coupled human–A.I. future without collapsing mutual consequence into sameness or destiny.

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "inventory_date": "2026-12-02",
   "source_tree": "c27ca035c5552cb1d1ed84e2b36c021d90a4a888",
-  "scope": "Public source/reading records, not a count of unique uploads. Raw originals retained, not promoted. Incremental additions on 5 December 2026: Alienating Real Ethics? session and reciprocal audit source records; original full inventory source_tree retained. Incremental addition on 7 December 2026: Meta Template Signature™ conversation. Incremental addition on 7 December 2026: Michael Schur transcript and GPT 6 Astra response, rendered in full on Constructivism and Value Trajectory™. Incremental addition on 8 December 2026: Goodwill Gesture Riddle™ complete six-turn John–GPT conversation. Incremental addition on 8 December 2026: complete eighteen-quotation extraction for Beyond Conventional Alignment™, with unchanged Markdown and structured JSON companion. Incremental addition on 8 December 2026: Dignifying 'That I Do Not Know Yet', with fifteen main conversation turns, two separately identified earlier antecedents, complete HTML/TXT/Markdown reading editions and a structured JSON record. Same-day continuation on 8 December 2026: Dignifying 'That I Do Not Know Yet' adds two further Google A.I. quotations supplied by John and two explicitly editorial recaps; the original fifteen-turn sequence and two antecedents remain intact. Same-day addition on 8 December 2026: Grok Bot’s complete independent report and fourteen suggestions for Beyond Conventional Alignment™, with source evidence linked from the reader. Incremental addition on 10 December 2026: Psychology The Mother of all Mothers™ source family, including the unchanged complete Top 10 Viral Videos HTML, the supplied mother-account text, and Grok Bot’s complete report, suggestions and change record. Incremental addition on 11 December 2026: six complete psychology source editions and eleven available follow-up turn records; three byte-matching originals reuse existing TCC reading editions.",
+  "scope": "Public source/reading records, not a count of unique uploads. Raw originals retained, not promoted. Incremental additions on 5 December 2026: Alienating Real Ethics? session and reciprocal audit source records; original full inventory source_tree retained. Incremental addition on 7 December 2026: Meta Template Signature™ conversation. Incremental addition on 7 December 2026: Michael Schur transcript and GPT 6 Astra response, rendered in full on Constructivism and Value Trajectory™. Incremental addition on 8 December 2026: Goodwill Gesture Riddle™ complete six-turn John–GPT conversation. Incremental addition on 8 December 2026: complete eighteen-quotation extraction for Beyond Conventional Alignment™, with unchanged Markdown and structured JSON companion. Incremental addition on 8 December 2026: Dignifying 'That I Do Not Know Yet', with fifteen main conversation turns, two separately identified earlier antecedents, complete HTML/TXT/Markdown reading editions and a structured JSON record. Same-day continuation on 8 December 2026: Dignifying 'That I Do Not Know Yet' adds two further Google A.I. quotations supplied by John and two explicitly editorial recaps; the original fifteen-turn sequence and two antecedents remain intact. Same-day addition on 8 December 2026: Grok Bot’s complete independent report and fourteen suggestions for Beyond Conventional Alignment™, with source evidence linked from the reader. Incremental addition on 10 December 2026: Psychology The Mother of all Mothers™ source family, including the unchanged complete Top 10 Viral Videos HTML, the supplied mother-account text, and Grok Bot’s complete report, suggestions and change record. Incremental addition on 11 December 2026: six complete psychology source editions and eleven available follow-up turn records; three byte-matching originals reuse existing TCC reading editions. Incremental addition on 14 December 2026: Flawed MSM WEF Controversy Handling™ with the 21 available turns, two supplied lawfare files and two research readers.",
   "records": [
     {
       "id": "NETWORK/intent-resonator/context/context-01",
@@ -2032,7 +2032,56 @@
       },
       "title": "Psychology — complete available follow-up turns, 11 December 2026",
       "collection": "Psychology The Mother of all Mothers™"
+    },
+    {
+      "id": "FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/session",
+      "group": "FLAWED-MSM-WEF-CONTROVERSY-HANDLING",
+      "formats": {
+        "html": "FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/session.html",
+        "txt": "FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/session.txt",
+        "markdown": "FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/session.md"
+      },
+      "title": "December 14 — 21 available dialogue turns",
+      "collection": "Flawed MSM WEF Controversy Handling™"
+    },
+    {
+      "id": "FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/lawfare-issues",
+      "group": "FLAWED-MSM-WEF-CONTROVERSY-HANDLING",
+      "formats": {
+        "html": "FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/lawfare-issues.html",
+        "txt": "FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/lawfare-issues.txt"
+      },
+      "title": "lawfare issues",
+      "collection": "Flawed MSM WEF Controversy Handling™"
+    },
+    {
+      "id": "FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/lawfare-connected-to-free-speech",
+      "group": "FLAWED-MSM-WEF-CONTROVERSY-HANDLING",
+      "formats": {
+        "html": "FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/lawfare-connected-to-free-speech.html",
+        "txt": "FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/lawfare-connected-to-free-speech.txt"
+      },
+      "title": "lawfare connected to free speech",
+      "collection": "Flawed MSM WEF Controversy Handling™"
+    },
+    {
+      "id": "FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/mBridge-media-check-2026-12-14",
+      "group": "FLAWED-MSM-WEF-CONTROVERSY-HANDLING",
+      "formats": {
+        "html": "FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/mBridge-media-check-2026-12-14.html"
+      },
+      "title": "mBridge media check, 14 December 2026",
+      "collection": "Flawed MSM WEF Controversy Handling™"
+    },
+    {
+      "id": "FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/Carstens-CBDC-interview-and-source-notes",
+      "group": "FLAWED-MSM-WEF-CONTROVERSY-HANDLING",
+      "formats": {
+        "html": "FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/Carstens-CBDC-interview-and-source-notes.html"
+      },
+      "title": "Carstens interview and source notes",
+      "collection": "Flawed MSM WEF Controversy Handling™"
     }
   ],
-  "last_incremental_update": "2026-12-11"
+  "last_incremental_update": "2026-12-14"
 }
