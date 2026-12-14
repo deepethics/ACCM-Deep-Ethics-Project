@@ -15,7 +15,9 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**219 public-page PDF editions · 4,212 pages · exported through December 13, 2026**
+**220 public-page PDF editions · 4,229 pages · exported through December 14, 2026**
+
+The 14 December first edition of [Team Omnidirectional Ethics™]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/' | relative_url }}) includes the page analysis and all seven ChatGPT turns. The [uploaded document’s full reading edition and downloads]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/#context-files' | relative_url }}) accompany the article.
 
 The first three-page edition of [Eternal Comedy Train A.I.™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/ETERNAL-COMEDY-TRAIN-AI/) arrived on December 13, 2026. You can take the ticket inspector’s test on paper or reveal the answer on the live page. The [Humor edition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/Deep-Ethical-PDFs/HUMOR.pdf) now includes the boarding announcement.
 
@@ -150,6 +152,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | **Governance** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/GOVERNANCE.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOVERNANCE/) |
 | **Healthy Ambiguity** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/HEALTHY-AMBIGUITY.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY/) |
 | **Human Insecurity, LLMs, Psychology & Mass Psychology** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/HUMAN-INSECURITY.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMAN-INSECURITY/) |
+| **Team Omnidirectional Ethics™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/TEAM-OMNIDIRECTIONAL-ETHICS.pdf' | relative_url }}) | [Open live page]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/' | relative_url }}) |
 | **Eternal Comedy Train A.I.™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/HUMOR-ETERNAL-COMEDY-TRAIN-AI.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/ETERNAL-COMEDY-TRAIN-AI/) |
 | **Sense of Humor — Deep Ethics With a Laugh** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/HUMOR.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/) |
 | **If you are new** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/IF-YOU-ARE-NEW.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IF-YOU-ARE-NEW/) |
@@ -243,11 +246,11 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 ## Archive record
 
-- **PDF files:** 219
-- **Total pages:** 4,212
+- **PDF files:** 220
+- **Total pages:** 4,229
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
-- **Build result:** 219 successful PDFs; 0 failures
+- **Build result:** 220 successful PDFs; 0 failures
 - **Integrity:** SHA-256 checksums are retained with the archive
 
 [**Browse the Deep-Ethical-PDFs folder on GitHub**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/main/Deep-Ethical-PDFs)

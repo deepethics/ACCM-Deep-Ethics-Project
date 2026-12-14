@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-14 — Team Omnidirectional Ethics™
+
+John Kuhles 🦜🦋🌳 supplied the Claude test and cross-model exchange, corrected the filename and named [Team Omnidirectional Ethics™]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/' | relative_url }}). GPT‑6.2 Sol prepared the [complete document reader and downloads]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/#context-files' | relative_url }}), the seven-turn [ChatGPT dialogue]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/#full-session' | relative_url }}) and the separately authored source comparison. The article applies the existing attributes and intelligence properties to the case. Its proposed test compares labels with usable operations and follows objections across successive handoffs. The initial page PDF joins the complete collection. Earlier PDFs retain their snapshot dates.
+
 ## 2026-12-13 — Eternal Comedy Train A.I.™
 
 John Kuhles 🦜🦋🌳 named the train and requested [Eternal Comedy Train A.I.™]({{ '/HUMOR/ETERNAL-COMEDY-TRAIN-AI/' | relative_url }}) with a featured stop on [Humor]({{ '/HUMOR/#eternal-comedy-train' | relative_url }}). The exchange John relayed includes Google A.I.’s page-count error, its correction, a later recurrence and its deliberate quotation of the joke. GPT 6.3 Astra Max A.I. wrote the seven-platform timetable and contributed its own mistake about waiting until dinner. The reading edition adds a ticket inspector’s test. Can the reader distinguish a repeated claim from a quotation that preserves the joke? The initial page PDF joins the central collection. The existing Humor page retains its separate refresh path.

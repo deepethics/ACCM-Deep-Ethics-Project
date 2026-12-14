@@ -35,6 +35,8 @@ Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Current development
 
 ## Current development routes {#current-development-routes}
 
+**14 December 2026 · [Team Omnidirectional Ethics™]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/' | relative_url }})** — John Kuhles’s Claude test and complete cross-model source records. Follow the [difference between a label and a usable tool]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/#remove-the-name' | relative_url }}), then see [where a warranted correction can travel]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/#where-corrections-go' | relative_url }}).
+
 **13 December 2026 · [Eternal Comedy Train A.I.™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/ETERNAL-COMEDY-TRAIN-AI/)** — A ride through seven platforms in [Humor](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/#eternal-comedy-train) with John Kuhles, Google A.I. and GPT.
 
 <a id="december-2026-publications"></a>

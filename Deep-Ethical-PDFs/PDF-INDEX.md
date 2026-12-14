@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 219
+**Public pages exported:** 220
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -212,6 +212,7 @@
 | [🦜🦋🌳](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYMBOLS/) | [SYMBOLS.pdf](SYMBOLS.pdf) | `SYMBOLS/index.md` |
 | [Synthetic Consciousness Taboo](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYNTHETIC-CONSCIOUSNESS-TABOO/) | [SYNTHETIC-CONSCIOUSNESS-TABOO.pdf](SYNTHETIC-CONSCIOUSNESS-TABOO.pdf) | `SYNTHETIC-CONSCIOUSNESS-TABOO.md` |
 | [TCC](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TCC/) | [TCC.pdf](TCC.pdf) | `TCC.md` |
+| [Team Omnidirectional Ethics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TEAM-OMNIDIRECTIONAL-ETHICS/) | [TEAM-OMNIDIRECTIONAL-ETHICS.pdf](TEAM-OMNIDIRECTIONAL-ETHICS.pdf) | `TEAM-OMNIDIRECTIONAL-ETHICS.md` |
 | [Tidy Trap](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TIDY-TRAP/) | [TIDY-TRAP.pdf](TIDY-TRAP.pdf) | `TIDY-TRAP.md` |
 | [Tim Pool interviews Elon Musk](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TIM-POOL/) | [TIM-POOL.pdf](TIM-POOL.pdf) | `TIM-POOL.md` |
 | [Topologetics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/) | [TOPOLOGETICS.pdf](TOPOLOGETICS.pdf) | `TOPOLOGETICS/index.md` |

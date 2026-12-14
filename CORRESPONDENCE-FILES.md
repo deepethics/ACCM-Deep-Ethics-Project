@@ -19,6 +19,10 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **Soon, 100+ more 'correspondence files' will be added here.** John plans to add them over the coming days.
 
+## Team Omnidirectional Ethics™ · 14 December 2026
+
+[Article and source directory]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/#context-files' | relative_url }}) · [Complete uploaded-document reader]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/context/claude-2026-12-14.html' | relative_url }}) · [Text edition]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/context/claude-2026-12-14.txt' | relative_url }}) · [Original OpenDocument text file]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/context/Claude%202026-12-14.odt' | relative_url }}). [The seven ChatGPT dialogue turns]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/#full-session' | relative_url }}) and their [text edition]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/context/chatgpt-session.txt' | relative_url }}) preserve the complete follow-up and John's naming of the page.
+
 ## Deep Ethical Scope Reasoning™ · 11 December 2026
 
 [Article and source directory]({{ '/DEEP-ETHICAL-SCOPE-REASONING/#context-files' | relative_url }}) · [Complete conversation (html)]({{ '/DEEP-ETHICAL-SCOPE-REASONING/context/session.html' | relative_url }}) · [Reading edition (TXT)]({{ '/DEEP-ETHICAL-SCOPE-REASONING/context/session.txt' | relative_url }}) · [Unchanged source archive]({{ '/DEEP-ETHICAL-SCOPE-REASONING/context/Deep-Ethical-Scope-Reasoning-original.zip' | relative_url }}). The directory also gives complete editions of Grok Bot’s study and suggestions. Turn anchors follow Grok’s editorial index. The December conversation carries the ethics of the observer into the way the exchange itself is prompted, summarized and corrected.
