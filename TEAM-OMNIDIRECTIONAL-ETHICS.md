@@ -20,7 +20,7 @@ Claude grasped why a tool could be applied to a human’s work, an artificial in
 
 <div class="accm-rounded-quote" markdown="1">
 
-> ™ is more like a "standing out" symbol that, when seen, shows people a novel method that can be tested :D
+> ™ is more like a &#34;standing out&#34; symbol that, when seen, shows people a novel method that can be tested :D
 >
 > — **John Kuhles 🦜🦋🌳**, 1 December 2026 · [What ™ means here]({{ '/CORE-DISCLAIMERS/#what-tm-means' | relative_url }})
 
