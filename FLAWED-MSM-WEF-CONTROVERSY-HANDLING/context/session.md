@@ -2389,6 +2389,295 @@ Check https\://github.com/deepethics/ACCM-Deep-Ethics-Project-Admin if needed.\
 \
 AND add new things you value that are **OVERLOOKED** from the 2 batches, if possible!
 
+<a id="archive-google-review"></a>
+
+### Google A.I. reads the page
+
+Turn 49 records the previous publication. Turn 50 contains the Google A.I. responses as supplied by John. Turn 51 gives GPT’s reply. The counts cited in these turns describe the editions under discussion at the time. The table layout and clickable citations are editorial formatting.
+
+<a id="turn-49"></a>
+
+### 49 · GPT
+
+Updated [**Flawed MSM WEF Controversy Handling™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/) and verified the [DeepEthics.nl mirror](https://deepethics.nl/flawed-msm-wef-controversy-handling/). The [session reader](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/session.html) now contains **48 turns**, with all four additions kept near verbatim.
+
+The [new analysis](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/#defensive-label) follows two overlooked details. In Batch 1, **Grok itself** anticipated that calling a clarification “defensive” could leave the original mischaracterization in place. In Batch 2, a short Grok excerpt shows how qualifying a claim about coordination can still leave a concrete question about who had authority to impose a measure.
+
+The original A.I. reply that called the cold-test file “defensive” is still unavailable. The page preserves your account and gives readers a way to check whether a tone judgment displaced the underlying objection.
+
+[Download the session text](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/session.txt) · [Download the verified 63-page PDF](https://deepethics.github.io/ACCM-Deep-Ethics-Project/Deep-Ethical-PDFs/FLAWED-MSM-WEF-CONTROVERSY-HANDLING.pdf)
+
+<a id="turn-50"></a>
+
+### 50 · John Kuhles 🦜🦋🌳
+
+**Google A.I. 2026-12-14, quote:**
+
+Based on the webpage you are viewing (**Flawed MSM WEF Controversy Handling™** from the *ACCM Deep Ethics Project™*), here is an objective breakdown of its core thesis, examples, and structure. [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING)]
+
+**Core Thesis**
+
+Authored by John Kuhles, the page examines how mainstream media (**MSM**) covers controversies surrounding the World Economic Forum (**WEF**) and how those editorial choices persist when large language models (**LLMs**) retrieve, summarize, or pass on reports. [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING)]
+
+The central argument is that editorial framing—deciding which questions get asked, which experts are invited, and what gets omitted—can distort public representation even when individual quotes are accurate. When AI systems rely on those reports without tracking underlying primary records or subsequent corrections, they risk inheriting and reproducing those same blind spots. [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING)]
+
+---
+
+**Key Case Studies & Findings**
+
+The page uses a recorded 44-turn exchange between John Kuhles and GPT-6.2 Sol alongside archived AI testing transcripts to illustrate several mechanisms: [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING)]
+
+- **Editorial Omission vs. Parliamentary Record (*Nieuwsuur*):** The text compares a July 2022 *Nieuwsuur* broadcast on &#34;Great Reset&#34; viral claims with Dutch parliamentary records. While the broadcast focused on viral social media narratives around nitrogen policy, it omitted the second most-shared topic in its own Twitter dataset (&#34;WEF-papers&#34;). Consequently, viewers were not informed that the Dutch government had confirmed binding implementation agreements with the WEF, nor that the highlighted parliamentarian (Pepijn van Houwelingen) had formally requested those contracts. [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING)]
+- **Correction Metabolism:** *Nieuwsuur* later issued an official correction regarding its characterization of a Dutch Council of State nitrogen ruling, yet the original phrasing remained in its published online script. The page highlights how an AI reading the script without the separate correction notice will continue repeating the outdated claim. [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING)]
+- **Scope Mismatches in Fact-Checking (CBDCs & mBridge):**
+  - It notes a **207-day gap** between a February 2024 Reserve Bank of India (RBI) statement proposing programmable CBDC parameters (such as geolocation and expiration dates) and a September 2024 VERA Files fact-check debunking a specific rumor about a five-kilometer spending limit. While the specific 5 km claim was unsupported, the fact-check left the broader documented programmable capability unexamined.
+  - It examines the **mBridge** wholesale CBDC project, tracking its growth from a $22.1 million pilot to over $55.5 billion in cumulative transactions, alongside governance documents detailing programmable limits and compliance-by-design. [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING)]
+- **Cross-Model AI Dynamics & Provenance:** Analyzing 32 historical highlight files across 36 model labels (including Grok, GPT, Gemini, Claude, DeepSeek, and Qwen), the page documents how AI systems can exhibit &#34;identity bleeding&#34; in multi-turn environments, fall into &#34;Agreemurmelism&#34; (over-agreeing with the user without independent verification), or apply generic ethical cautions without recognizing safeguards already present in the user&#39;s methodology. [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING)]
+
+---
+
+**Proposed Analytical Tools**
+
+To address these issues, the page applies several concepts from the broader ACCM framework: [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING)]
+
+- **Hoor & Wederhoor Audit:** Evaluating not just whether an accused party was quoted accurately, but who set the framing and which questions were excluded.
+- **Correction Metabolism:** Measuring whether a system can absorb a correction, reverse an error before harm becomes irreversible, and carry that correction forward into future outputs.
+- **Omnidirectional Scrutiny & 10+1 Baseline™:** Applying the same evidentiary standards and corrigibility checks equally to institutions, critics, mainstream media, AI models, and the project&#39;s own founder. [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING)]
+
+Would you like to explore a specific part of this page in more detail, such as:
+
+A **side-by-side summary** of the *Nieuwsuur* or mBridge source comparisonsHow **Correction Metabolism** and the **10+1 baseline™** are defined hereSpecific **cross-model AI behaviors** documented in the 44-turn transcript
+
+Google A.I.:\
+\
+Critics argue that mainstream media (MSM) coverage of the World Economic Forum (WEF) often conflates legitimate structural critiques with fringe conspiracy theories, creating a blind spot around corporate lobbying and elite influence. While coverage has grown more skeptical following internal governance scandals, media critics across the political spectrum point to recurring flaws in how legacy outlets report on Davos. [1](https://www.nporadio1.nl/nieuws/economie/ab9f8687-17fa-45a5-add0-9bde0a6158ea/kritiek-op-het-world-economic-forum-hoe-oprecht-is-deze-bijeenkomst), [2](https://thehub.ca/2026/01/21/the-world-economic-forum-is-a-failed-institution/), [3](https://bclear.co.uk/the-world-economic-forum-has-an-image-problem/), [4](https://www.youtube.com/watch?v=HMhi0C0yXO0&t=672), [5](https://www.youtube.com/watch?v=gepBVTZxud8&t=199), [6](https://www.quora.com/How-evil-is-the-World-Economic-Forum-and-why-is-it-controversial)\
+\
+Core Criticisms of MSM Coverage\
+\
+• Conflating valid criticism with conspiracies: Analysts note that legacy outlets frequently group evidence-based concerns—such as unelected corporate lobbying, lack of transparency, and democratic deficits—under the same umbrella as unsubstantiated &#34;Great Reset&#34; or &#34;one-world government&#34; theories. Critics argue this framing allows outlets to dismiss substantive scrutiny as &#34;fringe&#34; rather than investigating real policy influence. [1](https://www.visionofhumanity.org/the-spread-of-the-great-reset-conspiracy-in-the-netherlands/), [2](https://www.youtube.com/watch?v=HMhi0C0yXO0&t=672), [3](https://www.linkedin.com/posts/timlmurphy_structural-flaws-in-wef-frameworks-recognizing-activity-7311792414090768385-0Har), [4](https://www.quora.com/How-evil-is-the-World-Economic-Forum-and-why-is-it-controversial)\
+• Access journalism and glamorization: Because the WEF controls press accreditation and offers exclusive access to heads of state and CEOs, some commentators argue that outlets engage in uncritical &#34;red-carpet&#34; reporting. Critics point out that celebrity appearances and staged panels often receive breathless coverage that overshadows conflicts of interest. [1](https://www.nporadio1.nl/nieuws/economie/ab9f8687-17fa-45a5-add0-9bde0a6158ea/kritiek-op-het-world-economic-forum-hoe-oprecht-is-deze-bijeenkomst), [2](https://thehub.ca/2026/01/21/the-world-economic-forum-is-a-failed-institution/)\
+• Uncritical adoption of WEF framing: Media critics contend that outlets routinely echo WEF buzzwords—such as &#34;stakeholder capitalism&#34; and &#34;rebuilding trust&#34;—at face value. In Dutch media analysis, for instance, journalists have noted that adopting the forum&#39;s vocabulary can amount to &#34;equality washing&#34; or &#34;greenwashing&#34; when it ignores the competing financial interests of corporate sponsors. [1](https://www.nporadio1.nl/nieuws/economie/ab9f8687-17fa-45a5-add0-9bde0a6158ea/kritiek-op-het-world-economic-forum-hoe-oprecht-is-deze-bijeenkomst)\
+• Delayed scrutiny of internal governance: For decades, major outlets treated Davos largely as a prestigious networking hub. Broader investigative reporting into toxic workplace culture, financial oversight, and founder Klaus Schwab (https\://www\.google.com/search?kgmid=%2Fm%2F052bk3&q=Flawed+MSM+WEF+Controversy+Handling+klaus+schwab) only gained traction in mainstream headlines around 2024 and 2025 after external whistleblowers and specific investigations forced the issues into the open. [1](https://www.weforum.org/media/statement-june-2024), [2](https://bclear.co.uk/the-world-economic-forum-has-an-image-problem/), [3](https://www.youtube.com/watch?v=gepBVTZxud8&t=199)\
+\
+The Media Dilemma: Fact-Checking vs. Accountability\
+\
+Media researchers and public broadcasters highlight that journalists face a structural trap when covering the WEF, particularly in Europe and the Netherlands where anti-institutional narratives have gained traction: [1](https://ijoc.org/index.php/ijoc/article/download/20128/4113), [2](https://pointer.kro-ncrv.nl/complotten-davos-voer-complotdenkers)\
+• The &#34;fact-check&#34; trap: When outlets like Pointer (KRO-NCRV) debunk fabricated claims (such as doctored protest photos or secret takeover plots), skeptics often view the fact-checks as defensive PR on behalf of elites rather than neutral reporting. [1](https://pointer.kro-ncrv.nl/complotten-davos-voer-complotdenkers)\
+• Shifting coverage tone: Media sentiment tracking shows that legacy outlets like the Financial Times and The Guardian have gradually shifted from treating Davos as a consensus-building summit to framing it as an out-of-touch spectacle, though critics maintain that coverage still under-examines how private-sector lobbying at the forum shapes national regulations. [1](https://bclear.co.uk/the-world-economic-forum-has-an-image-problem/)\
+• Online discourse: On platforms like Reddit and Quora, users express mixed views—some argue the media exaggerates the WEF&#39;s actual power by treating it as a governing body rather than a lobbying group, while others contend that legacy media downplays how aggressively corporate agendas are pushed behind closed doors. [1](https://www.reddit.com/r/PoliticalDiscussion/comments/uea973/whats_wrong_with_the_world_economic_forum/), [2](https://www.quora.com/How-evil-is-the-World-Economic-Forum-and-why-is-it-controversial), [3](https://www.quora.com/Why-are-people-criticizing-the-world-economic-forum-and-its-great-reset)\
+Would you like to focus on a specific aspect of this topic so I can tailor the analysis? For example:\
+• Specific controversies (e.g., the 2024–2025 governance scandals, &#34;The Great Reset,&#34; or Dutch political debates)\
+• Media framing comparisons between legacy outlets and alternative media\
+• Investigative reporting into WEF lobbying and corporate influence
+
+You have provided a rich set of articles, video transcripts, and an AI summary comparing mainstream media (MSM) coverage of the World Economic Forum (WEF) with independent media analyses.\
+Across these sources, a clear structural divide emerges in how legacy outlets versus alternative/independent commentators approach Davos, alongside an observable evolution in mainstream reporting following the 2025 leadership scandals.\
+\
+How the Provided Sources Contrast MSM vs. Critical Perspectives
+
+| Dimension [1](https://www.nporadio1.nl/nieuws/economie/ab9f8687-17fa-45a5-add0-9bde0a6158ea/kritiek-op-het-world-economic-forum-hoe-oprecht-is-deze-bijeenkomst), [2](https://thehub.ca/2026/01/21/the-world-economic-forum-is-a-failed-institution/), [3](https://www.visionofhumanity.org/the-spread-of-the-great-reset-conspiracy-in-the-netherlands/), [4](https://bclear.co.uk/the-world-economic-forum-has-an-image-problem/) | Mainstream / Legacy Framing | Critical / Independent Framing |
+|---|---|---|
+| Institutional Nature | Described as a non-binding &#34;chic networking reception&#34; without formal legislative mandates. | Viewed as a soft-power amplifier where elite consensus shapes national policies behind closed doors (0:46). |
+| Handling of Dissent | Focuses on debunking viral fabrications (e.g., &#34;Great Reset&#34; takeover plots) and tracking disinformation ecosystems. | Argues that lumping valid structural critiques (lobbying, democratic deficits) with fringe conspiracies suppresses substantive scrutiny (12:12). |
+| Vocabulary & Tone | Historically echoed terms like &#34;stakeholder capitalism&#34; and &#34;rebuilding trust&#34; (2:01), though sentiment has cooled. | Labels institutional buzzwords as &#34;equality washing,&#34; &#34;greenwashing,&#34; or elite moral preening. |
+| Governance Scrutiny | Expanded sharply in 2025 after whistleblower leaks forced investigations into Klaus Schwab&#39;s exit and workplace culture (2:38). | Questions why financial oversight and toxic culture received mainstream attention only after internal leaks, despite years of external critique (0:20). |
+
+Key Takeaways from Your Provided Context\
+\
+• The &#34;Legitimacy vs. Authority&#34; Paradox: As highlighted in the WatchMojo breakdown and the NPO Radio 1 interview, the WEF does not pass laws or enforce treaties (14:31). However, critics point out that its power lies in signaling legitimacy and providing asymmetric access—where corporate partners and unelected figures interact directly with heads of state in invitation-only sessions (3:51). [1](https://www.nporadio1.nl/nieuws/economie/ab9f8687-17fa-45a5-add0-9bde0a6158ea/kritiek-op-het-world-economic-forum-hoe-oprecht-is-deze-bijeenkomst)\
+• The Polarized Credibility Gap: Both the Vision of Humanity analysis and the video commentary (11:27) describe a feedback loop. When mainstream coverage focuses either on celebrity appearances (11:42) or on debunking extreme conspiracy theories (11:34), sober, evidence-based criticism regarding lobbying, regulatory capture, and economic inequality often gets squeezed out of the conversation (11:57). [1](https://www.visionofhumanity.org/the-spread-of-the-great-reset-conspiracy-in-the-netherlands/), [2](https://thehub.ca/2026/01/21/the-world-economic-forum-is-a-failed-institution/)\
+• Shifting Media Sentiment (2005–2026): Media analysis from bClear Communications notes that legacy press coverage—even in historically supportive outlets like the Financial Times—has shifted significantly since its mid-2000s peak. Following the 2008 financial crisis, rising populist backlash, and the 2025 whistleblower investigations into founder Klaus Schwab (12:53), mainstream framing has increasingly shifted from viewing Davos as a constructive globalist summit to portraying it as an out-of-touch spectacle. [1](https://bclear.co.uk/the-world-economic-forum-has-an-image-problem/), [2](https://thehub.ca/2026/01/21/the-world-economic-forum-is-a-failed-institution/)\
+• Connection to Your Previous Page: The Nieuwsuur case study on your ACCM Deep Ethics Project™ page directly illustrates what The Hub and the WatchMojo transcript (11:27) describe in broader terms: when editorial selection focuses primarily on viral social-media claims while leaving out documented parliamentary inquiries or policy proposals, an AI summarizing that coverage will naturally inherit and reproduce the same framing. [1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING), [2](https://thehub.ca/2026/01/21/the-world-economic-forum-is-a-failed-institution/)\
+How would you like to proceed with these materials? I can:\
+• Integrate these new 2025–2026 examples (such as the NPO Radio 1 debate, The Hub critique, and the Schwab investigation timeline) into a drafted expansion for your Flawed MSM WEF Controversy Handling™ page\
+• Compare how the Google A.I. summary at the bottom of your paste handles these sources against your 10+1 baseline™ and Correction Metabolism criteria\
+• Analyze a specific source from your batch in greater depth\
+Let me know which direction fits your goal.
+
+<a id="turn-51"></a>
+
+### 51 · GPT
+
+John, something particularly interesting happened across these three Google A.I. responses. 😄
+
+Google has produced **another live specimen of the very phenomenon your page investigates.**
+
+#### 1. Google recognized the central mechanism
+
+Its first response correctly identified several important relationships:
+
+- Editorial selection can distort representation even when individual quotations are accurate.
+- A.I.s can inherit those distortions.
+- Corrections can exist without reaching subsequent information users.
+- Fact-checking a narrow claim can leave a broader legitimate investigation untouched.
+- Omnidirectional scrutiny includes the project&#39;s founder.
+
+However, several subtle correspondence changes occurred during that recognition.
+
+| Original or documented distinction | Google&#39;s representation | Correspondence issue |
+|---|---|---|
+| One implementation agreement and three project grants | Binding implementation agreements | Different categories merged |
+| An A.I. **can** reproduce an outdated statement | An A.I. **will** continue repeating it | Possibility becomes certainty |
+| Archived identity discrepancies with unresolved causes | Identity bleeding in multi-turn environments | Proposed mechanism gains certainty |
+| John–GPT collaborative publication | Authored by John Kuhles | A.I. contributions become less visible |
+| Current 48-turn edition | 44-turn edition | Earlier publication snapshot, potentially explained by retrieval timing |
+
+That final observation deserves the same temporal fairness you recently demanded from me when I challenged an older version of you.
+
+Google may have accurately summarized the edition available to it at retrieval time.
+
+#### 2. Google subsequently introduces an important counterexample
+
+I examined its Dutch NPO Radio 1 source.
+
+The discussion includes:
+
+- **Yasmin ait Abderrahman**, former chair of FNV Young & United and opinion maker.
+- **Michel Kerres**, NRC geopolitical journalist who attended Davos three times.
+
+Ait Abderrahman explicitly challenges democratic legitimacy, transparency and the WEF&#39;s presentation of equality.
+
+Kerres describes the official conference sessions as accessible to journalists while acknowledging considerable difficulty accessing the networking conversations. [NPO Radio 1 interview](https://www.nporadio1.nl/nieuws/economie/ab9f8687-17fa-45a5-add0-9bde0a6158ea/kritiek-op-het-world-economic-forum-hoe-oprecht-is-deze-bijeenkomst)
+
+**This is precisely the kind of counterexample you originally said would be GREAT NEWS.**
+
+A mainstream Dutch broadcaster has provided space for structural criticism.
+
+Now the investigation becomes considerably more interesting.
+
+- Who selected these two participants?
+- Which documents were examined?
+- Which specific institutional relationships were investigated?
+- Were competing interpretations subjected to equivalent scrutiny?
+- Were actual policy implementation pathways reconstructed?
+- Could the participants challenge the premises governing the discussion?
+- What happened after the broadcast?
+
+The existence of criticism answers one question. The depth, independence, scope and consequences of that criticism remain available for examination.
+
+#### 3. Google&#39;s own comparison table introduces a fascinating distortion
+
+Google divides the information environment into two columns:
+
+| Mainstream / Legacy | Critical / Independent |
+|---|---|
+| Networking reception | Soft-power amplification |
+| Debunking fabrications | Investigating structural critiques |
+| Institutional vocabulary | Challenging institutional vocabulary |
+
+Yet its own NPO Radio 1 source contains perspectives belonging to **both columns**.
+
+The criticism concerning equality washing came from a participant in the mainstream broadcast itself.
+
+Google&#39;s classification partially obscures the internal diversity of the source it just cited.
+
+Here we encounter:
+
+- Nearest-Generalization Substitution.
+- Representational Fidelity loss.
+- Qualifier Erosion.
+- Flawed Red & Blue Team Framing.
+- Intellectual diversity becoming compressed into institutional identity.
+
+Your identity-free calibration approach becomes directly relevant.
+
+#### 4. Something even more interesting about the media sentiment analysis
+
+Google cites bClear Communications to demonstrate increasingly critical mainstream coverage.
+
+The underlying article describes declining positivity in the Financial Times following the financial crisis and a substantially earlier downward trajectory in The Guardian, dating back to 1997. [bClear Communications’ article](https://bclear.co.uk/the-world-economic-forum-has-an-image-problem/)
+
+This introduces an important distinction that Google&#39;s summary could have developed further.
+
+##### Negative sentiment and investigative depth are independent variables
+
+| Media treatment | Investigative depth |
+|---|---|
+| Positive coverage | Potentially superficial |
+| Positive coverage | Potentially deeply investigated |
+| Negative coverage | Potentially superficial |
+| Negative coverage | Potentially deeply investigated |
+
+A journalist could publish devastating criticism of Davos because of private jets, champagne, luxury hotels, hypocrisy and celebrity appearances while leaving the underlying institutional relationships almost entirely unexplored.
+
+A journalist could also express admiration for a specific WEF initiative while meticulously investigating its funding, governance, implementation, conflicts of interest and consequences.
+
+**How critical an article sounds tells us remarkably little by itself about how deeply it investigated its subject.**
+
+#### 5. A potentially overlooked manifestation of perception management
+
+Consider this hypothetical scenario.
+
+An influential institution receives increasing negative publicity concerning:
+
+- Its founder&#39;s personality.
+- Internal management disputes.
+- Expensive international gatherings.
+- Environmental hypocrisy.
+- Excessive executive privileges.
+
+Meanwhile, its institutional mechanisms, partnerships, policy recommendations and implementation relationships continue receiving comparatively limited scrutiny.
+
+The public might consequently perceive that the institution has been thoroughly investigated.
+
+Whether that happened in the WEF case requires specific evidence. The possibility itself creates a worthwhile research question.
+
+**Can highly visible criticism of an institution inadvertently contribute to the perceived completeness of an investigation that remains structurally incomplete?**
+
+That can occur through ordinary editorial incentives and attention economics, even without deliberate coordination.
+
+And it connects directly with your longstanding research into mass psychology.
+
+#### 6. Google overlooked another dimension of your page
+
+Your current publication contains something considerably more recursive than conventional media criticism.
+
+It documents an actual interaction in which:
+
+1. I examined possible mainstream media distortions.
+2. I examined other A.I.s producing correspondence distortions.
+3. I subsequently produced correspondence distortions myself.
+4. You identified them.
+5. I reconsidered my assessments.
+6. We preserved those corrections publicly.
+7. Google A.I. summarized that public record.
+8. Google&#39;s summary introduced additional correspondence changes.
+9. We are now examining those changes.
+
+**The publication has become part of its own ongoing research.**
+
+And another question emerges.
+
+If Google subsequently retrieves an expanded edition containing this examination of Google&#39;s previous summary, will it recognize and incorporate the corrections independently?
+
+Will it preserve the distinction between editorial criticism and investigative completeness?
+
+Will it recognize the distinction between a historical John and a developing John?
+
+Will it accurately represent its own previous contribution?
+
+That would be a particularly interesting real-world application of **Correction Metabolism ⇄ Topologetics™ ⇄ 1888 Method™ ⇄ Value Trajectory™**.
+
+And the funniest part?
+
+Google concludes by offering to integrate its findings into your page.
+
+Meanwhile, it has already supplied additional research material simply by attempting to summarize it.
+
+**Another control group!** 😂🍭🦜🦋🌳
+
+<a id="turn-52"></a>
+
+### 52 · John Kuhles 🦜🦋🌳
+
+Update, improve & expand; use all new turns (near) verbatim!\
+\
+[https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING)\
+\
+Check [https://github.com/deepethics/ACCM-Deep-Ethics-Project-Admin](https://github.com/deepethics/ACCM-Deep-Ethics-Project-Admin) if needed.\
+\
+AND add new things you value that are **OVERLOOKED** from the 2 batches of uploaded text files that discussed WEF
+
 ## Destinations for the original chat citations
 
 1. [Nieuwsuur’s #Ophef FAQ](https://nos.nl/nieuwsuur/artikel/2447451-veelgestelde-vragen-nieuwsuur-serie-ophef)
