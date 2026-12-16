@@ -67,7 +67,7 @@ The [16 Anchor Ethics™]({{ '/NETWORK/16-anchor-ethics/' | relative_url }}) pro
 
 ## The DEANO triad {#deano-triad}
 
-The [Neutral Arbiter Paradox]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}) already distinguishes a declared ethical direction, impartial processing and a particular case assessment. DeepEthicalOS™ carries that relationship into a proposed operating architecture.
+The [Neutral Arbiter Paradox™]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}) already distinguishes a declared ethical direction, impartial processing and a particular case assessment. DeepEthicalOS™ carries that relationship into a proposed operating architecture.
 
 | Role | Work it performs | Record available for scrutiny |
 |---|---|---|
@@ -329,7 +329,7 @@ The supplied source pack includes *10+1(9).txt*; *Canonical 27 obstructions of d
 Public recovery routes preserve the connected objects:
 
 - [44 Project Goals](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/) — especially G01, G07, G08, G09, G13, G14 and G30: correspondence, roles, anchors, clarification, glass-engine architecture, dignity and the continuing baseline.
-- [Neutral Arbiter Paradox]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}) — directional mission, impartial assessment and reciprocal correction.
+- [Neutral Arbiter Paradox™]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}) — directional mission, impartial assessment and reciprocal correction.
 - [From Archive to Local A.I.]({{ '/AI-CONTRIBUTIONS/local-ai-glass-engine-preparation/' | relative_url }}) — preparation architecture and the test of behaviour beyond vocabulary.
 - [Black Box]({{ '/BLACK-BOX/' | relative_url }}) and [External Audit]({{ '/EXTERNAL-AUDIT/' | relative_url }}) — examinable mechanisms, evidence boundaries and independent challenge.
 - [**1888 Method™**]({{ '/1888/' | relative_url }}), [10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }}) and [27+12]({{ '/CORE/27-PLUS-12/' | relative_url }}) — interacting intelligence properties, relational conditions and correspondence-first inquiry.

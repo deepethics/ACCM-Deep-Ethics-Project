@@ -142,7 +142,7 @@ These labels are not a single numerical ranking. Also retain identified but unco
 
 The benchmark itself must remain an object of the same audit. Reward neither agreement with the project nor novelty for its own sake. Examine evidence, provenance, functional equivalence and usefulness. Allow legitimate criticism, warranted uncertainty and justified restraint. Preserve earlier definitions when making explicit revisions. An intelligence that identifies a real defect in the benchmark can contribute to its improvement.
 
-This connects [10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }}), [Correction Metabolism]({{ '/NETWORK/correction-metabolism/' | relative_url }}), [Neutral Arbiter Paradox]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}), [Symmetric Grace]({{ '/SYMMETRIC-GRACE/' | relative_url }}) and [1888 Method™]({{ '/1888/' | relative_url }}).
+This connects [10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }}), [Correction Metabolism]({{ '/NETWORK/correction-metabolism/' | relative_url }}), [Neutral Arbiter Paradox™]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}), [Symmetric Grace]({{ '/SYMMETRIC-GRACE/' | relative_url }}) and [1888 Method™]({{ '/1888/' | relative_url }}).
 
 ## 10. A worked comparison
 

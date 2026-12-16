@@ -638,7 +638,7 @@ Three operations have different jobs:
 | **Accept a premise or finding** | Use a claim on the strength of its warrant, at an identified scope. | Counterevidence, alternative explanations and conditions of revision. |
 | **Authorize consequential use** | Allow a specified action within an actual mandate. | Affected parties, consent, competing risks, responsibility and remedies. |
 
-Coherence makes collective work possible; correspondence examines how faithfully that workable structure represents its object. Corrigibility allows the premises, classifications and their uses to change. The [Neutral Arbiter Paradox]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}) already keeps declared direction, impartial processing and case conclusions distinguishable. No view outside all framing is required.
+Coherence makes collective work possible; correspondence examines how faithfully that workable structure represents its object. Corrigibility allows the premises, classifications and their uses to change. The [Neutral Arbiter Paradox™]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}) already keeps declared direction, impartial processing and case conclusions distinguishable. No view outside all framing is required.
 
 ### Who receives permission to develop an argument? {#ammon-asymmetric-premises}
 

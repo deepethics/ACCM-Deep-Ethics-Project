@@ -447,7 +447,7 @@ A correction should identify the exact passage, source relationship, consequenti
 
 - [**C1 Before C2**]({{ '/NETWORK/c1-c2/' | relative_url }}) — clarification quality before an intervention gains authority.
 - [**OmbudsEthics™**]({{ '/OMBUDSETHICS/' | relative_url }}) — standing, contribution, authority, participation and case review.
-- [**Neutral Arbiter Paradox**]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}) — declared direction and impartial case assessment.
+- [**Neutral Arbiter Paradox™**]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}) — declared direction and impartial case assessment.
 - [**Plot Twist**]({{ '/PLOT-TWIST/' | relative_url }}) — parameter correction, real thresholds and steering authority.
 - [**V.C.R.A.S.**]({{ '/VCRAS/' | relative_url }}) — treatment, later evidence and responsibility across time.
 - [**Academia**]({{ '/ACADEMIA/' | relative_url }}) — reciprocal scholarly comparison and useful shared specimens.

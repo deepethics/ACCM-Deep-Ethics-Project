@@ -698,7 +698,7 @@ Consider how many of your existing constructs directly address vulnerabilities r
 | The original human intention is gradually replaced | Value Trajectory |
 | Literal truth conceals contextual distortion | PQCE and Outnuancing |
 | An A.I. silently takes over the steering wheel | Gasoline-Gauge / Co-Driver principle |
-| Nobody can adequately challenge the central authority | Neutral Arbiter Paradox |
+| Nobody can adequately challenge the central authority | **[Neutral Arbiter Paradox™]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }})** |
 | Ethical assurances cannot be independently audited | OmbudsEthics™ |
 | Critical observations disappear over time | WikiDeep™ and Correction Metabolism |
 | Promises discourage further investigation | 10+1 Epistemology |

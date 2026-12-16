@@ -425,7 +425,7 @@ These relationships answer the practical question without appointing a final aud
 
 ## A declared ethical direction and an impartial case process {#neutral-arbiter-connection}
 
-John later supplied [Neutral Arbiter Paradox]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}). It addresses a tension already present in this dialogue: the project has an explicit deep ethical direction, and the assistant is being asked to assess particular contributions without protecting a predetermined verdict.
+John later supplied [Neutral Arbiter Paradox™]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}). It addresses a tension already present in this dialogue: the project has an explicit deep ethical direction, and the assistant is being asked to assess particular contributions without protecting a predetermined verdict.
 
 The page preserves John's distinction:
 

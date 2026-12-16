@@ -142,7 +142,7 @@ permalink: /ATTRIBUTES-TAXONOMY/
 <dt>Question to ask</dt><dd>Who can act, who can challenge the grounds, and where can a valid objection reach the decision?</dd>
 <dt>What to look for</dt><dd>An identifiable mandate, proportionate scrutiny or an available route to appeal and remedy.</dd>
 </dl>
-<p class="examples"><a href="#page-021">Due Process for Ethics</a> · <a href="#page-026">OmbudsEthics™</a> · <a href="#page-029">Neutral Arbiter Paradox</a> · <a href="#page-076">Unownable</a> · <a href="#page-113">Asymmetric Grace</a></p>
+<p class="examples"><a href="#page-021">Due Process for Ethics</a> · <a href="#page-026">OmbudsEthics™</a> · <a href="#page-029">Neutral Arbiter Paradox™</a> · <a href="#page-076">Unownable</a> · <a href="#page-113">Asymmetric Grace</a></p>
 <a class="attribute-view" data-filter="scrutiny" href="#profiles">View 31 related pages</a>
 </article><article class="attribute" id="attribute-agency">
 <h3>Agency and non-imposition</h3>
@@ -392,7 +392,7 @@ permalink: /ATTRIBUTES-TAXONOMY/
 <h3>Neutral Arbiter Paradox</h3>
 <p class="tagline"><a class="lead-tag" href="#attribute-scrutiny" aria-label="Lead attribute Reciprocal scrutiny">Reciprocal scrutiny</a> <span class="secondary-tags"><a href="#attribute-frame">Clarification and frame audit</a> · <a href="#attribute-agency">Agency and non-imposition</a></span></p>
 <p class="profile-note">Makes the arbiter’s commitments visible and keeps the Advocate–Arbiter relationship answerable in either direction.</p>
-<a class="source" href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX/" aria-label="Source page for Neutral Arbiter Paradox">Read Neutral Arbiter Paradox</a>
+<a class="source" href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX/" aria-label="Source page for Neutral Arbiter Paradox™">Read Neutral Arbiter Paradox™</a>
 <details><summary>Read the underlying paragraph</summary><div class="evidence"><p>Neutral Arbiter Paradox addresses the tension that a neutral arbiter requires a directional commitment to preserve dignity, expose assumptions, and enable correction, while neutrality requires examinable processes that do not erase those commitments. It resolves the tension through a reciprocal Advocate–Arbiter relationship in which each depends on the other and neither acquires permanent authority. Mission remains openly directional; processing remains impartial and challengeable. The 16 Anchor Ethics™, Unownable, and the 10+1 keep the assessments renewable and the authority separate from the findings.</p></div></details>
 </article><article class="profile" id="page-030" data-tags="uncertainty testing scrutiny" data-lead="uncertainty">
 <h3>Validation Paradox</h3>

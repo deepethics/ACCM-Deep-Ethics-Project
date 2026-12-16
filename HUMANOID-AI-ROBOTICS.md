@@ -198,7 +198,7 @@ The main AI should be free to learn, while parallel Deep Ethical agentics quietl
 
 </div>
 
-Connect to [Neutral Arbiter Paradox](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX/), [Unownable](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE/), [DeepEthicalOS™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEPETHICALOS/) and [Meta Processing](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/meta-processing/). The observer is also open to audit. No agent is automatically infallible because it is assigned the word “ethics.”
+Connect to [Neutral Arbiter Paradox™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX/), [Unownable](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE/), [DeepEthicalOS™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEPETHICALOS/) and [Meta Processing](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/meta-processing/). The observer is also open to audit. No agent is automatically infallible because it is assigned the word “ethics.”
 
 ### Give the auditor a day in the garden
 

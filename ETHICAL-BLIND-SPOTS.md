@@ -93,7 +93,7 @@ For a speaker-based exclusion, preserve the appearance and the relevant statemen
 
 The research on NATO, the EU Act and WEF guidance must follow specific publications, consultations, drafting histories, agreements and implementation decisions. The proposed joined chain remains open where those documents have yet to be connected. This permits investigation to continue with a usable current map.
 
-**Selection and conduct have different records.** One record explains why a source is outside the project's baseline. Another documents what the source proclaimed, did, omitted, imposed or changed after challenge. Corrections can update either record and every dependent passage. The [Neutral Arbiter Paradox]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}) explains how a declared mission and impartial examination of a particular case can work together.
+**Selection and conduct have different records.** One record explains why a source is outside the project's baseline. Another documents what the source proclaimed, did, omitted, imposed or changed after challenge. Corrections can update either record and every dependent passage. The [Neutral Arbiter Paradox™]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}) explains how a declared mission and impartial examination of a particular case can work together.
 
 ## From an ethical declaration to the power it acquires {#declaration-to-authority}
 

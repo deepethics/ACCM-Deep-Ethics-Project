@@ -116,7 +116,7 @@ Artificial intelligence (A.I.) increasingly participates in this loop through se
 - [Believism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BELIEVISM/) distinguishes ways of knowing and the audits appropriate to them.
 - [School Systems](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SCHOOL-SYSTEMS/) connects early field conditions to inquiry, evidence access and assessment.
 - [Flagging System](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/) and the [27+12](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/) examine classification and distortion.
-- [Neutral Arbiter Paradox](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX/), [OmbudsEthics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/OMBUDSETHICS/) and [Due Process for Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS/) examine contestability and the jurisdiction of an evaluator.
+- [Neutral Arbiter Paradox™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX/), [OmbudsEthics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/OMBUDSETHICS/) and [Due Process for Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS/) examine contestability and the jurisdiction of an evaluator.
 
 The recursive question: can people challenge the premises governing the very process through which their preferences are collected and represented?
 
@@ -343,7 +343,7 @@ John identifies anti-capture as an original design concern, rather than a newly 
 |---|---|
 | Voluntary ethics becomes mandatory compliance | [**16 Anchor Ethics™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/) and non-imposition |
 | Ethical standards are selectively enforced | [Asymmetric Grace and reciprocal scrutiny](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/asymmetric-grace/) |
-| Exclusive authority over interpretation | [Neutral Arbiter Paradox](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX/) |
+| Exclusive authority over interpretation | [Neutral Arbiter Paradox™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX/) |
 | Terminology survives while purpose changes | [Value Trajectory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/) |
 | Benevolent mission diverges from conduct | [Six Intent Liability Mechanics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics) |
 | Original concepts are rewritten | [Topologetics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/) and [CMCA™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CMCA/) |

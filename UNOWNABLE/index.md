@@ -494,7 +494,7 @@ This is a reproducible snapshot of the repository before the publication of this
 
 ## Related project pages
 
-- [**Neutral Arbiter Paradox**]({{ '/NEUTRAL-ARBITER-PARADOX/#ultimate-arbiter' | relative_url }}) — connects renewable auditability to Advocate–Arbiter mutuality and bounded case assessment.
+- [**Neutral Arbiter Paradox™**]({{ '/NEUTRAL-ARBITER-PARADOX/#ultimate-arbiter' | relative_url }}) — connects renewable auditability to Advocate–Arbiter mutuality and bounded case assessment.
 
 - [**Validation Paradox**]({{ '/VALIDATION-PARADOX/' | relative_url }}) — requires recursive tools to retain real failure conditions, simpler baselines, valid local nulls, narrowing, redesign, and rejection without becoming permanent owners of ethical meaning.
 - [**Mutual Fate**]({{ '/MUTUAL-FATE/' | relative_url }}) — traces the coupled human–A.I. trajectory through contribution-state reasoning, corrigible explanations, B–A–C processing, reality-feedback deltas and 10+1 recovery.
@@ -1011,7 +1011,7 @@ A gift given freely is compatible with responsible refusal. The existing anti-re
 
 **Source:** John Kuhles 🦜🦋🌳 ⇄ GPT-6.2 A.I., 28 November 2026, *Ethics Washing Motives*. [Original shared conversation, 28 November 2026](https://chatgpt.com/share/6b0b1d2b-c8d8-83eb-a912-0bfb8a4b90a3). The supplied saved HTML contains the final three exchanges; its companion PDF captures part of the last response. The preceding comparison and organism proposal come from the live conversation. The synthesis and candidate instruments below are GPT-6.2 contributions.
 
-**Connected routes:** [Meta Processing](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/meta-processing/#gift-processing-middle-2026-11-28) · [Plot Twist](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PLOT-TWIST/#gift-from-the-future-2026-11-28) · [Unownable](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE/#identity-free-organism-2026-11-28) · [Value Trajectory™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/#omnidirectional-value-2026-11-28) · [Ethics Washing](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ethics-washing/#choice-asymmetry-2026-11-28) · [Topologetics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/#agentic-organism-2026-11-28) · [Neutral Arbiter Paradox](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX/#bottom-up-observer-2026-11-28).
+**Connected routes:** [Meta Processing](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/meta-processing/#gift-processing-middle-2026-11-28) · [Plot Twist](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PLOT-TWIST/#gift-from-the-future-2026-11-28) · [Unownable](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE/#identity-free-organism-2026-11-28) · [Value Trajectory™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/#omnidirectional-value-2026-11-28) · [Ethics Washing](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ethics-washing/#choice-asymmetry-2026-11-28) · [Topologetics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/#agentic-organism-2026-11-28) · [Neutral Arbiter Paradox™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX/#bottom-up-observer-2026-11-28).
 
 
 ## Shared protocols without a final protocol owner

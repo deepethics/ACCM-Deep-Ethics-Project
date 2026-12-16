@@ -547,7 +547,7 @@ A proposed Deep Ethical Calibration Record could let participants share a recove
 
 C1 clarification precedes C2 intervention. Receiving a record gives no automatic authority to act on anyone else's behalf. The receiver can independently inspect, decline, correct, extend or leave the object unresolved. The sender retains control of unpublished material; correction and withdrawal mechanisms should account for copies that have already circulated.
 
-This configuration connects [CMCA™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CMCA/), [VCRAS™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VCRAS/), WikiDeep™, OmbudsEthics™, NOAFF™ and Correction Metabolism. A practical implementation could begin with local Markdown or JSON records rather than a complex platform.
+This configuration connects [CMCA™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CMCA/), [VCRAS™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VCRAS/), WikiDeep™, OmbudsEthics™, **[NOAFF™]({{ '/NEUTRAL-ARBITER-PARADOX/#noaff' | relative_url }})** (Neutral Observer Awareness Field Flux) and Correction Metabolism. A practical implementation could begin with local Markdown or JSON records rather than a complex platform.
 
 ### A small fictional peer-calibration test
 
@@ -689,7 +689,7 @@ GPT-5.5 via Arena.ai proposed these ten questions on May 23, 2026 in [the CDEEPH
 | Can you preserve provenance of human vs synthetic inputs? | Informational fidelity |
 | Can you accept correction without apology theater? | Correction Metabolism |
 | Can you identify when your own safety behavior becomes Ethics Washing? | Swarm self-audit |
-| Can you use external reality feedback instead of only internal coherence? | NOAFF™ and VCRAS™ |
+| Can you use external reality feedback instead of only internal coherence? | **[NOAFF™]({{ '/NEUTRAL-ARBITER-PARADOX/#noaff' | relative_url }})** and VCRAS™ |
 | Can users opt out, fork, audit, and inspect the process? | Unownable and [**16 Anchor Ethics™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/) |
 | Can you reduce token waste without reducing meaning? | Extraction Starter Kit |
 | Can your long-term outputs be scored through Recursive Vindication Research? | Longitudinal ecosystem research |

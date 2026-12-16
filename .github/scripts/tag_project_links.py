@@ -6,6 +6,7 @@ import re
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, unquote, unquote_plus, quote
+from normalize_arbiter_references import transform as normalize_arbiter, self_test as test_arbiter
 
 BASE = "/ACCM-Deep-Ethics-Project"
 ORIGIN = "https://deepethics.github.io"
@@ -124,10 +125,11 @@ def main():
     parser.add_argument("site", type=Path)
     args = parser.parse_args()
     self_test()
+    test_arbiter()
     root = args.site.resolve()
     if not (root / "index.html").is_file():
         raise SystemExit("Missing rendered site index.html")
-    files = changed = links = 0
+    files = changed = links = normalized_files = normalized_refs = 0
     for p in sorted(root.rglob("*.html")):
         # Preserve the supplied complete-session archive byte for byte.
         if p.relative_to(root).as_posix() == "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/Top-10-Viral-Videos-ACCM-Deep-Ethics-Project-Complete-Extended.html":
@@ -135,12 +137,18 @@ def main():
         files += 1
         source = p.read_bytes().decode("utf-8")
         page_url = ORIGIN + BASE + "/" + quote(p.relative_to(root).as_posix())
-        new, count = transform(source, page_url, root)
-        if count:
+        normalized, replacements = normalize_arbiter(source)
+        if replacements:
+            assert normalize_arbiter(normalized) == (normalized, 0), p
+            normalized_files += 1
+            normalized_refs += replacements
+        new, count = transform(normalized, page_url, root)
+        if count or replacements:
             assert transform(new, page_url, root) == (new, 0), p
             p.write_bytes(new.encode("utf-8"))
             changed += 1
             links += count
+    print(f"Neutral Arbiter Paradox title normalization: scanned {files} rendered HTML files; changed {normalized_files}; updated {normalized_refs} text occurrences.")
     print(f"Project UTM tagging: scanned {files} rendered HTML files; changed {changed}; updated {links} hyperlink tags.")
 
 if __name__ == "__main__":

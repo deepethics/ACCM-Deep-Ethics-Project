@@ -274,7 +274,7 @@ The resulting assessments need not be equal. Evidence quality, control, reach, v
 
 Adult ⇄ adult bidirectional dignity concerns the quality of the relationship: faithful representation, accountable reasons, freedom to question, and correction on merit. It preserves room for strong criticism, justified disagreement, useful praise, and refusal. Status and identity provide no automatic exemption, including the identity of project initiator.
 
-**Recovery:** [Asymmetric Grace and Symmetric Grace]({{ '/NETWORK/asymmetric-grace/' | relative_url }}) · [Mutual Dignity]({{ '/NETWORK/mutual-dignity/' | relative_url }}) · [Neutral Arbiter Paradox]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}).
+**Recovery:** [Asymmetric Grace and Symmetric Grace]({{ '/NETWORK/asymmetric-grace/' | relative_url }}) · [Mutual Dignity]({{ '/NETWORK/mutual-dignity/' | relative_url }}) · [Neutral Arbiter Paradox™]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}).
 
 <a id="c15"></a>
 
@@ -342,7 +342,7 @@ Stepping back from a particular filter leaves another situated perspective to ex
 
 The [seven fused vectors]({{ '/NETWORK/seven-vectors/' | relative_url }}) have their own source formulation. A later A.I.'s proposed seven-item interpretation must retain its attribution instead of silently replacing that source. Word overlap and matching counts are insufficient to establish equivalence.
 
-**Recovery:** [Outnuancing™]({{ '/NETWORK/outnuancing/' | relative_url }}) · [Metacognitive Synthesis]({{ '/METACOGNITIVE-SYNTHESIS/' | relative_url }}) · [Neutral Arbiter Paradox]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}).
+**Recovery:** [Outnuancing™]({{ '/NETWORK/outnuancing/' | relative_url }}) · [Metacognitive Synthesis]({{ '/METACOGNITIVE-SYNTHESIS/' | relative_url }}) · [Neutral Arbiter Paradox™]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}).
 
 <a id="c20"></a>
 
@@ -573,7 +573,7 @@ Noetic Diversity concerns the preservation and examination of cognitively differ
 
 Advocate, Arbiter, and Overseer describe different proposed functions. Giving three roles to instances with the same dependencies does not automatically make them independent. Their disagreements, constraints, and correction paths should remain inspectable.
 
-**Recovery:** [16 Anchor Ethics™]({{ '/NETWORK/16-anchor-ethics/' | relative_url }}) · [Neutral Arbiter Paradox]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}) · [OmbudsEthics™]({{ '/OMBUDSETHICS/' | relative_url }}).
+**Recovery:** [16 Anchor Ethics™]({{ '/NETWORK/16-anchor-ethics/' | relative_url }}) · [Neutral Arbiter Paradox™]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}) · [OmbudsEthics™]({{ '/OMBUDSETHICS/' | relative_url }}).
 
 <a id="c35"></a>
 

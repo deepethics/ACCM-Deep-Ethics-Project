@@ -240,7 +240,7 @@ John's [**who audits the auditor**]({{ '/TCC/context/context-17.html' | relative
 
 A distributed network of locally controlled intelligences could provide parallel assessments and comparison routes. Independence matters at several levels: information sources, governance, control of the tool, attribution of insights, and the ability of participants to refuse an intervention. Merely multiplying the number of evaluators does not ensure independent scrutiny.
 
-The [Neutral Arbiter Paradox]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}), [OmbudsEthics™]({{ '/OMBUDSETHICS/' | relative_url }}) and [16 Anchor Ethics™]({{ '/NETWORK/16-anchor-ethics/' | relative_url }}) provide research and governance routes for these questions. An auditor's outputs, selection criteria and correction history should themselves remain available for examination.
+The [Neutral Arbiter Paradox™]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}), [OmbudsEthics™]({{ '/OMBUDSETHICS/' | relative_url }}) and [16 Anchor Ethics™]({{ '/NETWORK/16-anchor-ethics/' | relative_url }}) provide research and governance routes for these questions. An auditor's outputs, selection criteria and correction history should themselves remain available for examination.
 
 ## 10. Continual improvement: what is being harnessed?
 

@@ -138,7 +138,7 @@ Consider a hypothetical A.I. summarizing a public controversy. It sees an unfami
 3. The 27 correspondence obstructions help identify an omitted qualifier, substituted claim or unjustified frame. The 12-stage inquiry protocol helps reconstruct and evaluate the actual object.
 4. The **[16 Anchor Ethics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/)** supply a proposed parallel ethical examination, including consent, dignity, consequences and responsibility.
 5. The [six Intent Liability Mechanics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics) ask how instructions, incentives, mission/output patterns, risk management, reasoning assumptions and choices shaped the result.
-6. [OmbudsEthics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/OMBUDSETHICS/) and [Neutral Arbiter Paradox](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX/) make the judgment and its evaluator challengeable.
+6. [OmbudsEthics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/OMBUDSETHICS/) and [Neutral Arbiter Paradox™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX/) make the judgment and its evaluator challengeable.
 7. [Correction Metabolism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/correction-metabolism/) asks whether the repair survives the next comparable case, unfamiliar wording, or a later handoff.
 8. [Topologetics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/) and [the Decision Ledger](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DECISION-LEDGER/) preserve the relevant source, transformation, attribution and correction route for future inquiry.
 

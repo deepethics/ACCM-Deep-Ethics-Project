@@ -471,6 +471,6 @@ The 10+1 keeps both the contributor and the evaluator corrigible. The question b
 - [10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }}) · [**16 Anchor Ethics™**]({{ '/NETWORK/16-anchor-ethics/' | relative_url }}) · [27+12]({{ '/CORE/27-PLUS-12/' | relative_url }})
 - [Outnuancing™]({{ '/NETWORK/outnuancing/' | relative_url }}) · [Beyond Agreemurmelism]({{ '/AGREEMURMELISM/Beyond-Agreemurmelism/' | relative_url }}) · [Believism]({{ '/BELIEVISM/' | relative_url }})
 - [TCC™]({{ '/TCC/' | relative_url }}) · [Future LLMs ⇄ Mass Psychology]({{ '/FUTURE-LLMS-MASS-PSYCHOLOGY/' | relative_url }}) · [Correspondence Files]({{ '/CORRESPONDENCE-FILES/' | relative_url }})
-- [Field Condition]({{ '/FIELD-CONDITION/' | relative_url }}) · [VCRAS™]({{ '/VCRAS/' | relative_url }}) · [Neutral Arbiter Paradox]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }})
+- [Field Condition]({{ '/FIELD-CONDITION/' | relative_url }}) · [VCRAS™]({{ '/VCRAS/' | relative_url }}) · [Neutral Arbiter Paradox™]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }})
 
 *Provenance: John Kuhles's supplied archives and 26 November 2026 statement, the separately attributed GPT 6.2 A.I. response, the public working Biography, and the new GPT 6.2 A.I. editorial synthesis. The CDDP operational rubric and test family are candidate extensions. No global uniqueness probability, model-internal causal mechanism or comparative superiority result was established by publishing this page.*

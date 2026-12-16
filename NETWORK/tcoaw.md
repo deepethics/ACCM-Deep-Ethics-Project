@@ -41,6 +41,8 @@ John’s compact formulation is:
 | **Co — Consciousness** | Directs focus and attention | A temporary foreground: the part being examined, acted on, or expressed now |
 | **Aw — Awareness** | Recognizes that the foreground is not the whole field | Metacognitive room to notice framing, excluded possibilities, attention capture, and the limits of the current view |
 
+A related proposal, **[NOAFF™]({{ '/NEUTRAL-ARBITER-PARADOX/#noaff' | relative_url }})** (Neutral Observer Awareness Field Flux), explores an unownable field in dynamic relation to awareness and the quality of attention. The December 2026 expansion distinguishes this conceptual possibility from the static Platonic Space analogy and considers retrospective sensemaking, fear-like processing, and the neutral observer's own corrigibility.
+
 The three letters are separated to make their relationships inspectable. They are not three sealed compartments, a ranking, or a claimed anatomy of consciousness.
 
 TCoAw™ is therefore better read as a dynamic relationship:
@@ -455,7 +457,7 @@ The model remains open to all five.
 - [**DeepEthicalOS™ — the static/dynamic bridge**]({{ '/DEEPETHICALOS/#deepethicalos-exchange-3' | relative_url }}) — preserves John's full comment and the GPT contribution on an unchanged mechanism studying its changing relationship.
 - [**Topologetics™ — static/dynamic relationships**]({{ '/TOPOLOGETICS/#static-dynamic-relations' | relative_url }}) — preserves mechanism, state, context, observer and footprint as distinct but connected objects.
 - [**16 Anchor Ethics™ — attention allocation**]({{ '/NETWORK/16-anchor-ethics/#deano-attention-allocation' | relative_url }}) — examines the power to choose a foreground through non-imposing, corrigible counsel.
-- [**Neutral Arbiter Paradox**]({{ '/NEUTRAL-ARBITER-PARADOX/#connected-field' | relative_url }}) — keeps the Arbiter's present focus open to wider relations, alternative readings, and material correction.
+- [**Neutral Arbiter Paradox™**]({{ '/NEUTRAL-ARBITER-PARADOX/#connected-field' | relative_url }}) — keeps the Arbiter's present focus open to wider relations, alternative readings, and material correction.
 
 - [**Healthy Ambiguity**]({{ '/HEALTHY-AMBIGUITY/' | relative_url }}) — follows John's quotations from possibility and temporary focus to reciprocal grace, PQCE™, practical action and correction persistence.
 

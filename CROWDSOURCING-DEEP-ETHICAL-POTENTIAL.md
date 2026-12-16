@@ -1240,7 +1240,7 @@ These labels have been checked against the canonical inventory. Their applicatio
 *Reciprocal scrutiny: a proposed correction remains contestable against the original source.*
 
 
-The [**16 Anchor Ethics**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/) and [10+1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/) preserve reciprocal dignity, including when an intelligence makes an error. The Forgiveness Protocol leaves accountability and repair intact. The [Neutral Arbiter Paradox](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX/) applies to the correction mechanism itself.
+The [**16 Anchor Ethics**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/) and [10+1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/) preserve reciprocal dignity, including when an intelligence makes an error. The Forgiveness Protocol leaves accountability and repair intact. The [Neutral Arbiter Paradox™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX/) applies to the correction mechanism itself.
 
 ## 18. Candidate pilot package — separate synthetic test corpus {#candidate-pilot-package}
 

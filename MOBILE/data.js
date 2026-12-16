@@ -264,7 +264,7 @@ window.PROJECT_CATALOG = {
           "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/LAYERED-SOURCES/"
         },
         {
-          "title": "Neutral Arbiter Paradox",
+          "title": "Neutral Arbiter Paradox™",
           "url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX/"
         },
         {

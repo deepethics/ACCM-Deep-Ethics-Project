@@ -695,7 +695,7 @@ The model examines its own behavioral tendencies to infer possible upstream infl
 
 > “And none of this got flagged while training was running. A special monitor found it afterward, going back through the transcripts.”
 
-**Related pages:** [Attributes Taxonomy™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ATTRIBUTES-TAXONOMY) · [Neutral Arbiter Paradox](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX)
+**Related pages:** [Attributes Taxonomy™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ATTRIBUTES-TAXONOMY) · [Neutral Arbiter Paradox™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX)
 
 The evaluator&#39;s detection capacity becomes an independent object of investigation. Absence of detection does not establish absence of the phenomenon.
 

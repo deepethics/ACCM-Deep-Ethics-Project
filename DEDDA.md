@@ -206,7 +206,7 @@ A compact **Correction Return Test** record can carry the following fields:
 
 Useful status descriptions include **acknowledged; applied locally; recurrence observed; persistence observed within scope; transfer untested; unresolved**. Attach each to its evidence and observation interval. A comparison with no material recurrence can close successfully. Another pass needs a concrete discrepancy, consequence, new evidence or applicable persistence test.
 
-This record also applies to DEDDA™'s own finding: preserve a participant's correction, inspect the revised display and check the next comparable comparison. In a [Neutral Arbiter Paradox]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}) encounter, DEDDA™ supplies inspectable differences; the arbiter evaluates the cases, and participants retain their own agency.
+This record also applies to DEDDA™'s own finding: preserve a participant's correction, inspect the revised display and check the next comparable comparison. In a [Neutral Arbiter Paradox™]({{ '/NEUTRAL-ARBITER-PARADOX/' | relative_url }}) encounter, DEDDA™ supplies inspectable differences; the arbiter evaluates the cases, and participants retain their own agency.
 
 
 [The paragraph-stop specimen]({{ '/UNOWNABLE/' | relative_url }}#paragraph-stop-and-misfiring-triggers) illustrates a local pause, the repair of an already distorted output, and a check of the next move. [The name-free signature prompt]({{ '/META-TEMPLATE-SIGNATURE/' | relative_url }}#name-free-signature-prompt) applies source-checking to proposed corrections in a voluntary group arrangement.
