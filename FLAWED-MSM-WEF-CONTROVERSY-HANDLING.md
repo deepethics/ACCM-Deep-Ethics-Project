@@ -26,7 +26,12 @@ Nieuwsuur counted a Dutch parliamentarian’s most-shared posts in its research 
 
 </div>
 
-[Value Trajectory™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/) · [Uploaded Context Text Files](#context-files) · [Nieuwsuur](#nieuwsuur-selection) · [mBridge and the digital rupee](#payment-evidence) · [What reaches the correction](#correction-in-time) · [What survives when the exchange travels?](#wef-highlights-follow-up) · [What goes unanswered?](#defensive-label) · [Google A.I. summary audit](#google-summary-audit) · [16 December — institutional backfire and Option 3](#december-16-three-options) · [The exchange in order](#full-session) · [Full 16 December correspondence](#option-3-record)
+[Value Trajectory™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/) · [Uploaded Context Text Files](#context-files) · [Nieuwsuur](#nieuwsuur-selection) · [mBridge and the digital rupee](#payment-evidence) · [What reaches the correction](#correction-in-time) · [What survives when the exchange travels?](#wef-highlights-follow-up) · [What goes unanswered?](#defensive-label) · [Google A.I. summary audit](#google-summary-audit) · [16 December — institutional backfire and Option 3](#december-16-three-options) · [The exchange in order](#full-session) · [Full 16 December correspondence](#option-3-record) · [Project Avalon research inventory](#project-avalon-research)
+
+## Project Avalon — a recoverable inquiry across years {#project-avalon-research}
+
+**[Open the Project Avalon WEF Controversy Research Inventory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/PROJECT-AVALON/)** — first selective application of the [Extraction Starter Kit](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT/), [DEDDA™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA/) and [Beyond Agreemurmelism™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism/) to the 26-page forum thread. The 16 December 2026 extraction screens 119 numbered post positions, develops 35 source-linked potential investigations across ten overlapping clusters, preserves in-thread disagreement and dated corrections, and supplies five embedded video leads. It identifies exactly where a later independent A.I. can continue or challenge the selection. [Original forum thread](https://projectavalon.net/forum4/showthread.php?118748-Top-10-Creepiest-Most-Dystopian-Things-Pushed-By-The-World-Economic-Forum).
+
 
 <a id="context-files"></a>
 

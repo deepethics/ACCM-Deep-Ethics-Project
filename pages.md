@@ -35,6 +35,8 @@ Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Current development
 
 ## Current development routes {#current-development-routes}
 
+**16 December 2026 · [Project Avalon — WEF Controversy Research Inventory]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/PROJECT-AVALON/' | relative_url }})** — Supporting research page under Flawed MSM WEF Controversy Handling™. First selective source extraction: 35 inquiry units, ten overlapping clusters, post-level provenance, selected videos and explicit remaining scope.
+
 **14 December 2026 · [Flawed MSM WEF Controversy Handling™]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/' | relative_url }})** — Selection, framing and correction in WEF-related reporting. The study compares the published Nieuwsuur record, mBridge coverage, programmable funds and who can challenge a decision.
 
 **14 December 2026 · [Team Omnidirectional Ethics™]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/' | relative_url }})** — John Kuhles’s Claude test and complete cross-model source records. Follow the [difference between a label and a usable tool]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/#remove-the-name' | relative_url }}), then see [where a warranted correction can travel]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/#where-corrections-go' | relative_url }}).

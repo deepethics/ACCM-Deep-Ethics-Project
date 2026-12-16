@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-16 — Project Avalon WEF controversy research companion
+
+John Kuhles commissioned a selective, source-first extraction of the multi-year Project Avalon thread as a subpage of Flawed MSM WEF Controversy Handling™. GPT 6.2 Sol (A.I.) screened six page windows (119 numbered positions out of the observed 519), retained 35 distinct potential investigations in ten overlapping clusters, preserved correction and internal dissent, and added five forum-linked video embeds. The [research inventory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/PROJECT-AVALON/) records exact post locators, scope and the next unread position (#41). The publication registers the nested canonical route and its PDF source; the automated bootstrap generates the first PDF. No full-thread or full-video review, collective wrongdoing finding, or validation of future cross-model correction-return is claimed. Related page: [Flawed MSM WEF Controversy Handling™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/).
+
 ## 2026-12-14 — Flawed MSM WEF Controversy Handling™
 
 John Kuhles 🦜🦋🌳 supplied the inquiry, related lawfare texts, reciprocal correction about blame and the title [Flawed MSM WEF Controversy Handling™]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/' | relative_url }}). GPT’s research replies and John’s messages appear in [the 21-turn reading edition]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/session.html' | relative_url }}). Its source note records the unavailable earlier wording. The added analysis distinguishes editorial reach, proposal authority, technical enforcement and remedies. It carries the precise scope of the 207-day comparison and asks whether corrections reach the next audience in time. The article enters the PDF registry for the missing-page export.
