@@ -35,7 +35,7 @@ Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Current development
 
 ## Current development routes {#current-development-routes}
 
-**16 December 2026 · [Project Avalon — WEF Controversy Research Inventory]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/PROJECT-AVALON/' | relative_url }})** — Supporting research page under Flawed MSM WEF Controversy Handling™. Two selective source-extraction batches: 56 inquiry units, ten overlapping clusters, 199 of 519 post positions screened, nine selected videos, post-level provenance, dated corrections and explicit remaining scope.
+**16 December 2026 · [Project Avalon — WEF Controversy Research Inventory]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/PROJECT-AVALON/' | relative_url }})** — Supporting research page under Flawed MSM WEF Controversy Handling™. Three selective source-extraction batches: 82 inquiry units, ten overlapping clusters, 299 of 519 post positions screened, fourteen selected videos, post-level provenance, dated corrections and explicit remaining scope.
 
 **14 December 2026 · [Flawed MSM WEF Controversy Handling™]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/' | relative_url }})** — Selection, framing and correction in WEF-related reporting. The study compares the published Nieuwsuur record, mBridge coverage, programmable funds and who can challenge a decision.
 
