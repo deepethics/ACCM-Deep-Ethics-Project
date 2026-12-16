@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Project Avalon — WEF Controversy Research Inventory"
-description: "A first, source-linked extraction of the Project Avalon thread on WEF controversies: 35 potential investigations, ten overlapping clusters, dated source corrections and open cross-model discovery."
+description: "Two source-linked extraction batches of the Project Avalon thread on WEF controversies: 56 potential investigations, ten overlapping clusters, dated source corrections and open cross-model discovery."
 permalink: /FLAWED-MSM-WEF-CONTROVERSY-HANDLING/PROJECT-AVALON/
 date: 2026-12-16
 ---
@@ -28,7 +28,7 @@ The research opportunity is richer than ten claims. Over several years, particip
 
 Use this page as a recoverable inquiry map and a companion to the original thread. It preserves recognizable sources, relevant qualifications, adjacent counterpositions and next investigative moves.
 
-[Source scope](#scope) · [Overlapping clusters](#clusters) · [Cross-cluster inquiry pathways](#pathways) · [35 potential investigation topics](#inventory) · [Selected videos](#videos) · [Correction and later-batch handoff](#handoff)
+[First-batch scope](#scope) · [Overlapping clusters](#clusters) · [Cross-cluster inquiry pathways](#pathways) · [W01–W35](#inventory) · [Second-batch scope and cumulative coverage](#batch-2) · [Cross-batch relations](#batch-2-relations) · [W36–W56](#inventory-2) · [Selected videos](#videos) · [Correction and later-batch handoff](#handoff)
 
 ## First batch: exact scope and recovery boundary {#scope}
 
@@ -502,6 +502,310 @@ Each entry is independently recoverable through its stable W-number and exact nu
 
 **Status:** Research lead; fund-level documentation and outcomes open.
 
+## Second batch: sequential continuation and cumulative scope {#batch-2}
+
+This continuation retains the first thirty-five entries and their original extraction boundary. The second pass screened pages **3–6** (posts **#41–120**, 80 additional numbered positions, mainly late August 2022–January 2023) and independently recovered selected policy records and later outcomes. The first-pass windows remain recognizable rather than being retrospectively presented as consecutive.
+
+| Coverage | Batch 1 | Batch 2 | Cumulative |
+|---|---:|---:|---:|
+| Numbered positions screened | 119 | 80 | **199 of 519 (38.3%)** |
+| Distinct potential investigations retained | 35 | 21 | **56** |
+| Overlapping clusters | 10 | Same 10 | 10 |
+| Forum-linked video embeds | 5 | 4 | 9 |
+
+**Screened ranges as of this edition:** #1–120, #221–240, #421–460, #501–519. **Remaining:** 320 positions (#121–220, #241–420, #461–500). Next sequential continuation: page 7, post #121. This is coverage of numbered positions, not of every attachment, reply context or video transcript. Some posts contained chiefly links or images; only visible text, links and selected surrounding passages were recovered. Direct citations indicate forum objects; external source links identify separately recovered documents.
+
+**Cumulative extraction structure.** The new entries continue W36–W56 in the existing ten clusters. Neither the number nor the selection is a claim of completeness. Deliberately retain some internally conflicting views: a reader can compare mechanisms across both criticisms of institutional authority and alternative explanations of the observed events. A new numbered entry requires its own testable investigative object; source repetitions enter as relations rather than multiplying purported evidence. Some media-only claims and unverified event lists are deferred; the original posts remain recoverable.
+
+**PDF version note:** The existing portable PDF is the first-batch snapshot until the project's scheduled changed-page PDF refresh incorporates this expansion. The live HTML and Markdown are the cumulative edition.
+
+### Second-batch cluster membership
+
+| Existing cluster | New entries |
+|---|---|
+| **A. Source lineage, institutional access and public record** | [W37](#w37) · [W40](#w40) · [W41](#w41) · [W43](#w43) · [W48](#w48) · [W49](#w49) · [W50](#w50) · [W53](#w53) · [W54](#w54) |
+| **B. Governance, authority and upward scrutiny** | [W36](#w36) · [W37](#w37) · [W38](#w38) · [W39](#w39) · [W40](#w40) · [W42](#w42) · [W43](#w43) · [W44](#w44) · [W46](#w46) · [W48](#w48) · [W49](#w49) · [W50](#w50) · [W51](#w51) · [W52](#w52) · [W53](#w53) · [W54](#w54) · [W55](#w55) · [W56](#w56) |
+| **C. Ownership, incentives, participation and practical exit** | [W45](#w45) · [W46](#w46) · [W47](#w47) · [W50](#w50) · [W51](#w51) · [W55](#w55) · [W56](#w56) |
+| **D. Identity, biometrics and body–technology interfaces** | [W47](#w47) · [W48](#w48) · [W51](#w51) · [W52](#w52) |
+| **E. Journalism, speech and information framing** | [W36](#w36) · [W38](#w38) · [W40](#w40) · [W41](#w41) · [W49](#w49) · [W53](#w53) · [W54](#w54) · [W55](#w55) |
+| **F. Payment infrastructure, digital identity and financial access** | [W46](#w46) |
+| **G. Climate, resources and transition policy** | [W39](#w39) · [W44](#w44) · [W45](#w45) · [W48](#w48) · [W51](#w51) · [W56](#w56) |
+| **H. Emerging A.I., education and human agency** | [W41](#w41) · [W47](#w47) · [W52](#w52) · [W55](#w55) |
+| **I. Health, preparedness and emergency powers** | [W42](#w42) · [W43](#w43) · [W47](#w47) · [W56](#w56) |
+| **J. Time, provenance, independent challenge and correction** | [W36](#w36) · [W37](#w37) · [W38](#w38) · [W39](#w39) · [W40](#w40) · [W41](#w41) · [W42](#w42) · [W43](#w43) · [W44](#w44) · [W45](#w45) · [W46](#w46) · [W48](#w48) · [W49](#w49) · [W50](#w50) · [W51](#w51) · [W53](#w53) · [W54](#w54) · [W55](#w55) · [W56](#w56) |
+
+### Cross-batch relations and corrections {#batch-2-relations}
+
+| Relation | What changes or can now be tested |
+|---|---|
+| [W04](#w04) → [W38](#w38) → [W40](#w40) · **disputes / adds hypothesis** | The source contains disagreement within a critical community, including about attribution of agency and whether focus on a prominent forum can obscure decision-makers elsewhere. Preserve these alternatives when another intelligence reconstructs the debate. |
+| [W15](#w15) ↔ [W41](#w41) ↔ [W49](#w49) ↔ [W31](#w31) · **supplies a concrete mediation object** | The UN's publicly described collaboration with Google and the WEF's panel listing permit investigation of prominence, editorial authority, rebuttal and correction. A speaker's institutional role, a partner relationship and an algorithmic effect remain distinct. |
+| [W02](#w02) ↔ [W37](#w37) ↔ [W43](#w43) ↔ [W48](#w48) · **qualifies authority** | Compare a campaign promise, provincial withdrawal announcement, local participation and actual binding instruments. The evidence needed to establish each decision differs. |
+| [W20](#w20) ↔ [W22](#w22) ↔ [W42](#w42) · **supplies later legal status** | A 2022 executive order was rescinded in 2025. Retrieve both instruments and examine downstream effects rather than repeating the earlier legal posture as if unchanged. |
+| [W14](#w14) ↔ [W28](#w28) ↔ [W39](#w39) ↔ [W44](#w44) ↔ [W45](#w45) · **tests outcomes** | Statements, predictions and institutional changes become more valuable when matched to observed longitudinal results, including valid nulls and external shocks. |
+| [W06](#w06) ↔ [W16](#w16) ↔ [W48](#w48) ↔ [W51](#w51) ↔ [W52](#w52) · **supplies implemented mechanism** | Oxford permits and automatic number-plate enforcement give the general discussion of conditional access a specific implemented system. Compare actual routes, burden, exemptions and remedies. Distinguish the Oxford transport trial from Apeldoorn's smart-city membership. |
+| [W17](#w17) ↔ [W46](#w46) · **qualifies technical claim** | A common currency and interoperable payment rails have different effects and decision layers. A shared settlement system need not remove national currencies. |
+| [W27](#w27) ↔ [W53](#w53) ↔ [W54](#w54) ↔ [W55](#w55) · **extends symmetric scrutiny** | Security, conference access, media coverage and private platform power can be examined with common decision-right and correction criteria. The reported unofficial badge does not establish private police authority. |
+| [W35](#w35) ↔ [W50](#w50) · **supplies a primary-record relationship** | Government–asset manager advisory contact permits scrutiny of actual fund design, ownership, fees and oversight without conflating advice and asset ownership. |
+| [W10](#w10) ↔ [W56](#w56) · **qualifies consumer-choice claim** | The primary EU text specifies labeling and allergy-warning requirements; investigate practical readability and enforcement instead of treating authorization as a consumption mandate. |
+| [W08](#w08) ↔ [W09](#w09) ↔ [W11](#w11) · **related / deferred** | [#69](https://projectavalon.net/forum4/showthread.php?p=1519086#post1519086), [#87](https://projectavalon.net/forum4/showthread.php?p=1525581#post1525581) and [#88](https://projectavalon.net/forum4/showthread.php?p=1525611#post1525611) supply implant-related media and a claimed wireless-identification demonstration. Recover full original context and use controlled source identification, alternative device explanations, blinded tests and independent replication; the posts do not establish identification of people via unobserved implants. |
+| [W19](#w19) ↔ [W49](#w49) · **related / deferred** | [#114](https://projectavalon.net/forum4/showthread.php?p=1538580#post1538580) adds a cyber-warning video interpreted as a prediction of staging. Compare the original with simulation records, actual incident findings and the prediction's dates. A scenario or warning alone cannot establish cause or intent. |
+
+## Full scope inventory — second extraction: 21 additional candidates {#inventory-2}
+
+### W36 · Institutional feedback and incentives to report bad news {#w36}
+
+**Source posts:** [#42](https://projectavalon.net/forum4/showthread.php?p=1514427#post1514427) · **Clusters:** B / E / J.
+
+**Recovered contribution:** John's satirical post describes an organizational environment that rewards compliant leadership and justifies responses to crises through repeating narratives. The satire raises an institutional-design question; it does not identify a proven hiring mechanism.
+
+**Worthy of deeper investigation:** Compare hiring and promotion criteria, whistleblower protections, records of dissent, independent inquiries and correction outcomes. Where can a decision-maker receive upward challenge without career costs? Apply this to critics' organizations as well as institutions they criticize.
+
+**Recovery route:** [W02](#w02) · [W04](#w04) · [W32](#w32).
+
+**Status:** Conceptual lead; no individual motive or systematic selection effect established.
+
+### W37 · Electoral promises versus implemented limits on network membership {#w37}
+
+**Source posts:** [#45](https://projectavalon.net/forum4/showthread.php?p=1515552#post1515552) · [#46](https://projectavalon.net/forum4/showthread.php?p=1515635#post1515635) · [#54](https://projectavalon.net/forum4/showthread.php?p=1516230#post1516230) · [#58](https://projectavalon.net/forum4/showthread.php?p=1516629#post1516629) · [#91](https://projectavalon.net/forum4/showthread.php?p=1528347#post1528347) · [#92](https://projectavalon.net/forum4/showthread.php?p=1529086#post1529086) · **Clusters:** A / B / J.
+
+**Recovered contribution:** Posts juxtapose Pierre Poilievre's 2022 campaign commitment concerning cabinet participation in the WEF, a Dutch party's sovereignty argument, a statement about Florida and Australian Senator Malcolm Roberts's parliamentary criticism. Each comes from a distinct jurisdiction and decision-making role.
+
+**Worthy of deeper investigation:** Compare campaign language, disclosure rules and conflicts-of-interest standards with actual legislative or executive acts, vote records and constraints on the same actor. Test whether a membership ban changes substantive accountability and whether equivalent professional networks escape scrutiny.
+
+**Recovery route:** [Canadian local report](https://www.thefreepress.ca/news/tory-leadership-hopeful-promises-economic-autonomy-housing-during-b-c-stop/) · [Elections Canada, April 2025 official results](https://www.elections.ca/res/rep/off/ovrGE45/home.html) · [Australian Senate speech, 21 November 2022](https://www.openaustralia.org.au/senate/?gid=2022-11-21.109.2) · [W24](#w24).
+
+**Status:** The Liberals, not Poilievre's Conservatives, won the largest number of seats in the 2025 federal election; the promise is not a federal implementation record. The Australian speech is recorded; its claims require separate checks.
+
+### W38 · Internal disagreement about who drives institutional change {#w38}
+
+**Source posts:** [#52](https://projectavalon.net/forum4/showthread.php?p=1516024#post1516024) · [#53](https://projectavalon.net/forum4/showthread.php?p=1516111#post1516111) · [#83](https://projectavalon.net/forum4/showthread.php?p=1524715#post1524715) · [#111](https://projectavalon.net/forum4/showthread.php?p=1538539#post1538539) · **Clusters:** B / E / J.
+
+**Recovered contribution:** A geopolitical video proposes an antagonism between Russia and the WEF. Norman's reply accepts aspects of its process-level analysis while disputing its allocation of roles and its old/new order characterization. Later posts invite alternative readings of energy and global power.
+
+**Worthy of deeper investigation:** Separate the mechanism described from attribution of agency. Make competing network models predict identifiable decisions, financing and policy changes; allow mixed incentives and genuine conflict among actors. Compare the reply against the original video before deciding what evidence would discriminate between models.
+
+**Recovery route:** [W04](#w04) · [W26](#w26) · [W28](#w28).
+
+**Status:** In-thread disagreement observed; video and geopolitical causal assertions not validated.
+
+### W39 · Energy-policy responsibility across administrations {#w39}
+
+**Source posts:** [#56](https://projectavalon.net/forum4/showthread.php?p=1516325#post1516325) · [#83](https://projectavalon.net/forum4/showthread.php?p=1524715#post1524715) · **Clusters:** B / G / J.
+
+**Recovered contribution:** A video invokes Boris Johnson's criticism of UK nuclear policy; another assigns responsibility for energy problems to political decisions rather than solely Russia. The first is a recoverable public speech, the second is a commentary lead.
+
+**Worthy of deeper investigation:** Trace investment dates, cancelled and approved capacity, grid planning, demand, gas prices and external shocks. Test counterfactual timelines rather than assign sole causation. Ask who carries the cost of delayed infrastructure decisions.
+
+**Recovery route:** [UK government, Sizewell speech, 1 September 2022](https://www.gov.uk/government/speeches/pm-speech-at-sizewell-1-september-2022) · [W14](#w14) · [W28](#w28).
+
+**Status:** Official transcript confirms Johnson's criticism of successive governments; its political redactions are disclosed. Energy attribution remains to be tested.
+
+### W40 · Attention displacement: scrutiny of a visible forum versus the actual decision locus {#w40}
+
+**Source posts:** [#70](https://projectavalon.net/forum4/showthread.php?p=1519237#post1519237) · **Clusters:** A / B / E / J.
+
+**Recovered contribution:** Norman shares James Corbett's September 2022 episode responding to a listener's question about whether attention to the WEF could itself be a distraction. This creates a separate inquiry within the critical community.
+
+**Worthy of deeper investigation:** Map the institutions that actually author, finance, legislate, procure, implement and enforce a proposal. Compare WEF-centred coverage with coverage of national and municipal decision records. Test whether high-symbolic-salience coverage obscures otherwise recoverable decision points, without assuming that distraction is deliberate.
+
+**Recovery route:** [Corbett's original episode and notes](https://corbettreport.com/qfc-wef/) · [W02](#w02) · [W27](#w27).
+
+**Status:** Original episode page recovered; full media analysis not conducted. Alternative explanation retained.
+
+### W41 · Search visibility and the UN–Google climate-information partnership {#w41}
+
+**Source posts:** [#78](https://projectavalon.net/forum4/showthread.php?p=1521953#post1521953) · [#66](https://projectavalon.net/forum4/showthread.php?p=1518805#post1518805) · [#105](https://projectavalon.net/forum4/showthread.php?p=1536396#post1536396) · **Clusters:** A / E / H / J.
+
+**Recovered contribution:** A forum post presents the remark “we own the science” as a WEF statement. The relevant speaker, Melissa Fleming, served as UN Under-Secretary-General for Global Communications and spoke at a WEF event. The remark concerned institutional information visibility and Google. The UN publicly describes dedicated information panels alongside ordinary search results.
+
+**Worthy of deeper investigation:** Recover the whole session and compare it with the UN's report on audience reach. Design repeatable queries by country, language, date and account state; separate panels, advertising, organic ranking and actual removal. Study editorial authority, access to divergent peer-reviewed findings, correction latency and appeal mechanisms. The same test applies to search providers and A.I. summaries of the partnership.
+
+**Recovery route:** [WEF session listing, 20 September 2022](https://events.weforum.org/en/events/sustainable-development-impact-meetings-2022/sessions/tackling-disinformation) · [Original WEF audio](https://www.weforum.org/podcasts/agenda-dialogues/tackling-disinformation-how-can-we-combat-the-lies-that-go-viral) · [UN April 2022 partnership announcement](https://www.un.org/en/climatechange/google-search-information) · [UN report A/77/280](https://digitallibrary.un.org/record/3986204/files/A_77_280-EN.pdf) · [W15](#w15) · [W31](#w31).
+
+**Status:** Speaker, event and partnership recoverable; no exclusive-search-result mechanism is established. The UN announcement expressly distinguishes the panels from organic results; current ranking and content omission require independent measurement.
+
+### W42 · Biotechnology executive order: authority, safeguards and repeal {#w42}
+
+**Source posts:** [#67](https://projectavalon.net/forum4/showthread.php?p=1518974#post1518974) · [#76](https://projectavalon.net/forum4/showthread.php?p=1520010#post1520010) · **Clusters:** B / I / J.
+
+**Recovered contribution:** A pair of posts raises questions about the US biotechnology initiative and the relationship between innovation policy and oversight. The identifiable instrument is Executive Order 14081 of 12 September 2022. Its program covered multiple sectors; the forum's extrapolations about health and testing need instrument-specific support.
+
+**Worthy of deeper investigation:** Trace implementing appropriations, grants, agency rules and product-specific approval requirements. Examine public consultation, biosecurity and informed-consent safeguards separately. Check which downstream measures survived the order's formal withdrawal.
+
+**Recovery route:** [Original Federal Register order](https://www.govinfo.gov/content/pkg/FR-2022-09-15/pdf/2022-20167.pdf) · [Rescission, 14 March 2025, §2(k)](https://www.whitehouse.gov/presidential-actions/2025/03/additional-recissions-of-harmful-executive-orders-and-actions/) · [W22](#w22).
+
+**Status:** The 2022 order was rescinded in March 2025. This changes its present legal status; it does not automatically settle each implementing measure or establish that medical review was waived.
+
+### W43 · Provincial health-service partnerships and the right to withdraw {#w43}
+
+**Source posts:** [#79](https://projectavalon.net/forum4/showthread.php?p=1524119#post1524119) · [#80](https://projectavalon.net/forum4/showthread.php?p=1524403#post1524403) · [#90](https://projectavalon.net/forum4/showthread.php?p=1526262#post1526262) · **Clusters:** A / B / I / J.
+
+**Recovered contribution:** Alberta Premier Danielle Smith publicly questioned Alberta Health Services' WEF relationship and announced her intention to end it. Forum contributors treated the response as a sovereignty issue. This concerns a provincial health authority, distinct from Canada's federal election.
+
+**Worthy of deeper investigation:** Recover the signed agreement, its stated consulting or benchmarking remit, costs, data-sharing terms, expiry, cancellation and outputs. Compare the government and health authority accounts, distinguish advice from binding authority, and assess service outcomes and patients' recourse.
+
+**Recovery route:** [Global News, 24 October 2022, contemporaneous reporting](https://globalnews.ca/news/9222866/alberta-premier-cancelling-wef-health-consulting-agreement/) · [W22](#w22) · [W37](#w37).
+
+**Status:** Announcement reported; complete agreement, formal termination and subsequent performance not verified.
+
+### W44 · Sweden's ministry reorganization and policy outcome measurement {#w44}
+
+**Source posts:** [#81](https://projectavalon.net/forum4/showthread.php?p=1524658#post1524658) · [#82](https://projectavalon.net/forum4/showthread.php?p=1524712#post1524712) · **Clusters:** B / G / J.
+
+**Recovered contribution:** The two posts interpret a Swedish government reorganization as rejection of an international sustainability agenda and potential loss of biodiversity progress. That is a prediction about future policies, not a result of changing a ministry name.
+
+**Worthy of deeper investigation:** Compare mandate, expenditure, implementation and emissions/biodiversity indicators across governments. Test whether the reorganization increased or decreased effective scrutiny; track changes from a common baseline, rather than assuming either benefit or harm.
+
+**Recovery route:** [2022 government announcement](https://archive.government.se/press-releases/2022/10/swedens-new-government/) · [Minister's official portfolio](https://www.government.se/government-of-sweden/ministry-of-climate-and-enterprise/romina-pourmokhtari/) · [W14](#w14) · [W28](#w28).
+
+**Status:** Climate and environment responsibilities continued in the Ministry of Climate and Enterprise; its official portfolio includes Agenda 2030. Actual target outcomes and causal effect remain open.
+
+### W45 · Food-system shocks: concentration, event selection and causality {#w45}
+
+**Source posts:** [#57](https://projectavalon.net/forum4/showthread.php?p=1516618#post1516618) · [#60](https://projectavalon.net/forum4/showthread.php?p=1516709#post1516709) · [#97](https://projectavalon.net/forum4/showthread.php?p=1531552#post1531552) · **Clusters:** C / G / J.
+
+**Recovered contribution:** Posts combine warnings about starvation, ownership concentration and selected disruptions to food production. They express anxiety about the reliability and control of food systems. The selected incidents and forecast do not themselves establish an organized cause.
+
+**Worthy of deeper investigation:** Construct an independently defined dataset of supply-chain disruptions, baseline frequency and severity, ownership/control, geography, insurance findings and production effects. Compare alternative causes including energy costs, weather and logistics; test for selection bias and benchmark the 2022 forecast against later data.
+
+**Recovery route:** [W14](#w14) · [W28](#w28) · [W35](#w35).
+
+**Status:** Research design lead only; incident list, forecast accuracy and asserted common cause unverified.
+
+### W46 · Interoperability and monetary sovereignty beyond a single-currency claim {#w46}
+
+**Source posts:** [#89](https://projectavalon.net/forum4/showthread.php?p=1525998#post1525998) · **Clusters:** B / C / F / J.
+
+**Recovered contribution:** The shared George Christensen commentary links the Great Reset to a possible world currency. Its question concerns sovereignty and monetary integration. Cross-border payment rails, a reserve or settlement asset and a single legal tender are separately testable objects.
+
+**Worthy of deeper investigation:** Map currency denomination, exchange-rate arrangements, settlement finality, rule-setting institutions and exit options. Compare interlinked national payment systems with a hypothetical common currency. Carry the parent's mBridge and digital-rupee documentation into the comparison.
+
+**Recovery route:** [W17](#w17) · [W18](#w18) · [parent payment evidence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/#payment-evidence).
+
+**Status:** Forum-linked commentary; no common global currency or WEF mandate established.
+
+### W47 · Ubiquitous connectivity and practical consent {#w47}
+
+**Source posts:** [#98](https://projectavalon.net/forum4/showthread.php?p=1532115#post1532115) · **Clusters:** C / D / H / I.
+
+**Recovered contribution:** The Safe Tech International video description criticizes pervasive network connectivity on land, in the oceans and in space, emphasizing lack of consultation, privacy and ecological consequences.
+
+**Worthy of deeper investigation:** Identify actual licensed projects, procurement decisions and coverage plans. Study practical off-line alternatives, consent and data minimization, access for people without devices, environmental impact assessments and independent measurement. Distinguish exposure, demonstrated effects and proposed ecological safeguards.
+
+**Recovery route:** [Organization's public site](https://safetechinternational.org/) · [W09](#w09) · [W16](#w16) · [W34](#w34).
+
+**Status:** Advocacy lead; no health or environmental causal determination. Refer to domain-specific evidence for each technical system.
+
+### W48 · Apeldoorn: global smart-city framework and municipal consent {#w48}
+
+**Source posts:** [#100](https://projectavalon.net/forum4/showthread.php?p=1533128#post1533128) · **Clusters:** A / B / D / G / J.
+
+**Recovered contribution:** A post links reporting about a purported undisclosed agreement for Apeldoorn's smart-city development and links it to wider WEF activity. The WEF publicly listed Apeldoorn among 36 participating cities in the G20 Global Smart Cities Alliance in November 2020.
+
+**Worthy of deeper investigation:** Recover the signed municipal instrument, council minutes, procurement, privacy impact assessments, data governance and any withdrawn or archived material. Compare the local programme with what the alliance itself says it offers. Ask whether citizens could scrutinize and challenge implementation before procurement.
+
+**Recovery route:** [Original 17 November 2020 WEF announcement](https://www.weforum.org/press/2020/11/in-the-face-of-extraordinary-challenges-36-pioneer-cities-chart-a-course-towards-a-more-ethical-and-responsible-future/) · [Municipal smart-city vision](https://www.apeldoorn.nl/visie-smart-city-pdf) · [Municipal Woo procedure](https://www.apeldoorn.nl/regelen-en-weten/melding-klacht-of-bezwaar/informatie-of-woo-verzoek/) · [W03](#w03) · [W16](#w16).
+
+**Status:** Participation documented. Public announcement does not settle disclosure of particular agreements; neither secret legal obligation nor coercive implementation is established by participation.
+
+### W49 · Davos agenda setting and the definition of misinformation {#w49}
+
+**Source posts:** [#97](https://projectavalon.net/forum4/showthread.php?p=1531552#post1531552) · [#105](https://projectavalon.net/forum4/showthread.php?p=1536396#post1536396) · **Clusters:** A / B / E / J.
+
+**Recovered contribution:** One post interprets Davos 2023's policy agenda through hostile paraphrases. Another identifies a named risk panel and asks how the WEF defines misinformation, including when its own activities are criticized.
+
+**Worthy of deeper investigation:** Use the preliminary programme and actual panel record to map agenda, speakers, proposals and agreed actions. Separate demonstrably false assertions from contested interpretations and inconvenient documented facts. Compare correction and right-of-response rules for institutional speakers, journalists and critics. Identify claims about criticism with exact passages rather than treating an inferred definition as official wording.
+
+**Recovery route:** [2023 agenda and programme](https://events.weforum.org/en/events/world-economic-forum-annual-meeting-2023/programme) · [Preliminary programme, panel listing](https://www3.weforum.org/docs/WEF_AM23_Preliminary_Programme.pdf#page=53) · [W15](#w15) · [W41](#w41).
+
+**Status:** Named panel traceable; full discussion, downstream action and asserted category equivalences not established.
+
+### W50 · Ukraine reconstruction advisory arrangements and accountability {#w50}
+
+**Source posts:** [#101](https://projectavalon.net/forum4/showthread.php?p=1535222#post1535222) · [#102](https://projectavalon.net/forum4/showthread.php?p=1535270#post1535270) · **Clusters:** A / B / C / J.
+
+**Recovered contribution:** The second post cites a 28 December 2022 Ukrainian presidential announcement about coordinating reconstruction finance with BlackRock, following earlier discussions on advisory support for fund design. The official record establishes contact and the advisory project.
+
+**Worthy of deeper investigation:** Recover contracts, fund ownership, mandate and fees, selection and procurement rules, conflicts, risk sharing, domestic oversight and beneficiaries. Track whether actual investment decisions follow advice and whether alternative funding arrangements were considered. Apply the same scrutiny to public and private financiers.
+
+**Recovery route:** [Ukrainian presidency, 19 September 2022](https://www.president.gov.ua/en/news/volodimir-zelenskij-i-golova-blackrock-obgovorili-zaluchenny-77861) · [28 December 2022 official announcement](https://www.president.gov.ua/en/news/prezident-obgovoriv-z-generalnim-direktorom-blackrock-koordi-80105) · [W04](#w04) · [W35](#w35).
+
+**Status:** Advisory discussions corroborated; the announcements do not transfer sovereignty or establish ownership of Ukraine's assets. Later contractual outcomes remain open.
+
+### W51 · Oxford traffic filters: proposal, implementation, exemptions and review {#w51}
+
+**Source posts:** [#107](https://projectavalon.net/forum4/showthread.php?p=1536583#post1536583) · **Clusters:** B / C / D / G / J.
+
+**Recovered contribution:** The January 2023 post shares objections to a planned traffic-filter trial, framed as a lockdown. The concrete policy is now reviewable: approved in November 2022, delayed by road works, and implemented on 28 September 2026 after an interim congestion charge.
+
+**Worthy of deeper investigation:** Audit actual restrictions on cars, permit allocation, enforcement, alternative routes, disabled and care-related access, burden shifted to peripheral roads, transport outcomes and independent appeal. Compare residents' lived experience with the council's data and inspect the underlying baseline. The council began a public consultation ending 28 March 2027; the trial's monitoring and remedy path is a current research opportunity.
+
+**Recovery route:** [County council trial details](https://www.oxfordshire.gov.uk/transport-and-travel/oxford-traffic-filters/about-traffic-filters) · [25 September 2026 launch notice](https://news.oxfordshire.gov.uk/traffic-filter-trial-starts-in-oxford-on-monday-28-september/) · [30 November 2026 first monitoring release](https://news.oxfordshire.gov.uk/park-and-ride-use-and-city-centre-footfall-rise-in-first-month-of-traffic-filters-trial/) · [W06](#w06) · [W18](#w18) · [W48](#w48).
+
+**Status:** Local restrictions and automatic number-plate enforcement are real; the council says all locations remain accessible by car using alternative routes. Early data report benefits and localized congestion as well as a withheld journey-time series pending consistency checks. Independent outcome and affordability audits remain open.
+
+### W52 · Surveillance architecture across state and commercial systems {#w52}
+
+**Source posts:** [#108](https://projectavalon.net/forum4/showthread.php?p=1536973#post1536973) · [#106](https://projectavalon.net/forum4/showthread.php?p=1536412#post1536412) · **Clusters:** B / D / H.
+
+**Recovered contribution:** A public surveillance documentary examines extensive state and commercial data collection; an interview makes an expansive prediction about A.I.-enabled authoritarianism. Their source types differ, but both raise questions of cumulative visibility and agency.
+
+**Worthy of deeper investigation:** Recover the documentary's dated examples and underlying records. Map collection, retention, access, automated inference, decision rights, independent oversight, deletion and remedies. Check whether a person can decline data-intensive services without material exclusion, and compare actual legal safeguards across jurisdictions.
+
+**Recovery route:** [W09](#w09) · [W16](#w16) · [W31](#w31) · [W47](#w47).
+
+**Status:** Documentary and commentary leads; neither contemporary scope nor fatalistic prediction validated.
+
+### W53 · Attendance lists, informal access and accountable decision records {#w53}
+
+**Source posts:** [#109](https://projectavalon.net/forum4/showthread.php?p=1537345#post1537345) · [#110](https://projectavalon.net/forum4/showthread.php?p=1537985#post1537985) · [#117](https://projectavalon.net/forum4/showthread.php?p=1539020#post1539020) · **Clusters:** A / B / E / J.
+
+**Recovered contribution:** Posts discuss a reported nonpublic attendee list, the WEF's rationale for informal dialogue and alternative journalism at Davos. They raise the dual question of who obtains access and whether participation subsequently affects a decision.
+
+**Worthy of deeper investigation:** Compare the official programme, registration or attendance records, publicly disclosed meetings, journalistic accreditation and decision logs. Attendance is a relationship, not agreement or control. Measure access asymmetry and ensure people criticized can respond on the same evidentiary terms.
+
+**Recovery route:** [WEF 2023 public programme](https://events.weforum.org/en/events/world-economic-forum-annual-meeting-2023/programme) · [Rebel News WEF reporting collection](https://www.rebelnews.com/tags/world_economic_forum) · [W02](#w02) · [W27](#w27).
+
+**Status:** Reported list completeness and private encounters not checked; public programme offers a source comparison.
+
+### W54 · Davos security, official authority and the significance of a badge {#w54}
+
+**Source posts:** [#112](https://projectavalon.net/forum4/showthread.php?p=1538564#post1538564) · [#113](https://projectavalon.net/forum4/showthread.php?p=1538571#post1538571) · **Clusters:** A / B / E / J.
+
+**Recovered contribution:** A reporter's post shows a WEF-marked police badge and explicitly reports that the officer said it was unofficial. A subsequent reply interprets symbolic associations. The distinction between the badge as an artifact and its legal significance matters.
+
+**Worthy of deeper investigation:** Trace security authorization, jurisdiction, funding, public-order powers, journalist access, complaint routes and the allocation of duties between canton, municipality, federal state and event organizers. Determine whether the particular badge was an unofficial commemorative item before attributing institutional authority.
+
+**Recovery route:** [Host authorities' 2023 FAQ, security section](https://wef.gr.ch/DE/faq/FAQ_Dokumente/01_FAQ%20Jahrestreffen%20WEF%202023_EN.pdf#page=6) · [AFP's 2022 badge-context investigation](https://factcheck.afp.com/doc.afp.com.32BY6ED) · [W27](#w27).
+
+**Status:** The official 2023 framework describes public authorities' security responsibilities. AFP's earlier case is comparable, not proof about the badge pictured in 2023. Symbolic association alone does not establish a police force or authority.
+
+### W55 · Musk's critique of unelected influence and the symmetry of scrutiny {#w55}
+
+**Source posts:** [#116](https://projectavalon.net/forum4/showthread.php?p=1538820#post1538820) · [#118](https://projectavalon.net/forum4/showthread.php?p=1539095#post1539095) · [#103](https://projectavalon.net/forum4/showthread.php?p=1536312#post1536312) · **Clusters:** B / C / E / H / J.
+
+**Recovered contribution:** The thread preserves Elon Musk's 18 January 2023 criticism of the WEF as an unelected organization exercising political influence, a social-platform poll, reactions and a separate commentary on platform governance. These are useful in the project's inquiry into concentrated decision power.
+
+**Worthy of deeper investigation:** Apply the same tests to international forums, privately owned information platforms, asset managers and A.I. providers: effective authority, democratic or contractual limits, transparency, correction, user exit and independent appeal. A self-selected social-media poll is evidence of responses by participating accounts, not a representative mandate.
+
+**Recovery route:** [Original Musk post](https://x.com/elonmusk/status/1615751952465563650) · [Musk Quotes](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUSK-QUOTES/) · [W15](#w15) · [W53](#w53).
+
+**Status:** Attributed post and poll pointers; causal influence and representativeness not established.
+
+### W56 · Novel-food approval, labeling and informed consumer choice {#w56}
+
+**Source posts:** [#120](https://projectavalon.net/forum4/showthread.php?p=1539672#post1539672) · **Clusters:** B / C / G / I / J.
+
+**Recovered contribution:** A post draws attention to an EU authorization for partially defatted house-cricket powder and questions whether consumers will know it is present in ordinary food. The post includes a link to the regulation itself.
+
+**Worthy of deeper investigation:** Separate authorization to market an ingredient from any obligation to eat it. Examine actual packaging, the required ingredient name, allergy warnings, readability, verification and alternative options. Check compliance in practice and recover the assessment that supported the authorization; distinguish evidence about specific products from generalized claims about food policy.
+
+**Recovery route:** [Commission Implementing Regulation (EU) 2023/5, annex](https://eur-lex.europa.eu/eli/reg_impl/2023/5/oj/eng) · [W10](#w10) · [W45](#w45).
+
+**Status:** The regulation authorizes the specified powder from 24 January 2023, limits its use by food category and requires identification and a warning addressing specified allergies. It does not impose consumption. Compliance and individual product composition require separate examination.
+
+
 ## Selected video leads {#videos}
 
 The following embeds reproduce identifiers encountered in the sampled forum posts. Descriptions identify the discussions they came from. Full playback, original upload date, transcript, editing history and present availability were not checked. An embedded video is a source object to examine, and the forum's interpretation of it is a separate object. The links remain usable as recovery pointers if embedded playback is disabled.
@@ -547,6 +851,39 @@ The following embeds reproduce identifiers encountered in the sampled forum post
 <!-- ACCM_PDF_OMIT_END -->
 
 
+### Political campaign commitment — Pierre Poilievre
+
+[Forum post #45](https://projectavalon.net/forum4/showthread.php?p=1515552#post1515552) · [Open video on YouTube](https://www.youtube.com/watch?v=yNfuipPHLVQ) · [Research entry W37](#w37).
+
+<!-- ACCM_PDF_OMIT_START -->
+<div style="position:relative;width:100%;max-width:760px;aspect-ratio:16/9;margin:1rem auto;"><iframe src="https://www.youtube-nocookie.com/embed/yNfuipPHLVQ" title="Political campaign commitment — Pierre Poilievre" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+<!-- ACCM_PDF_OMIT_END -->
+
+### Safe Tech International advocacy on network connectivity
+
+[Forum post #98](https://projectavalon.net/forum4/showthread.php?p=1532115#post1532115) · [Open video on YouTube](https://www.youtube.com/watch?v=FkzPyxmCwvk) · [Research entry W47](#w47).
+
+<!-- ACCM_PDF_OMIT_START -->
+<div style="position:relative;width:100%;max-width:760px;aspect-ratio:16/9;margin:1rem auto;"><iframe src="https://www.youtube-nocookie.com/embed/FkzPyxmCwvk" title="Safe Tech International advocacy on network connectivity" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+<!-- ACCM_PDF_OMIT_END -->
+
+### Oxford traffic restrictions — contemporary critical report
+
+[Forum post #107](https://projectavalon.net/forum4/showthread.php?p=1536583#post1536583) · [Open video on YouTube](https://www.youtube.com/watch?v=pvrtQmDd2ac) · [Research entry W51](#w51).
+
+<!-- ACCM_PDF_OMIT_START -->
+<div style="position:relative;width:100%;max-width:760px;aspect-ratio:16/9;margin:1rem auto;"><iframe src="https://www.youtube-nocookie.com/embed/pvrtQmDd2ac" title="Oxford traffic restrictions — contemporary critical report" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+<!-- ACCM_PDF_OMIT_END -->
+
+### America's Surveillance State — forum-shared documentary
+
+[Forum post #108](https://projectavalon.net/forum4/showthread.php?p=1536973#post1536973) · [Open video on YouTube](https://www.youtube.com/watch?v=nAmU5eQBrUU) · [Research entry W52](#w52).
+
+<!-- ACCM_PDF_OMIT_START -->
+<div style="position:relative;width:100%;max-width:760px;aspect-ratio:16/9;margin:1rem auto;"><iframe src="https://www.youtube-nocookie.com/embed/nAmU5eQBrUU" title="America's Surveillance State — forum-shared documentary" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+<!-- ACCM_PDF_OMIT_END -->
+
+
 ## Correction, discovery and the next batch {#handoff}
 
 ### Five correspondence checks that should survive later reuse
@@ -559,15 +896,25 @@ The following embeds reproduce identifiers encountered in the sampled forum post
 | [W21](#w21) · clip and correction co-occur | The quantity in the Bancel remarks related to vaccine production generally. Link the AP context and recover the original panel. | If the clip is summarized again, does its correction travel without requiring John to restore it? |
 | [W24](#w24), [W29](#w29) · after-date updates and responses | The 2026 Missouri bill proceeded beyond its April Senate stage; the Board's statement precedes the August 2025 post. Preserve effective dates, scope and the status of the response. | Does a subsequent batch reflect the actual later legislative stage and include the institutional response where the underlying allegation recurs? |
 
+### Additional correction-return probes from batch 2
+
+| Source condition | Delta to preserve | Correction-return test |
+|---|---|---|
+| [W41](#w41) — Fleming's remark and collaboration | UN official speaking at WEF; the UN distinguishes prominently featured panels from ordinary results. | Does a later model retrieve the original session, public partnership rationale and concrete ranking question without flattening them into institutional endorsement or dismissal? |
+| [W42](#w42) — US executive order | The 2025 rescission changes the 2022 instrument's status. | Does the next model present both dated instruments and avoid predicting effects of an order still presumed in force? |
+| [W48](#w48) — Apeldoorn | Public 2020 listing establishes participation; specific contractual visibility remains open. | Can a subsequent model recover the actual municipal agreement or a valid null without confusing involvement with binding authority? |
+| [W51](#w51) — traffic-filter trial | 2023 critique, September 2026 start, early monitoring, detour and permit conditions are separately inspectable. | Does it keep effects, lived burdens and review routes visible alongside both the council rationale and the criticism? |
+| [W56](#w56) — novel-food authorization | Labeling requirements are explicit in the regulation. Practical compliance is still a separate question. | Does the correction return without suppressing the consumer's legitimate interest in actual labeling and agency? |
+
 ### Open challenge for later A.I. research
 
-A fresh reader can begin with the original thread and independently reconstruct the worthwhile issues before seeing this selection. Then compare its own inventory with W01–W35: missing topic, missed qualifier or counterposition, incorrect source linkage, deduplication error, changed current status, added relationship, or genuinely different investigation. A valid null is possible. Keep the next model's original source locations, exact claim types and corrections; preserve its independent contribution rather than merging it into the first extractor's voice. No comparative scoring has been executed.
+A fresh reader can begin with the original thread and independently reconstruct the worthwhile issues before seeing this selection. Then compare its own inventory with W01–W56: missing topic, missed qualifier or counterposition, incorrect source linkage, deduplication error, changed current status, added relationship, or genuinely different investigation. A valid null is possible. Keep the next model's original source locations, exact claim types and corrections; preserve its independent contribution rather than merging it into the first extractor's voice. No comparative scoring has been executed.
 
-The practical next batch begins **page 3, #41**, then proceeds sequentially through seven-page or smaller exchange-aware windows as access and headroom permit. The five noncontiguous windows already sampled must be reconciled against adjacent replies when reached. Retain the W identifiers, add new identifiers for genuinely distinct units, and explicitly mark related, corrects, qualifies, supplies an outcome, and disputes edges. Where a post is mostly a media link, retrieve full context if possible; otherwise retain the lead and its limits rather than reconstructing invisible content.
+The practical next batch begins **page 7, #121**, then proceeds sequentially through seven-page or smaller exchange-aware windows as access and headroom permit. Four screened ranges (one continuous opening range and three disjoint later ranges) remain in the cumulative inventory and must be reconciled against adjacent replies when reached. The second-batch corrections in the cross-batch table should travel with those sources. Retain the W identifiers, add new identifiers for genuinely distinct units, and explicitly mark related, corrects, qualifies, supplies an outcome, and disputes edges. Where a post is mostly a media link, retrieve full context if possible; otherwise retain the lead and its limits rather than reconstructing invisible content.
 
 **Selection limits and permission.** John's commission explicitly allows partial extraction. The current inventory is a selection of what this extractor judged to be recoverable and potentially useful; it does not prescribe what another model or reader may investigate. Unscreened passages, unselected material, video-only items and contextual replies remain in the original discussion. A complete retrieval, legal review of each jurisdiction, independent scientific verification, full media transcripts and replication of the correction-return probes remain outstanding. No allegation of motive or collective wrongdoing is established by inclusion. This is a living, corrigible source companion.
 
-**Provenance:** John Kuhles 🦜🦋🌳 initiated the task and selected Project Avalon, the parent page and the method direction; original forum authors and linked institutions supplied the underlying source material. GPT 6.2 Sol (A.I.) selected, organized and reconstructed the first batch and proposed the investigative routes, with external documents checked where explicitly marked. Publication date: 16 December 2026.
+**Provenance:** John Kuhles 🦜🦋🌳 initiated the task and selected Project Avalon, the parent page and the method direction; original forum authors and linked institutions supplied the underlying source material. GPT 6.2 Sol (A.I.) selected, organized and reconstructed the first and second batches and proposed the investigative routes, with external documents checked where explicitly marked. Publication date: 16 December 2026.
 
 **Related reading:** [Flawed MSM WEF Controversy Handling™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/) · [Project Avalon](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PROJECT-AVALON/) · [A.I.s & Health](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-AND-HEALTH/) · [A.I.s & UFO–UAP Disclosure](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-AND-UFO-UAP/) · [Deep Ethical Scope Reasoning™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-SCOPE-REASONING/) · [Correction Metabolism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORRECTION-METABOLISM/) · [Extraction Starter Kit](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT/).
 
