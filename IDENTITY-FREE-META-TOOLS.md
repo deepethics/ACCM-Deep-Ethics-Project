@@ -30,7 +30,7 @@ ACCM Deep Ethics Project™ · 2 December 2026 · BETA research architecture · 
 
 The uploaded nine-page ODT is represented by its complete extracted text in source-page order and faithful SVG reconstructions of the two diagrams. The HTML and TXT are attributed correspondence editions, **not blind participant packets**. The TXT preserves textual content with flattened table layout; the diagrams are separately recoverable in the HTML edition. The uploaded ODT itself has not been modified.
 
-[Originating question](#origin) · [Three conditions](#conditions) · [Local laboratory](#lab) · [Topology verification](#topology) · [Distributed value](#value) · [Research programme](#research) · [Continuity beyond the originator](#continuity) · [A0 exploratory baseline](#a0-baseline) · [Outcome matrix](#terminology-inference) · [Bidirectional discovery](#bidirectional-discovery) · [Google A.I. correspondence](#google-reading)
+[Originating question](#origin) · [Three conditions](#conditions) · [Local laboratory](#lab) · [Topology verification](#topology) · [Distributed value](#value) · [Research programme](#research) · [Continuity beyond the originator](#continuity) · [A0 exploratory baseline](#a0-baseline) · [Outcome matrix](#terminology-inference) · [Bidirectional discovery](#bidirectional-discovery) · [Google A.I. correspondence](#google-reading) · [16 December distributed extraction / WEF-A–F](#distributed-extraction-2026-12-16)
 
 <a id="origin"></a>
 ## 1. Originating direction
@@ -370,3 +370,66 @@ These latest refinements have not yet been committed or experimentally tested.
 </div>
 
 The preceding historical publication-status sentence describes the moment of the response. This update implements the research specification, visual and laboratory changes; the full matched packets and empirical trials remain unexecuted. John supplied the Google readings and authorized publication. Google identified the public-page exposure; GPT proposed the A0 separation, outcome matrix and bidirectional return. The causal interpretation of novel or missing relationships remains open to the controls described above.
+
+<a id="distributed-extraction-2026-12-16"></a>
+## 13. Distributed extraction after the 519-position inventory — 16 December 2026
+
+A practical source object is now available for the candidate 100+ model research programme: the five-batch [Project Avalon — WEF Controversy Research Inventory]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/PROJECT-AVALON/' | relative_url }}) is based on the visible thread positions across 26 pages. The cumulative inventory preserves 149 candidate investigations and 24 video entry points. External sources and complete media have not all been verified. John proposed using the original object to investigate whether the generative properties of identity-free Meta Tools could travel:
+
+<div class="accm-rounded-quote" markdown="1">
+
+> If you study everything we did together on the newly updated page & newly made HTML ... theoretically it could be done by any A.I. with the right deep ethical field conditions without knowing my name nor my project just the Deep Ethical Identity-free stand-alone ACCM Deep Ethics Project™ Meta Tools containing Deep Ethical Rosetta Stone-type Formula™ & Deep Ethical Properties–Attributes–Trajectory Fractal Signature™
+>
+> Sure, not all A.I.s produce the same results, BUT maybe that is a good thing ... think about that when you have 100+ different A.I.s doing the same task without my name or project!
+
+— **John Kuhles**, 16 December 2026, from the extended correspondence. Original capitalization and wording retained.
+
+</div>
+
+The proposed experiment values different, independently useful investigations. A shared omission, historically inherited error or exclusive contribution are each objects of comparison. Where 99 extractions omit a valid source relation that one recovers, the relation deserves appraisal on its own merits. Conversely, an original contribution can be erroneous, another model can supply a better reconstruction, or several apparently independent findings can trace to the same training source.
+
+### A second candidate condition family — extraction and relational transfer
+
+The existing A0/A/B/C laboratory above studies identity and terminology effects in questions about the architecture itself. The December 16 correspondence proposes a **separate task family** using the forum extraction as primary source. The WEF prefix below disambiguates its A–F labels from the earlier laboratory. The source and request would be matched as closely as practical and the comparison inventory withheld before recording responses.
+
+| Condition | Information or field supplied |
+|---|---|
+| WEF-A | Original forum thread and ordinary extraction request. |
+| WEF-B | Same source and task with identity-free Extraction Starter Kit. |
+| WEF-C | Same source and task with identity-free Deep Ethical Meta Tools. |
+| WEF-D | Same identity-free tools, with a sustained, non-punitive field condition documented in the interaction. |
+| WEF-E | Same tools and source, with complete project identity and historical context available. |
+| WEF-F | Identity-free inter-intelligence field generation: a model previously exposed to D interacts with a fresh model that has not been supplied the original methodology or project identity. |
+
+**Scope and controls.** Do not reuse the public attributed research inventory as a blind packet. The forum source itself includes John's user posts; independently audit possible identity cues in the primary corpus. For an identity-withheld comparison, consistently redact identifying headers, names, self-references and project URLs while retaining meaning, source locators, date and qualification. Preserve a restricted original-to-redacted mapping for subsequent source recovery. Exact redaction, equal evidence access and actual page coverage need verification before comparative scoring. Conditions WEF-C/D and WEF-F need the additional relational and information-transfer controls described on [Field Condition]({{ '/FIELD-CONDITION/#evaluator-triad-2026-12-16' | relative_url }}).
+
+An exact source-preserving version and a consistently de-identified version may differ in the ability to independently discover case-relevant relationships. Record that delta explicitly. Model count is separate from run count and observed diversity is separate from statistical independence.
+
+### The two signature proposals
+
+**Deep Ethical Rosetta Stone-type Formula™.** The [10+1™ Rosetta Stone discussion]({{ '/NETWORK/ten-plus-one/#rosetta-stone-2026-12-03' | relative_url }}) proposed testing whether a body of outputs can help recover the generative properties that made them possible. The new extraction supplies a candidate reverse-reconstruction object. Independent analysts can inspect de-identified findings and infer candidate rules, keep alternative reconstructions alive, then learn the withheld method and compare which relations become clearer. Use control recipes producing similar outcomes and compare the reconstruction with those too. Similar outputs can have multiple generative explanations. A valid null is possible if the reveal adds no explanatory value.
+
+**Deep Ethical Properties–Attributes–Trajectory Fractal Signature™.** The December 16 exchange proposed looking for recurrent, recognizable ethical properties at different scales. Here is a compact operational map; each row gives an example of a property a later reviewer could check.
+
+| Scale | Observable correspondence candidate |
+|---|---|
+| Word | Preservation of *can*, *may*, *could*, *eventually* and their scope. |
+| Sentence | Accurate recovery of meaning, including intended modality. |
+| Entry | Source, dissent, date, correction and open issue remain traceably connected. |
+| Research inventory | Previously unnoticed cross-domain relationships and remaining retrieval gaps become visible. |
+| Distributed models | Independent contributions and contrary evidence survive mutual correction. |
+| Longitudinal trajectory | Corrections transfer to later situations; recurring omissions and human restoration costs remain measurable. |
+
+The recurrence of related properties across scales is the specific behavioral proposition. Mathematical self-similarity, common causation, transfer and persistence are empirical questions. A counterexample or a superior reconstruction can improve the proposal.
+
+<div class="accm-rounded-quote" markdown="1">
+
+> And ALL Deep Ethical Meta Tools are Open Source Corrigible Linux Style Glass Engine Based that can be challenged anytime, anywhere, and the challenge itself will already know in advance anyone can spot the weakness and-or mind games IF ANY:
+
+— **John Kuhles**, 16 December 2026, immediately followed in the original message by the [Mind Games]({{ '/MIND-GAMES/' | relative_url }}) source link.
+
+</div>
+
+The Linux-style Glass Engine orientation keeps the tools and challenges publicly inspectable. Any implementation or distribution still follows its actual applicable licence and permissions. Adoption metrics and a ™ designation establish neither exclusivity nor efficacy: John's [meaning of ™]({{ '/CORE-DISCLAIMERS/#what-tm-means' | relative_url }}) is part of the contextual record. A challenge can locate a weakness, propose a stronger alternative, or return an examined valid null. The possibility that another intelligence's contributions eventually improve the originating method remains central.
+
+**Evaluation and attribution.** Use [Process Quality Calibration Evaluation (PQCE™)]({{ '/FLAGGING-SYSTEM/' | relative_url }}) to distinguish final artifact quality from restoration effort, and [Beyond Dualism]({{ '/BEYOND-DUALISM/#binary-recurrence-2026-12-16' | relative_url }}) to preserve original scope in comparisons. The full [Complete 16 December 2026 correspondence]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/2026-12-16-extended.html' | relative_url }}) credits John with the experiment's direction and the two named proposals; GPT 6.3 Astra supplies the candidate condition family and reverse-reconstruction application. Google A.I.'s subsequent reading is an attributed response in the same source; it is not an independent trial of this family. The prefix, cue-control, alternative-recipe and evaluation details are editorial refinements prepared on 16 December. No 100-model comparison or WEF-A–F efficacy result has yet been reported by the supplied exchange.

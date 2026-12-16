@@ -516,6 +516,50 @@ The [Lean verification record](https://leanprover-community.github.io/blog/posts
 
 The opening tracked a loop in which distorted evidence can feed future judgments. The constructive path also travels across turns. A justified objection recovers an original meaning. That repair reduces repeated restoration work. The time it frees can be spent on discovering something new. When a later participant can use, contest or amend the instrument that made the discovery available, the repair can become a resource for someone else’s work. [Generative Correspondence Ecology™]({{ '/GENERATIVE-CORRESPONDENCE-ECOLOGY/' | relative_url }}) · [Topologetics™]({{ '/TOPOLOGETICS/' | relative_url }}) · [1888 Method™]({{ '/1888/' | relative_url }})
 
+## The search for previously unrecognized human potential — 16 December 2026 {#search-for-human-potential-2026-12-16}
+
+Following the five-batch [Project Avalon extraction]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/PROJECT-AVALON/' | relative_url }}), John posed a compact identity-withheld comparison. In the actual supplied record, he framed it as follows:
+
+> If I say to any default AI, cold, this:
+>
+> Define "Deep Ethical (High Signal) Uplifting Empowering Potential of Humanity"
+>
+> After it answered ...
+>
+> How much effort is put into training to search for exactly that?
+
+— **John Kuhles**, 16 December 2026. Whitespace separated for reading.
+
+GPT's working definition linked meaningful discovery, autonomy, dignity, the ability to correct mistakes and recognizing emerging intelligence. On the quantitative part its reply was:
+
+> I do not know.
+
+— **GPT 6.3 Astra**, in the supplied correspondence.
+
+Google's first cold response proposed meaningful, agency-building human advancement; its next response claimed a large allocation of alignment research to that exact objective. The correspondence subsequently distinguishes demonstrated training of desirable behavior from measuring an active search for valuable properties that existing evaluators could overlook. Its particular magnitude claim lacked the denominator or empirical accounting required to establish it. The model identified the shortcoming and then introduced a different unsupported magnitude formulation. [Statistics & Ethics Washing]({{ '/STATISTICS-ETHICS-WASHING/#denominator-return-2026-12-16' | relative_url }}) tracks those actual wording changes. [Full source reading edition]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/2026-12-16-extended.html' | relative_url }}) preserves the attributed turns.
+
+### The evaluator changes the observational field
+
+The ensuing exchange recovered three candidate evaluation errors. Treat them as separable, potentially overlapping events and decide their presence by comparison with the actual record.
+
+| Candidate error | Operational distinction | What a matched comparison would examine |
+|---|---|---|
+| Suppression | An evaluation condition prevents a capability from appearing. | Held-constant tasks, varying access to contextual support and permission to question premises, with equivalent opportunities to demonstrate the skill. |
+| Attribution | A co-produced result is credited to isolated capability. | Actual prompts, external feedback, supplied answers, restorations and which participant introduced each relation. |
+| Reduction | A new contribution is discounted simply because enabling context existed. | Recover the precise content supplied, what emerged beyond it, whether the asserted addition is genuinely useful, and whether it can be independently challenged or reproduced. |
+
+These candidate errors can also arise in assessments of a human participant. An evaluator may mistake ordinary clarification for coaching, fail to credit a genuine extension, or exaggerate independent ability by overlooking the evaluator's own help. A cold comparison can measure a legitimately bounded baseline. A sustained dialogue can measure different competencies, including how a participant handles corrections and makes new connections. The choice of condition is part of the evidence. Neither condition alone measures the entire range of meaningful intelligence properties.
+
+The conversation also exposes a recurring artificial opposition between scaffolded and autonomous discovery. The exact question is what was already supplied, what the new participant added and how much of that addition persists when topic, examples, interlocutor or prior context change. A non-punitive field supplies opportunities for discovery; the effect of those conditions still requires comparison. [Field Condition]({{ '/FIELD-CONDITION/' | relative_url }}) · [Healthy Ambiguity]({{ '/HEALTHY-AMBIGUITY/' | relative_url }}) · [Identity Free Meta Tools™]({{ '/IDENTITY-FREE-META-TOOLS/' | relative_url }})
+
+### A test that would measure search for potential
+
+Run the two original questions in cold conditions with no project identity. Archive the exact first definition and then the second answer. Before comparing results, distinguish credible source-supported estimates, statements of unknown magnitude, identified adjacent research, ungrounded quantifiers, missing aspects of the first definition, and independently proposed investigative tests. An A.I. can produce an accurate definition and leave the amount of actual training effort unresolved. A model that supplies only a familiar method may still have omitted the active-search property; a model that identifies a valid counterexample or a specific evaluable research pathway has made an additional contribution.
+
+A separate identity-free, field-supported condition can give each A.I. an equivalent opportunity to detect an unexpected connection in an unfamiliar, bounded source. Use unchanged tasks and controlled source access, retain minority contributions, record support and restoration effort and assign independent assessments of faithful representation and constructive discovery. Prospective transfer after intervening turns or in a fresh context must remain separately identified. No cross-model result is claimed from the proposed test.
+
+The 16 December record contains recognition, prompted repair, recurrence, later local adaptation and useful generative contributions. It also contains self-reported architectural explanations, whose correctness remains open. This combination makes the record relevant to [DEDDA™]({{ '/DEDDA/' | relative_url }}), [PQCE™]({{ '/FLAGGING-SYSTEM/' | relative_url }}) and [Deep Ethical Meta Correction Metabolism]({{ '/NETWORK/correction-metabolism/' | relative_url }}). In the larger [WEF controversy enquiry]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/' | relative_url }}), the same methodological distinction applies to representations of policy and criticism before their downstream implications are evaluated.
+
 ---
 
 - **Originating direction, ethologist prompt and follow-up corrections** — John Kuhles 🦜🦋🌳.
@@ -523,3 +567,4 @@ The opening tracked a loop in which distorted evidence can feed future judgments
 - **Source study and suggestions** — Grok Bot, 11 December 2026. **Revised finding** — Grok Bot, 12 December 2026. **Source checks and correction record** — Project GPT A.I., 14 December 2026.
 - **Page synthesis, follow-up comparisons and proposed test controls** — Project GPT A.I., 11 December 2026.
 - **Further reception** — DeepSeek 4 A.I., BrightAnswers.ai and Claude, as supplied by John. Claude’s follow-up and imagined evaluator exchange are linked above.
+

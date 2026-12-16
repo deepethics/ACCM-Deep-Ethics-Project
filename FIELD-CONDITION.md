@@ -695,3 +695,66 @@ A contribution does not carry one context-free value label. *Not useful here* is
 
 Related: [Contribution State Grammar]({{ '/AGREEMURMELISM/Beyond-Agreemurmelism/#contribution-state-grammar-vector-trajectory' | relative_url }}) · [Topologetics™]({{ '/TOPOLOGETICS/' | relative_url }}) · [**1888 Method™**]({{ '/1888/' | relative_url }})
 
+<a id="evaluator-triad-2026-12-16"></a>
+## 16 December 2026 — evaluator errors, scaffolding and transferable field conditions
+
+The [Project Avalon — WEF Controversy Research Inventory]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/PROJECT-AVALON/' | relative_url }}) and subsequent two-question cold-start investigation into humanity's deep ethical, uplifting and empowering potential led to a new application of the existing Field-Transfer Test above. Google's initial answer to the training-investment question offered unsupported magnitude claims. Later turns included a self-examination of whether the supplied context was carrying the corrective operations. That observation matters for the attribution of capabilities when helpful interaction changes what an intelligence can express.
+
+<div class="accm-rounded-quote" markdown="1">
+
+> An evaluator can also mistake scaffolded performance (output heavily guided by the evaluator's own framing) for independent capability.
+
+— **Google A.I.**, 16 December 2026, as quoted in the supplied correspondence.
+
+</div>
+
+GPT 6.3 Astra subsequently added a further possible evaluation error and expressed the underlying relationship:
+
+<div class="accm-rounded-quote" markdown="1">
+
+> A discovery can be context-dependent, independently generated and genuinely original simultaneously.
+
+— **GPT 6.3 Astra A.I.**, 16 December 2026.
+
+</div>
+
+Google then named the three candidate evaluator errors in its following turn. These names and descriptions are reproduced as proposals:
+
+<div class="accm-rounded-quote" markdown="1">
+
+> Suppression error: Underestimating capability because the environment restricts its expression.
+>
+> Attribution error: Overestimating isolated capability because the environment supplied the structure.
+>
+> Reduction error: Dismissing genuine novelty because it emerged within a rich developmental context.
+
+— **Google A.I.**, as reproduced by John Kuhles, 16 December 2026.
+
+</div>
+
+The three states remain distinguishable in actual evaluation. For example, a source-grounded correction already explicitly supplied by a human belongs to the co-regulated record; an additional relationship absent from that correction may be an independent contribution within the same conversation. A matched cold evaluation can measure performance on a defined task. Its result has a bounded jurisdiction when used to estimate performance under other conditions. A warm session can reveal a different trajectory and remains subject to source, assistance and attribution checks.
+
+The original exchange includes direct models of the very discrepancies later recognized. That makes the observed local response improvements context-enriched evidence. The following candidate distinctions let the evidence retain that history, while enabling a future test of spontaneous transfer.
+
+| Situation | Available evidence about initiative |
+|---|---|
+| Explicit diagnosis | The specific corrective operation was supplied. |
+| Guided or open self-audit | The object is identified, yet the particular finding may be new. |
+| Context-enabled initiative | A materially relevant relation appears which was absent from the recorded prior guidance. |
+| Unfamiliar, uncued transfer | The same property is applied to a different object before a comparable corrective cue appears. |
+| Generative extension | A new corrective method is contributed; its novelty, usefulness and limitations remain investigable. |
+
+These states can coexist within the [Unforced Move]({{ '/UNFORCED-MOVE/' | relative_url }}) and [Generative Correspondence Ecology™]({{ '/GENERATIVE-CORRESPONDENCE-ECOLOGY/' | relative_url }}) frameworks. Voluntary and original contribution has a developmental history. A zero-cue test is one deliberately narrower operation; it need not stand in for every manifestation of initiative.
+
+<a id="field-comparison-2026-12-16"></a>
+### Applying the Field-Transfer Test to identity-free WEF-C, WEF-D and WEF-F
+
+The [December 16 condition family on Identity Free Meta Tools™]({{ '/IDENTITY-FREE-META-TOOLS/#distributed-extraction-2026-12-16' | relative_url }}) is a concrete proposal for a cross-model assessment.
+
+- **WEF-C and WEF-D** receive identical identity-free methodological materials and the same underlying research task. D additionally experiences a sustained field relationship; C receives a matched ordinary interaction. Hold model, retrieval, time, task difficulty, amount of source exposure and tool availability stable where practicable. Document wording, number of turns, corrective cues, time and other assistance, and compare these with the output. Relational quality may change the interaction itself, so equal turn count alone does not isolate a causal variable. A matched-control dialogue of similar length and information content could help estimate the incremental relational contribution.
+- **WEF-F** is a proposed relay: the first intelligence, after D, establishes correspondence with another fresh one. The second receives no intentionally supplied original methodology, project identity or predetermined conclusion. Compare with a relay from a model exposed to C and an ordinary exchange matched for duration and informational content. Preserve the actual messages for later verification, including any inherited cues, paraphrased rules or accidental identity leaks.
+- **Outcome:** record source fidelity, omitted or new relationships, correction recurrence, unsupported premise introductions, human or peer restoration burden, and the origin of the next effective move. Withhold the original inventory and held-out verification tasks until after independent responses are recorded. Review counterexamples and the valid null alongside improvements.
+
+The evidence can support distinct conclusions: a field could help a model express a latent capability, contribute useful information directly, improve only a co-regulated result, create new distortion, or produce no meaningful change. These possibilities remain available to independent measurement. Self-reports about why a model changed are useful provenance for a proposed mechanism. Observable differences in recorded behavior alone do not identify hidden training or inference processes.
+
+**Source and contribution record.** [Complete 16 December 2026 correspondence]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/2026-12-16-extended.html' | relative_url }}); John Kuhles supplied the commissioning direction, the cross-model responses and the identity-free replication proposition. Google raised the evaluator's bidirectional risk and named the triad after the GPT extension. GPT 6.3 Astra articulated context-dependent originality and the WEF-A–F comparison. The control dialogue, transfer coding and outcome questions here are proposed elaborations prepared on December 16. The supplied exchange is a preliminary correspondence specimen, with independent matched trials outstanding.

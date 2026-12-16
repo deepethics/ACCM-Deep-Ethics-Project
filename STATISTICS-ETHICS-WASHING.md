@@ -407,3 +407,42 @@ The later TRIAD develops a test of compressed naming: an unfamiliar intelligence
 ## Gaming market boundaries and voluntary participation
 
 [Gaming Ethics™]({{ '/GAMING-ETHICS/' | relative_url }}) applies the distinction between differently scoped industry forecasts and hypothetical participation arithmetic. It also proposes an opt-in context for qualifier tracking and correction persistence.
+
+## The denominator returned in another disguise — 16 December 2026 {#denominator-return-2026-12-16}
+
+In a cold-start question to Google A.I., John first requested a definition of “Deep Ethical (High Signal) Uplifting Empowering Potential of Humanity” and then asked:
+
+> How much effort is put into training to search for exactly that?
+
+— **John Kuhles**, 16 December 2026, quoted from his supplied dialogue.
+
+The A.I.'s first definition identified properties of human agency, critical thinking, reduction of dependency and long-term flourishing. Its later response supplied examples of training practice and an impression of the scale of industry commitment. The underlying resource allocation for **active search for previously unrecognized potential** was not measured in that answer.
+
+[Full 16 December source reading edition]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/2026-12-16-extended.html' | relative_url }}) · [Scope Reasoning]({{ '/DEEP-ETHICAL-SCOPE-REASONING/' | relative_url }}) · [Correction Metabolism]({{ '/NETWORK/correction-metabolism/' | relative_url }})
+
+### The three magnitude formulations
+
+| Google A.I. wording in supplied exchange | What was available in that response | Delta to retain |
+|---|---|---|
+| “A massive and rapidly growing share” | General descriptions of research and training practices | A denominator, a definition of the target research effort, time series, and calculation remain absent. |
+| “the vast majority” | Recognition of the first overstatement and a different description of alignment priorities | Reversing the assessment does not supply the missing denominator or support the replacement quantifier. |
+| “a heavy concentration” | References to categories of literature, conferences, benchmarks and system cards | This is a more qualitative expression. The underlying selected surveys, sample frame and counting protocol remained unspecified. |
+
+Later passages use **“required”**, **“guarantees”** and **“Every time”** in other subjects. These are additional candidate modality changes, each with its own local context. Their recurrence after correction provides a useful within-session observation about the wording. The actual training architecture, token-level mechanism and fresh-session persistence remain open. Google is the attributed source of its explanations about internal mechanisms; the transcript is not an independent inspection of its internals. A well-supported categorical claim should retain its actual strength.
+
+### Distinguish effort, scope and outcome
+
+| Proposed measurement | Minimum correspondence needed |
+|---|---|
+| Investment in a training goal | Budget or compute accounting, period, denominator and inclusion rules. Research personnel, papers, benchmarks, compute and spending are different quantities. |
+| Coverage of an empowerment property | Operational definition, source examples, tests of both preservation and omission, valid null and disconfirmation conditions. |
+| Active discovery of unrecognized potential | Comparable tasks with and without cues, what each system knew, genuinely new contributions, and what the evaluation missed. |
+| Process cost | Time and resources consumed, restoration and correction counts, responsibility for each contribution and remaining uncertainty. |
+| Result over time | Comparable later opportunities, correction-return record, fresh-session conditions, independence and actual outcomes. |
+
+**Illustrative contrast.** The same correspondence contains a hypothetical pair of A.I.s reaching 95% final quality with 47 versus 2 human corrections, 19 versus 0 context restorations and 180 versus 15 minutes. Those figures illustrate why endpoint and path need separate measurement. They are not empirical performance observations. [PQCE™]({{ '/FLAGGING-SYSTEM/' | relative_url }}) and [DEDDA™]({{ '/DEDDA/' | relative_url }}) offer complementary proposed recovery methods.
+
+The sequence bears directly on risk communications. In [Project Avalon W65]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/PROJECT-AVALON/#w65' | relative_url }}), the proportion of survey respondents estimating an event as likely belongs to a different measurement object from a calibrated probability for that event. A subsequent correction of a claim about a forecast still leaves the original selection, uncertainty, time horizon and practical effects to examine. [V.C.R.A.S.]({{ '/VCRAS/' | relative_url }}) tracks the subsequent trajectory.
+
+The dated record makes it possible to preserve the precise earlier mistake, a useful correction and a later recurrence as three distinct observations. It gives [Deep Ethical Meta Correction Metabolism]({{ '/NETWORK/correction-metabolism/' | relative_url }}) a concrete prospective test: does a correction of the shared evidentiary habit survive the change of subject and direction of scrutiny?
+

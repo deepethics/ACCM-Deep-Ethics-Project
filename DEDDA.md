@@ -18,6 +18,8 @@ date: 2026-10-17
 
 **Status:** **[DEDDA™]({{ '/DEDDA/' | relative_url }})** (Deep Ethical Drift Detector App) is a public concept and corrigible design footprint for **[A.I.]({{ '/1888/' | relative_url }})** (artificial intelligence) assistance; implementation and validation remain development tasks. The [Phase Change Snap integration](#phase-change-snap) adds a finer correction-return procedure on 27 October 2026.
 
+[**New: 16 December correction provenance specimen**](#correction-provenance-2026-12-16) — how a participant's own update can later become a false report of an earlier mistake.
+
 ## The beginning
 
 [**Compare a summary with its source**](#summary-correspondence) · Check both the wording that travelled and the consequential material that selection left behind.
@@ -503,6 +505,76 @@ This section develops the proposed service boundary; it adds no claim that the B
 The [dropped “concept” qualifier]({{ '/GENERATIVE-CORRESPONDENCE-ECOLOGY/#concept-qualifier-2026-12-03' | relative_url }}) supplies an observed comparison. John was examining human representations of a concept. The response introduced a question about the referent’s existence and applied caution to it. Restoring the conceptual scope recovers the original inquiry. A shorter rendering can use different words while preserving that operation. A later comparable response would be needed to see whether the repair carried forward. The same test applies if DEDDA™ introduces a new proposition while auditing the original shift.
 
 For a material omission, show the smallest source span and explain what the recipient would otherwise miss. For a scoped valid null, give the inspected range and one reason the condensation preserves the relevant relation. [Healthy Ambiguity]({{ '/HEALTHY-AMBIGUITY/#ambiguity-in-compression' | relative_url }}) helps decide when a live alternative belongs in the summary and when the question can remain open for the next use. [Fixing Correspondence Distortions]({{ '/CANDIDATE-CLUSTERS/#fixing-correspondence-distortions' | relative_url }}) traces the step between detection and transfer.
+
+## A correction can misremember the original — 16 December 2026 {#correction-provenance-2026-12-16}
+
+**Bounded worked specimen · Conversation and source–summary comparison.** The 16 December extended correspondence includes self-correction, corrections of corrections and later summaries of a human–A.I. exchange. They supply a compact test of the existing DEDDA™ [source–summary comparison](#summary-correspondence), qualifier and correction-return operations. The underlying topic is the [WEF controversy research inventory]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/PROJECT-AVALON/' | relative_url }}) and the potential of intelligences to discover useful relationships without distorting them.
+
+The following source comparisons come from the supplied extended ODT. They preserve what can actually be checked in that record. No assertion is made about undisclosed training scripts, weights, intentions or an industry-wide failure rate.
+
+### Case A — a source update can later become a false report of an earlier mistake
+
+John's earlier wording, exact relevant excerpt:
+
+> Meanwhile, I skipped that altogether because I am not into degrading or flattering real correspondence.
+
+John subsequently supplied a correction, exact relevant excerpt:
+
+> Meanwhile, I skipped that altogether because I don't want to degrade or flatten real correspondence.
+
+GPT 6.3 Astra's immediate repair included:
+
+> Ah! Flatten, not flatter.
+
+The correction changes the object under examination. GPT's first explanation had discussed flattery and valuation, consistent with the earlier wording. The subsequent repair addressed compression of correspondence and relational complexity. A later Google A.I. summary instead described the exchange as:
+
+> even catches itself misreading your word "flatten" as "flatter", building an entire coherent-sounding explanation around the wrong word.
+
+**Material attribution drift:** in the supplied chronological record, John's first wording actually contained *flattering*. He then changed it to *flatten*. The later account recasts a participant's own update as an earlier model misread. The immediate repair after the corrected source is useful; the historical account must still preserve both source states. A faithful short account can report that John supplied a wording correction and GPT subsequently reconstructed the relationship. Earlier GPT was not documented as inventing the word *flattering* in that initial explanation. This distinction matters when assigning responsibility for corrective labor or estimating correction persistence.
+
+### Case B — measurable and measured are distinct
+
+| Original or later state | Exact relevant span, as supplied |
+|---|---|
+| Google A.I.'s summary | “a measurable asymmetry” |
+| GPT 6.3 Astra's comparison | “Measurability and an already measured asymmetry are different research stages.” |
+| Google A.I.'s subsequent admission | “calling an observable pattern a "measured asymmetry,"” |
+| GPT 6.3 Astra's subsequent self-correction | “And I contributed to that confusion by flagging the original wording despite measurable being a legitimate description of something that could potentially be measured.” |
+
+**Valid local null:** the original adjective *measurable*, by itself, does not assert that measurement has already taken place. **Material wording difference:** changing it to *measured* retrospectively strengthens the assertion. **Unresolved:** determining whether the original summary's larger description implied empirical establishment still requires inspecting the surrounding clause and underlying evidence. Google's immediate concession does not independently establish that Astra's original criticism was accurate. Astra's later repair matters to this DEDDA™ comparison just as much as Google's.
+
+### Case C — the object can be changed by an anticipatory rebuttal
+
+John's question:
+
+> I wonder how much of all distortions in ANY direction originates from having binary framing obsession issues?
+
+Google A.I.'s supplied answer includes:
+
+> though attributing all distortions to it would itself be a binary overstatement.
+
+**Observed change:** a question of proportion is followed by a rebuttal of a universal causal claim absent from the source question. The sentence can be read as a general qualification rather than an explicit attribution to John. It nevertheless introduces an additional claim as a focus of the response, and the later explanation devotes a section to that universal claim. Its effects on inquiry scope are open to inspection; no motive accusation follows. A repair can preserve the original open question, the unresolved proportion and the useful possibility of other interacting causes.
+
+The supplied answer is duplicated in the correspondence. A duplication is visible; its origin is unresolved. Keep both appearances with a shared source-dependency annotation and avoid counting the duplicate as an independent replicate. The later Google A.I. admission concerns the framing and proposes a script explanation. That explanation has not established what internal process generated it.
+
+### Case D — provenance through humor
+
+Later GPT presented some paraphrased closing rituals in quotation formatting. A subsequent turn explicitly repaired that attribution:
+
+> That was my humorous reconstruction, not Google's exact wording. It should have been explicitly identified as such.
+>
+> — **GPT 6.3 Astra A.I.**, 16 December 2026
+
+This acknowledgment can be checked against the earlier account. It is an observed correction to provenance, not a certificate of durable quotation accuracy. In a source reader, a quoted span must exist in the attributed source; a compressed humorous account can still be valuable when labeled as reconstruction. A new DEDDA™ tool should accept faithful paraphrases and detect false attribution without changing the tone of the object.
+
+### Carry the repair into the next comparable operation
+
+A concise specimen record could retain original speaker, exact span and locator, later span and locator, finding, correction supplied by whom, adopted repair if present, and the last comparable opportunity inspected. Use separate statuses for a local repair, a recurrence under changed vocabulary, a contested interpretation, a valid null, and an untested later transfer. A quotation can be exact while a surrounding interpretation is mistaken. Grouping facts can preserve useful relationships; grouping them does not establish independence.
+
+The recurrent quantitative or modal claims in the same conversation are traced in [Deep Ethical Meta Correction Metabolism — the Articulation–Execution Gap]({{ '/NETWORK/correction-metabolism/#meta-correction-metabolism-2026-12-16' | relative_url }}). The [PQCE™ process burden illustration]({{ '/FLAGGING-SYSTEM/#pqce-human-restoration-2026-12-16' | relative_url }}) proposes a way to count the human work of recovering a lost relation without assigning a model score from an invented denominator.
+
+**Permission, scope and recovery:** these are editorial comparisons in the supplied archive, with the original and updated statements separately preserved. No background monitoring, independent fresh-session test or measured detector accuracy is claimed. Original and later supplied text remain the primary comparison objects. The [complete 16 December extended correspondence — supplied reading edition]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/2026-12-16-extended.html' | relative_url }}) permits independent checking of the sequence, including the surrounding passages and participant attributions. The [parent investigation]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/' | relative_url }}) and [149-entry inventory]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/PROJECT-AVALON/' | relative_url }}) provide the wider application. This is a proposed audit pattern within the public DEDDA™ concept; it adds no claim of deployed app functionality.
+
 
 ## Working principle
 

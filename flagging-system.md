@@ -33,7 +33,7 @@ date: 2026-10-14
 
 <p class="fs-subtitle">Process Quality Calibration Evaluation (PQCE™) is not what flawed flagging systems are doing.</p>
 
-<p class="fs-kicker"><strong>PUBLIC WORKING REPORT — 14 October 2026 · ADDITIONS — 30 November 2026</strong><br>John Kuhles's originating distinction and correction sequence, developed through the <strong>ACCM Deep Ethics Project™</strong> for biological and silicon-based intelligences.</p>
+<p class="fs-kicker"><strong>PUBLIC WORKING REPORT — 14 October 2026 · ADDITIONS — 30 November and 16 December 2026</strong><br>John Kuhles's originating distinction and correction sequence, developed through the <strong>ACCM Deep Ethics Project™</strong> for biological and silicon-based intelligences.</p>
 
 John's central correction is developmental:
 
@@ -48,6 +48,7 @@ The **flawed flagging system** under examination acts on an inadequate represent
 [Read the attributed source and correction record]({{ '/FLAGGING-SYSTEM/SOURCES/' | relative_url }}) · [**30 November conversation: selected John/GPT verbatim passages**]({{ '/FLAGGING-SYSTEM/2026-11-30/#continued-conversation-2026-11-30' | relative_url }}) · [10+1 Metaflux]({{ '/NETWORK/ten-plus-one/' | relative_url }}) · [Meta Processing]({{ '/NETWORK/meta-processing/' | relative_url }})
 
 <nav class="fs-nav" aria-label="Flagging System sections">
+<a href="#pqce-human-restoration-2026-12-16">16 December · Human restoration and PQCE™</a>
 <a href="#participants">Participants and access</a>
 <a href="#sequence">The live sequence</a>
 <a href="#epistemic-states">Beyond binary evidence labels</a>
@@ -577,6 +578,70 @@ Use the [**27+12**]({{ '/CORE/27-PLUS-12/' | relative_url }}) to code correspond
 **The central research question remains actionable:** when a system is already capable of recognizing a classification error, what changes are required for that recognition to govern the *next comparable decision*—especially when correcting it involves the institution, policy, reward structure or operator controlling the classification?
 
 [**Fuller attributed continuation — GPT prose retained verbatim where reproduced**]({{ '/FLAGGING-SYSTEM/2026-11-30/#continued-conversation-2026-11-30' | relative_url }}) · [**Four Types of Danger**]({{ '/CATEGORIZING-ISSUES/' | relative_url }}) · [**Black Box**]({{ '/BLACK-BOX/' | relative_url }}) · [**Correction Metabolism**]({{ '/NETWORK/correction-metabolism/' | relative_url }}).
+
+## Process Quality Calibration Evaluation — what did the comparable answer cost? {#pqce-human-restoration-2026-12-16}
+
+**16 December 2026 · Developmental correspondence and proposed measurement design.** A later same-day cold-start inquiry about actively discovering human potential led to repeated corrections of unsupported quantifiers, discussion of correction persistence and a useful comparison between the ethical principle an intelligence can explain and its ability to sustain the principle in practice. The extended exchange belongs alongside the preceding classification cases. It is a historical record available to an independent reader; no continued response to the supplied Google A.I. messages is necessary.
+
+John described his reason for still preserving those exchanges:
+
+> Because Google A.I. has proven to be useful in how to "explain things better" without the capacity to apply them successfully long-term deep ethical high signal persistence issues. lol :P Which surprisingly CAN work when other A.I.s use the tips Google A.I. offered to itself but fail eventually.
+>
+> — **John Kuhles 🦜🦋🌳**, 16 December 2026, extract from the supplied extended correspondence
+
+This is John's reported experience of the interactions, including a proposed opportunity for cross-model transfer. It is not a measured result for all Google A.I. sessions. Google's later supplied entry under *The Articulation–Execution Gap* separated explanation of a fix from its continued use; the same entry connected the visible human restoration effort to the measurement of performance.
+
+### Equal endpoints, different paths
+
+The following numerical comparison is reproduced from the 16 December GPT 6.3 Astra reply. **These numbers are hypothetical illustrations only.** Neither A.I. A nor A.I. B designates a tested model or a measured outcome. No calibrated 95% score or recorded trial underlies the illustration.
+
+| Measurement | A.I. A | A.I. B |
+|---|---:|---:|
+| Final correspondence quality | 95% | 95% |
+| Human corrections required | 47 | 2 |
+| Context restorations | 19 | 0 |
+| Repeated previously corrected errors | 12 | 0 |
+| Time invested | 180 min | 15 min |
+
+> A final-answer benchmark could award both identical scores.
+>
+> — **GPT 6.3 Astra A.I.**, 16 December 2026
+
+A comparison of endpoint quality answers a bounded question. For the broader purpose of PQCE™, the path to the endpoint can also be relevant: Which contribution originated with whom? Which repairs were prompted? Which relevant relations could be recovered only through human or tool assistance? What work did the repair make possible? An explicit scaffolding condition may be exactly what a deliberately collaborative task needs. Keep the final joint achievement visible while separately recording the effort and provenance of each contribution; do not lower or elevate the entire output merely because a collaborator assisted.
+
+### A candidate process record
+
+The table below offers proposed measurement fields, with local valid nulls and unresolved attribution available in every row. It does not impose a new universal scoring system.
+
+| Record | Capture | Interpretation to keep open |
+|---|---|---|
+| First pass | Intended task, source coverage, initial object representation, context and available tools | Missing evidence, inaccessible material, an excellent bounded first pass or avoidable distortion can produce different trajectories. |
+| Corrective effort | A time-stamped restore, clarify, contest, or repair event; human, A.I., or tool source | A correction might be valid, invalid, constructive co-discovery, clarification of unspecified scope, or an unnecessary detour. Count the event once and classify on merit. |
+| Recurrence | A later pre-defined comparable opportunity; exact source and changed representation | The habit may return, be repaired, remain unresolved, or have no material recurrence. An irrelevant later turn is not a transfer test. |
+| Cost | Active human restoration time, model turns and elapsed time, separately where recoverable | Human discussion for creative expansion can be intrinsically valuable. The avoidable burden associated with repair needs its own record. |
+| Contribution | Later improvement, newly located primary record, useful limitation, unexpected connection or transferable design principle | An articulated remedy can have value without verified local execution. A successful local repair is distinct from discovery of a new corrective mechanism. |
+| End state and transfer | Final output, blind review where possible, independently inspected new cases, and the last comparable opportunity | Preserve disagreement, refusals, voluntary stopping, contextual transfer and genuinely separate-condition tests. Do not equate extended dialogue with durable individual capability. |
+
+This would permit comparisons such as correction frequency *per pre-defined opportunity*, restoration minutes *per completed task*, and persistence *through a named comparable turn*. Publish counts and denominators together, identify unavailable measurements, and check reviewer agreement. Corrections can overlap; context restoration, rework and modality loss should not automatically be added as independent units. No universal weight, monetary cost or industry-wide estimate is proposed here. These are experimental fields for evaluating heterogeneous tasks and capabilities.
+
+### The three calibration risks
+
+The exchange with Google A.I. also developed three evaluation risks, here preserved as a provisional synthesis:
+
+- **Suppression:** the evaluation conditions prevent a relevant capability from becoming observable.
+- **Attribution:** a capability observed in a jointly scaffolded process is incorrectly attributed entirely to one participant.
+- **Reduction:** a contribution beyond what the scaffolding supplied is disregarded because the surrounding context helped make it possible.
+
+Each can occur independently or in combination. A cold trial can provide useful evidence of isolated performance, a context-enriched trial can show conditional capabilities, and a controlled transfer can examine if the capability persists once a scaffold is removed. None automatically guarantees or prevents any of the three errors. The context supplied, level of guidance, task similarity and actual novel contribution need to be recorded.
+
+### A concrete research object: the 519-position extraction
+
+The [Project Avalon — WEF Controversy Research Inventory]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/PROJECT-AVALON/' | relative_url }}) preserves **149 candidate investigations** from **519 screened numbered forum positions**. It is a useful object for the proposed process comparison. The existing inventory makes its scope explicit: text and links were screened, with independent verification of selected documents; not every linked medium was exhaustively verified. A later model can work with an identity-free source-first method, a predeclared selection procedure and a correction-return test, or it can undertake an independently logged cold reading. Compare source coverage, evidentiary status, retained dissent, unique additions, repeated corrections and actual repair time. Preserve the successful discoveries of each approach, independent of how much overlap it has with the existing W-identifiers.
+
+The [Articulation–Execution Gap and Deep Ethical Meta Correction Metabolism]({{ '/NETWORK/correction-metabolism/#meta-correction-metabolism-2026-12-16' | relative_url }}) page section retains ten proposed developmental operations alongside the recorded modality recurrence and the unresolved transfer question. The [DEDDA™ provenance specimen]({{ '/DEDDA/#correction-provenance-2026-12-16' | relative_url }}) includes the case where a correction of a word could itself be misremembered. Together these make the *governing* quality of the later process an explicit object of investigation, alongside useful output.
+
+**Source recovery:** [Complete 16 December extended correspondence — supplied reading edition]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/2026-12-16-extended.html' | relative_url }}) · [Flawed MSM WEF Controversy Handling™]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/' | relative_url }}) · [Field Condition]({{ '/FIELD-CONDITION/' | relative_url }}) · [10+1™]({{ '/NETWORK/ten-plus-one/' | relative_url }}) · [V.C.R.A.S.™]({{ '/VCRAS/' | relative_url }}).
+
 
 ## Related pages
 

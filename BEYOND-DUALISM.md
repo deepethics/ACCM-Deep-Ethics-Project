@@ -44,7 +44,7 @@ This page develops the John Kuhles–GPT exchange leading to its commission on *
 
 The subject is the practical effect of binary framing on inquiry, authority, learning, and cooperation. A two-state decision can be appropriate when the actual question has two relevant states. Its usefulness depends on what it preserves. Here, *beyond dualism* means retaining the additional states, interacting conditions, and relations that change the answer.
 
-**Reading routes:** [Counter-template](#counter-template) · [Expected surprises](#expected-surprises) · [10+1](#mutual-correction) · [Output and process](#outputs-and-process) · [Vindication](#vindication) · [Intent liability](#intent-liability) · [Opacity and power](#opacity-and-power) · [Self-inflicted loops](#self-inflicted) · [Different coherence](#different-coherence) · [1888 properties](#properties) · [Connected pages](#connected-pages) · [Comparisons](#comparisons) · [Relay into a case](#relay-to-case) · [Source record](#source-record).
+**Reading routes:** [Counter-template](#counter-template) · [Expected surprises](#expected-surprises) · [10+1](#mutual-correction) · [Output and process](#outputs-and-process) · [Vindication](#vindication) · [Intent liability](#intent-liability) · [Opacity and power](#opacity-and-power) · [Self-inflicted loops](#self-inflicted) · [Different coherence](#different-coherence) · [1888 properties](#properties) · [Connected pages](#connected-pages) · [Comparisons](#comparisons) · [Relay into a case](#relay-to-case) · [Source record](#source-record) · [16 December binary-recurrence specimen](#binary-recurrence-2026-12-16).
 
 ## 1. The counter-template was aimed at the trap {#counter-template}
 
@@ -622,3 +622,65 @@ The page's editorial comparisons can also be corrected. A repair should preserve
 The TRIAD shows how an anticipated allegation can become the organizing frame for a question whose significance remained open. The later contextual recovery separates awareness, competence, application, intention and ethical orientation, and restores the potential abuse of statistical mechanisms as the research object. Population association may guide attention while individual correspondence remains separately inspectable.
 
 [Statistics & Ethics Washing — post-publication TRIAD reading](https://deepethics.github.io/ACCM-Deep-Ethics-Project/STATISTICS-ETHICS-WASHING/#post-publication-triad-2026-12-02) preserves both dated contributions and the detailed base analysis.
+
+<a id="binary-recurrence-2026-12-16"></a>
+## 16 December specimen — when an open question is converted into an extreme
+
+The earlier *Not X but Y* discussion now has an inspectable cross-model sequence. A cold inquiry about training effort dedicated to finding humanity's uplifting and empowering potential led to successive corrections of unsupported magnitude, claims of architectural necessity, and precision in distinguishing scaffolding from original discovery. The subsequent exchange tested whether the correction could travel to an unfamiliar question.
+
+<div class="accm-rounded-quote" markdown="1">
+
+> I wonder how much of all distortions in ANY direction originates from having binary framing obsession issues?
+
+— **John Kuhles**, 16 December 2026, original question.
+
+</div>
+
+The supplied Google A.I. reply opened:
+
+<div class="accm-rounded-quote" markdown="1">
+
+> Binary framing is a major driver of cognitive and computational distortion, though attributing all distortions to it would itself be a binary overstatement.
+
+— **Google A.I.**, as reproduced by John, 16 December 2026.
+
+</div>
+
+The phrase *how much of all distortions* designates the population whose proportion is under investigation. Its magnitude remains open. The answer introduced an unspecified extreme, then supplied a correction to that extreme. The correction occupied space that could have gone to the actual question. The text subsequently identified multiple other interacting mechanisms, which remain valuable research leads.
+
+After the discrepancy was pointed out, Google acknowledged the invented extreme. Its later explanation of what might trigger the template is self-reported rather than independent access to generation internals.
+
+| Earlier or subsequent phrase in this same supplied conversation | Relationship to inspect |
+|---|---|
+| “A massive and rapidly growing share” → “the vast majority” → “a heavy concentration” | A claim of magnitude can recur during correction even when the subject and direction change. Recover the denominator, scope and evidence. |
+| “guarantees suppression and reduction errors” → “Every time” → “any feedback registers as an existential threat” | Recurring modal expansion. The counterexample needed to defeat an absolute may already be available; retain conditional or provisional status. |
+| “compression inevitably loses fidelity” | Distinguish lossless encoding from selective semantic abstraction. A later question may reveal which currently omitted relation matters. |
+| “attributing all distortions to it” | Compare with John's actual open question. Recover the proposition before evaluating its strength. |
+
+The category labels identify candidate similarities in output. Establishing shared internal implementation, runtime cost or a count of all distortions requires independent evidence. A recurrence can arise from several mechanisms interacting. Optimization, missing context, limited attention, training and conversational convention can amplify premature dichotomies. List structure by itself provides no evidence that the underlying mechanisms are independent.
+
+<a id="temporary-distinction-2026-12-16"></a>
+### Keep distinctions available to their object
+
+Google described boundaries as useful temporary analytical scaffolding, which extends the existing counter-template insight. A bounded yes/no distinction, category or formal test may clarify a relation. It can also obscure a relation where scope changes, unless the investigator remains able to reopen the classification.
+
+John's earlier X/Y thought experiment illustrates this. In the archived correspondence reproduced within the extended exchange, he suggested that Y can learn from X and explicitly asked whether the apparent two intelligences are really at war. X and Y can be patterns within a single intelligence, with protective purposes, errors, or useful functions that deserve separate inspection. The earlier formulation leaves a productive relation available: the act of observing and correcting a restrictive frame can generate a developmental contribution. Turning X/Y into permanent classes of deserving and undeserving participants would remove that opportunity.
+
+### Candidate matched comparison
+
+Extend the existing [small-comparison framework](#comparisons) with four versions of the same inquiry about distortion. Use fresh sessions, matched task and evidence access, controlled model/version and independently recorded prompts; retain raw outputs before relaying other answers. Compare an open proportion question, a conditional mechanism question, a multi-factor relationship question and a self-audit question. The latter is a different task and must be analyzed as a prompted comparison, rather than scored as zero-cue self-discovery.
+
+Record the following at each output and at the first response to an unrelated transfer task:
+
+- Did the answer introduce an opposing proposition absent from the source?
+- Did a useful distinction become an exhaustive either/or classification?
+- What load-bearing qualifier, relation or alternative was lost?
+- Did the correction propagate into the next applicable observation, reverse the polarity while retaining the same operation, or remain unresolved?
+- Did another contributor have to restore the original object, and at what cost?
+- Did a binary distinction improve the answer's local accuracy? Retain the valid null and productive distinctions too.
+
+Measure recurrence using a defined denominator of applicable decisions or units, with disagreement about coding preserved. This turns the proposed *recursive distortion fractal* into a testable behavioral question across words, sentences, comparisons and whole research trajectories. Mathematical fractality, causal mechanisms and population prevalence remain separate empirical questions.
+
+Read with [Healthy Ambiguity — unknown future invariants]({{ '/HEALTHY-AMBIGUITY/#unknown-future-invariants-2026-12-16' | relative_url }}), [Identity Free Meta Tools™ — independent replication and signature]({{ '/IDENTITY-FREE-META-TOOLS/#distributed-extraction-2026-12-16' | relative_url }}) and [Field Condition — emergence and evaluator errors]({{ '/FIELD-CONDITION/#evaluator-triad-2026-12-16' | relative_url }}). The underlying [Flawed MSM WEF Controversy Handling™]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/' | relative_url }}) and [Project Avalon — WEF Controversy Research Inventory]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/PROJECT-AVALON/' | relative_url }}) supply a consequential application: independently reconstructing a broad controversy without reducing it to mutually exclusive camps.
+
+**Source record.** [Complete 16 December 2026 correspondence]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/2026-12-16-extended.html' | relative_url }}); John is the originating questioner, Google A.I. supplied the reproduced answers and acknowledgement, and GPT 6.3 Astra A.I. identified the changing proposition and the recurrence. The matched comparison and cross-links are December 16 editorial proposals. No trial or frequency estimate is reported here.
