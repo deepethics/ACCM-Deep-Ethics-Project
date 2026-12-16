@@ -81,6 +81,7 @@ A reader can move between topics through concrete relationships; any dependency 
 ## Full scope inventory — first extraction: 35 candidates {#inventory}
 
 Each entry is independently recoverable through its stable W-number and exact numbered forum-post links. The **source** line identifies the contribution; the **investigation** line adds a concrete direction and preserves its conditions. **Status** distinguishes the record actually checked from work still open. A document may establish that a statement, decision or procedure exists without establishing every interpretation of it.
+
 ### W01 · Opening dossier: source lineage and update history {#w01}
 
 **Source posts:** [#1](https://projectavalon.net/forum4/showthread.php?p=1501202#post1501202) · [#3](https://projectavalon.net/forum4/showthread.php?p=1501213#post1501213) · [#4](https://projectavalon.net/forum4/showthread.php?p=1501220#post1501220) · [#18](https://projectavalon.net/forum4/showthread.php?p=1502920#post1502920) · **Clusters:** A / J.
