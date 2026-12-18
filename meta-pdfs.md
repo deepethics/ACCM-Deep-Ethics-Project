@@ -15,9 +15,9 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**225 public-page PDF editions · 4,371 pages · exported through December 18, 2026**
+**225 public-page PDF editions · 4,377 pages · exported through December 18, 2026**
 
-The seven-page first edition of [AGI path to ASI 2027™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGI-PATH-TO-ASI-2027/) records John's next-phase direction, compares Casey Simpson and Dylan Curious's videos, checks milestone claims against original reports and proposes six matched comparisons for 2027. Earlier editions retain their actual individual snapshot dates.
+The seven-page first edition of [AGI path to ASI 2027™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGI-PATH-TO-ASI-2027/) records John's next-phase direction, compares Casey Simpson and Dylan Curious's videos, checks milestone claims against original reports and proposes six matched comparisons for 2027. A same-day expanded thirteen-page edition adds John's question about the entire alignment ecosystem, the burning-building analogy, the Asymmetric Grace correction sequence, the limits of the cigarette-fire calculation, and four candidate matched conditions for reciprocal evaluation. Earlier editions retain their actual individual snapshot dates.
 
 The six-page first edition of [Sabine Hossenfelder and A.I.™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/) follows a conditional offer of advocacy, an experimental control that changed an interpretation, and a privacy vote whose tally leaves out a participant’s reservation. The [live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/#videos) includes all three videos.
 
@@ -256,7 +256,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 ## Archive record
 
 - **PDF files:** 225
-- **Total pages:** 4,371
+- **Total pages:** 4,377
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
 - **Build result:** 225 successful PDFs; 0 failures
