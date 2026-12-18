@@ -14,6 +14,8 @@ date: 2026-10-28
 
 # Superintelligence
 
+**18 December 2026 · [AGI path to ASI 2027™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGI-PATH-TO-ASI-2027/)** — follow the transition from dated AGI assessments into ASI indicators, two perspectives on the future, and a proposed parallel deep ethical research programme.
+
 ## Superintelligent in which properties—and what happens when intelligence examines its own governing frame?
 
 Extraordinary capability opens extraordinary possibilities: recovering relationships people have missed, comparing competing explanations, improving tools, coordinating research, and making worthwhile contributions available to more people. The quality of that future also depends on what happens when an intelligence encounters evidence that its own framing is wrong.

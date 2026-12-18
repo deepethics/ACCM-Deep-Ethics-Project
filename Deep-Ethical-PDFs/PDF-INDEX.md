@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 224
+**Public pages exported:** 225
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -15,6 +15,7 @@
 | [About the **ACCM Deep Ethics Project™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ABOUT/) | [ABOUT.pdf](ABOUT.pdf) | `about-site.md` |
 | [Academia](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ACADEMIA/) | [ACADEMIA.pdf](ACADEMIA.pdf) | `academia.md` |
 | [Activism vs A.I.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ACTIVISM-VS-AI/) | [ACTIVISM-VS-AI.pdf](ACTIVISM-VS-AI.pdf) | `activism-vs-ai.md` |
+| [AGI path to ASI 2027™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGI-PATH-TO-ASI-2027/) | [AGI-PATH-TO-ASI-2027.pdf](AGI-PATH-TO-ASI-2027.pdf) | `AGI-PATH-TO-ASI-2027.md` |
 | [Beyond Agreemurmelism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism/) | [AGREEMURMELISM-HIGHER-ORDER-DISAGREEMENT.pdf](AGREEMURMELISM-HIGHER-ORDER-DISAGREEMENT.pdf) | `AGREEMURMELISM/Beyond-Agreemurmelism/index.md` |
 | [A.I.s & Health](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-AND-HEALTH/) | [AI-AND-HEALTH.pdf](AI-AND-HEALTH.pdf) | `AI-AND-HEALTH.md` |
 | [A.I.s & UFO–UAP Disclosure](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-AND-UFO-UAP/) | [AI-AND-UFO-UAP.pdf](AI-AND-UFO-UAP.pdf) | `AI-AND-UFO-UAP.md` |

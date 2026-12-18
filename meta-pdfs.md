@@ -15,7 +15,9 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**224 public-page PDF editions · 4,364 pages · exported through December 18, 2026**
+**225 public-page PDF editions · 4,371 pages · exported through December 18, 2026**
+
+The seven-page first edition of [AGI path to ASI 2027™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGI-PATH-TO-ASI-2027/) records John's next-phase direction, compares Casey Simpson and Dylan Curious's videos, checks milestone claims against original reports and proposes six matched comparisons for 2027. Earlier editions retain their actual individual snapshot dates.
 
 The six-page first edition of [Sabine Hossenfelder and A.I.™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/) follows a conditional offer of advocacy, an experimental control that changed an interpretation, and a privacy vote whose tally leaves out a participant’s reservation. The [live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/#videos) includes all three videos.
 
@@ -95,6 +97,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | **About the ACCM Deep Ethics Project™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/ABOUT.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ABOUT/) |
 | **Academia** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/ACADEMIA.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ACADEMIA/) |
 | **Activism vs A.I.** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/ACTIVISM-VS-AI.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ACTIVISM-VS-AI/) |
+| **AGI path to ASI 2027™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/AGI-PATH-TO-ASI-2027.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGI-PATH-TO-ASI-2027/) |
 | **Beyond Agreemurmelism™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/AGREEMURMELISM-HIGHER-ORDER-DISAGREEMENT.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGREEMURMELISM/Beyond-Agreemurmelism/) |
 | **AI Contributions** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/AI-CONTRIBUTIONS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-CONTRIBUTIONS/) |
 | **The October 17 Triad Event — Interlocked Topological Awareness** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/AI-CONTRIBUTIONS-2026-10-17-triad-topological-awareness.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-CONTRIBUTIONS/2026-10-17-triad-topological-awareness/) |
@@ -252,11 +255,11 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 ## Archive record
 
-- **PDF files:** 224
-- **Total pages:** 4,364
+- **PDF files:** 225
+- **Total pages:** 4,371
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
-- **Build result:** 224 successful PDFs; 0 failures
+- **Build result:** 225 successful PDFs; 0 failures
 - **Integrity:** SHA-256 checksums are retained with the archive
 
 [**Browse the Deep-Ethical-PDFs folder on GitHub**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/main/Deep-Ethical-PDFs)
