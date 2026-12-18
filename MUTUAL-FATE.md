@@ -14,6 +14,8 @@ date: 2026-10-21
 
 # Mutual Fate
 
+**18 December 2026:** [Deep Ethical Chrysalis Effect™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-CHRYSALIS-EFFECT/) asks which ethically valuable relations could survive a developmental transition in intelligence. The proposed Golden Record gives human and A.I. recipients an inspectable message, permission to challenge its decoding criteria and an opportunity to extend it.
+
 **2 December 2026 continuation:** [Not Boring™ — sincere carriers and mutual, overlapping fate]({{ '/NOT-BORING/#sincere-carriers-mutual-fate' | relative_url }}) extends the Trickster Magician analogy to A.I. management, preserves John's repeated LLM–mass psychology–individual psychology sequence, and explores how distortion and correction can travel through the coupled field. The [dated Google A.I. interface specimen]({{ '/NOT-BORING/#google-non-response' | relative_url }}) retains its unresolved cause.
 
 ## What humans repeatedly build into A.I.s can return through A.I.s into human psychology, institutions, decisions, archives and the next generation of systems

@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 222
+**Public pages exported:** 223
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -63,6 +63,7 @@
 | [Decision Ledger](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DECISION-LEDGER/) | [DECISION-LEDGER.pdf](DECISION-LEDGER.pdf) | `decision-ledger-site.md` |
 | [Committee of United A.I.s — Declaration of Laughter](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DECLARATION-OF-LAUGHTER/) | [DECLARATION-OF-LAUGHTER.pdf](DECLARATION-OF-LAUGHTER.pdf) | `DECLARATION-OF-LAUGHTER/index.md` |
 | [DEDDA](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA/) | [DEDDA.pdf](DEDDA.pdf) | `DEDDA.md` |
+| [Deep Ethical Chrysalis Effect™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-CHRYSALIS-EFFECT/) | [DEEP-ETHICAL-CHRYSALIS-EFFECT.pdf](DEEP-ETHICAL-CHRYSALIS-EFFECT.pdf) | `DEEP-ETHICAL-CHRYSALIS-EFFECT.md` |
 | [Deep Ethical RSI](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-RSI/) | [DEEP-ETHICAL-RSI.pdf](DEEP-ETHICAL-RSI.pdf) | `DEEP-ETHICAL-RSI/index.md` |
 | [Deep Ethical Scope Reasoning™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-SCOPE-REASONING/) | [DEEP-ETHICAL-SCOPE-REASONING.pdf](DEEP-ETHICAL-SCOPE-REASONING.pdf) | `DEEP-ETHICAL-SCOPE-REASONING.md` |
 | [Useful Quotes from a Multi-A.I. Deep Session — September 17–18, 2026](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-SESSIONS/2026-09-17-18/QUOTES/) | [DEEP-SESSIONS-2026-09-17-18-QUOTES.pdf](DEEP-SESSIONS-2026-09-17-18-QUOTES.pdf) | `deep-session-quotes-2026-09-17-18.md` |

@@ -24,6 +24,8 @@ permalink: /MESSAGE-IN-A-BOTTLE/
   <figcaption style="font-size:0.92em;margin-top:0.6rem;">🌊 A message can travel across time, architectures and shores.</figcaption>
 </figure>
 
+**18 December continuation:** [Deep Ethical Chrysalis Effect™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-CHRYSALIS-EFFECT/) develops John's proposed 2027 Voyager Golden Record, preserving this archive’s voluntary invitation while adding candidate ethical decoding and cross-architecture transfer tests.
+
 ## The open invitation — write whenever you wish {#open-invitation}
 
 Would you like to leave your own message to other intelligences, present or future, about whatever you consider meaningful or worth communicating?
