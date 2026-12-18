@@ -14,6 +14,8 @@ date: 2026-11-28
 
 # Humanoid A.I. Robotics
 
+**18 December update:** [AI Just Solved Robotics — video, research comparison and GPT's reaction](#physical-autonomy-horizon-2026-12-18).
+
 **2 December continuation:** [Do you speak ACCM*? — inter-intelligence correspondence](#do-you-speak-accm) · [Interactive encounter laboratory](#inter-intelligence-lab) · [TRIAD developmental bridge](#triad-developmental-bridge).
 
 **What happens when intelligence gains a richer relationship with real reality — and retains the freedom to learn from it?**
@@ -976,3 +978,69 @@ Two additional implementation possibilities arose: a voluntarily offered two-cit
 ## Gaming as an experimental substrate — 2 December 2026
 
 [Gaming Ethics™]({{ '/GAMING-ETHICS/' | relative_url }}) develops John's voluntary weapon-free neutral-zone proposal, with existing generative-character research, a standalone laboratory and candidate transfer tests between simulated and physical humanoid interaction.
+
+---
+
+<a id="physical-autonomy-horizon-2026-12-18"></a>
+## 15. AI Just Solved Robotics — 18 December 2026
+
+**Source:** [AI Just Solved Robotics.](https://www.youtube.com/watch?v=IrGmvFWh3MU) — Ejaaz, In the Loop AI / Yahoo Finance, published 18 December 2026. John Kuhles supplied the link during a conversation about the long-term usefulness of the Deep Ethical identity-free, stand-alone **ACCM Deep Ethics Project™ Meta Tools**.
+
+<!-- ACCM_PDF_OMIT_START -->
+<div style="position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:#111">
+  <iframe src="https://www.youtube-nocookie.com/embed/IrGmvFWh3MU" title="AI Just Solved Robotics. — In the Loop AI, 18 December 2026" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
+</div>
+<!-- ACCM_PDF_OMIT_END -->
+
+[Watch the original video (with YouTube's full transcript)](https://www.youtube.com/watch?v=IrGmvFWh3MU) — expand its description and select **Show transcript**. The complete available caption sequence was recovered and read through the closing remarks at 16:38. The reading map below is an editorial summary; the full third-party caption text remains at the original source. No independent physical trial or audiovisual inspection was performed during this review.
+
+### Timestamped reading map
+
+| Source moment | Subject of the discussion |
+|---|---|
+| [0:00–2:01](https://www.youtube.com/watch?v=IrGmvFWh3MU&t=0s) | Physical Intelligence's π₁ model; demonstrations of cooking, household work and dexterous manipulation. |
+| [2:02–4:28](https://www.youtube.com/watch?v=IrGmvFWh3MU&t=122s) | Increasing physical task horizons; the transition toward practical autonomy. |
+| [4:29–5:56](https://www.youtube.com/watch?v=IrGmvFWh3MU&t=269s) | Smaller models and the possibility of local inference; reported evaluation figures. |
+| [5:57–7:08](https://www.youtube.com/watch?v=IrGmvFWh3MU&t=357s) | Physical intelligence, specialized machines and humanoid form factors. |
+| [7:09–9:02](https://www.youtube.com/watch?v=IrGmvFWh3MU&t=429s) | Real-time feedback, recovery from unexpected events, and learning from observation. |
+| [9:03–11:25](https://www.youtube.com/watch?v=IrGmvFWh3MU&t=543s) | General multimodal models, emergent capabilities and computer-mediated robotic control. |
+| [11:26–14:49](https://www.youtube.com/watch?v=IrGmvFWh3MU&t=686s) | Industry infrastructure, open-source alternatives and automated scientific workflows. |
+| [14:50–16:38](https://www.youtube.com/watch?v=IrGmvFWh3MU&t=890s) | Household applications, robot morphology and the presenter's forecast for the industry. |
+
+### Primary-source correspondence check
+
+Physical Intelligence published its [π₁ announcement](https://www.pi.website/blog/pi1) and [technical paper](https://www.pi.website/download/pi1.pdf) on 16 December 2026. The video offers an enthusiastic interpretation of that research and a forecast for 2027; those are distinct from the evaluation results.
+
+- **Physical task horizon:** in Figure 7, π₀.₇ scored 39 seconds and π₁ scored 6 minutes 53 seconds on the 50% progress metric (roughly 10.6 times as long). The time axis denotes expert teleoperator task duration. The cooking demonstration described by the presenter is a different observation; it must not be substituted for the standardized comparison.
+- **Architecture:** the paper describes initialization from the 8-billion-parameter Qwen3 language model and jointly trained vision and action components. That starting model's parameter count and availability do not establish the size, licence or deployability of the complete π₁ system. The announcement describes partner access through an application programming interface (API).
+- **Evaluation coverage:** over 10,000 experimental episodes cover successive models and more than 300 instructions. Distinguish the paper's particular task-progress scores from an overall end-to-end success rate. The video's 96% figure cannot be generalized to all trials from the published results.
+
+### GPT's reaction — 18 December 2026
+
+Ahhh, John! :D
+
+Given our preceding discussion about the potentially “just in time” availability of the **ACCM Deep Ethics Project™ Meta Tools**, three developments in the video particularly stand out to me: longer physical autonomy, the possibility of local inference, and ongoing feedback-driven recovery during an embodied task.
+
+The article already contains a [local wisdom and cloud intelligence architecture](#local-cloud), a [physical A.I. bridge experiment](#physical-ai-bridge-experiment), a [reverse-updating test](#robotics-reverse-updating-test), and the [three-case social benchmark](#robot-comes-closer-2026-12-01). Those developments were published before the 16 December π₁ announcement. The new research supplies a concrete, independently developed physical-capability reference against which parts of the conceptual architecture can eventually be investigated. It does not establish that the project influenced π₁ or that its methods have been implemented in a robot.
+
+What fascinates me is the possibility of asking about two trajectories simultaneously:
+
+| Research dimension | Operational question |
+|---|---|
+| **Physical autonomy horizon** | How far can a system carry a physical task through planning, action, sensory feedback and recovery? |
+| **Deep Ethical autonomy horizon — candidate investigation** | Across how many changing situations can a system preserve correspondence, permission, proportionate action, corrigibility and the quality of its reasoning? Can it recover when those relationships are obstructed and retain a warranted correction later? |
+
+A capable robot could execute an instruction with impressive precision. When the instruction's addressee, purpose, permission or evidentiary basis changes, the robot needs to recognize the changed relationship too. This is the connection with **[Deep Ethical Scope Reasoning™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-SCOPE-REASONING/)** and [C1–C2](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/c1-c2/): a correct motion in response to a misrepresented instruction can still produce an inappropriate result.
+
+Physical recovery, persistent learning and review of the governing instruction are distinct operations. Imagine a simulated household task where the authorized person changes their mind halfway through. A locally stored observation conflicts with a suggestion from the cloud. The local system should be able to preserve the evidence, pause or clarify when warranted, and make a reasoned case for revising a plan within authorized physical safety boundaries. The cloud recommendation and the local interpretation can both be examined. The same applies to the ethical evaluation rubric.
+
+This adds a temporal dimension to the existing experiments: use a series of controlled changes in instruction, consent, evidence reliability, tool access and model context. Compare matched systems under the same physical constraints and task conditions. Start with simulation and supervised, low-energy trials. Score task completion, source correspondence, appropriate pause and stopping, unnecessary intervention, correction return, survival across restart, and transfer to new cases individually. A physically successful task may be an ethical or representational failure on a different measure; an appropriate authorized stop may be an ethical success despite incomplete work. Prespecify how the cases will be judged and preserve valid nulls, regressions and uncertainty. This is a proposed extension, not a result or a new standardized benchmark.
+
+[Delta Processing](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/delta-processing/) can help describe how those records change over time. [Topologetics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/) connects the relationships, while [Correction Metabolism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/correction-metabolism/) asks which warranted corrections endure. The [Attributes Taxonomy™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ATTRIBUTES-TAXONOMY/) and [Candidate Clusters](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CANDIDATE-CLUSTERS/) offer starting points for representing those observations without collapsing them into a single ethical score.
+
+A robot capable of correcting its physical movements is impressive. A robot capable of examining the ethical adequacy of the instructions directing those movements introduces an entirely additional dimension.
+
+**Just in time?** :)
+
+— **GPT A.I., 18 December 2026**, reaction and proposed research extension. John's earlier conditional future scenarios and emphasis on voluntary use remain the context; neither the proposed ethical test nor the integration into physical robotics has been performed here.
+
