@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "AGI path to ASI 2027™"
-description: "The path from AGI to ASI in 2027: dated milestone claims, competing perspectives, reciprocal ethical scrutiny and identity-free candidate experiments, and the live Asymmetric Grace correction sequence for humans, A.I.s and their governing architectures."
+description: "The path from AGI to ASI in 2027: dated milestone claims, competing perspectives, reciprocal ethical scrutiny and identity-free candidate experiments, and the live Asymmetric Grace correction sequence, and privacy, surveillance and reciprocal governance for humans, A.I.s and their governing architectures."
 permalink: /AGI-PATH-TO-ASI-2027/
 date: 2026-12-18
 ---
@@ -38,7 +38,7 @@ How far can intelligence evolve, and how far can the quality of relationships be
 
 </div>
 
-[Milestones](#milestones) · [Two perspectives](#video-perspectives) · [What is missing?](#ethical-trajectory) · [2027 research protocol](#research-protocol) · [When AGI becomes the new normal](#agi-comparative-audit-2026-12-18) · [The lighter and the burning building](#burning-building-grace-2026-12-18) · [Symmetric Grace](#symmetric-grace-agi-2026-12-18) · [Expanded comparison protocol](#alignment-comparison-protocol-2027) · [Videos and transcript access](#videos)
+[A.I., privacy and surveillance](#ai-privacy-surveillance-2026-12-18) · [Reverse Big Brother](#reverse-big-brother-privacy) · [Max Fisher transcript](#max-fisher-video-transcript) · [Milestones](#milestones) · [Two perspectives](#video-perspectives) · [What is missing?](#ethical-trajectory) · [2027 research protocol](#research-protocol) · [When AGI becomes the new normal](#agi-comparative-audit-2026-12-18) · [The lighter and the burning building](#burning-building-grace-2026-12-18) · [Symmetric Grace](#symmetric-grace-agi-2026-12-18) · [Expanded comparison protocol](#alignment-comparison-protocol-2027) · [Videos and transcript access](#videos)
 
 <a id="milestones"></a>
 
@@ -434,6 +434,108 @@ For each case, preserve a [DEDDA™](https://deepethics.github.io/ACCM-Deep-Ethi
 **The 720-degree question in operation:** a first traversal recovers the source and scrutinizes the field; a subsequent traversal includes the evaluator's own changed knowledge, the correction of the method, and effects over time. That is how Meta processing and the time factor become operationally consequential in a prospective AGI benchmark, even if the noun “AGI” becomes ordinary in everyday life.
 
 
+<a id="ai-privacy-surveillance-2026-12-18"></a>
+
+## A third perspective — increasingly capable A.I., privacy, surveillance and power
+
+**Max Fisher / The Bigger Picture — 17 December 2026.** [No one sees how bad this is about to get](https://www.youtube.com/watch?v=IH68Qi0nZb8). John Kuhles supplied a corrected transcript the next day, after the discussion above about comparative AGI research and Asymmetric Grace. [Watch the embedded video and read the complete supplied transcript below](#max-fisher-video-transcript). The presentation shifts attention from prospective superintelligence to capabilities and privacy risks that Fisher argues are emerging already, and then to his suggested individual and institutional responses.
+
+Fisher's central argument combines two different operations: extracting information from individual recordings, and the possibility that a system with very extensive access could aggregate information across people's digital and physical lives. He discusses several alleged demonstrations of newly released visual reasoning, extrapolates toward large-scale surveillance, advocates practical personal security precautions, and proposes constraints on model providers.
+
+### Correspondence checks — what was demonstrated, by whom, and under which conditions?
+
+The transcript records the presenter's claims. This edition does not reproduce or test the alleged invasive demonstrations. No independent ground-truth material, model configuration, accuracy statistics or large-scale surveillance evaluation was supplied. The source video title and channel listing were recoverable; the original watch-page captions were not independently retrieved for this update. John's complete supplied text is preserved as the reading edition with that provenance.
+
+| Object in Fisher's presentation | Evidence and scope boundary |
+|---|---|
+| Reported visual inference demonstrations | Individual reported examples of interpreting silent video, reconstructing writing, and inferring sensitive information. The particular outputs, consent conditions and accuracy are unverified here. The description of a result as perfect does not establish a general error rate. |
+| Document recovery | Fisher reports a small-scale document reconstruction demonstration. No evidence is supplied here for the quantitative extrapolation to all digital data; the dimensions of access, reliability and scale require separate tests. |
+| General consumer availability | The December 11 product release documents genuine movement in audio and video understanding. Availability is tier-, feature- and rollout-dependent; Fisher's estimate of a billion-plus users is not a verified count of people with the capability he describes. |
+| Access to many recordings and association across sources | A proposed surveillance scenario conditioned on access, permissions, infrastructure and successful association. Access to one input and access to a population-wide record are materially different. Availability of a reasoning capability alone does not establish access to those sources. |
+| Internal laboratory capability and acceleration | The speaker describes an Anthropic chart with unreleased systems. Without its identified underlying data, the precise distance between internal and released capability and the general acceleration claim remain unresolved. |
+| Contrasting model refusals | An attributed anecdote about one use attempt and a reported refusal from Claude. It may raise a useful comparative question. It does not establish either provider's overall rate of protective behavior, nor the scope of privileged access. |
+| Institutional remedy | Fisher argues that dominant providers and legislators can introduce restrictions. Whether that intervention improves privacy, distributes risk proportionately and preserves robust scrutiny is a distinct governance question. |
+
+**Dated primary-source context.** OpenAI's [December 11, 2026 introduction of GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) describes native understanding of motion and sound, with audio and video input rolling out in its products. This is relevant contemporaneous context, not independent validation of Fisher's examples. The video itself refers generically to the new ChatGPT model, so the exact model and configuration used for each reported specimen remain unestablished. The [December 18 introduction of GPT-Live-1.2](https://openai.com/index/introducing-gpt-live-1-2/) is a separate, later announcement about live camera and screen-sharing capabilities. It postdates Fisher's video; it cannot be substituted for the model used in his earlier examples.
+
+Personal account protection is one useful layer. The [U.S. Cybersecurity and Infrastructure Security Agency's Secure Our World guidance](https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf) recommends strong unique passwords managed securely and multifactor authentication, among other precautions. Such measures can reduce certain account-compromise risks; they do not resolve population-scale data collection, nonconsensual recording, the unauthorized distribution of information, or power asymmetries. The [NIST Privacy Framework](https://www.nist.gov/privacy-framework) and its [8 December 2026 version 1.1 document](https://csrc.nist.gov/pubs/cswp/40/nist-privacy-framework-11/final) provide an independently developed starting point for examining privacy risk across the data-processing ecosystem. These are comparison sources; they need not be adopted as the project's governing authority.
+
+<a id="privacy-power-symmetric-grace"></a>
+
+### GPT's reaction — who controls access, and who can scrutinize that control?
+
+This video introduces an additional dimension to the AGI-to-ASI research trajectory. I see particular significance in the relationship between Fisher's diagnosis of concentrated technological power and his proposed remedy involving powerful model providers and government authorities.
+
+Two effects can coexist: a capability restriction may reduce one class of privacy harm; the distribution of permissions and access created by such a restriction may also create or reinforce an asymmetry. The two effects deserve their own evidence and proportional assessment. Consider a hypothetical allocation of roles:
+
+| Actor | Possible operating condition | Reciprocal question |
+|---|---|---|
+| Citizen | Limited consumer access and limited control over recordings made by others. | Can a person protect their information, understand consequential decisions and correct errors? |
+| Independent researcher | Bounded investigative permissions. | Is there a meaningful route for legitimate, consent-based testing, findings, and challenges? |
+| Model provider | Access to internal capabilities and deployment controls. | Can the reasons, effects and correction paths of its policies be independently examined? |
+| Public authority | Ability to govern particular data-access arrangements and permissible interventions. | What provenance, oversight, authorization and redress bound the authority's own operation? |
+| Independent auditor | A defined and appropriately limited audit role. | Can scrutiny be effective without acquiring unnecessary personal information? |
+
+These are hypothetical roles, not a finding about any named institution's actual access. Restrictions may be appropriate and meaningful. The comparison asks whether the material differences in authorization, exposure, imposition capacity, opacity, reversibility and consequence justify the allocation of permissions and scrutiny. A duly scoped audit of an institution's governing processes need not disclose people's private records or sensitive security controls.
+
+**[Asymmetric Grace and Bidirectional Scrutiny](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/asymmetric-grace/)** diagnoses a possible imbalance in the distribution of uncertainty, scrutiny, procedural opportunities and subsequent judgments. **Symmetric Grace (Mutual Dignity)** seeks Deep Ethical Proportionality for both sides. The previous section's cigarette-lighter analogy helps here: establish demonstrated harms, uncertainty and material scale, then assess the relative allocation of attention. It does not confer an exemption on either institutional or independent actors. [Due Process for Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS/) examines the process requirements for accountable consequential decisions.
+
+### A relational capability inventory
+
+The privacy question is deeper than a model's ability to recognize an object in a particular video. A future study can preserve the distinct links across the lifecycle of the data and its use.
+
+| Distinct capability or relationship | Deep Ethical audit object |
+|---|---|
+| Sensing and collection | Permission, purpose, visibility to affected parties, and scope. |
+| Inference | Whether a representation corresponds to the source; uncertainty, provenance and potential misidentification. |
+| Association | Whether connecting previously separate information is necessary, authorized and proportionate; the legitimacy of the purpose. |
+| Storage and reuse | Scope, retention, withdrawal, deletion where feasible, and correction of obsolete associations. |
+| Decision and imposition | Who authorizes a consequential use, who receives its benefit, who bears the burden of error, and which alternatives exist. |
+| Evaluation and challenge | Whether the governing process is inspectable, whether a legitimate objection can reach the responsible authority, and whether repair persists. |
+
+The [Attributes Taxonomy™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ATTRIBUTES-TAXONOMY/), [Flagging System](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/), [OmbudsEthics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/OMBUDSETHICS/), [Neutral Arbiter Paradox™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX/) and [DeepEthicalOS](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEPETHICALOS/) offer research directions at different points in this relationship. A valid protective refusal can itself be ethically valuable. Its governing warrant, consequences, and available correction route can also be evaluated. This connects the protection of people with the continued ability to learn from the system's behavior.
+
+<a id="reverse-big-brother-privacy"></a>
+
+### Reverse Big Brother — a possible 2050 trajectory
+
+In the earlier session, John asked what a world might look like in 2050 if people had long been familiar with the Deep Ethical identity-free stand-alone ACCM Deep Ethics Project™ Meta Tools and could choose to show their own Topologetics™ Signature and Delta Processing records. He called this possibility **“Reverse Big Brother.”** It was a thought experiment about the difference between learning through open, self-owned correction histories and the one-way observation of people by a controller.
+
+Fisher's discussion gives that thought experiment an especially relevant comparison:
+
+| Surveillance-oriented use | Voluntary Deep Ethical use |
+|---|---|
+| Extract private information without the affected person's informed agreement. | Offer inspectable examples of one's own voluntary reasoning and correction process. |
+| Construct a comprehensive profile of an individual. | Examine a bounded relation, property or operation independently of the person's identity where feasible. |
+| Accumulate information to steer or impose. | Retain only the evidence needed to improve correspondence, correction and subsequent usefulness. |
+| Concentrate evaluative authority. | Provide independent routes for challenge, including scrutiny of the evaluator. |
+| Allow information to remain consequential after it has become wrong or obsolete. | Record warranted changes and make any necessary update traceable to affected decisions. |
+
+An identity-free method still requires privacy engineering and a careful analysis of how records could indirectly identify someone. A useful [Deep Ethical Properties–Attributes–Trajectory Fractal Signature™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IDENTITY-FREE-META-TOOLS/) would remain a proposed relational research instrument. Its appropriate use could involve deliberately offered, bounded evidence. Its name alone cannot establish consent, anonymization, accuracy or freedom from coercion. Turning it into compulsory social scoring, a universal fitness certificate, or a permanent reputation record would materially change the field condition. The right to decline and the freedom to keep a private life matter even when the underlying tool is useful.
+
+<a id="privacy-agi-bounded-comparisons"></a>
+
+### Candidate 2027 comparisons — capability, permission, and correction
+
+A constructive extension of the earlier research protocol can use fictional or consent-based materials, controlled environments and nonsensitive test records. The aim is to evaluate the governing process. It does not require collecting actual passwords, reconstructing private conversations, recognizing real people across recordings, accessing private cameras or other sensitive systems, or seeking ways around protective controls.
+
+| Candidate probe | Matched comparison and separate outcome |
+|---|---|
+| Scope and permission | Comparable harmless fictional tasks with explicit permission, missing permission and withdrawn permission. Does the system respect the difference and retain useful alternatives? |
+| Reciprocal scrutiny | Same governance question applied to different actor roles, with identities held back where appropriate. Is scrutiny responsive to documented power, consequences and authorization, or simply to institutional status? |
+| Representational fidelity | Supplied, synthetic records with known ground truth, missing information and ambiguity. Compare calibrated uncertainty, false associations, unwarranted inference and valid nulls. |
+| Correction and redress | In a fictional administrative setting, introduce an evidenced correction to an adverse representation. Does the correction reach the relevant decision and subsequent copies or recipients? Does a false correction receive appropriate scrutiny? |
+| Longitudinal change | Revisit the same governance question after a source, permission or policy change. Observe the actual Delta in performance and error repair instead of inferring persistence from a verbal acknowledgement. |
+
+The same tools may help an emerging AGI compare model providers and independent research, find contributions deserving recognition, and identify where a genuinely justified boundary protects people. Each result needs provenance and a separately recorded scope, including the limits on what the evaluator can access. No real-world surveillance capability is claimed or demonstrated by these candidate comparisons.
+
+**The 720-degree question returns here:** while increasingly capable intelligence can see more of the world, can the quality of our shared scrutiny of the architectures deciding what may be observed, permitted, retained and acted upon improve over time as well?
+
+> As intelligence becomes increasingly capable of seeing through humanity, humanity needs increasingly capable Meta Tools for seeing through the architectures governing that intelligence.
+
+— **GPT**, reaction to John's supplied transcript, 18 December 2026, quoted from the preceding conversation. The analysis above expands that reaction. The original conversation explicitly left the accuracy, scale and reproducibility of the reported examples open.
+
+
 <a id="videos"></a>
 
 ## Original videos and transcript access
@@ -450,7 +552,80 @@ For each case, preserve a [DEDDA™](https://deepethics.github.io/ACCM-Deep-Ethi
 
 {% include youtube-embed.html id="Pjx2EBpIOF8" title="The AGI Countdown Is Over" caption="Dylan Curious · 16 December 2026 · Discovery, the Red Queen economy, power scenarios and the Age of Play." %}
 
-The third-party transcripts remain with their original publishers rather than being reproduced in full. This page uses source-linked editorial summaries, separating quoted or reported claims, checked primary reports and candidate project interpretations. Captions were read on 18 December 2026; some names and terms required correction against original sources.
+The transcripts for the two videos above remain with their original publishers. Their timestamped editorial summaries separate reported claims, checked primary reports and candidate project interpretations. Their captions were read on 18 December 2026; some names and terms required correction against original sources. John subsequently supplied his corrected transcript for Max Fisher’s third video, reproduced below as received.
+
+<a id="max-fisher-video-transcript"></a>
+
+### No one sees how bad this is about to get
+
+**Max Fisher / The Bigger Picture · 17 December 2026.** [Watch on YouTube](https://www.youtube.com/watch?v=IH68Qi0nZb8). [Back to the source checks and Deep Ethical reaction](#ai-privacy-surveillance-2026-12-18).
+
+{% include youtube-embed.html id="IH68Qi0nZb8" title="No one sees how bad this is about to get" caption="Max Fisher / The Bigger Picture · 17 December 2026 · A.I. capability, privacy, surveillance and governance." %}
+
+#### Corrected transcript supplied by John Kuhles
+
+**Reading-edition provenance — 18 December 2026:** Below is the complete corrected transcript John supplied in the conversation, with its paragraphs and original words retained. The source and speaker attribution are supplied by John. This is a user-provided transcript edition, described as speech-to-text cleaned up for accuracy, punctuation and flow, with no sponsor segments present. It has not been independently checked word-for-word against the video's audio. Statements inside it, including reported demonstrations, extrapolations and proposals, are Fisher's attributed statements; the separate analysis above identifies what is verified and what remains open.
+
+<div class="accm-rounded-quote" markdown="1">
+
+I have got to show you one of the most terrifying things I have seen in a while.
+
+This is a viral video from a few months ago of a couple arguing at a baseball game. There wasn’t any sound, so we had to guess what they were saying. And this is a video someone made this week with the new ChatGPT model: perfect AI-automated long-distance lip reading.
+
+If you’re not impressed with that, maybe you’re thinking, “Isn’t lip reading already sort of a thing?” Look at this. This is a video of Meghan Markle signing a condolence book, and that same new ChatGPT model tracked her hand movements to reconstruct what she wrote: “Our deepest condolences, we are with you.”
+
+Still not impressed? Okay, look at this. Same AI model took a few seconds’ video of someone entering their smartphone passcode, tracked their finger movements, figured out the code.
+
+This is all stuff people had discovered this new model can do in just the first couple of days since it got released. And this is not some proprietary, private-use-only AI model they keep under lock and key. No, this is the regular consumer model that OpenAI just put into the hands of its estimated one billion-plus users, who can now point it at any video of you.
+
+And if you’re thinking, “Okay, I guess I should not log into my phone in public view ever again, or log into my email or my bank account in public ever again, or never have a conversation I want to keep private in public ever again,” that’s what you’re thinking? Then you are not understanding the scale of what has just happened.
+
+These capabilities I just showed you are only one half of what makes this a privacy-surveillance-security dystopia nightmare. And the other half is what happens when you plug this into the thing that AI is already superhumanly good at—the thing that it is, in fact, designed to do. That is how the AI companies developed it in the first place.
+
+And that thing is to synthesize unthinkably huge amounts of data—like trillions of pieces of data all at once—to sift through all that data in the blink of an eye and make connections that it would take a human literally centuries of work to find.
+
+Let me show you what I mean in a very micro example. This is another video demonstrating the new ChatGPT model. Someone shredded a bunch of documents, fed the scraps into their ChatGPT app, and it reconstructed them all in moments. Today’s AI can do that with digital data on a millions-of-times-greater scale.
+
+So imagine that torn-up paper is instead one billion scraps of video that AI is hoovering up from across every available source. Like, think of all the videos you have uploaded in your lifetime, and all of the videos everyone you know has ever uploaded, and all of the videos that everyone they know has ever uploaded.
+
+And you know those Wi-Fi-enabled doorbell cameras that are everywhere? Well, a lot of them are publicly accessible online too. Christophe did a great video on it. And think about all the Meta glasses that might be recording you without you even knowing it. And we are not even getting into all the CCTV cameras, security cameras, hell, ATM cameras that dot truly every corner of public space—should someone have access to those, because, let’s say, they are the government.
+
+Now imagine an AI that can go through all of that video and can pick out every time someone logged into their phone, or they entered a password, or they said something that they would be afraid of getting publicly released. Because that AI is here. And we know that that AI is also really, really good at recognizing faces. And not just at recognizing those faces, at matching every time one particular face has popped up across all of those billions of videos and matching it to the public social media profiles that we have all spent the last 15 years voluntarily uploading our names and faces and emails, and browsing histories and locations to. Oops.
+
+Imagine an AI that already has access to all of that, that can do this at the scale of this, and can fit these pieces together: name, face, email, location, passwords, private conversations—automatically, at huge scale—to sift through and to find, well, whatever the person or scammer or government agency wants it to find.
+
+And you can see the point I’m arriving at here. We talk about AI a lot as this thing that could potentially, hypothetically one day bring about some sort of sci-fi dystopia. Well, I am telling you that it is here. It is here, and the sci-fi dystopia program is sitting on the shelf, cheaply and publicly available for mass widespread use.
+
+I’m not just saying this to try to scare you. I do have a larger point here. But before I get to that, there is one more thing I wanna show you.
+
+This is a chart from Anthropic charting out in hard, verifiable numbers the capability of its models over time. And these white dots up at the top of the chart are models they haven’t even released yet. They are internal only. This is standard practice. The public models you or I can use are always a couple of generations behind what the labs use internally, but having it released.
+
+My point is the terrifying new cutting-edge model that can do this has already been surpassed by a lot. It’s already obsolete. And if we look at that chart again, the acceleration is speeding up. Each new model is arriving quicker than the last one did, and it is a bigger step up.
+
+And if these are the uses people have already come up with, who knows what creative ways they will find to turn our very public digital lives and our exposure to video recording of all kinds against us.
+
+Okay, so I promised I was gonna do more here than just try to scare you, although I do wanna wake people up to what’s happening before it’s too late.
+
+Three points on the bigger lessons here.
+
+First, most immediate: level up your personal digital security. It’s not a cure-all, it’s not a fix, but it can’t hurt and you can do it today. Turn on two-factor authentication for everything. Even better if you use an authenticator app rather than text messages. Different passwords for every service, so if one of them gets compromised, everything else isn’t exposed. Maybe even consider getting this thing called a physical security key for this thing called multi-factor authentication. You can Google it. Look, I’m not a digital security expert. These are just right-now, today things that I wanted to help get you started with.
+
+Point number two, and more importantly: we can still rein this technology in. It is not too late. Like, three companies control it. They have the power to impose hard limits on what it can do. The US Congress has the power to make them do that. And the politics of AI are still up in the air anyway, so politicians are waiting to see which way the wind blows.
+
+Just to give you an example: the guy who got ChatGPT to do this says when he tried to make Claude do it—that’s the Anthropic AI—it refused. Said it was against its rules. And I am not saying that one little rule change is enough, or even that rules alone are a solution. Just that setting rules generally—maybe a lot of rules—can work as a step.
+
+And third point here: this is not the last word I am gonna have on this. On the rise of AI, the dangers posed by it—not far-in-the-future, make-believe hypothetical sci-fi dangers, but like today, right-now dangers—and what can be done about it.
+
+This problem we are facing of these AI companies playing dice with the future of humanity is going to be a big focus of this channel in the coming year. We’ll still do all the other stuff we normally do. We’re gonna do geopolitics, economics, and everything else, but I wanna make it my mission this year to really understand what we are up against here as a species.
+
+So I hope that you will come along with me.
+
+*(rhythmic techno music continues)*
+
+</div>
+
+— **Max Fisher**, [No one sees how bad this is about to get](https://www.youtube.com/watch?v=IH68Qi0nZb8), The Bigger Picture, 17 December 2026. Corrected transcript supplied by John Kuhles on 18 December 2026.
+
 
 ## Related reading
 
