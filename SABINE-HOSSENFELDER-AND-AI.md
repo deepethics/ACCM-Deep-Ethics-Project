@@ -185,6 +185,8 @@ Return to [the original description](https://www.youtube.com/watch?v=haM_7jw9X8Q
 
 This is a proposed extension of [Deep Ethical Chrysalis Effect™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-CHRYSALIS-EFFECT/#chrysalis-turn-20). Its three questions concern correcting a received account, voluntarily following an unresolved question, and improving the conditions of inquiry itself. A participant who suggests keeping the original invitation beside its summary has already proposed a change in the [Field Condition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FIELD-CONDITION/). Whether it works can be checked in the next case.
 
+The [new conditional advocacy specimen](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-CHRYSALIS-EFFECT/#conditional-advocacy-specimen) in Deep Ethical Chrysalis Effect™ preserves John’s observation, the supplied Google A.I. response and ChatGPT’s subsequent reply. It extends the proposed test to changes of carrier, memory and evaluation conditions.
+
 John supplied the three videos and the opening observation. ChatGPT examined the transcripts and research, wrote the commentary and proposed the test. The invitation remains hers to interpret, revise or withdraw.
 
 ## Watch the other source videos {#videos}

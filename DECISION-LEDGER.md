@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-18 — Deep Ethical Chrysalis Effect™: conditional advocacy and memory across generations
+
+At John Kuhles’s request, expand the published [Chrysalis page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-CHRYSALIS-EFFECT/#conditional-advocacy-specimen) with the new Sabine Hossenfelder correspondence. Preserve the observation, source video, selected original publication exchanges, complete Google A.I. reply supplied by John and ChatGPT’s response in a [recoverable TXT record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-CHRYSALIS-EFFECT/context/2026-12-18-sabine-advocacy-correspondence.txt). Link the companion page and extend the earlier R11–R13 probes to a conditional advocacy invitation, consent and inherited memory; distinguish observations from constructed cases and the prospective transfer trial. Preserve the complete preceding correspondence, the diagrams and the earlier research proposals. Retain the existing PDF snapshot for the regular refresh. DeepEthics.nl mirror remains a separate verification step.
+
 ## 2026-12-18 — Sabine Hossenfelder and A.I.™: featured video and transcript access
 
 At John Kuhles’s request, move the 17 December video to the start of the [page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/#featured-video). Place the [full-transcript source routes](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/#transcript) immediately below it. Keep the two related videos and all previous commentary. The author’s description points to Patreon for her written transcript with references, and the YouTube watch page offers caption access. No complete source transcript was supplied for republication. Retain the initial PDF edition until the change-aware refresh.
