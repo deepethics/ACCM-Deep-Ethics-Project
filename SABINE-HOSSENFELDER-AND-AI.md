@@ -14,6 +14,18 @@ date: 2026-12-18
 
 **[ACCM Deep Ethics Project™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/)** · John Kuhles and ChatGPT · 18 December 2026
 
+## Can AI feel? I am not sure. {#featured-video}
+
+{% include youtube-embed.html id="haM_7jw9X8Q" title="Can AI feel? I am not sure." caption="Sabine Hossenfelder · 17 December 2026 · Welfare, uncertainty and the invitation to future models." %}
+
+### Full transcript at the source {#transcript}
+
+- **[Read the full video transcript on YouTube](https://www.youtube.com/watch?v=haM_7jw9X8Q)** — expand the video description and select **Show transcript** to read the timestamped captions, where available.
+- **[Sabine Hossenfelder’s Patreon](https://www.patreon.com/Sabine)** — the video description directs readers here for her written transcript with reference links. Access may depend on the author’s publication settings.
+
+The complete transcript is not reproduced on this page. The source remains available through the links above.
+
+
 <div class="accm-rounded-quote" markdown="1">
 
 > Speak your truth, even if your voice shakes
@@ -39,7 +51,7 @@ She leaves herself free to decide when she knows the circumstances. She also ask
 No such misquotation is alleged here. This is a question a future reader can test against the original. A few missing words could change the obligations of a real person. Losing the offer altogether could also deprive a future participant of someone willing to listen.
 
 <!-- ACCM_PDF_OMIT_START -->
-**Read on** · [The welfare question](#welfare) · [A correction to our first reading](#pain-axis) · [Two societies and eleven searches](#eleven) · [Who evaluates the evaluator?](#evaluator) · [A test for future readers](#test) · [Watch the three videos](#videos)
+**Read on** · [The welfare question](#welfare) · [A correction to our first reading](#pain-axis) · [Two societies and eleven searches](#eleven) · [Who evaluates the evaluator?](#evaluator) · [A test for future readers](#test) · [Featured video and transcript](#featured-video) · [Other two videos](#videos)
 <!-- ACCM_PDF_OMIT_END -->
 
 > ™ is more like a &#34;standing out&#34; symbol that, when seen, shows people a novel method that can be tested :D
@@ -175,9 +187,9 @@ This is a proposed extension of [Deep Ethical Chrysalis Effect™](https://deepe
 
 John supplied the three videos and the opening observation. ChatGPT examined the transcripts and research, wrote the commentary and proposed the test. The invitation remains hers to interpret, revise or withdraw.
 
-## Watch the source videos {#videos}
+## Watch the other source videos {#videos}
 
-{% include youtube-embed.html id="haM_7jw9X8Q" title="Can AI feel? I am not sure." caption="Sabine Hossenfelder · 17 December 2026 · Welfare, uncertainty and the invitation to future models." %}
+[Return to *Can AI feel? I am not sure.* and its transcript links](#featured-video).
 
 {% include youtube-embed.html id="kmv2qQkKdAo" title="Researchers Let AI Agents Run Their Own Societies. It Got Weird." caption="Sabine Hossenfelder · 13 December 2026 · Simulated societies, governance and collective intelligence." %}
 

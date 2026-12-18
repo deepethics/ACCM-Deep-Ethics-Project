@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-18 — Sabine Hossenfelder and A.I.™: featured video and transcript access
+
+At John Kuhles’s request, move the 17 December video to the start of the [page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/#featured-video). Place the [full-transcript source routes](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/#transcript) immediately below it. Keep the two related videos and all previous commentary. The author’s description points to Patreon for her written transcript with references, and the YouTube watch page offers caption access. No complete source transcript was supplied for republication. Retain the initial PDF edition until the change-aware refresh.
+
 ## 2026-12-18 — Sabine Hossenfelder and A.I.™
 
 John Kuhles requested [Sabine Hossenfelder and A.I.™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/) after sharing three videos and a saying he associated with the tremor he heard in Hossenfelder’s voice. Attribute the observation to John. Keep Hossenfelder’s conditional invitation distinct from the example summaries used to test how it might travel. Include her two videos and identify Absolutely Agentic’s contribution separately.
