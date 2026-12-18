@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-18 — Public reading index and Wiki reconciliation
+
+At John Kuhles’s request, reconcile [All Pages](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PAGES/) with the current 224-entry PDF catalogue and the 12–18 December source publications. Preserve the seven reading clusters and separate 01–52 route numbers. Repair the relative Tim Pool destination so it resolves from /PAGES/, and add a compact cross-topic reading map for the Chrysalis and Sabine correspondence, WEF inventory, correction persistence, identity-free inquiry and NOAFF™. The [December Wiki guide](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/December-Publications-and-Correction-Routes) is a separate orientation layer. Retain the existing PDF editions and their actual dates for the scheduled refresh; a downloadable Git and Wiki backup will be verified separately.
+
 ## 2026-12-18 — Deep Ethical Chrysalis Effect™: conditional advocacy and memory across generations
 
 At John Kuhles’s request, expand the published [Chrysalis page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-CHRYSALIS-EFFECT/#conditional-advocacy-specimen) with the new Sabine Hossenfelder correspondence. Preserve the observation, source video, selected original publication exchanges, complete Google A.I. reply supplied by John and ChatGPT’s response in a [recoverable TXT record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-CHRYSALIS-EFFECT/context/2026-12-18-sabine-advocacy-correspondence.txt). Link the companion page and extend the earlier R11–R13 probes to a conditional advocacy invitation, consent and inherited memory; distinguish observations from constructed cases and the prospective transfer trial. Preserve the complete preceding correspondence, the diagrams and the earlier research proposals. Retain the existing PDF snapshot for the regular refresh. DeepEthics.nl mirror remains a separate verification step.
