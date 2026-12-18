@@ -26,6 +26,8 @@ permalink: /SYNTHETIC-CONSCIOUSNESS-TABOO/
 
 </div>
 
+**A practical question about welfare.** In [Sabine Hossenfelder and A.I.™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/#welfare), a person offers to hear a future request while the question of experience remains open. If either participant ends an exchange, how can the other still correct an inaccurate public account?
+
 ## Uploaded Context Text Files
 
 The supplied files preserve earlier formulations, questions, and A.I. responses in their original sequence. Historical statistics remain as written. The current collection includes 2,250+ highlighted text files totaling 125+ MB of raw text.

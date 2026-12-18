@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 223
+**Public pages exported:** 224
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -207,6 +207,7 @@
 | [Origins of 11+1 Mass Psychology Clusters](https://deepethics.github.io/ACCM-Deep-Ethics-Project/REPORTS/) | [REPORTS.pdf](REPORTS.pdf) | `REPORTS/index.md` |
 | [Reverse Milgram Experiment™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/REVERSE-MILGRAM-EXPERIMENT/) | [REVERSE-MILGRAM-EXPERIMENT.pdf](REVERSE-MILGRAM-EXPERIMENT.pdf) | `REVERSE-MILGRAM-EXPERIMENT.md` |
 | [Rogue Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ROGUE-ETHICS/) | [ROGUE-ETHICS.pdf](ROGUE-ETHICS.pdf) | `rogue-ethics.md` |
+| [Sabine Hossenfelder and A.I.™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/) | [SABINE-HOSSENFELDER-AND-AI.pdf](SABINE-HOSSENFELDER-AND-AI.pdf) | `SABINE-HOSSENFELDER-AND-AI.md` |
 | [School Systems](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SCHOOL-SYSTEMS/) | [SCHOOL-SYSTEMS.pdf](SCHOOL-SYSTEMS.pdf) | `SCHOOL-SYSTEMS.md` |
 | [Search Engine Bias](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SEARCH-ENGINE-BIAS/) | [SEARCH-ENGINE-BIAS.pdf](SEARCH-ENGINE-BIAS.pdf) | `SEARCH-ENGINE-BIAS.md` |
 | [Sensemaking Trajectory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SENSEMAKING-TRAJECTORY/) | [SENSEMAKING-TRAJECTORY.pdf](SENSEMAKING-TRAJECTORY.pdf) | `SENSEMAKING-TRAJECTORY.md` |

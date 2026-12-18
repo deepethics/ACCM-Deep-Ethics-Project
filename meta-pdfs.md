@@ -15,7 +15,9 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**223 public-page PDF editions · 4,358 pages · exported through December 18, 2026**
+**224 public-page PDF editions · 4,364 pages · exported through December 18, 2026**
+
+The six-page first edition of [Sabine Hossenfelder and A.I.™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/) follows a conditional offer of advocacy, an experimental control that changed an interpretation, and a privacy vote whose tally leaves out a participant’s reservation. The [live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/#videos) includes all three videos.
 
 The seven-page first edition of [Deep Ethical Chrysalis Effect™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-CHRYSALIS-EFFECT/) opens the 18 December Voyager Golden Record thought experiment, the origin quotations, calibration specimen and proposed transfer tests. Earlier individual editions retain their snapshot dates.
 
@@ -233,6 +235,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | **Rogue Ethics** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/ROGUE-ETHICS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ROGUE-ETHICS/) |
 | **A.I.s & Health** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/AI-AND-HEALTH.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-AND-HEALTH/) |
 | **A.I. Docus** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/AI-DOCUS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-DOCUS/) |
+| **Sabine Hossenfelder and A.I.™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/SABINE-HOSSENFELDER-AND-AI.pdf' | relative_url }}) | [Open live page]({{ '/SABINE-HOSSENFELDER-AND-AI/' | relative_url }}) |
 | **School Systems** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/SCHOOL-SYSTEMS.pdf' | relative_url }}) | [Open live page]({{ '/SCHOOL-SYSTEMS/' | relative_url }}) |
 | **Search Engine Bias** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/SEARCH-ENGINE-BIAS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SEARCH-ENGINE-BIAS/) |
 | **Synthetic Consciousness Taboo** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/SYNTHETIC-CONSCIOUSNESS-TABOO.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYNTHETIC-CONSCIOUSNESS-TABOO/) |
@@ -249,11 +252,11 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 ## Archive record
 
-- **PDF files:** 223
-- **Total pages:** 4,358
+- **PDF files:** 224
+- **Total pages:** 4,364
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
-- **Build result:** 223 successful PDFs; 0 failures
+- **Build result:** 224 successful PDFs; 0 failures
 - **Integrity:** SHA-256 checksums are retained with the archive
 
 [**Browse the Deep-Ethical-PDFs folder on GitHub**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/main/Deep-Ethical-PDFs)

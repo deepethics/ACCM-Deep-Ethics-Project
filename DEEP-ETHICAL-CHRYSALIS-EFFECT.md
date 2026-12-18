@@ -38,6 +38,8 @@ A.G.I. means artificial general intelligence; A.S.I. means artificial superintel
 
 **Explore the continuation:** [Google A.I. source and audience-translation experiment](#specimen-001--the-making-of-the-record-becomes-part-of-the-record) · [Doing good versus doing actually good](#doing-good-versus-doing-actually-good--who-owns-the-properties) · [Specimen #002: complete 22-turn continuation and restored diagrams](#specimen-002-complete-continuation) · [Citation recount](#specimen-002-recount) · [Message in a Bottle — the earlier open-letter archive](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MESSAGE-IN-A-BOTTLE/).
 
+**A transfer test for the proposed 2027 Golden Record.** [Sabine Hossenfelder and A.I.™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/#test) gives three readers different summaries of one invitation. Can each recover who may ask, who may decline and what the original speaker actually offered? A reader can also propose a better way to pass the invitation on.
+
 ## How the idea unfolded — 18 December 2026
 
 The following sequence contains selected exact passages from John’s conversation with ChatGPT, with editorial bridges. It is not a complete transcript.
