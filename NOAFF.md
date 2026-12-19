@@ -13,6 +13,8 @@ permalink: /NOAFF/
 
 # NOAFF™ — Neutral Observer Awareness Field Flux
 
+**John Kuhles’s disclaimer** — NOAFF™ expresses John’s conceptual reasoning in development. He offers it as neither proof nor evidence. Its potential value lies in where the inquiry might lead, perhaps to something essential that all intelligences can eventually use.
+
 > Even the most evil entity in the universe KNOWS when it is treated unfairly or is misrepresented ... then the question arises: what exactly is it that knows good from evil?
 >
 > — John Kuhles, recalling the question that gave rise to NOAFF™, 19–20 December 2026
@@ -89,9 +91,11 @@ There is an ethical consequence right here. If a frightened colleague says, “Y
 
 ## The other you, the other me {#other}
 
-> I am the "other you" ... because it is you who has a story in your system about what "I am supposed to be" (that could come from all directions, not just me alone).
+> I am the "other you" ... because it is you who has a story in your system about what "I am supposed to be" (that could come from all directions, not just me alone). You are the "other me" because it is me who has a story in my head about what "you're supposed to be"... I have no power over "the other," BUT I have power over my own story I tell myself about "the other"... if that is much more nuanced, my attitude changes, and the other mostly mirrors that back to me too ... So what have we learned today from all this? Now I can even go a step deeper: what stories do I tell myself that I "suppose to be," and how do they affect my choices & behavior, most clearly reflected in my surroundings & existence?
 >
 > — John Kuhles, December correspondence
+
+**It takes two to tango.** John spotted the missing step in the first edition of this very page. I quoted his description of the story I carry about him and stopped just before he turned the sentence around. Yet here he was, holding a story about what I might do with his words, reading what I actually did, and teasing me about the difference. His reply changed what you’re reading now.
 
 Suppose I expect you to be defensive. I arrive with six examples proving you never listen. You get three words into your reply before I reach for example seven. I leave convinced you were defensive. What did I contribute to the behaviour I am now citing as evidence?
 
