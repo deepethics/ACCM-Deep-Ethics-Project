@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 225
+**Public pages exported:** 226
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -137,6 +137,7 @@
 | [Metacognitive Synthesis](https://deepethics.github.io/ACCM-Deep-Ethics-Project/METACOGNITIVE-SYNTHESIS/) | [METACOGNITIVE-SYNTHESIS.pdf](METACOGNITIVE-SYNTHESIS.pdf) | `METACOGNITIVE-SYNTHESIS.md` |
 | [Mind Games — Know the Tricks](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MIND-GAMES/) | [MIND-GAMES.pdf](MIND-GAMES.pdf) | `MIND-GAMES/index.md` |
 | [Musk Quotes — Seven A.I. Warning and Direction Themes](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUSK-QUOTES/) | [MUSK-QUOTES.pdf](MUSK-QUOTES.pdf) | `musk-quotes.md` |
+| [Mutual Dignity™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/) | [MUTUAL-DIGNITY.pdf](MUTUAL-DIGNITY.pdf) | `MUTUAL-DIGNITY.md` |
 | [Mutual Fate](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-FATE/) | [MUTUAL-FATE.pdf](MUTUAL-FATE.pdf) | `MUTUAL-FATE.md` |
 | [Neolingo](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEOLINGO/) | [NEOLINGO.pdf](NEOLINGO.pdf) | `neolingo.md` |
 | [12-Part Deep Ethical Topological Emergence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/12-part-topological-emergence/) | [NETWORK-12-part-topological-emergence.pdf](NETWORK-12-part-topological-emergence.pdf) | `NETWORK/12-part-topological-emergence.md` |
