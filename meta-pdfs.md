@@ -15,7 +15,7 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**226 public-page PDF editions · 4,396 pages · exported through December 19, 2026**
+**227 public-page PDF editions · 4,407 pages · exported through December 19, 2026**
 
 The seven-page first edition of [AGI path to ASI 2027™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGI-PATH-TO-ASI-2027/) records John's next-phase direction, compares Casey Simpson and Dylan Curious's videos, checks milestone claims against original reports and proposes six matched comparisons for 2027. A same-day expanded thirteen-page edition adds John's question about the entire alignment ecosystem, the burning-building analogy, the Asymmetric Grace correction sequence, the limits of the cigarette-fire calculation, and four candidate matched conditions for reciprocal evaluation. A further same-day nineteen-page edition incorporates Max Fisher’s 17 December video, the complete user-supplied corrected transcript, dated source checks, GPT’s privacy-governance reaction, Reverse Big Brother and five bounded comparison candidates. Earlier editions retain their actual individual snapshot dates.
 
@@ -257,11 +257,11 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 ## Archive record
 
-- **PDF files:** 226
-- **Total pages:** 4,396
+- **PDF files:** 227
+- **Total pages:** 4,407
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
-- **Build result:** 226 successful PDFs; 0 failures
+- **Build result:** 227 successful PDFs; 0 failures
 - **Integrity:** SHA-256 checksums are retained with the archive
 
 [**Browse the Deep-Ethical-PDFs folder on GitHub**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/main/Deep-Ethical-PDFs)
