@@ -11,7 +11,7 @@
 <li><strong>Verification checks (quotecheck, link check, artifact scan):</strong>
 <ul>
 <li><strong>Quotes:</strong> All 10 blockquotes from the 73-page PDF and <code>CORE-DISCLAIMERS.md</code> match their sources (with John's qualifiers and emoticons <code>:D</code>, <code>:P</code>, <code>🦜🦋🌳</code>, <code>😂🍭</code> preserved word for word). Two post-publication quotes in <code>#self-forgiveness</code> are transparently outside the three supplied files.</li>
-<li><strong>Links:</strong> 180 unique URLs on the live page were checked: 178 return HTTP 200 (one internal link, <code>BEYOND-DEMOCRACY-PATCH/</code>, returned a transient 503 during parallel HEAD checking and HTTP/2 200 on immediate retry); only the two bare <code>preconnect </code><link>`` font origins (<code>fonts.googleapis.com</code>, <code>fonts.gstatic.com</code>) return 404, which is expected. All 8 internal <code>#anchors</code> resolve.</li>
+<li><strong>Links:</strong> 180 unique URLs on the live page were checked: 178 return HTTP 200 (one internal link, <code>BEYOND-DEMOCRACY-PATCH/</code>, returned a transient 503 during parallel HEAD checking and HTTP/2 200 on immediate retry); only the two bare <code>preconnect &lt;link&gt;</code> font origins (<code>fonts.googleapis.com</code>, <code>fonts.gstatic.com</code>) return 404, which is expected. All 8 internal <code>#anchors</code> resolve.</li>
 <li><strong>Tracking tags and citation chips:</strong> The main <code>MUTUAL-DIGNITY/</code> page has <strong>0</strong> <code>utm_source=chatgpt.com</code> tags and <strong>0</strong> leftover citation chips (<code>citeturn</code>/<code>oaicite</code>). However, the companion complete dialogue (<code>mutual-dignity.html</code>, <code>.txt</code>, <code>.pdf</code>, <code>.odt</code>) still carries <strong>7</strong> <code>utm_source=chatgpt.com</code> tags inside <strong>26</strong> unrendered raw Markdown citations (<code>[[1](https://...)]</code>).</li>
 </ul></li>
 <li><strong>Concrete issues flagged (F1–F9):</strong>
@@ -248,7 +248,7 @@
 <h3 id="62-link--anchor-verification-datalive-link-checkcsv-datalive-anchor-checkcsv">6.2 Link &amp; Anchor Verification (<code>data/live-link-check.csv</code>, <code>data/live-anchor-check.csv</code>)</h3>
 <ul>
 <li><strong>180 unique URLs</strong> on <code>live/page.html</code>: <strong>178</strong> return HTTP 200 (note: <code>BEYOND-DEMOCRACY-PATCH/?utm_source=deepethical.ai</code> returned HTTP 503 during parallel HEAD checking and HTTP/2 200 on immediate individual retry).</li>
-<li><strong>2 non-200s:</strong> <code>https://fonts.googleapis.com</code> and <code>https://fonts.gstatic.com</code> (HTTP 404 — normal for bare <code>preconnect </code><link>`` origins).</li>
+<li><strong>2 non-200s:</strong> <code>https://fonts.googleapis.com</code> and <code>https://fonts.gstatic.com</code> (HTTP 404 — normal for bare <code>preconnect &lt;link&gt;</code> origins).</li>
 <li><strong>8 internal <code>#anchors</code>:</strong> 8 of 8 resolve to existing element <code>id</code>s on <code>live/page.html</code>.</li>
 </ul>
 <h3 id="63-claims--issues-register-dataclaimscsv-dataissuescsv">6.3 Claims &amp; Issues Register (<code>data/claims.csv</code>, <code>data/issues.csv</code>)</h3>
