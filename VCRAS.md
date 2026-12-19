@@ -281,6 +281,8 @@ This multidimensional record prevents later evidence from becoming either vindic
 
 ---
 
+[**Valid Null D.E. Calibration Process™ — a disputed survey**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALID-NULL-DE-CALIBRATION-PROCESS/#competing) separates a warning’s direction, its numerical estimate, the original flag and the reviewer’s choices after notice. Reverse the outcome and ask which procedural judgments survive.
+
 ## 7. Wrongful flagging as a research object
 
 “Wrongfully flagged” can refer to different failures:

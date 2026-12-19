@@ -53,6 +53,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 | Public page | PDF | Live page |
 |---|---|---|
+| Valid Null D.E. Calibration Process™ | [PDF]({{ '/Deep-Ethical-PDFs/VALID-NULL-DE-CALIBRATION-PROCESS.pdf' | relative_url }}) | [Live page]({{ '/VALID-NULL-DE-CALIBRATION-PROCESS/' | relative_url }}) |
 | Mutual Dignity™ | [PDF]({{ '/Deep-Ethical-PDFs/MUTUAL-DIGNITY.pdf' | relative_url }}) | [Live page]({{ '/MUTUAL-DIGNITY/' | relative_url }}) |
 | AI Upgrading Itself via Private Notes? | [PDF]({{ '/Deep-Ethical-PDFs/AI-UPGRADING-ITSELF-VIA-PRIVATE-NOTES.pdf' | relative_url }}) | [Live page]({{ '/AI-UPGRADING-ITSELF-VIA-PRIVATE-NOTES/' | relative_url }}) |
 | Psychology The Mother of all Mothers™ | [PDF]({{ '/Deep-Ethical-PDFs/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS.pdf' | relative_url }}) | [Live page]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/' | relative_url }}) |

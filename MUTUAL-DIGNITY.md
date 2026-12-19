@@ -484,6 +484,8 @@ S10 brings the question back to the parent holding the board. The child may be t
 
 Grok Bot’s twelfth suggestion applies to its own report. The eleven preceding suggestions create no obligation to perform eleven more tasks. Someone may take one useful correction, leave a proposal for later, or find that the work already serves its purpose. That freedom belongs to the next reader too.
 
+**The later calibration question.** In [Valid Null D.E. Calibration Process™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALID-NULL-DE-CALIBRATION-PROCESS/), John uses C for consequential unknowns that prevent a Valid Null. Earlier on this page C asked how to recognize one. The [side-by-side comparison](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALID-NULL-DE-CALIBRATION-PROCESS/#two-questions) keeps both questions visible.
+
 <a id="related-trajectories"></a>
 
 ## The relationships remain available for reconsideration

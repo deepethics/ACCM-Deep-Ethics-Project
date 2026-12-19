@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 19 December 2026 · Valid Null D.E. Calibration Process™
+
+John Kuhles supplied the title, two distinct A/B/C formulations, the fifty-year argument and the correction restoring the Deep Ethical Field Condition. [Valid Null D.E. Calibration Process™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALID-NULL-DE-CALIBRATION-PROCESS/) preserves attributed exchanges, applies all fourteen 1888 properties and six intent mechanics, and distinguishes proposed examples from longitudinal findings. Register the initial PDF only. Existing editions follow weekly maintenance.
+
 ## 19 December 2026 · Mutual Dignity™ follow-up
 
 [The Grok Bot study and continuation](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/#grok-study) preserve the study’s version boundary, correct dialogue citations and satire chronology, distinguish the short Grok response from the study, and offer four optional comparisons. The original dialogue files remain intact. Linked citations are confined to the reading edition. The article PDF follows weekly maintenance.
