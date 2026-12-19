@@ -19,6 +19,8 @@ date: 2026-10-15
 
 # Topologetics™
 
+**[Mutual Dignity™]({{ '/MUTUAL-DIGNITY/' | relative_url }})** · 19 December 2026 · a worked example of relational fidelity: the participants were preserved in a diagram while their enabling inter-node relationship disappeared. Follow the restored map, the v1–v2 repair ledger and the inquiry into unequal capacities.
+
 **[Meta Correspondence Summarizer™]({{ '/META-CORRESPONDENCE-SUMMARIZER/' | relative_url }})** · a working process for choosing what to retain, checking what changed, and carrying the repaired account into a reader’s next use.
 
 **[New: visual–textual correspondence preservation](#visual-textual-correspondence-2026-12-03)** · availability, transferability, recoverability and the observed cross-model copy gap.

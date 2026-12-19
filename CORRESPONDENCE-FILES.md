@@ -19,6 +19,10 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **Soon, 100+ more 'correspondence files' will be added here.** John plans to add them over the coming days.
 
+## Mutual Dignity™ · 19 December 2026
+
+[Article and source directory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/#uploaded-context-text-files) · [Complete Mutual Dignity reading edition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/context/mutual-dignity.html) · [Text edition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/context/mutual-dignity.txt) · [Original ODT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/context/mutual-dignity.odt) · [Original PDF](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/context/mutual-dignity.pdf) · [Triad reading edition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/context/triad.html) · [Triad text](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/context/triad.txt) · [Original triad HTML](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/context/triad-original.html). The source documents and triad remain inspectable alongside the new page’s separately attributed synthesis.
+
 ## Flawed MSM WEF Controversy Handling™ · 14 December 2026
 
 [Article and source directory]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/#context-files' | relative_url }}) · [21 available dialogue turns]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/session.html' | relative_url }}) · [Dialogue TXT]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/session.txt' | relative_url }}) · [lawfare issues]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/lawfare-issues.html' | relative_url }}) · [lawfare connected to free speech]({{ '/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/context/lawfare-connected-to-free-speech.html' | relative_url }}). The original lawfare TXT files and the two earlier research readers are linked in the article. The reading edition preserves the conversation and identifies where earlier source material was unavailable.

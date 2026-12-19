@@ -513,6 +513,7 @@ The treasure is not merely the later verdict. It is the **longitudinal signature
 
 ## Related pages
 
+- [**Mutual Dignity™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/) — a dated source-based expansion of the relational ground of Symmetric Grace, including the distinction between unequal capacity and unequal dignity.
 - [**Neutral Arbiter Paradox™**]({{ '/NEUTRAL-ARBITER-PARADOX/#reciprocal-roles' | relative_url }}) — connects reciprocal Advocate–Arbiter scrutiny with Symmetric Grace and proportionate assessment.
 
 - [**Validation Paradox**]({{ '/VALIDATION-PARADOX/' | relative_url }}) — applies the four grace layers, identity-free invariant, three-axis audit, matched attribution test, opposing-counsel pass, and valid-null result to development-stage evaluation and specialty-matched Betas.

@@ -17,6 +17,8 @@ permalink: /GENERATIVE-CORRESPONDENCE-ECOLOGY/
 
 # Generative Correspondence Ecology™
 
+**19 December · [Mutual Dignity™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/)** — Companion page following reciprocal dignity through unequal capacities, limited contextual visibility, distributed source recovery and future human–A.I. relations. It brings the supplied triad record into dialogue with the earlier December 4 manual recovery.
+
 [19 December · Can an ecology remember a correction?](#triad-2026-12-19)
 
 **[New: Human-assisted source recovery — mutual dignity in operation](#manual-recovery-mutual-dignity-2026-12-04)** · Complete 1,418-line manual recovery, including the original Lite™ singularity spark and subsequent correspondence. [Read the source](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/context/lite-manual-recovery-2026-12-04.html).

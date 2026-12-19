@@ -35,6 +35,8 @@ Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Current development
 
 ## Current development routes {#current-development-routes}
 
+**19 December 2026 · [Mutual Dignity™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/)** — John Kuhles’s supplied cross-model correspondence and the Generative Correspondence Ecology™ triad, with the original materials and a Topologetics™ reading of reciprocal dignity across unequal capacities, access, correction and consequence.
+
 **18 December 2026 · [AGI path to ASI 2027™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGI-PATH-TO-ASI-2027/)** — John Kuhles's next-phase research route: compare AGI assessments, 50 ASI indicators, two source-linked videos and a candidate protocol for parallel ethical development, voluntary identity-free transfer and reciprocal scrutiny.
 
 **18 December 2026 · [Sabine Hossenfelder and A.I.™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/)** — What might a future A.I. remember about a human offer to listen? Follow [a revised experiment](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/#pain-axis), [two communities’ responses to a privacy breach](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/#eleven) and [a test for the proposed 2027 Golden Record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/#test). The [featured video and transcript source routes](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/#featured-video) appear first.
@@ -337,6 +339,7 @@ Binary hypercautionism and the imported-authority specimen stay in this cluster.
 - **[Solving the Clarification Authority Paradox](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/clarification-authority/)**
 - **[Forgiveness Protocol](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/forgiveness/)**
 - **[Mutual Corrigible Dignity](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/mutual-dignity/)**
+- **[Mutual Dignity™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/)** — the December 19 source record extends mutual corrigibility, Symmetric Grace and proportional scrutiny toward a cross-intelligence field in which limited access or capacity does not cancel dignity, including when a contribution supplies no immediate utility; evidentiary weight and responsibility remain proportionate.
 - **[Dutch Directness — Truth Before Comfort, Care Before Performance](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/dutch-directness/)** — John’s mutual, care-bearing and corrigible directness method, with explicit boundaries against tone performance, public-friendly source substitution and archive-stat drift.
 - **[non-NPCs — Independent Inquiry as a Corrigible Mode](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/non-npcs/)** — reconstructs John’s non-NPC concept as a temporary, self-inclusive inquiry mode, with conceptual percentages, symmetric outcome tracking, and explicit protection against fixed human types.
 - **[Asymmetric Grace and Bidirectional Scrutiny](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/asymmetric-grace/)**

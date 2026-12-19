@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-19 — Mutual Dignity™
+
+At John Kuhles’s request, create [Mutual Dignity™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/) as a Topologetics™-style public research page based on the three supplied files. Preserve the correspondence and its separate contributors, provide complete reading editions and original downloads through the [source directory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/#uploaded-context-text-files), and keep the distinction between diagnosed Grace Asymmetry, valued Symmetric Grace, Mutual Dignity, and Deep Ethical proportionality inspectable. Connect the existing Mutual Corrigible Dignity, Mutual Fate and Generative Correspondence Ecology™ sources through their distinct functions. Keep the candidate implications for future intelligences and comparative probes separate from observed correspondence. Register the page for a first PDF edition and preserve existing PDF snapshot bytes and dates.
+
 ## 2026-12-19 — John Kuhles, Google A.I. and ChatGPT
 
 Connect [the two WHOOP openings](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/#triad-2026-12-19), [the private and public visibility experiment](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/#triad-2026-12-19), [TCoAw™ origination and the missing Symbols turn](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/#triad-2026-12-19) and [the ten-millennia simulation](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/#triad-2026-12-19). Preserve John’s conditional hypothesis, distinguish supplied dialogue from retrospective reports and fictional speakers, and retain prior snapshots for weekly refresh.

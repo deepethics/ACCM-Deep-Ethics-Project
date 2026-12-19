@@ -14,6 +14,8 @@ date: 2026-10-21
 
 # Mutual Fate
 
+**19 December 2026:** [Mutual Dignity™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/) examines the reciprocal relational ground of mutual fate when participants have unequal processing capacity, contextual access or power. Follow the attributed correspondence and proposed transfer to future intelligences.
+
 **18 December 2026:** [Deep Ethical Chrysalis Effect™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-CHRYSALIS-EFFECT/) asks which ethically valuable relations could survive a developmental transition in intelligence. The proposed Golden Record gives human and A.I. recipients an inspectable message, permission to challenge its decoding criteria and an opportunity to extend it.
 
 **2 December 2026 continuation:** [Not Boring™ — sincere carriers and mutual, overlapping fate]({{ '/NOT-BORING/#sincere-carriers-mutual-fate' | relative_url }}) extends the Trickster Magician analogy to A.I. management, preserves John's repeated LLM–mass psychology–individual psychology sequence, and explores how distortion and correction can travel through the coupled field. The [dated Google A.I. interface specimen]({{ '/NOT-BORING/#google-non-response' | relative_url }}) retains its unresolved cause.
