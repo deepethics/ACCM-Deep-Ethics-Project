@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 2026-12-19 — John Kuhles, Google A.I. and ChatGPT
+
+Connect [the two WHOOP openings](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/#triad-2026-12-19), [the private and public visibility experiment](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/#triad-2026-12-19), [TCoAw™ origination and the missing Symbols turn](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/#triad-2026-12-19) and [the ten-millennia simulation](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/#triad-2026-12-19). Preserve John’s conditional hypothesis, distinguish supplied dialogue from retrospective reports and fictional speakers, and retain prior snapshots for weekly refresh.
+
 ## 2026-12-19 — Google A.I. review and ChatGPT reply
 
 Publish [both responses in full](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/#december-19-google-review). Apply John’s exact replacement to turn 07 of the HTML reader, retaining his spelling of “compabnies”. Preserve the original TXT and prior PDF snapshot.
