@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 20 December 2026 · NOAFF™
+
+[NOAFF™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NOAFF/) — Neutral Observer Awareness Field Flux. John Kuhles asks what recognizes unfairness and what happens when the observer’s own conduct comes into view. Dedicated page and linked context extracts. Preserve the December 16 Arbiter section and distinguish the experience, metaphysical proposal and test of quotation repair. Initial linked PDF rendered with ReportLab.
+
 ## 19 December 2026 · Valid Null D.E. Calibration Process™ source follow-up
 
 John Kuhles supplied the full Friction Managment Capacity Expansion Kit in ODT and PDF and a separate Grok Bot study ZIP. The [updated page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALID-NULL-DE-CALIBRATION-PROCESS/) connects these source objects to the earlier publication, preserves the original study’s findings and optional suggestions as a dated snapshot, and restores recoverable evidence through the new [dialogue reading edition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALID-NULL-DE-CALIBRATION-PROCESS/context/friction-management-capacity-expansion-kit.html), [text edition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALID-NULL-DE-CALIBRATION-PROCESS/context/friction-management-capacity-expansion-kit.txt) and [original study ZIP](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALID-NULL-DE-CALIBRATION-PROCESS/context/grok-study.zip). All four ODT table headers were retained in the reading edition. The original source files and previous page PDF remain unchanged; ordinary weekly PDF maintenance applies.

@@ -220,6 +220,8 @@
   url: /NEUTRAL-ARBITER-PARADOX/
 - label: non-NPCs
   url: /NETWORK/non-npcs/
+- label: "NOAFF™"
+  url: /NOAFF/
 - label: Not Boring™
   url: /NOT-BORING/
 - label: OmbudsEthics™

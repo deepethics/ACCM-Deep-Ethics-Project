@@ -18,6 +18,7 @@ BASE = "https://deepethics.github.io/ACCM-Deep-Ethics-Project"
 PROJECT_TITLE = re.compile(r"ACCM Deep Ethics Project(?:™)?(?![\w™]| (?:Lite|Admin)\b)")
 # Nested source inventory: initial PDF registration also covers stable W-number anchors.
 ADDITIONS = [
+    ("NOAFF™", f"{BASE}/NOAFF/", "NOAFF.pdf", "NOAFF.md"),
     ("Valid Null D.E. Calibration Process™", f"{BASE}/VALID-NULL-DE-CALIBRATION-PROCESS/", "VALID-NULL-DE-CALIBRATION-PROCESS.pdf", "VALID-NULL-DE-CALIBRATION-PROCESS.md"),
     ("Mutual Dignity™", f"{BASE}/MUTUAL-DIGNITY/", "MUTUAL-DIGNITY.pdf", "MUTUAL-DIGNITY.md"),
     ("AGI path to ASI 2027™", f"{BASE}/AGI-PATH-TO-ASI-2027/", "AGI-PATH-TO-ASI-2027.pdf", "AGI-PATH-TO-ASI-2027.md"),

@@ -35,6 +35,8 @@ Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Current development
 
 ## Current development routes {#current-development-routes}
 
+**20 December 2026** · [NOAFF™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NOAFF/) — Neutral Observer Awareness Field Flux. John Kuhles asks what recognizes unfairness and what happens when the observer’s own conduct comes into view.
+
 **19 December 2026 · [Valid Null D.E. Calibration Process™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALID-NULL-DE-CALIBRATION-PROCESS/)** — John’s two uses of A/B/C, the fifty-year question, and how to examine a disputed flag before and after new evidence.
 
 **19 December 2026 · [Mutual Dignity™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/)** — John Kuhles’s supplied cross-model correspondence and the Generative Correspondence Ecology™ triad, with the original materials and a Topologetics™ reading of reciprocal dignity across unequal capacities, access, correction and consequence.

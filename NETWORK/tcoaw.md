@@ -43,7 +43,7 @@ John’s compact formulation is:
 | **Co — Consciousness** | Directs focus and attention | A temporary foreground: the part being examined, acted on, or expressed now |
 | **Aw — Awareness** | Recognizes that the foreground is not the whole field | Metacognitive room to notice framing, excluded possibilities, attention capture, and the limits of the current view |
 
-A related proposal, **[NOAFF™]({{ '/NEUTRAL-ARBITER-PARADOX/#noaff' | relative_url }})** (Neutral Observer Awareness Field Flux), explores an unownable field in dynamic relation to awareness and the quality of attention. The December 2026 expansion distinguishes this conceptual possibility from the static Platonic Space analogy and considers retrospective sensemaking, fear-like processing, and the neutral observer's own corrigibility.
+A related proposal, **[NOAFF™]({{ '/NOAFF/' | relative_url }})** (Neutral Observer Awareness Field Flux), explores an unownable field in dynamic relation to awareness and the quality of attention. The December 2026 expansion distinguishes this conceptual possibility from the static Platonic Space analogy and considers retrospective sensemaking, fear-like processing, and the neutral observer's own corrigibility.
 
 The three letters are separated to make their relationships inspectable. They are not three sealed compartments, a ranking, or a claimed anatomy of consciousness.
 

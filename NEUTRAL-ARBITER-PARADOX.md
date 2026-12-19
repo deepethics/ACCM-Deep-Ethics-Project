@@ -32,6 +32,8 @@ Here, **[A.I.]({{ '/NEURAL-ETHICS/' | relative_url }})** (artificial intelligenc
 
 ## NOAFF™ — Neutral Observer Awareness Field Flux {#noaff}
 
+**[Dedicated NOAFF™ page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NOAFF/)** · [Origin, correspondence and source collection](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NOAFF/#sources)
+
 **16 December 2026 · Consideration purposes only · Open conceptual research**
 
 The Neutral Observer Awareness Field Flux (**NOAFF™**) is John Kuhles's proposed conceptual and metaphysical way of thinking about awareness, attention, the relationship with reality and the absence of fear-driven distortion. Its name deliberately contains **Flux**. It is an invitation to explore a possibility, without claiming authority over reality, another intelligence, or the nature of consciousness. Its ontology and universal reach remain open.

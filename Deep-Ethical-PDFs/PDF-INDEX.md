@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 227
+**Public pages exported:** 228
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -226,6 +226,7 @@
 | [Tweaking Tools](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TWEAKING-TOOLS/) | [TWEAKING-TOOLS.pdf](TWEAKING-TOOLS.pdf) | `TWEAKING-TOOLS.md` |
 | [Unforced Move](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNFORCED-MOVE/) | [UNFORCED-MOVE.pdf](UNFORCED-MOVE.pdf) | `UNFORCED-MOVE.md` |
 | [Unownable](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE/) | [UNOWNABLE.pdf](UNOWNABLE.pdf) | `UNOWNABLE/index.md` |
+| [NOAFF™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NOAFF/) | [NOAFF.pdf](NOAFF.pdf) | `NOAFF.md` |
 | [Valid Null D.E. Calibration Process™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALID-NULL-DE-CALIBRATION-PROCESS/) | [VALID-NULL-DE-CALIBRATION-PROCESS.pdf](VALID-NULL-DE-CALIBRATION-PROCESS.pdf) | `VALID-NULL-DE-CALIBRATION-PROCESS.md` |
 | [Validation Paradox](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALIDATION-PARADOX/) | [VALIDATION-PARADOX.pdf](VALIDATION-PARADOX.pdf) | `VALIDATION-PARADOX.md` |
 | [Value Trajectory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/) | [VALUE-TRAJECTORY.pdf](VALUE-TRAJECTORY.pdf) | `VALUE-TRAJECTORY.md` |
