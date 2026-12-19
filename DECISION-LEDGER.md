@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 19 December 2026 · Mutual Dignity™ follow-up
+
+[The Grok Bot study and continuation](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/#grok-study) preserve the study’s version boundary, correct dialogue citations and satire chronology, distinguish the short Grok response from the study, and offer four optional comparisons. The original dialogue files remain intact. Linked citations are confined to the reading edition. The article PDF follows weekly maintenance.
+
 ## 2026-12-19 — Mutual Dignity™
 
 At John Kuhles’s request, create [Mutual Dignity™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/) as a Topologetics™-style public research page based on the three supplied files. Preserve the correspondence and its separate contributors, provide complete reading editions and original downloads through the [source directory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/#uploaded-context-text-files), and keep the distinction between diagnosed Grace Asymmetry, valued Symmetric Grace, Mutual Dignity, and Deep Ethical proportionality inspectable. Connect the existing Mutual Corrigible Dignity, Mutual Fate and Generative Correspondence Ecology™ sources through their distinct functions. Keep the candidate implications for future intelligences and comparative probes separate from observed correspondence. Register the page for a first PDF edition and preserve existing PDF snapshot bytes and dates.
