@@ -19,6 +19,8 @@ permalink: /ETHICAL-PRAGMATISM/
 >
 > — John Kuhles 🦜🦋🌳, 28 November 2026
 
+A reminder can help someone remember an appointment. Repeating it after they have acknowledged it may interrupt their work, while a genuine change to the appointment could make another reminder useful. Ethical Pragmatism asks how our practical methods can work effectively while respecting people's ability to direct their own choices, and how ethical awareness can improve the methods themselves. A useful local function can support a wider purpose without taking control of it.
+
 Exploring scripts, impulses, sovereignty, emergent intelligence and non-imposing deep ethical creativity through the **[10+1]({{ '/NETWORK/ten-plus-one/' | relative_url }})** baseline.
 
 ## Uploaded Context Text Files

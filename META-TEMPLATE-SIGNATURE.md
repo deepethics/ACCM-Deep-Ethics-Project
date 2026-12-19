@@ -34,6 +34,8 @@ date: 2026-12-07
 
 **Meta Template Signature™** names the recognizable pattern formed when the project's tools operate together: **preserve the object, examine how it is known, keep correction usable, move between detail and context, and discover what becomes possible next**. The signature can be recognized across very different subjects because these relationships travel with the inquiry.
 
+Imagine neighbours planning a shared meal. One offers to bring food if she is free; another offers the hall for an hour. Keeping those conditions, checking a misunderstanding against their actual messages and carrying the correction into the plan may reveal a workable arrangement nobody had seen alone. Each person still has the choice to participate. The recurring pattern is how these practices help one another work, even when the subject changes.
+
 This page develops that reading from John's conversation with GPT 6 Astra and the linked project pages. It is an **editorial synthesis of a working architecture**. The comparison with cold A.I. responses concerns tendencies illustrated in the conversation; a population-wide comparison would require a separate study.
 
 > ™ is more like a "standing out" symbol that, when seen, shows people a novel method that can be tested :D

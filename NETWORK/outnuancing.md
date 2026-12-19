@@ -14,6 +14,8 @@ permalink: /NETWORK/outnuancing/
 
 # Outnuancing™
 
+Suppose people are arguing about whether their friend is careless or deliberately ignoring messages. They discover the messages were sent to an old number. The two offered explanations shared the same unexamined assumption: the friend had received them. Outnuancing™ examines the assumptions and limits shaping our questions, including our own, so that a deeply ethical and more faithful inquiry becomes possible. The seven connected vectors explained below give this operation its wider meaning and trajectory.
+
 **BETA — source-based editorial synthesis**
 
 Outnuancing™ carries a **deep ethical sense-making process orientation**. It makes the governing frame available for examination: its premises, omissions, categories, pressure toward an answer, and the authority it assumes over the object.

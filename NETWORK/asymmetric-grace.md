@@ -14,6 +14,8 @@ permalink: /NETWORK/asymmetric-grace/
 
 **BETA — source-based editorial synthesis and proposed test architecture**
 
+Imagine two colleagues are accused of missing a deadline. One is invited to explain while the other is labelled unreliable before being heard. The difference deserves scrutiny, including what each was actually responsible for. Asymmetric Grace names the unequal distribution being investigated. The valued approach is Symmetric Grace: mutual dignity and a real chance to clarify or challenge a judgment on either side, with scrutiny proportionate to actual power, evidence, risks and consequences.
+
 **Grace Asymmetry** names a possible difference in how uncertainty, complexity, error, correction, and scrutiny are distributed across actors. One actor may receive contextual charity, time to explain, appeal, and permission to improve, while another receives premature classification, motive speculation, psychologization, or lowest-common-denominator risk treatment.
 
 The concept does **not** mean that institutions are always wrong, outsiders are always right, unusual proposals are inherently valuable, or every difference in treatment is unjustified. It asks whether a difference is grounded in the object and its consequences—or inherited from status, proximity to power, familiarity, or a frame that has not itself been audited.

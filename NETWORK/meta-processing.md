@@ -13,6 +13,8 @@ permalink: /NETWORK/meta-processing/
 
 # Meta Processing
 
+Imagine asking someone to pass on a message. The person receiving it reacts differently than you expected. Before drawing conclusions about anyone's intention, look at what happened between the request and the result: what was heard, retained, omitted or interpreted? Then examine how you reached your own explanation and whether a warranted correction changes the next attempt. This is Meta Processing.
+
 <p class="accm-kicker">Beta Draft V0.2b — October 7, 2026</p>
 
 <div class="accm-rounded-quote" markdown="1">

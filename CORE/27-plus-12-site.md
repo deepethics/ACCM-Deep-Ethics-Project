@@ -11,6 +11,8 @@ permalink: /CORE/27-PLUS-12/
 </div>
 <!-- ACCM_FORMAT_LINKS_END -->
 
+**Imagine a friend says, “I can help on Friday if I can get a ride.”** The message passes through several people and comes back as “They promised to be there.” The decision may now rest on a promise that was never made. The **27** provisionally identify recurring ways an account can lose its connection with what someone actually said or did. The **12** set out an experimental way to change the order of inquiry: recover what was actually said, examine your own interpretation, and then decide what the evidence warrants, with room for later correction. The method for detecting distortions remains open to the same scrutiny.
+
 **Deeper source correspondence:** [Complete source readers and downloadable text files]({{ '/CORRESPONDENCE-FILES/#tools' | relative_url }}).
 
 {% include_relative 27-PLUS-12.md %}

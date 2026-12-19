@@ -19,6 +19,8 @@ date: 2026-10-15
 
 # Topologetics™
 
+Imagine a friend says, “I can pick you up if my appointment is cancelled.” Another person passes it on as, “She can pick you up.” The shorter message has changed the arrangement. Topologetics™ asks which relationships must survive when we shorten, interpret or pass on information so it still means what it originally meant for the purpose at hand. Keeping a way back to the source lets us find and repair mistakes.
+
 **[Mutual Dignity™]({{ '/MUTUAL-DIGNITY/' | relative_url }})** · 19 December 2026 · a worked example of relational fidelity: the participants were preserved in a diagram while their enabling inter-node relationship disappeared. Follow the restored map, the v1–v2 repair ledger and the inquiry into unequal capacities.
 
 **[Meta Correspondence Summarizer™]({{ '/META-CORRESPONDENCE-SUMMARIZER/' | relative_url }})** · a working process for choosing what to retain, checking what changed, and carrying the repaired account into a reader’s next use.

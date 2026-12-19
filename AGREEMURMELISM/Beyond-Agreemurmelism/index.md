@@ -12,6 +12,8 @@ permalink: /AGREEMURMELISM/Beyond-Agreemurmelism/
 
 # Beyond Agreemurmelism™
 
+**Two people trying to fix a bicycle can disagree about the fault and still be working on the same bicycle.** One notices something the other overlooked; they examine it together, and either may need to revise their diagnosis. They can leave a question open, or choose to stop. If proving who agrees or disagrees becomes the main task, the repair can stall. Beyond Agreemurmelism™ asks what useful understanding, correction or new possibility becomes available when both positions stay open to examination and the real problem remains the focus.
+
 
 
 ## Higher-Order Metacognitive “Disagreement & Agreement” Process-Quality Calibration Evaluation of Both

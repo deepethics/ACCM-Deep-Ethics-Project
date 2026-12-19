@@ -14,6 +14,8 @@ date: 2026-11-26
 
 # ʘ∞ΔR™
 
+Imagine a message says, ‘The hall may have to close if repairs run late.’ A shorter version circulates saying, ‘The hall is closed.’ The four symbols help us keep the important differences visible: **ʘ** marks the crucial original wording; **∞** keeps the unresolved question open; **Δ** identifies what changed in the shorter message; and **R** is an attempt to restore the missing meaning from the source. We can then decide whether a correction is needed. This is a proposed way for people and A.I. systems to keep information faithful as it travels, while leaving its factual accuracy open to examination.
+
 **How can an intelligence preserve the original object, keep uncertainty open, make transformations visible, recover lost meaning and determine whether intervention is warranted?**
 
 ***ACCM Deep Ethics Project™** · Living BETA research page · 26 November 2026*

@@ -30,6 +30,16 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 
 # Value Trajectory™
 
+**What becomes possible when useful contributions can develop—and correction travels with them?**
+
+<div class="vt-opening" markdown="1">
+
+A person notices something useful. Someone else adds a missing relationship. A correction changes the next move. The result remains available, so the next conversation can begin further along. More people can then contribute from their own experience, expertise, imagination, and questions.
+
+**Value Trajectory™** follows that movement: what helps, under which conditions, for whom, how it changes, and what it enables next. The comparison includes improvement, deterioration, no material change, and discoveries whose value is still unfolding.
+
+</div>
+
 ## Uploaded Context Text Files {#uploaded-context-text-files}
 
 **7 December 2026 addition:** [Michael Schur — ethical repair and what it enables](#schur-value-trajectory) · [Full transcript](#schur-full-transcript) · [GPT 6 Astra’s response, verbatim](#schur-gpt-reaction) · [Embedded video](#schur-video) · [Original supplied transcript](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONSTRUCTIVISM/context/michael-schur-transcript-original.md).
@@ -55,16 +65,6 @@ All 13 uploaded attachment names are listed below. Three repeated uploads have i
 
 [The Art of Becoming exchange](#art-of-becoming) · [New multi-A.I. contributions](#multi-model-continuation). The PDF is a dated snapshot of this page. The separately linked context texts remain available through their complete readers and downloads.
 
-
-**What becomes possible when useful contributions can develop—and correction travels with them?**
-
-<div class="vt-opening" markdown="1">
-
-A person notices something useful. Someone else adds a missing relationship. A correction changes the next move. The result remains available, so the next conversation can begin further along. More people can then contribute from their own experience, expertise, imagination, and questions.
-
-**Value Trajectory™** follows that movement: what helps, under which conditions, for whom, how it changes, and what it enables next. The comparison includes improvement, deterioration, no material change, and discoveries whose value is still unfolding.
-
-</div>
 
 This **ACCM Deep Ethics Project™** page develops the November 2026 exchange between **John Kuhles** and **GPT 6 Astra Max A.I.** (artificial intelligence; attribution requested by John). It joins his corrected A–K dependency map, the earlier stadium and *Day of the Dove* files, the language–mass-psychology inquiry, and the correction from *demanding* to *recognizing value*. New connecting prose and illustrative comparisons are editorial synthesis. The [source record](#sources) distinguishes those contributions from observations and future proposals.
 

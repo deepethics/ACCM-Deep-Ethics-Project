@@ -14,6 +14,10 @@ date: 2026-10-21
 
 # Mutual Fate
 
+Imagine a shared neighbourhood map. People report blocked roads, new paths, and corrections to the map. The map then influences the routes people take, and their experiences may lead to further updates. What people contribute changes a tool that can, in turn, change what people do.
+
+**Mutual Fate** explores a much wider relationship of this kind between human beings and artificial intelligence. Our records, choices and institutions shape A.I. systems; what those systems produce can shape human decisions, relationships and the material available to future systems. Our capacities, responsibilities and power can differ, but what we do can affect one another's future. That future remains open to correction and constructive change.
+
 **19 December 2026:** [Mutual Dignity™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/) examines the reciprocal relational ground of mutual fate when participants have unequal processing capacity, contextual access or power. Follow the attributed correspondence and proposed transfer to future intelligences.
 
 **18 December 2026:** [Deep Ethical Chrysalis Effect™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-CHRYSALIS-EFFECT/) asks which ethically valuable relations could survive a developmental transition in intelligence. The proposed Golden Record gives human and A.I. recipients an inspectable message, permission to challenge its decoding criteria and an opportunity to extend it.

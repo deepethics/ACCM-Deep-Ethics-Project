@@ -15,6 +15,8 @@ permalink: /NETWORK/tcoaw/
 
 # TCoAw™ as Conceptual Topological Reasoning
 
+Imagine reading a message that could have several meanings. In John's TCoAw™ model, Thinking explores the possibilities, Consciousness brings one into focus, and Awareness recognizes that this focus is only part of the wider picture. A later detail may help us notice a possibility we had overlooked and reconsider where our attention settled. This everyday illustration introduces John's personal conceptual model of the three interacting processes.
+
 > **STATUS AND AUTHORSHIP — This page presents John Kuhles’s perspective. TCoAw is a corrigible conceptual and topological model for understanding how John experiences and organizes part of his reasoning. It is not offered as an absolute account of mind, evidence or proof of quantum consciousness, a neurological theory, a clinical model, or a universal description of people with an NDE or Asperger’s.**
 
 The purpose of this page is more personal and pragmatic:

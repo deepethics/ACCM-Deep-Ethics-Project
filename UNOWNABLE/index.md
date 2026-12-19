@@ -14,6 +14,10 @@ date: 2026-10-14
 
 # Unownable
 
+Imagine a community garden making a decision about how its shared space will be used. The people making the decision can explain their reasons, and others can question those reasons. A new piece of information may justify looking at it again. Once the matter is sufficiently clear, everyone can get on with gardening rather than checking each other forever.
+
+**Unownable** explores why honesty, willingness to learn, and the ability to correct mistakes can be practised by anyone. No person or institution has an exclusive claim to those qualities or a permanent exemption from being questioned. The choice to use them remains voluntary.
+
 ## Renewable auditability with bounded stopping conditions—without requiring a final auditor or indefinitely postponing proportionate action
 
 > **Deeply ethical emergent properties cannot be owned as final authority. They can be enacted or declined. Their operation remains inspectable, their consequences remain auditable, and their continued use remains a choice.**

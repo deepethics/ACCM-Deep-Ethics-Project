@@ -15,6 +15,8 @@ permalink: /NETWORK/delta-processing/
 
 # Δ Processing — What Changed?
 
+Imagine your group plans to meet on Tuesday, then the meeting is moved to Wednesday. Did a new circumstance change the plan, did someone correct an earlier mistake, and did everyone receive the update? Δ (delta) means a change. Delta Processing follows differences over time in what we understand, how we act and what becomes possible next. Sometimes the comparison shows that nothing material changed.
+
 **BETA — source-based editorial synthesis**
 
 Δ Processing makes transformations available for comparison. Within this network, the question concerns what changed in the object’s representation, the governing process, or what became possible next.

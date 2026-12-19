@@ -13,6 +13,8 @@ permalink: /BOUNDARY-RELAY/
 
 # Boundary Relay
 
+Imagine someone forwarding a useful piece of advice that was meant only for a particular situation. If its condition disappears, a new reader may apply it in the wrong circumstances; if that condition was later corrected, repeating only the old warning can also mislead. Boundary Relay is a proposed way to test whether the original contribution, who supplied it, the conditions under which it can be used, and subsequent corrections stay connected as it travels between people and A.I. systems.
+
 ## Boundary Retention – Provenance Tracking – Cross-Model Relay
 
 <p class="accm-kicker">Contribution–Boundary Co-Retrieval Profile v0.2 · frozen candidate for pilot · unvalidated</p>

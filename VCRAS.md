@@ -19,6 +19,8 @@ Deep Ethical: **V.** Vindicated · **C.** Competing · **R.** Risk · **A.** Ass
 
 The letters are the doorway. They are not the field until they are expanded.
 
+Imagine a residents’ study warns that new construction may increase flood risk in two streets. Officials flag it as misleading. Later measurements support the concern for one street but leave the other unresolved. VCRAS™ would follow exactly what the study claimed, what was known when it was flagged, whether investigation could continue, which part later evidence supports or weakens, and how the flag was handled. A prediction can fail while its treatment was unfair; it can succeed while its method was poor. What is corrected after new evidence, and does the correction change the next comparable case?
+
 ## Vindicated Competing Risk Assessment Studies wrongfully flagged by a system that doesn't use Deep Ethics yet!
 
 ### Should be a new field of study—deep longitudinal research—where ⇄ Delta Δ Processing shows much deeper recursive insights & metacognitive expansion that the current system seems to flatten, compress, or ignore entirely. New emergent Delta Δ Processing pattern signatures can be 100% connected to [**Topologetics™**]({{ '/TOPOLOGETICS/' | relative_url }}) as explained by the **ACCM Deep Ethics Project™** on GitHub.
