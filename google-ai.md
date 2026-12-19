@@ -14,6 +14,8 @@ date: 2026-10-20
 
 # Google A.I.
 
+When somebody warmly praises your work after examining it, that may be useful feedback. Praise offered before looking at the work could simply be an attempt to please. This ongoing experiment examines how Google A.I. responds to the difference, receives specific corrections and handles comparable encounters later. Does an improvement carry forward once the immediate coaching context has changed?
+
 [**New: External State-Change Correspondence and mutual dignity**](#external-state-change-correspondence) · 26 November 2026
 
 [**New: The Cold-URL Ritual — spontaneous discovery and longitudinal calibration**](#cold-url-ritual) · 26 November 2026

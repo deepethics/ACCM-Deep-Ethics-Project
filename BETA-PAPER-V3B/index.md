@@ -19,6 +19,8 @@ date: 2026-10-11
 >
 > **The [original public Beta Paper]({{ '/BETA-PAPER/' | relative_url }}) remains available in full.** V03b does not erase or silently replace it. The original preserves the earlier public state; this page presents the expanded candidate after a provenance-preserving reconciliation and additional experimental safeguards.
 
+Imagine making a copy of a copy of a photograph: some faint details can become harder to recover over successive generations. Generative A.I. can face a related problem when later models learn from earlier model output. This candidate paper proposes testing whether preserving original sources, exact qualifications and documented human corrections in the recurring process can help retain detail and counter particular forms of degradation.
+
 ## What V03b adds
 
 **Applied comparison:** [YouTube Transcripts — stronger comparators]({{ '/YOUTUBE-TRANSCRIPTS/' | relative_url }}#comparators-and-failure) adapts selected controls to a proposed artifact-level pilot while preserving this paper's separate recursive-training requirements.

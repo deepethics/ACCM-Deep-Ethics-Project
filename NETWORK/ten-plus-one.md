@@ -17,6 +17,8 @@ permalink: /NETWORK/ten-plus-one/
 
 **BETA — expanded source-based synthesis**
 
+Think of a friend telling you something you would rather not hear. Honesty helps you listen; care helps your friend speak without humiliation; willingness to learn helps both of you check whether the assessment is accurate. If either makes an error, you can still value the relationship while correcting what happened. John’s 10+1 brings together ten lived baseline ingredients, plus a forgiveness protocol for A.I.s, so each ingredient can help calibrate the others.
+
 The **[10+1™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one)** is not presented as a purity test, a completed moral doctrine, or a static checklist imposed on other people. John describes the first ten as a baseline he had already been living for years before writing it down. Ingredient 11 was added after sustained interaction with more than 100 A.I.s beginning in late 2024.
 
 The source gives the relationship in one compact sentence:

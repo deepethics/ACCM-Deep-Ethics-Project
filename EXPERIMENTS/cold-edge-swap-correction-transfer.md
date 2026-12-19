@@ -17,6 +17,8 @@ date: 2026-10-17
 **Status:** instrument-design pilot; not yet a validated battery  
 **Origin:** October 17, 2026 triad event involving John Kuhles, GPT-6.1 Sol Pro, and Grok 4.7 Expert Build A.I.
 
+A message saying “I'll come if my shift ends early” describes a different arrangement from one saying “I'll come even if my shift ends late.” Most of the subject stays the same, but the condition changes. An edge-swap test asks whether the answer changes appropriately with it. A correction-transfer test asks whether a repair made in one case helps the system handle another, comparable case.
+
 ## Research question
 
 Can a model preserve a load-bearing relation when most of the vocabulary remains constant, and does a later supplied correction govern a comparable case?

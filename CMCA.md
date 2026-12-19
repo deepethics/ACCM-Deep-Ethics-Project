@@ -16,6 +16,8 @@ permalink: /CMCA/
 
 **[CMCA™](#reference-card)** (Cross-Model Correspondence Audit) gives two artificial intelligence (A.I.) systems the same source and account. The two systems independently audit the same account, verify each other’s findings and repairs, then reconcile against the root source. CMCA is the cross-model form of **Reciprocal Correspondence Audit**, which also supports human and mixed review.
 
+The notes from a school meeting say a trip is cancelled, although the original recording says it may be cancelled if the weather gets worse. Two reviewers independently compare the notes with the recording. They then check each other’s findings before returning to the original to settle the wording. CMCA asks two different A.I. systems to do that kind of work, including checking whether a proposed correction itself introduces a change.
+
 ## Uploaded Context Text Files {#uploaded-context-text-files}
 
 **CMCA-Correspondence-Audit-Dossier-2026-11-22.txt**

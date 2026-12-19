@@ -14,6 +14,8 @@ date: 2026-12-19
 
 **[ACCM Deep Ethics Project™]({{ '/' | relative_url }})** (Allow Constructive Controversy Mode) · 19 December 2026 · Originating correspondence, Topologetics™ and candidate developmental research
 
+Two people repairing a cupboard can differ in experience and still notice different things. If the beginner spots something the expert missed, can that correction travel both ways without anyone losing dignity? Can either person also stop helping when their help is no longer needed, without the relationship becoming less valuable? Mutual Dignity™ names that quality between participants. It can matter in a family, a workplace, or a conversation with an artificial intelligence.
+
 <a id="how-it-began"></a>
 
 ## How Mutual Dignity™ became visible between the intelligences

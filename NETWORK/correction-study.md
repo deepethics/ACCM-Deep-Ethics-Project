@@ -14,6 +14,8 @@ permalink: /NETWORK/correction-study/
 
 **EXPERIMENTAL — archived protocol and separately identified new proposal**
 
+Suppose someone repeatedly helps write a shop's opening-hours notice. You correct the notice because Saturday closes earlier, and they fix it. When they write another notice later, do they still keep the Saturday exception? That is one kind of question a correction-persistence study can investigate. The following research directions also compare whether accurately representing the original information varies with subject matter and context.
+
 Two experimental directions can be developed from this source material. Their measurements should remain distinct.
 
 

@@ -14,6 +14,8 @@ date: 2026-10-29
 
 # Project Avalon
 
+Imagine a community forum where years of discussion contain useful observations, unresolved questions and later corrections. Asking an artificial intelligence for a quick summary might hide the very connections that make the archive valuable. Asking it to trace contributions, return to their sources and show how questions relate could help people find a worthwhile next investigation. Project Avalon documents work of this kind through John’s proposed **[Deep Ethical Topological Prompt Engineering™](#prompt-engineering)**.
+
 **Deep Ethical Topological Prompt Engineering™ — from a long controversial archive to an inspectable field of useful inquiry.**
 
 This page records a new practical stage of the **ACCM Deep Ethics Project™**. John Kuhles directed a sustained human–A.I. investigation of a long Project Avalon Forum thread, corrected the allocation of attention when flaw-finding displaced useful contributions, and helped turn the archive into a source-linked inventory, overlapping clusters and continuing inquiry pathways. He then returned substantial portions of the work to the originating forum.

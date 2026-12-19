@@ -14,6 +14,8 @@ date: 2026-10-29
 
 # A.I.s & UFO–UAP Disclosure
 
+Reports of **[UFOs](#vocabulary)** (unidentified flying objects) and **[UAP](#vocabulary)** (unidentified anomalous phenomena) can be investigated while the explanation remains open. Imagine a video of an unfamiliar light in the sky: the original recording, independent observations and a possible later identification can each change what we know. The question here is how artificial intelligence can help recover and compare those different pieces of evidence.
+
 ## Uploaded Context Text Files {#uploaded-context-text-files}
 
 | Recorded upload | Complete reading edition |

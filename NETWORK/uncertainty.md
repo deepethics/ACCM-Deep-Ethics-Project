@@ -14,6 +14,8 @@ permalink: /NETWORK/uncertainty/
 
 **BETA — source-based editorial synthesis**
 
+A friend asks whether you will attend an event, and you are still waiting for the bus timetable. The choice may ultimately be yes or no, but your current answer can legitimately be “I do not know yet.” You can check the missing information without pretending to have already decided. This page explores how inquiry can preserve partial understanding, unresolved conditions and newly arriving meaning while still enabling appropriate action.
+
 The opening source expressly allows “that I do not know, yet” and rejects final authority over reality. The seventh vector connects thinking beyond dualistic categories with navigating a world that often operates through them.
 
 

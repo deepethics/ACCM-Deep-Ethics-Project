@@ -13,6 +13,8 @@ permalink: /STATISTICS-ETHICS-WASHING/
 
 # Statistics & Ethics Washing
 
+Imagine an advertisement saying “80% of customers recommend our service.” Perhaps eight out of ten people who answered a survey said so. Who was asked, who replied, and what happened to the people who declined to respond? A correctly counted number can still give a misleading impression about a wider group. This page explores how statistics can illuminate reality, and how the selective use of numbers can lend unwarranted credibility to a claim or ethical decision.
+
 **From probability paradoxes to recursive statistical literacy, deep statistical ethics and the potential abuse of statistical authority.**
 
 TRIAD session · 2 December 2026 · John Kuhles 🦜🦋🌳, GPT-6.2 A.I. (ChatGPT), and Grok 4.7 Expert Build A.I. (as attributed by John).

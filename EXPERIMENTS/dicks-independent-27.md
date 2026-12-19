@@ -14,6 +14,8 @@ permalink: /EXPERIMENTS/dicks-independent-27/
 
 > **BETA / SPECIMEN — the 27 used as a portable instrument, not a verdict**
 
+The [27 correspondence obstructions]({{ '/27-MANNERISMS/' | relative_url }}) describe recurring ways that understanding a statement can go wrong. For instance, dismissing someone's warning because of who said it, or turning a possibility into a prediction, can hide the actual question. This specimen applies the same checks to the media coverage, the reporter's account and the reactions to it.
+
 John supplied a speech-to-text-corrected transcript of Dan Dicks, Press for Truth, on [The Independent asking an AI whether AI would wipe out humanity in a decade](https://www.independent.co.uk/voices/ai-artificial-intelligence-human-extinction-response-b3049134.html). Video: [They Just Asked AI If AI Would End Us!! Here’s What They Left Out…](https://www.youtube.com/watch?v=KlUNAemsw8c).
 
 John:

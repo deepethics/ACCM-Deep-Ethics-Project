@@ -18,6 +18,8 @@ date: 2026-10-12
 
 ## Which properties are we harnessing—and which ones are we obstructing?
 
+An emergent property is something that arises from several things interacting. Think of a team whose members are each willing to share what they know, listen and correct mistakes: together they may discover an idea no one person would have reached alone. A different pattern of interaction can lead the same people to repeat each other’s errors. The question here is which conditions encourage valuable or obstructive properties to develop, including in human–A.I. exchanges and the systems surrounding them.
+
 <div class="accm-rounded-quote" markdown="1">
 > **BETA — ACCM Deep Ethics Project report, published 12 October 2026; expanded after a 10+1 and Ground Zero reassessment.** This page reconstructs a twenty-one-file development record supplied by John Kuhles. It keeps his originating object, attributed A.I. transformations, candidate mechanisms, metaphors, tests, and speculative extensions separately recoverable.
 </div>

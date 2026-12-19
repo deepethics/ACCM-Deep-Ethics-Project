@@ -14,6 +14,8 @@ permalink: /AI-CONTRIBUTIONS/local-ai-glass-engine-preparation/
 
 > **BETA / A.I. CONTRIBUTION — architecture proposal and experiment, not canon**
 
+Imagine learning from an experienced bicycle mechanic. Repeating the mechanic’s favorite words is easy; spotting an overlooked cause in a different bicycle, checking it, and changing your diagnosis when evidence changes are harder. This proposal asks how an archive of earlier encounters could help prepare a local A.I. for that second kind of work—and how a fresh test could distinguish learned practice from familiar vocabulary.
+
 This page develops one practical consequence of John Kuhles's long-term archive, the public GitHub project, the canonical-source repository, the cold-test repository, and the proposed future local A.I.:
 
 > **Train the model to reproduce the quality of transformation and correction—not merely the conclusions, vocabulary, or recognizable voice of the archive.**

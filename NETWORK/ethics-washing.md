@@ -14,6 +14,8 @@ permalink: /NETWORK/ethics-washing/
 
 **BETA — source-based editorial synthesis**
 
+Imagine a school publishes a policy saying every pupil can appeal a decision. A pupil challenges a mistaken record, but nobody examines the evidence or offers a way to repair it. Ethics washing concerns the gap between declared ethical values and what a process actually does. Examining the original decision, the challenge and any subsequent correction helps us find out whether the stated value is operating in practice.
+
 Within the Outnuancing™ Network, ethical language remains connected to the process it describes. John’s seven-vector formulation explicitly connects branching awareness with deeply ethical behavior, and his C2 passage asks whether an apparently rigorous move can detach itself from that orientation.
 
 

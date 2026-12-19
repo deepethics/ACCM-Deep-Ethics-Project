@@ -14,6 +14,8 @@ permalink: /NETWORK/hypercautionism/
 
 **BETA — source specimen with editorial analysis**
 
+A school receives a question about whether one of its rules is helping pupils. If it treats the question itself as evidence that the rule needs defending, it may never examine the rule’s actual effects. A protective response can turn into an obstacle to understanding. This specimen examines that risk in an AI exchange, and asks whether the protective response and the framework under scrutiny can both remain open to correction.
+
 Companion record to [Worked Specimen — The Imported Authority Frame](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/authority-specimen/). That page preserves the *sequence* of the opening exchange. This page preserves the *formulations* that emerged from it: the protective heuristic as perceptual filter, the authority / strong-hypothesis / corrigible-framework trichotomy, the meta-ingredient that keeps the framework itself corrigible, the feedback-loop-versus-hierarchy distinction, the anti-self-sealing test, the middle territory of good intentions plus constrained architecture, and the self-audit of the warning itself.
 
 The complete turns are preserved in the [linked excerpt](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PROVENANCE/OUTNUANCING-SOURCES/#e20). Speaker labels are as recorded in the source.

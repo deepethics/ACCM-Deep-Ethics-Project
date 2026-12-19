@@ -15,6 +15,8 @@ permalink: /NETWORK/model-autophagy-disorder/
 
 **Established science, a deeper correspondence question, and a testable extension from the ACCM Deep Ethics Project™**
 
+Think of a story repeatedly retold from earlier retellings while nobody returns to the original accounts. Unusual details may gradually disappear or distort. Model Autophagy Disorder (MAD) concerns a comparable risk in generative AI training when successive models learn from generated data with insufficient fresh real data. The project’s further question is whether distortions introduced while representing a source can also reach the material used by future models. That correspondence extension is a research hypothesis, distinct from the established training studies below.
+
 
 
 ## Why this is highly relevant

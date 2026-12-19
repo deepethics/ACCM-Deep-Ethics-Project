@@ -12,6 +12,8 @@ permalink: /NETWORK/intent-resonator/
 
 # INTENT RESONATOR
 
+Suppose a shop promises easy returns, while its staff are rewarded for refusing as many returns as possible. We can examine the promise, incentives, decisions and resulting customer experience without pretending to know what any individual is privately thinking. The Intent Resonator concerns the continuing calibration of purpose and conduct. The **6 Intent Liability Mechanics™** make the relationships between declared purpose, operational choices and consequences examinable; responsibility and legal liability remain separate questions.
+
 ## Uploaded Context Text Files {#uploaded-context-text-files}
 
 | Recorded upload | Complete reading edition |

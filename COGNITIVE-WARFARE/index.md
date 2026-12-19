@@ -21,6 +21,8 @@ permalink: /COGNITIVE-WARFARE/
 
 ## Direct answer
 
+Think of a story that passes from a news article to a group chat and then into thousands of short posts. What people notice, remember and do may change with the wording, images, repetition and the channels that carry it. This page examines such transformations at several scales. One specialised context is cognitive warfare: activities intended to influence, protect or disrupt individual and collective thinking for strategic advantage. It asks how claims about influence, evidence and correction can themselves remain open to examination.
+
 The source packet deserves a separate page in the **ACCM Deep Ethics Project™** because it joins the project’s sentence-level investigation to a population-scale research field:
 
 | Scale | Object being shaped | Typical operations | Project question |

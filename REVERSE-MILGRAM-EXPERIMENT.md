@@ -14,6 +14,8 @@ date: 2026-12-05
 
 # Reverse Milgram Experiment™
 
+Imagine giving a discussion group a temporary rule: try answering in jokes, then examine what that rule helped people see or question. The name alludes to [Stanley Milgram’s study of obedience to authority](https://doi.org/10.1037/h0040525). John’s proposed communication experiment reverses the direction of inquiry: could following a voluntary instruction help participants examine instructions, assumptions and authority itself?
+
 **V2.1 — Portable inter-intelligence communication probe · BETA**
 
 **ACCM Deep Ethics Project™ · Originating concept: John Kuhles · 5 December 2026**

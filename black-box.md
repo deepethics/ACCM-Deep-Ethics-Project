@@ -16,6 +16,8 @@ date: 2026-10-12
 
 ## Who controls the pressure—and who can challenge it?
 
+An automated booking service refuses your request and gives no explanation. There are two separate questions: how did the computer reach that result, and who decided which criteria the service should use? Even if nobody can explain every calculation inside the computer, people can still ask what rules govern the service, who can inspect them and who can correct a mistake. That distinction between technical and governance opacity is central to this page.
+
 <div class="accm-rounded-quote" markdown="1">
 > **BETA — ACCM Deep Ethics Project report, published 12 October 2026; expanded after a 10+1 and Ground Zero reassessment.** This page reconstructs a twenty-one-file development record supplied by John Kuhles. Its access perimeter excludes proprietary model internals and private organizational records; its subject includes the consequential rules, incentives, choices, recurrences, and appeal structures that can be examined without those materials.
 </div>

@@ -13,6 +13,8 @@ permalink: /FOR-WHO/
 
 # Who May Want a Local A.I. Grounded in **ACCM Deep Ethics Project™** Principles?
 
+A local artificial intelligence (A.I.) can run on a computer controlled by the person or organisation using it. Think of a community archive where a volunteer wants help tracing changes to the catalogue while keeping unpublished records under the archive's control. The proposal asks what becomes possible if such a tool also preserves sources, welcomes corrections and learns from the people using it.
+
 **[Value Trajectory™]({{ '/VALUE-TRAJECTORY/#for-whom' | relative_url }})** follows the reciprocal direction: people across these 34 fields can potentially enrich future tools through situated knowledge, questions, sources, corrections, and creative work. Its examples connect possible contributors to useful differences and those who experience them.
 
 ## Expanded professional and expertise map

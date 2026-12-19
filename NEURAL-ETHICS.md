@@ -20,6 +20,8 @@ date: 2026-10-19
 
 <p class="accm-kicker">Working inquiry · conceptual synthesis · testable distinctions · opened 19 October 2026</p>
 
+Consider a filter that sorts email into a regular inbox or a spam folder. Its neural network is a computer system that learns patterns from examples. The system’s mathematical operation, the data it learns from, the errors it makes and the consequences of hiding a legitimate message raise different questions. Neural Ethics™ asks how ethical and Deep Ethical qualities can be examined in the behavior, design, correction and situated effects of such learned systems, across declared and testable conditions.
+
 The short answer is conditional:
 
 | Question | Working answer |

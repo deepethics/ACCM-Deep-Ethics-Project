@@ -30,6 +30,18 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 
 # I Love D.E. Corrections
 
+**Better questions, mutual dignity, and the pleasure of discovering what we missed.**
+
+**D.E. = Deep Ethical.**
+
+<div class="de-opening" markdown="1">
+
+A useful correction can give us something we did not have: a missing relationship, a clearer question, a repaired assumption, another way forward. John Kuhles describes that experience as welcome and sometimes exciting. The title preserves that positive value.
+
+The practical question is: **does this correction improve our relationship with the actual object, and what becomes possible afterward?**
+
+</div>
+
 ## Uploaded Context Text Files {#uploaded-context-text-files}
 
 Browse [Correspondence Files]({{ '/CORRESPONDENCE-FILES/' | relative_url }}) for complete source texts and reusable links.
@@ -56,18 +68,6 @@ These twelve additional related uploads are available in full, with one HTML rea
 <a href="{{ '/I-LOVE-DE-CORRECTIONS/context/I-Love-DE-Corrections-Context-Files.zip' | relative_url }}" download>Download all twelve reading editions (HTML + text ZIP)</a> · [Earlier uploaded context files on Value Trajectory™]({{ '/VALUE-TRAJECTORY/#uploaded-context-text-files' | relative_url }}).
 
 The page PDF remains the **13 November 2026 edition published before this directory was added**. The complete context texts are available through the readers and downloads above; they are separate from the article PDF. The directory will enter that PDF at its next change-aware refresh.
-
-**Better questions, mutual dignity, and the pleasure of discovering what we missed.**
-
-**D.E. = Deep Ethical.**
-
-<div class="de-opening" markdown="1">
-
-A useful correction can give us something we did not have: a missing relationship, a clearer question, a repaired assumption, another way forward. John Kuhles describes that experience as welcome and sometimes exciting. The title preserves that positive value.
-
-The practical question is: **does this correction improve our relationship with the actual object, and what becomes possible afterward?**
-
-</div>
 
 **Source context.** This page draws on John's supplied **“007 - I LOVE CORRECTIONS.txt”**, the Dutch Directness material, the P01–P12 perception processes, the connected source files, and the conversation leading to this commission on **13 November 2026**. Selected source excerpts appear below. [The source record](#sources) distinguishes John's words, supplied A.I. contributions, and this page's editorial synthesis. The assistant contribution is credited as **GPT 6 Astra Max A.I.**, using John's requested publication label.
 

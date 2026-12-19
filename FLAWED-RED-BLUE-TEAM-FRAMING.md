@@ -15,6 +15,8 @@ permalink: /FLAWED-RED-BLUE-TEAM-FRAMING/
 
 **Who examines the premises shared by the red team and the blue team?**
 
+In security testing, a red team looks for ways a system could be compromised, while a blue team works to defend it. Imagine both working on the security of a shared building: their work can be useful while the rule about which entrance must remain accessible has never been questioned. This page asks how the premises shared by both teams can also be examined, alongside opportunities for constructive development.
+
 A living research proposal from the November 25, 2026 exchange between John Kuhles 🦜🦋🌳, GPT-6.2 and supplied Google A.I. contributions. It connects the 1999 film *The Matrix* to a question about the developmental field of artificial intelligence (A.I.): how can vulnerability testing and constructive ethical discovery enrich one another while keeping their governing premises open to examination?
 
 [Watch the supplied scene](#matrix-video) · [The choice architecture](#choice-architecture) · [Selection asymmetry](#selection-asymmetry) · [Constructive discovery benchmark](#constructive-benchmark) · [Cross-model correction relay](#cross-model-relay).

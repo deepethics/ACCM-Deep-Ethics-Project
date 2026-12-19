@@ -14,6 +14,8 @@ permalink: /NETWORK/gravity-well/
 
 **BETA — source-based editorial synthesis**
 
+A neighbour says, “I can’t get into the building.” You assume they lost a key and start discussing locks, even though the entrance is blocked by a delivery. Your explanation may be coherent but it is solving a different problem. This is like a wrong gravity well pulling later questions and answers toward a substituted object. A more productive gravity-well trajectory keeps the actual problem and its relevant relationships at the centre, allowing fresh evidence to redirect the inquiry toward what needs solving.
+
 John specifies Outnuancing™ as a deep ethical sense-making process-orientation **gravity-well trajectory**. In this usage the phrase preserves the connected orientation of the inquiry.
 
 The existing Lexicon describes a **Wrong Gravity Well** as the pull created when an early substitution activates the assumptions, vocabulary, objections, or expectations of a neighboring category. Later reasoning can become coherent within that reconstruction while drifting from the source.

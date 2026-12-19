@@ -19,6 +19,8 @@ last_modified_at: 2026-11-01
 
 <p class="accm-kicker"><strong>John Kuhles ⇄ Agent A.I. of Arena.ai ⇄ GPT 6.1 Sol Pro A.I.</strong> · 21 October 2026</p>
 
+When your phone suggests the rest of a half-typed sentence, it offers a possible completion. You might notice that the suggestion changes what you meant, choose another, or rewrite the sentence. This page asks what those additional capacities—examining, testing, correcting and learning from a proposed completion—can contribute to a richer understanding of intelligence.
+
 <div class="accm-rounded-quote" markdown="1">
 
 > Humans also use a form of “auto-complete” mechanisms... If you study the 1888 page, you know the **real** original 1888-level properties taxonomy of the word “intelligence” is, in my view, **key** to unlocking A.I.'s deep ethical potential and **earning** the title of “intelligence”... working with an “auto-complete system,” just like any human does. See old file; having old stats, keep that in mind.

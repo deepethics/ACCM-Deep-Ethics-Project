@@ -14,6 +14,8 @@ permalink: /NETWORK/qualifier-state/
 
 **BETA — source-based editorial synthesis**
 
+If a friend says, “I may come on Saturday,” the word *may* matters. Later they confirm the journey and say they'll definitely come; the change is legitimate because something new happened. A qualifier marks the conditions, scope or certainty attached to an expression. Keeping track of why those words change helps us distinguish a real update from a silent alteration of meaning.
+
 John explains that the quality of a qualifier is contextual and can be provisional, optional, ambiguous, unchecked, or uncertain. It can be **upgraded or downgraded**. Remembering the previous state and reshaping the present state belong together.
 
 

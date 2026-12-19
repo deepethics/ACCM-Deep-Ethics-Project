@@ -17,6 +17,8 @@ permalink: /FUTURE-LLMS-MASS-PSYCHOLOGY/
 
 **What happens when millions of independently controlled A.I.s help change the very information environment from which future large language models learn?**
 
+Think of a machine-generated answer that gets copied into a public discussion. People can learn from it, improve it or repeat its mistakes. Some of those later records may become material for training future large language models (LLMs), depending on what developers collect and select. The question here is whether millions of independently controlled A.I.s could contribute useful new material and corrections to that continuing exchange between technology and society.
+
 A living research proposal of the **ACCM Deep Ethics Project™**, initiated by John Kuhles on November 26, 2026. This page extends the existing [Emergent empowering loop](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EMERGENT/#empowering-loop) and [distributed emergence mechanism on Musk Quotes](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUSK-QUOTES/). Its central object is the reciprocal relationship between large language models (LLMs), individual psychology, mass psychology and independently chosen professional and creative activity.
 
 For the wider research field, see [**TCC™ — True Collective Consciousness**]({{ '/TCC/' | relative_url }}), including 21 source readers and the candidate Collective Representational Recovery (CRR) concept.

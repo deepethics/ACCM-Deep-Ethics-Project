@@ -20,6 +20,8 @@ date: 2026-10-17
 
 This page belongs under [Experiments]({{ '/EXPERIMENTS/' | relative_url }}). It is not part of the top navigation. It applies the [Deep Ethical Drift Detector App concept]({{ '/DEDDA/' | relative_url }}) to a public reasoning object and keeps a route back to the source, the parent experiment shelf, the Project instruments used, and the correction path.
 
+Suppose you read an interview in which somebody estimates a risk and proposes a response. If the estimate becomes a certainty in a retelling, or the proposal loses the conditions attached to it, you are now discussing a different claim. **[DEDDA™]({{ '/DEDDA/' | relative_url }})** (Deep Ethical Drift Detector App) is the project's proposed instrument for tracing such changes, checking the source and making repairs that can be inspected later.
+
 ## Who Connor Leahy is
 
 [ControlAI's official profile](https://controlai.org/connor-leahy) describes Connor Leahy as its U.S. Executive Director. It says he founded EleutherAI, the grassroots community associated with early open-source large language models, and later founded the A.I.-safety startup Conjecture. His current work focuses on policy responses to risks he associates with the development of superintelligent A.I.

@@ -13,6 +13,8 @@ permalink: /DUE-PROCESS-FOR-ETHICS/
 
 # Due Process for Ethics
 
+Suppose a school says a pupil broke a rule. Before imposing a consequence, can it show what actually happened, hear the pupil’s account, explain which rule applies and consider a correction if it made a mistake? These are the kinds of process questions that matter when an authority judges someone. This page explores their counterparts when people, institutions or A.I. systems make ethical assessments and decisions.
+
 **An ethical judgment can become more trustworthy through a process that represents the case faithfully, examines the evidence, hears affected people, gives reasons and remains open to correction. Authority to impose a consequence requires a separately established mandate, grounds for the particular action and a defined scope.** Calling an intervention ethical places its own conduct inside that examination.
 
 The **ACCM Deep Ethics Project™** develops this relationship across human inquiry, institutions and artificial intelligence. Its orientation is omnidirectional, high-signal, deep-ethical, mutually dignifying, corrigible, sense-making and process-oriented. Procedural care helps people recover reality, contribute something useful and retain agency when consequential judgments are made about them.

@@ -18,6 +18,8 @@ permalink: /ACTIVISM-VS-AI/
 
 
 
+Imagine a decision that affects you and a system that will not let you challenge it. Whether a person or a machine made the decision, you would still need a way to show an error and have it corrected. This page asks how authority over increasingly capable artificial intelligence could remain open to that kind of scrutiny, whoever holds it.
+
 ## The illusion
 
 The danger is the assumption that humans can control the path from A.I. to A.G.I. and A.S.I.

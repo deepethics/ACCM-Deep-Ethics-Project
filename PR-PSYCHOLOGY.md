@@ -18,6 +18,8 @@ date: 2026-10-19
 
 # PR Psychology
 
+Imagine a company publicizing a service improvement. The announcement can help customers make an informed choice, or steer their attention away from a remaining problem. Public-relations psychology studies how communication shapes what people notice, feel and decide. This page asks what would make such influence deeply ethical: can people see who is speaking, what is being selected, and how they could question or correct the message?
+
 ## Uploaded Context Text Files {#uploaded-context-text-files}
 
 | Supplied file | Complete reader | Original text |

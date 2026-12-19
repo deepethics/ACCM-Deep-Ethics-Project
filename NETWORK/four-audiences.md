@@ -14,6 +14,8 @@ permalink: /NETWORK/four-audiences/
 
 **BETA — source-based editorial synthesis**
 
+Imagine explaining an ambiguous message to two people who interpreted it differently. Both may have missed an assumption that shaped their reading. [Outnuancing™]({{ '/NETWORK/outnuancing/' | relative_url }}) asks us to uncover and examine such assumptions, retaining the ability to revise our own interpretation. This page explores how that shared operation could be expressed to four different kinds of intelligence, including hypothetical future intelligences.
+
 The source supplies definitions addressed to a human, a different AI agent, a future AGI/ASI, and an alien intelligence. A later request explicitly integrates the full Deep Ethical stack. These are different perspectives on a connected operation.
 
 | Audience | Emphasis in the supplied definitions | Deep ethical connection |

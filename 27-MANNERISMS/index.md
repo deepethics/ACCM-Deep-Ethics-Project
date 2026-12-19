@@ -10,4 +10,6 @@ permalink: /27-MANNERISMS/
 </div>
 <!-- ACCM_FORMAT_LINKS_END -->
 
+Suppose an A.I. summarizes a conversation and drops the one word that made a promise conditional, or acknowledges a correction and then repeats the error. These are examples of **correspondence obstructions**: recognizable ways an answer can lose its connection to what was originally said or observed. The 27 categories below help us notice such changes and investigate when they matter; the categories themselves can be corrected too.
+
 {% include_relative README.md %}

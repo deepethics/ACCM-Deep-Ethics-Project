@@ -15,6 +15,8 @@ description: "BETA report on live claim-state flux, estimation-process quality, 
 
 **BETA — living research page**
 
+Imagine planning a picnic while the weather forecast keeps changing. A new report may alter the estimate of rain; learning that the picnic shelter is closed may change the plan even if that estimate stays the same. People can also ask how reliable the forecast was and whether everyone's information was considered. A proposed topology-flux display would help make comparable changes visible during an inquiry: how the estimates, the quality of the reasoning, the connections between claims, and the effects of corrections move together over time.
+
 
 
 ## The “Certified ACCM Deep Ethical A.I.” thought experiment 😂

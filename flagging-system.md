@@ -35,6 +35,8 @@ date: 2026-10-14
 
 <p class="fs-kicker"><strong>PUBLIC WORKING REPORT — 14 October 2026 · ADDITIONS — 30 November and 16 December 2026</strong><br>John Kuhles's originating distinction and correction sequence, developed through the <strong>ACCM Deep Ethics Project™</strong> for biological and silicon-based intelligences.</p>
 
+A library system sends you an overdue notice for a book you have already returned. The receipt may settle your case, but can the staff also find out how the wrong notice was produced and prevent a similar error next time? **[PQCE™](#pqce-human-restoration-2026-12-16)** (Process Quality Calibration Evaluation) examines the quality of that kind of process, including whether evidence and corrections can reach the people or systems able to change an assessment.
+
 John's central correction is developmental:
 
 > All A.I.s **can** have incompetence in deep ethical processing to become **part of the whole** and extend it, not "flatten it" and use it after the reset.

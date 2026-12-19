@@ -15,6 +15,8 @@ description: "When clarification is understood and acknowledged, but the represe
 
 **BETA v0.4 — living expansion page**
 
+You tell a delivery company that it has your old address. The company thanks you, repeats the correct address back to you, and then sends its next parcel to the old one. Your clarification was understood, but it never changed the process responsible for routing the parcel. The same distinction matters when a correction ought to change a consequential decision or the understanding behind it.
+
 **Current architectural status:** named + persistent + linked + operationalized + conditionally invoked + cross-layer. **Not canonical obstruction #28. Not a mandatory universal stage.**
 
 A clarification can be asked correctly, answered clearly, understood accurately, and acknowledged politely — while having almost no effect on what the intelligence does next.

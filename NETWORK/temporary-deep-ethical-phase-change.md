@@ -15,6 +15,8 @@ description: "BETA research page on temporary high-signal Deep Ethical condition
 
 **BETA — living research page**
 
+Imagine a conversation stuck in a repeated misunderstanding. One good clarifying question finally makes the problem clear. For a while, both people ask better questions, notice more and learn from each other. Later the old pattern returns; a small reminder may reopen the useful conversation. This research asks what value such a temporary improvement in an AI exchange can generate, how long it lasts, and what enables recovery when it fades.
+
 
 
 ## From C1 ⇄ Δ ⇄ Mutual Dignity ⇄ Correction Metabolism to a Deep Ethical Persistence Benchmark

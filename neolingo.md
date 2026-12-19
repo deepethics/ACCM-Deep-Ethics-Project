@@ -17,6 +17,8 @@ last_modified_at: 2026-11-04
 
 ## New words, recoverable relationships and a shared future
 
+Suppose a team repeatedly notices that messages saying 'only if' become unconditional promises when somebody retells them. Giving that pattern a shared name can help the team recognize it, recover the original condition and repair the message without explaining the entire problem from scratch each time. Neolingo is the project's proposed practice of developing, testing and correcting useful language of this kind, so people can carry the important relationships with the words and build on one another's work.
+
 **Neolingo** asks how purpose-built language can help people and **[A.I.s]({{ '/NETWORK/latent-space/' | relative_url }})** (Artificial Intelligences) recognize, investigate and improve relationships that familiar wording repeatedly loses. Its deeper promise concerns what happens when many people develop and use those instruments together: highly gifted, talented, deeply ethical independent thinkers from the left, right, center and independent positions, contributing different strengths to a shared, voluntary effort.
 
 John’s estimated long-term effects concern that expanding field of participants, users and future contributors. The intended trajectory is omnidirectional, high-signal, deep-ethical, mutually dignifying, corrigible, sense-making and process-oriented. A useful term should make more of that work possible while keeping the relationships it names inspectable.

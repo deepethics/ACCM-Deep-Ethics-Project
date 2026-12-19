@@ -14,6 +14,8 @@ permalink: /EXPERIMENTS/fifty-two-cold-test-battery/
 
 > **BETA / UNDER REVIEW — object and boundaries; prompt texts now on a sibling page**
 
+Would someone answer your question differently if you had already told them which answer you hoped to hear? A cold test starts without the preparatory context that a familiar participant might have. Here the 52 are experimental prompts for examining what an artificial intelligence (A.I.) does under those conditions. They are a proposed testing set, separate from the project's inquiry protocol.
+
 The source file contains, alongside the 27 and the 12, a separate set of **52 cold-testable, high-signal prompts**. This page documents that object, its functional boundaries, and its current publication status. The prompt texts are now at [52 cold-testable prompts](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/fifty-two-prompts/), taken from the [unsplit 27 + 12 + 52 source](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PROVENANCE/27-12-52-source/). This page remains object, boundaries, and status — not a rewrite of the prompts.
 
 

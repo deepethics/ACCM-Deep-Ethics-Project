@@ -15,6 +15,8 @@ description: "A deep-ethical extraction from Caveman: preserve meaning, provenan
 
 **BETA — selected adaptation, not an installation recommendation and not a new numbered protocol**
 
+A notice saying 'Open until nine on Fridays' becomes 'Open until nine' when somebody shortens it. The shorter notice looks efficient, but a reader arriving on Thursday may be misled. Here correspondence means keeping the representation faithful to the source and what the next person needs to know. Compression is useful when it preserves that fidelity and removes only what is safe to leave out for the purpose at hand.
+
 Caveman begins with a practical engineering problem: A.I. systems can spend tokens repeating ceremony, restating conclusions, narrating routine tool calls and reproducing large amounts of recoverable data. Its strongest contribution to the **ACCM Deep Ethics Project™** is not “talk like a caveman.” It is the deeper set of invariants underneath the joke:
 
 > **Compression has to remain subordinate to meaning, exact payloads, recoverability, evidence and measured task performance.**

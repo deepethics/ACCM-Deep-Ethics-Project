@@ -33,6 +33,8 @@ The second demonstrates how recursive metacognition can keep manufacturing anoth
 
 That joke is not decoration. It pressure-tests the stopping condition of the object developed on this page.
 
+You might trust a neighbour's advice about growing tomatoes and still make your own decision about spending money. Trust need not give the same person influence over every part of your life. 'Influence jurisdiction' asks which source or relationship you allow to shape which parts of your attention, understanding, decisions or actions, and how that influence can be examined and changed.
+
 ---
 
 # Why this became its own page

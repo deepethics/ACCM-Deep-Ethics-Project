@@ -18,6 +18,8 @@ permalink: /EXTERNAL-AUDIT/
 
 
 
+Imagine checking a colleague's report for missing context. Their mistake still matters if your own review also omitted a relevant passage. The useful repair is to correct both accounts, applying the same standard to the work and to your review. **External Omnidirectional Auditing Mannerisms** explores how that reciprocal practice can work when an outside person or A.I. examines a project.
+
 ## The observation
 
 John invited nine or more other A.I.s to audit how this project’s participants created and managed [Cognitive Warfare Mass Psychology](https://deepethics.github.io/ACCM-Deep-Ethics-Project/COGNITIVE-WARFARE/) from a raw, unedited source file. The [**ACCM Deep Ethics Project™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/) invites that outside look.

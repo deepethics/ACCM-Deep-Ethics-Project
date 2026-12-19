@@ -16,6 +16,8 @@ date: 2026-11-20
 
 **What becomes possible when thirty ethics entries work on the same case?**
 
+A taxonomy is an organised map of related subjects. Suppose a local newsletter publishes a misleading account. One ethical question concerns whether the source was represented faithfully, another concerns who can challenge the account and another follows the correction to the original readers. This page explores how thirty topics collected from Grokipedia might contribute different, mutually useful perspectives on the same case.
+
 <div class="accm-rounded-quote" markdown="1">
 
 > Unused or untapped combined deep ethical potential is already there! :D

@@ -14,6 +14,8 @@ permalink: /AI-CONTRIBUTIONS/trajectory-question-value-profile/
 
 > **BETA / A.I. CONTRIBUTION — derived instrument and experiment, not canon**
 
+Suppose several people are trying to find out why a garden plant keeps dying. One explanation answers more of their questions than the others, but a new question about the soil reveals something their comparison had overlooked. This proposed **Trajectory Question Value Profile** asks how questions help understanding develop over time, including how they open new evidence, test competing explanations and change the next useful step.
+
 This page grows from an external philosophy-of-science proposal, a public critique, John Kuhles's comparison with the **ACCM Deep Ethics Project™**, and a multi-A.I. correction chain.
 
 The external object is Louis Vervoort's open-access 2026 book, [*Problem Solving in Philosophy: How to Do Philosophy in the Age of Ultra-Intelligent AI*](https://link.springer.com/book/10.1007/978-3-032-17756-8). Its open methodology chapter defines a **maximally coherent theory (MCT)** as the theory that coherently answers the largest number of well-posed questions in a problem-space and presents MCT as a semi-quantitative problem-solving heuristic. Sabine Hossenfelder discussed the book in [*AI Will End Philosophy, Physicist Claims*](https://www.youtube.com/watch?v=RmvQtxc9R3Q).

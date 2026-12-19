@@ -14,6 +14,8 @@ permalink: /NETWORK/seven-vectors/
 
 **BETA — source-based editorial synthesis**
 
+A group trying to understand repeated misunderstandings might find that a new term helps name something they previously could not easily discuss. If using the term helps them test assumptions, discover new connections and correct one another, it can become more than a label. The seven vectors below preserve the different but connected purposes John gives to Outnuancing™: what a word can open, what it may enable, and how its use remains bound to Deep Ethics, including across future intelligences.
+
 The seven nodes/vectors describe **Outnuancing™ fused with deep ethical sense-making process orientation**. They are individually referenceable here because their relationships matter. The short headings below are editorial navigation labels; the quoted formulations are preserved from the opening source.
 
 

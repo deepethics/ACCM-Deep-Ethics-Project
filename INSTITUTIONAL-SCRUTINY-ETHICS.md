@@ -18,6 +18,8 @@ date: 2026-11-26
 
 **How deeply ethical is the scrutiny of institutional power, including the scrutiny of those responsible for scrutinizing it?**
 
+Suppose a newspaper reports how a council chose a contractor. We can examine whether the council made a fair decision, and also ask whether the newspaper checked the relevant records, heard different accounts and corrected any errors. Institutional scrutiny ethics asks how such examinations are carried out, including who can question the people doing the examining. It matters whenever decisions made by others affect our lives and the information available to us.
+
 A living research field of the **ACCM Deep Ethics Project™**, initiated by John Kuhles on November 26, 2026. Mainstream media (MSM), alternative media, governments, corporations, international organizations, non-governmental organizations (NGOs), universities, regulators and artificial intelligence (A.I.) providers can all become objects of the same inquiry. Their practices can also provide useful examples of constructive correction.
 
 **Status:** initial research architecture and selected research leads. No exhaustive network investigation, cross-model trial or final institutional verdict is asserted. This page will remain open to new evidence, disconfirmation, correction and useful discoveries.

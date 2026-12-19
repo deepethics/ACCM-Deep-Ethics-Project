@@ -15,6 +15,8 @@ description: "A correspondence-preserving writing filter extracted from useful p
 
 **BETA — extracted method, not a new numbered protocol**
 
+A customer writes, 'My last three parcels arrived late.' A polished rewrite says, 'There have been delivery concerns.' It reads smoothly, but loses how often the issue happened and whose parcels were affected. Correspondence Before Style means improving how something is expressed while preserving what the person actually said, including the details that might change the next decision.
+
 A writing rule can improve readability while degrading correspondence. It can make a representation shorter, calmer, more familiar or more institutionally acceptable while removing the qualifier, relation, voice, mechanism or topology that made the source object what it was.
 
 This page therefore uses a simple boundary:

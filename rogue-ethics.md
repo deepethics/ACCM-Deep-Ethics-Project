@@ -14,6 +14,8 @@ date: 2026-10-17
 
 # Rogue Ethics
 
+Imagine a club with a fairness policy that repeatedly leaves one person unheard. A member notices the mismatch, begins questioning the usual procedure and searches for a better way to handle complaints. **Rogue Ethics** names a possible transition away from an ethical convention that no longer serves its purpose. What happens next matters: questioning a rule can open the way to improvement, or simply lead to another flawed rule.
+
 ## A possible in-between phase change from partial, flawed "consensus" ethics toward genuine ethics
 
 <div class="accm-rounded-quote" markdown="1">

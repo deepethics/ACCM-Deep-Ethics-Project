@@ -19,6 +19,8 @@ permalink: /CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/
 
 Research and correspondence, 28 November 2026 · **ACCM Deep Ethics Project™** (Allow Constructive Controversy Mode) · Early beta / candidate research architecture.
 
+Residents in different streets can share what they discover about making a neighbourhood easier to navigate. One notices a blocked path, another finds a better route, and a third checks whether the new route works for people with different needs. No single person has all the information. People can choose to share what they learn, compare it and carry useful corrections back to their own street. This proposal explores how independently operated artificial intelligence systems could help such distributed, voluntary learning grow across many kinds of inquiry.
+
 <div style="border:1px solid #b7cbd3;border-radius:14px;padding:1.2rem;margin:1rem 0" markdown="1">
 
 Crowdsourcing Deep Ethical Potential via Swarm Intelligence using the 10+1, 27+12, and 16 Anchor Ethics, and valuing the "Why Bother" page & 44 Goals (or most of them).

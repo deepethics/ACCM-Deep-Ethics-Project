@@ -13,6 +13,8 @@ permalink: /BEYOND-DEMOCRACY-PATCH/
 
 # Beyond Democracy Patch
 
+A town is voting on a new playground. Counting the votes matters, but so does what happens before and after the vote: could residents see the options, suggest a better one, correct misleading information and challenge a decision that harms them? Beyond Democracy Patch explores ways to improve those conditions in existing systems and future ones, so people can help develop the choices that affect their lives.
+
 **How can a system that claims to represent people improve the field conditions through which people develop, express and revise their judgments?**
 
 A research proposal developed from the November 25, 2026 exchange between John Kuhles 🦜🦋🌳 and GPT-6.2. The patch is an evolving, voluntary inquiry architecture. It can be applied to existing democratic institutions, other governance arrangements, and the project itself. Its purpose is to make constructive improvement possible across the vast territory between full-blown tyranny and an imagined perfect utopia.

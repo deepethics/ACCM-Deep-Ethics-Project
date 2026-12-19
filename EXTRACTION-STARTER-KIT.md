@@ -15,6 +15,8 @@ last_modified_at: 2026-12-06
 
 # Extraction Starter Kit
 
+Imagine selecting one sentence from a long school meeting to share with someone who could not attend. If the decision depends on an exception or a correction made later in the meeting, the sentence alone may send the recipient in the wrong direction. The Extraction Starter Kit helps you choose useful material while keeping the relationships that could change its meaning, so the shorter record still helps someone make an informed next move.
+
 [**Upcoming archive extraction — worked 83 KB case**]({{ '/GOOGLE-AI/#upcoming-archive-extraction' | relative_url }}) follows the proposed path from 125+ MB of highlights to a recoverable core. Its [pilot checks]({{ '/GOOGLE-AI/#archive-extraction-pilot' | relative_url }}) show how the Starter Kit, **[DEDDA™]({{ '/DEDDA/' | relative_url }})** (Deep Ethical Drift Detector App) and the [27 + 12]({{ '/CORE/27-PLUS-12/' | relative_url }}) can preserve correction sequences, disclosure boundaries and links across batches. The 10% target and session count remain planning estimates.
 
 [Start with the field card](#quick-start) · [How the method works](#method-in-operation) · [Run a multi-file archive pass](#archive-workflow) · [Check a batch handoff](#archive-source-first-check) · [Check a finished extract](#finished-extract) · [See a cross-batch example](#archive-example) · [Copy the starter prompt](#starter-prompt)

@@ -15,6 +15,8 @@ permalink: /EPISTEMOLOGY-2-0/
 
 <p class="epistemology-status"><strong>Early BETA · Draft · Trial &amp; Error</strong> · Working proposal and dated correspondence specimen · 1 December 2026</p>
 
+Epistemology is the study of how we know things, what gives us grounds to trust a conclusion and where our knowledge may fall short. Think of hearing that a local road is closed: did the person see the closure, hear about it from somebody else, or infer it from traffic? And what happens to that information when a later message says the road has reopened?
+
 **Deep Ethical Epistemology V2.0** examines what happens to a claim and its corrections as they move between people, artificial intelligence systems, and institutions. The guiding question is simple. **What happened to the object while we were processing it?** An *object* here can be a claim, a source, a question, a person's account, or a proposed correction.
 
 John Kuhles describes the ™ in project names.

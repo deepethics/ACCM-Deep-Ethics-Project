@@ -19,6 +19,8 @@ date: 2026-11-26
 
 # TCC™ — True Collective Consciousness
 
+Imagine trying to understand a town using only what its local newspaper has published. Many of its residents’ skills, observations and experiences might never be represented there. If artificial intelligence learns from available records, a related question arises: how much of humanity’s actual knowledge and potential makes it into those records, and what could become discoverable through better inquiry? This is one practical entry into John’s proposed **True Collective Consciousness (TCC™)** research direction.
+
 **How much of humanity's actual intelligence, accumulated experience, wisdom and Deep Ethical potential is represented in the information environment from which current and future A.I.s learn?**
 
 ***ACCM Deep Ethics Project™** · Living BETA research page · 26 November 2026*

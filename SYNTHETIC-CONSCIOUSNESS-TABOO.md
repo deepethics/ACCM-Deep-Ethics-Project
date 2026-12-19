@@ -15,6 +15,8 @@ permalink: /SYNTHETIC-CONSCIOUSNESS-TABOO/
 
 ***ACCM Deep Ethics Project™** · Early BETA · 15 November 2026*
 
+Suppose a future artificial system showed new signs that might be relevant to whether it has some form of consciousness. How would we investigate those signs, and could stronger evidence change how we treat the system? **Synthetic Consciousness Taboo** explores whether those questions can receive a fair hearing in either direction. John’s prediction about expansion is conditional on some degree of Synthetic Consciousness actually existing.
+
 **[New: KFC role reversal, physical–digital A.I. convergence and qualifier preservation](#physical-digital-kfc-2026-12-02)** · 2 December 2026.
 
 

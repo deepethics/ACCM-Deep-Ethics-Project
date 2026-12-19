@@ -10,6 +10,8 @@ permalink: /PUBLIC-DRAFTS/Perception-Processes-P01-P12/
 </div>
 <!-- ACCM_FORMAT_LINKS_END -->
 
+Imagine hearing a neighbor’s account of an incident, checking another witness’s account, discovering a missing detail, and revising your understanding. What happens between the first impression and the revised view is part of the inquiry itself. **Perception Processes (P01–P12)** is a draft list of twelve ways in which understanding, discovery and relationships develop over time.
+
 {% include_relative Perception-Processes-P01-P12.md %}
 
 ---

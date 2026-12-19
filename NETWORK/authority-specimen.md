@@ -14,6 +14,8 @@ permalink: /NETWORK/authority-specimen/
 
 **BETA — source specimen with editorial analysis**
 
+Suppose a group describes a set of rules that every member is free to question and revise. A listener immediately asks what would happen if nobody were allowed to revise the rules. That concern could be useful in another setting; the first job here is to find out whether it actually applies. This specimen examines a comparable shift from what was supplied to an authority scenario introduced by the evaluator, and follows the subsequent correction.
+
 
 
 ## Source sequence

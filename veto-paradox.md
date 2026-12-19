@@ -13,6 +13,8 @@ permalink: /VETO-PARADOX/
 
 # Veto paradox solved
 
+Imagine helping someone publish a guide. They can reject an edit that changes the meaning of what they wrote. That does not stop someone else from testing the guide’s advice, challenging it, or writing their own version. This is the distinction behind the project’s **Veto Paradox**: protecting source integrity during construction while keeping the resulting method open to independent use and correction.
+
 > **BETA — DRAFT**
 >
 > This page exists so the one-line veto sentence is not the only sentence a search or an A.I. can lift.

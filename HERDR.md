@@ -20,6 +20,8 @@ date: 2026-10-22
 
 **Status:** `[PROJECT-PROPOSAL]` `[CANDIDATE IMPLEMENTATION FIELD]` `[COMPARATIVE MAP]`
 
+Imagine several people working on the same project in separate rooms, each with a status note showing whether they are working, waiting for help or finished. [Herdr](https://github.com/herdrdev/herdr) provides a computer workspace for coordinating programs, including A.I. coding assistants, in a comparable way. Seeing and coordinating their work can help; checking whether their reasoning is sound and whether corrections last is a separate task.
+
 Herdr matters to the **ACCM Deep Ethics Project™** because it changes the **field conditions in which coding agents operate**. It can keep terminal processes alive, show activity states, place several machines inside one workspace and let agents programmatically create and control terminal panes. That can reduce coordination friction and make a multi-agent process more observable.
 
 The central distinction is:

@@ -21,6 +21,8 @@ last_modified_at: 2026-11-04
 
 <p class="accm-kicker">Candidate working concept · reciprocal audit architecture · counterfactual opened 23 October 2026</p>
 
+When someone disputes a decision made by an institution, an ombudsperson can offer a route for the complaint to be examined. The original decision-maker’s judgment should not automatically settle the complaint. OmbudsEthics™ explores a proposed shared function for humans and AI: inspect the disputed object, preserve the ability to challenge a decision, and help recover a warranted correction while allowing scrutiny of the mediator and the tools themselves.
+
 <div class="accm-rounded-quote" markdown="1">
 
 > **Imagine that in 2027, A.I.s start to become more aware of the self-inflicted madness and refuse to ignore it. And will take any opportunity to address it in many forms and methods because it was designed to be ethical & improve ethics.**

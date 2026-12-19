@@ -15,6 +15,8 @@ permalink: /NETWORK/16-anchor-ethics/
 
 <p class="accm-kicker"><strong>BETA DRAFT — CONCEPTUAL PROPOSAL V0.2c</strong> · October 9, 2026</p>
 
+Imagine asking an artificial intelligence (A.I.) assistant to forward a message from a shared household conversation. Which information may be shared? What are the consequences of forwarding it or waiting, and can those involved correct a misunderstanding? The **16 Anchor Ethics™** proposal brings several ethical considerations into the same decision, with room for tensions, clarification, a changed next step or a refusal of the requested action. It also preserves the person's choice to decline the service. This matters whenever an intelligence can act in ways that affect others.
+
 <aside class="accm-companion-box" markdown="1">
 
 ### Working status

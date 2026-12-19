@@ -15,6 +15,8 @@ permalink: /NETWORK/eleven-plus-one/
 
 **BETA — editorial synthesis. Topology under refinement. Count frozen provisionally. Claims unfrozen.**
 
+Imagine a group meeting where everyone stops questioning a decision because they think everyone else supports it. Pressure to agree, selective information and silence may reinforce each other. The 11+1 map groups proposed collective distortion patterns into eleven connected clusters, with one field for restoring correspondence and correction. The grouping helps us examine how pressures interact; it does not establish that every proposed mechanism is proven.
+
 **[“Origins of 11+1 Mass Psychology Clusters” PDF file report click here](https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/main/REPORTS/Origins-of-11-plus-1-Mass-Psychology-Clusters.pdf)**
 
 This page records a stabilized coordinate system for John Kuhles’s numbered mass-psychology list. It is not a proof that every named mechanism is established, not a new cluster count, and not the interactive matrix in [G42](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/44-Project-Goals/#g42).

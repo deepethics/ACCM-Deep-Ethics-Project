@@ -16,6 +16,8 @@ date: 2026-10-31
 
 **CONCEPT PROJECT · conceptual scope reasoning · proposed architecture and testing**
 
+A computer helping a team make sense of a misunderstood instruction could do more than recommend a next step. It could retain the original instruction, make the steps leading to its recommendation inspectable, and let the team compare alternatives or correct a mistake. DeepEthicalOS™ is a proposal for a computing environment in which the quality of that whole process—including its own evaluation and later correction—has a central place.
+
 DeepEthicalOS™ explores an operating system (OS) environment in which **[PQCE™]({{ '/FLAGGING-SYSTEM/' | relative_url }})** (Process Quality Calibration Evaluation) governs how intelligence encounters sources, develops possibilities, evaluates its own processing and chooses its next move. Its development begins with the quality of those relationships. Software choices follow the work they need to support.
 
 <div class="accm-rounded-quote" markdown="1">
