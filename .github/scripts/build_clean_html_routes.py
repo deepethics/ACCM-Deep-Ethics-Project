@@ -176,6 +176,8 @@ def generate(root, source_root=None):
                     direct = rid + "/"
                     write_new(root, direct + "index.html", add_base(fixed, READER, direct))
                     directories[str(PurePosixPath(rid).parent)].append((direct, rec["title"]))
+    clean_routes = set(aliases.values()) | set(reads.values())
+
     def preferred(u, original):
         if not u or u.startswith(("#", "?")):
             return u
@@ -194,6 +196,10 @@ def generate(root, source_root=None):
             return urlunsplit(("", "", public(route), left, target.fragment))
         if rel in aliases:
             return urlunsplit(("", "", public(aliases[rel]), clean_query(target.query), target.fragment))
+        # The preceding project-link tagging pass can also add tracking to a
+        # URL that is already extensionless. Keep those share links clean too.
+        if rel.rstrip("/") + "/" in clean_routes:
+            return urlunsplit(("", "", public(rel.rstrip("/") + "/"), clean_query(target.query), target.fragment))
         return u
 
     for rel, route in aliases.items():
@@ -231,7 +237,16 @@ def generate(root, source_root=None):
         up = "" if parent == "." else f'<p><a href="{public(parent)}/">Return to parent page</a></p>' if (root / parent / "index.html").exists() or parent in directories else ""
         write_new(root, directory + "/index.html", shell(directory.split("/")[-1].replace("-", " ").title(), up + "<p>Choose a complete reading edition or source download.</p><ul>" + items + "</ul>"))
         made.append(directory + "/")
+        clean_routes.add(directory + "/")
 
+    # Fixed reader views use the original reader's resource base. Promote
+    # their static navigation links without touching JavaScript or source text.
+    for route in reads.values():
+        p = root / route / "index.html"
+        s = p.read_text(encoding="utf-8")
+        updated = edit_links(s, lambda u, archive: u if archive else preferred(u, READER))
+        if updated != s:
+            p.write_text(updated, encoding="utf-8")
     # Promote clean routes in editorial navigation. Do not edit historical
     # HTML/TXT/PDF source records; the rendered theme pages and catalogue
     # interfaces are the only original HTML outputs whose links are updated.
@@ -273,6 +288,7 @@ def self_test():
         put(READER, '<html><head><title>Source reading view</title></head><body><h1 id="title">Source reading view</h1><script>const p=new URLSearchParams(location.search).get("file");mark.href="#"</script></body></html>')
         put(CATALOGUE, json.dumps({"records": [{"id":"TOP/context/source","title":"Source A","formats":{"html":"TOP/context/source.html","txt":"TOP/context/source.txt","md":"TOP/context/source.md"}}]}))
         put("CORRESPONDENCE-FILES/overview.html", '<a href="read.html?file=TOP%2Fcontext%2Fsource.md#L1">read</a>')
+        put("TOP/index.html", '<main class="accm-main-column"><a href="context/source/?utm_source=deepethical.ai#L1">clean</a><a href="context/?utm_source=deepethical.ai">index</a></main>')
         m = generate(root, source_root)
         assert m["restored_catalogue_sources"] == ["TOP/context/source.md"]
         assert (root / "TOP/context/source.md").read_text() == "alternate exact source"
@@ -285,6 +301,9 @@ def self_test():
         assert 'src="pic.png"' in alias and 'href="source.txt"' in alias
         assert (root / "TOP/context/index.html").is_file()
         assert (root / "TOP/existing/index.html").read_text() == "<title>Existing canonical edition</title>"
+        nav = (root / "TOP/index.html").read_text()
+        assert 'href="' + BASE + 'TOP/context/source/#L1"' in nav
+        assert 'href="' + BASE + 'TOP/context/"' in nav
         reader = (root / "CORRESPONDENCE-FILES/read/TOP/context/source/md/index.html").read_text()
         assert 'const p="TOP/context/source.md"' in reader
         assert 'mark.href=location.pathname+"#"' in reader
