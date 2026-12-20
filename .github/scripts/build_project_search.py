@@ -103,5 +103,5 @@ def main():
     # aliases after indexing, so copies never inflate the search corpus.
     from build_clean_html_routes import generate, self_test
     self_test()
-    generate(root)
+    generate(root, Path(__file__).resolve().parents[2])
 if __name__=="__main__":main()

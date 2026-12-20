@@ -113,8 +113,9 @@ def clean_query(query):
     # Tracking is optional for sharing. Preserve every functional parameter.
     return "&".join(p for p in query.split("&") if p and unquote(p.partition("=")[0]).lower() != "utm_source")
 
-def generate(root):
+def generate(root, source_root=None):
     root = root.resolve()
+    restored_sources = []
     # Enumerate before generating aliases, so no duplicate or recursive copies.
     pages = {p.relative_to(root).as_posix(): p for p in sorted(root.rglob("*"))
              if p.is_file() and p.suffix.lower() in (".html", ".htm")
@@ -150,7 +151,17 @@ def generate(root):
             for i, key in enumerate(keys):
                 assert not PurePosixPath(key).is_absolute() and ".." not in PurePosixPath(key).parts
                 if not (root / key).is_file():
-                    raise ValueError(f"Missing catalogue source: {key}")
+                    # Jekyll converts public Markdown with front matter into
+                    # rendered pages instead of retaining the .md download.
+                    # Restore only exact files explicitly listed by the
+                    # published catalogue, never arbitrary checkout content.
+                    src = (source_root / key).resolve() if source_root else None
+                    if not src or not src.is_relative_to(source_root.resolve()) or not src.is_file():
+                        raise ValueError(f"Missing catalogue source: {key}")
+                    dest = root / key
+                    dest.parent.mkdir(parents=True, exist_ok=True)
+                    dest.write_bytes(src.read_bytes())
+                    restored_sources.append(key)
                 if key in reads:
                     continue
                 route = "CORRESPONDENCE-FILES/read/" + rid + ("/" if i == 0 else "/" + PurePosixPath(key).suffix[1:] + "/")
@@ -238,29 +249,33 @@ def generate(root):
     assert all((root / r / "index.html").is_file() for r in aliases.values())
     assert all((root / r / "index.html").is_file() for r in reads.values())
     manifest = {"html_aliases": aliases, "reading_views": reads, "directory_indexes": made,
-                "existing_route_conflicts": conflicts}
+                "existing_route_conflicts": conflicts, "restored_catalogue_sources": restored_sources}
     (root / "clean-html-routes.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Clean HTML routes: {len(aliases)} HTML aliases, {len(reads)} query-free catalogue readers, {len(made)} directory indexes; {len(conflicts)} existing route collisions.")
+    print(f"Restored {len(restored_sources)} explicitly catalogued source downloads converted by Jekyll.")
     for c in conflicts:
         print("Existing route retained:", *c)
     return manifest
 
 def self_test():
-    with tempfile.TemporaryDirectory() as temp:
+    with tempfile.TemporaryDirectory() as temp, tempfile.TemporaryDirectory() as sources:
         root = Path(temp)
+        source_root = Path(sources)
         def put(rel, value):
             write_new(root, rel, value)
         raw = '<html><head><title>Source A</title></head><body><img src="pic.png"><a href="#line">Line</a><a href="other.html?utm_source=x#end">Other</a><a href="source.txt" download>TXT</a></body></html>'
         put("TOP/context/source.html", raw)
         put("TOP/context/other.html", '<html><head><base href="./"><title>Other</title></head><body>Other</body></html>')
         put("TOP/context/source.txt", "exact source")
-        put("TOP/context/source.md", "alternate exact source")
+        write_new(source_root, "TOP/context/source.md", "alternate exact source")
         put("TOP/existing.html", "<title>Old edition</title>")
         put("TOP/existing/index.html", "<title>Existing canonical edition</title>")
         put(READER, '<html><head><title>Source reading view</title></head><body><h1 id="title">Source reading view</h1><script>const p=new URLSearchParams(location.search).get("file");mark.href="#"</script></body></html>')
         put(CATALOGUE, json.dumps({"records": [{"id":"TOP/context/source","title":"Source A","formats":{"html":"TOP/context/source.html","txt":"TOP/context/source.txt","md":"TOP/context/source.md"}}]}))
         put("CORRESPONDENCE-FILES/overview.html", '<a href="read.html?file=TOP%2Fcontext%2Fsource.md#L1">read</a>')
-        m = generate(root)
+        m = generate(root, source_root)
+        assert m["restored_catalogue_sources"] == ["TOP/context/source.md"]
+        assert (root / "TOP/context/source.md").read_text() == "alternate exact source"
         assert len(m["html_aliases"]) == 4 and len(m["reading_views"]) == 2
         assert (root / "TOP/context/source.html").read_text() == raw
         alias = (root / "TOP/context/source/index.html").read_text()
@@ -279,4 +294,5 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("site", type=Path)
     self_test()
-    generate(p.parse_args().site)
+    args = p.parse_args()
+    generate(args.site, Path(__file__).resolve().parents[2])
