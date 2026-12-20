@@ -19,6 +19,13 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **Soon, 100+ more 'correspondence files' will be added here.** John plans to add them over the coming days.
 
+## Immune Response Processing Quality™ · 20 December 2026
+
+[Article and source directory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/#uploaded-context-text-files)
+
+1. [**2 types of intelligences are at war with each other... or is it**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/context/context-01.html) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/context/context-01.txt) · Compare the [first capture](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/context/context-01.html#L421) with the [second](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/context/context-01.html#L490).
+2. [**Big stadium with 1000s of people**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/context/context-02.html) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/context/context-02.txt) · Read [the stadium scene](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/context/context-02.html#L23) alongside [John’s clarification about the people who came back](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/context/context-02.html#L1508).
+
 ## NOAFF™ · 20 December 2026
 
 [NOAFF™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NOAFF/) · [42-file context extracts](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NOAFF/context/NOAFF-GitHub-Context.html) · [Plain text](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NOAFF/context/NOAFF-GitHub-Context.txt)
@@ -85,7 +92,7 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **[Open the searchable Correspondence Files overview]({{ '/CORRESPONDENCE-FILES/overview.html' | relative_url }})** · [Machine-readable catalogue (JSON)]({{ '/CORRESPONDENCE-FILES/catalogue.json' | relative_url }}) · [Download catalogue (TSV)]({{ '/CORRESPONDENCE-FILES/catalogue.tsv' | relative_url }}).
 
-**2 December 2026 inventory, incrementally extended through 11 December:** 204 public reading/source records across 37 collections in the static overview; 192 support the text-based reading view, and 188 have existing HTML editions. These are records and editions, not a count of unique uploads. The full private 2250+ highlights archive is not included.
+**Public catalogue updated 20 December 2026.** The 2 December inventory now includes 211 records across 39 collections. Of these, 197 support the text-based reading view and 195 have HTML editions. Different editions of a source can have separate records. The catalogue covers a selection from John’s larger archive.
 
 The overview is searchable by title, collection and source path. Each record links to its available reading edition and downloads. The new reading view adds responsive paragraph layout, adjustable text size, search within the source and stable line-reference links; it preserves the source's actual wording, capitalization, qualifiers, punctuation and sequence. Existing HTML readers and earlier recovery paths remain available. Minor spelling correction is a separate, source-compared editorial operation; the new reading view does not perform it automatically.
 

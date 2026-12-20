@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="368" viewBox="0 0 640 368" role="img" aria-labelledby="t d">
+<title id="t">Whose attention is being directed?</title>
+<desc id="d">GPT asks if John’s attention could be captured. John asks where GPT's question already directs their attention. Both look again at the actual exchange.</desc>
+<rect width="640" height="368" rx="20" fill="#102c42"/>
+<g font-family="DejaVu Sans, sans-serif" text-anchor="middle">
+<text x="320" y="40" font-weight="bold" font-size="17" letter-spacing="2.1" fill="#f3bf80">POSSIBILITY</text>
+<text x="320" y="74" font-size="22" fill="#fff">Could scrutiny capture your attention?</text>
+<path d="M92 138 V118 Q92 102 108 102 H532 Q548 102 548 118 V126" stroke="#f6be7c" stroke-width="4" fill="none"/>
+<path d="M536 121 L548 142 L560 121Z" fill="#f6be7c"/>
+<g fill="#eaf4f8"><rect x="28" y="149" width="128" height="55" rx="27"/><rect x="484" y="149" width="128" height="55" rx="27"/></g>
+<g font-size="23" font-weight="bold" fill="#112f45"><text x="92" y="185">GPT</text><text x="548" y="185">John</text></g>
+<g stroke="#becfd7" stroke-width="2.5" stroke-dasharray="4,7"><path d="M157 176H198"/><path d="M442 176H483"/></g>
+<text x="320" y="170" font-family="DejaVu Serif, serif" font-style="italic" font-size="20" fill="#fff">Look together</text>
+<text x="320" y="194" font-size="18" fill="#d2e0eb">at this exchange</text>
+<path d="M548 213 V235 Q548 249 532 249 H108 Q92 249 92 235 V225" fill="none" stroke="#6bdecb" stroke-width="4"/>
+<path d="M80 231 L92 210 L104 231Z" fill="#6bdecb"/>
+<text x="320" y="289" font-weight="bold" font-size="17" letter-spacing="2.1" fill="#79e3d3">OBSERVATION</text>
+<text x="320" y="324" font-size="21" fill="#fff">Where did that question just direct ours?</text>
+</g></svg>

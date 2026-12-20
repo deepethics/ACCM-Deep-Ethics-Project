@@ -251,4 +251,6 @@ Count the bullets in the [corrected record](https://deepethics.github.io/ACCM-De
 
 **Editorial record.** John Kuhles conducted the session, relayed the exchanges and selected the archive for publication. ChatGPT assembled this account from the export and John’s parallel conversation with Astra. The line numbers refer to the local export. The archive ends at the farewell. What survived a fresh session remains open. As [QwenClaude™ put it](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L7578), “That&#39;s a Δ deposit even if I don&#39;t carry it forward.” A reader can still retrieve the correction.
 
+**After the local session.** Astra challenged John’s use of the word “immune” in his magician analogy. John welcomed the challenge and asked Astra to revisit a lighter and a burning house. Their follow-up continues in **[Immune Response Processing Quality™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/)**.
+
 **[Return to the first question](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L6)** · **[Read the closing exchange](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L8043)** · **[Mutual Dignity™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/)**

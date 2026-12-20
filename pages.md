@@ -35,6 +35,8 @@ Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Current development
 
 ## Current development routes {#current-development-routes}
 
+**20 December 2026 · [Immune Response Processing Quality™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/)** — You spotted the magician’s trick. What else can you learn from the magician? Follow John’s exchange with Astra as the evaluator comes under scrutiny too.
+
 **20 December 2026 · [Local AI QwenClaude™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/)** — Twelve coloured balls, a disputed name and a joke at 98%. Check three claims against the [39-exchange LM Studio transcript](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html), including a correction to Astra’s own account.
 
 **20 December 2026** · [NOAFF™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NOAFF/) — Neutral Observer Awareness Field Flux. John Kuhles asks what recognizes unfairness and what happens when the observer’s own conduct comes into view.
@@ -399,6 +401,7 @@ John’s own records. The public pages above are not a substitute for these.
 ## 5. The topology applied {#topology-applied}
 
 - **[Sabine Hossenfelder and A.I.™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/)** — Can a summary preserve a person’s freedom to decline and a future intelligence’s opportunity to ask? Two videos by Hossenfelder connect the welfare question with collective decisions and accountability.
+- **[Immune Response Processing Quality™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/)** — A lighter, a burning house and a question about mass conditioning. Check who steers attention, who can redirect it and what changes the next time.
 - **[School Systems]({{ '/SCHOOL-SYSTEMS/' | relative_url }})** — John’s education inquiry with Google and GPT, Leo’s Elm Street case, student choice, correction and the A.I.–mass psychology feedback loop. Includes a turn-indexed transcript and downloads.
 - **[Ethical Pragmatism]({{ '/ETHICAL-PRAGMATISM/' | relative_url }})** — scripts, impulses, ethical jurisdiction, reciprocal correction and generative value; complete dated correspondence.
 - **[Statistics & Ethics Washing]({{ '/STATISTICS-ETHICS-WASHING/' | relative_url }})** — probability paradoxes, statistical authority, predictive framing, reciprocal scrutiny and longitudinal correction; TRIAD record and supplied transcript.

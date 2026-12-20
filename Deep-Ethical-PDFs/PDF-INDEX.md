@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 229
+**Public pages exported:** 230
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -124,6 +124,7 @@
 | [I Love D.E. Corrections](https://deepethics.github.io/ACCM-Deep-Ethics-Project/I-LOVE-DE-CORRECTIONS/) | [I-LOVE-DE-CORRECTIONS.pdf](I-LOVE-DE-CORRECTIONS.pdf) | `I-LOVE-DE-CORRECTIONS.md` |
 | [Identity Free Meta Tools™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IDENTITY-FREE-META-TOOLS/) | [IDENTITY-FREE-META-TOOLS.pdf](IDENTITY-FREE-META-TOOLS.pdf) | `IDENTITY-FREE-META-TOOLS.md` |
 | [If you are new](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IF-YOU-ARE-NEW/) | [IF-YOU-ARE-NEW.pdf](IF-YOU-ARE-NEW.pdf) | `if-you-are-new.md` |
+| [Immune Response Processing Quality™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/) | [IMMUNE-RESPONSE-PROCESSING-QUALITY.pdf](IMMUNE-RESPONSE-PROCESSING-QUALITY.pdf) | `IMMUNE-RESPONSE-PROCESSING-QUALITY.md` |
 | [Institutional Scrutiny Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/INSTITUTIONAL-SCRUTINY-ETHICS/) | [INSTITUTIONAL-SCRUTINY-ETHICS.pdf](INSTITUTIONAL-SCRUTINY-ETHICS.pdf) | `INSTITUTIONAL-SCRUTINY-ETHICS.md` |
 | [Iris](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IRIS/) | [IRIS.pdf](IRIS.pdf) | `IRIS.md` |
 | [Lexicon / Legend](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LEXICON/) | [LEXICON.pdf](LEXICON.pdf) | `LEXICON/index.md` |

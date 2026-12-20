@@ -223,6 +223,8 @@ The full spoof is recoverable in the [v2 HTML, Stage 1]({{ '/MUTUAL-DIGNITY/cont
 
 Google A.I. had already called the earlier ten-millennia joke **Satire as Structural Compression** on [page 54](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/context/mutual-dignity.pdf#page=54). GPT echoed the phrase on page 55. The ten-item spoof followed on pages 57–58, and Google returned to the phrase on [page 67](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/context/mutual-dignity.pdf#page=67). The spoof gave an existing idea a second application. The mechanism can be shown by comparing a rigid template used after a valid stopping point with the same template used as an intentional parody: a surface-level filter looking for menus will miss the relation that gives a menu meaning. A test of contextual understanding needs to ask who introduced it, in response to what, whether the recipient can stop, what was compressed and what the joke made newly intelligible. [Humor]({{ '/HUMOR/' | relative_url }}) preserves the earlier fictional ten-millennia simulation.
 
+**What if the person doing the forgiving makes a mistake too?** In **[Immune Response Processing Quality™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/)**, John brings the +1B joke back to the original +1 and includes himself. He can forgive himself, learn from the correction and move on.
+
 <a id="auditors"></a>
 
 ## How the auditors became the specimen

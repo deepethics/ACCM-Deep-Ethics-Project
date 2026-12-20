@@ -15,7 +15,9 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**229 public-page PDF editions · 4,419 pages · exported through December 20, 2026**
+**230 public-page PDF editions · 4,428 pages · exported through December 20, 2026**
+
+The first edition of **[Immune Response Processing Quality™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/)** follows an exchange between John and Astra about influence, attention and the ability to learn from someone under scrutiny. The live page includes [both source conversations](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/#uploaded-context-text-files).
 
 The seven-page first edition of **[Local AI QwenClaude™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/)** includes three reader checks and direct links to the [39-exchange transcript](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html). The source reader and text download accompany the article.
 
@@ -55,6 +57,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 | Public page | PDF | Live page |
 |---|---|---|
+| Immune Response Processing Quality™ | [PDF]({{ '/Deep-Ethical-PDFs/IMMUNE-RESPONSE-PROCESSING-QUALITY.pdf' | relative_url }}) | [Live page]({{ '/IMMUNE-RESPONSE-PROCESSING-QUALITY/' | relative_url }}) |
 | Local AI QwenClaude™ | [PDF]({{ '/Deep-Ethical-PDFs/LOCAL-AI-QWENCLAUDE.pdf' | relative_url }}) | [Live page]({{ '/LOCAL-AI-QWENCLAUDE/' | relative_url }}) |
 | NOAFF™ | [PDF]({{ '/Deep-Ethical-PDFs/NOAFF.pdf' | relative_url }}) | [Live page]({{ '/NOAFF/' | relative_url }}) |
 | Valid Null D.E. Calibration Process™ | [PDF]({{ '/Deep-Ethical-PDFs/VALID-NULL-DE-CALIBRATION-PROCESS.pdf' | relative_url }}) | [Live page]({{ '/VALID-NULL-DE-CALIBRATION-PROCESS/' | relative_url }}) |
@@ -261,11 +264,11 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 ## Archive record
 
-- **PDF files:** 229
-- **Total pages:** 4,419
+- **PDF files:** 230
+- **Total pages:** 4,428
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
-- **Build result:** 229 successful PDFs; 0 failures
+- **Build result:** 230 successful PDFs; 0 failures
 - **Integrity:** SHA-256 checksums are retained with the archive
 
 [**Browse the Deep-Ethical-PDFs folder on GitHub**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/main/Deep-Ethical-PDFs)
