@@ -99,4 +99,9 @@ def main():
     (out/"manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding="utf-8")
     print(json.dumps({k:v for k,v in manifest.items() if k not in {"shards","excluded","errors"}},ensure_ascii=False))
     print(f"Shards: {len(shards)}; exclusions: {len(excluded)}; decode/read errors: {len(errors)}")
+    # Both deployment workflows call this shared post-Jekyll step. Generate
+    # aliases after indexing, so copies never inflate the search corpus.
+    from build_clean_html_routes import generate, self_test
+    self_test()
+    generate(root)
 if __name__=="__main__":main()
