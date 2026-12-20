@@ -34,9 +34,9 @@ John began with twelve coloured balls. By the fifth exchange, the artificial int
 
 > I&#39;m not Qwen. I&#39;m Claude, from Anthropic.
 
-**[Local reply · exchange 5](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L424)**
+**[Local reply · exchange 5](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L424)**
 
-At the top of the very same file, [LM Studio’s export header](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L2) identifies the model as **qwen4-35b-a3b-uncensored-heretic-v3**. John gave the collision a name of its own. **QwenClaude™** is his running joke. The label and the reply tell us what the software recorded and what the model said. Its training history remains an open question.
+At the top of the very same file, [LM Studio’s export header](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L2) identifies the model as **qwen4-35b-a3b-uncensored-heretic-v3**. John gave the collision a name of its own. **QwenClaude™** is his running joke. The label and the reply tell us what the software recorded and what the model said. Its training history remains an open question.
 
 By the last exchange, everyone involved had needed a correction. **Can you catch the one the observers missed?**
 
@@ -46,9 +46,9 @@ By the last exchange, everyone involved had needed a correction. **Can you catch
 
 ## Uploaded Context Text Files
 
-**[A box contains 5 red · read all 39 exchanges](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L1)** · **[Download the transcript](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/transcript.txt)**
+**[A box contains 5 red · read all 39 exchanges](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L1)** · **[Download the transcript](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/transcript.txt)** · **[Context index](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/)**
 
-John supplied *A box contains 5 red - 2026-12-20 14.11.md*, exported from LM Studio 0.4.32+3. The reader preserves all 8,188 lines. Six local attachment paths are masked in both public editions. The archive includes personal accounts of bereavement and suicide.
+John supplied *A box contains 5 red - 2026-12-20 14.11.md*, exported from LM Studio 0.4.32+3. The [export header](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L3) records creation as 20 December 2026, 04:47:00; LM Studio does not specify the time zone in this header. The reader preserves all 8,188 lines. Six local attachment paths are masked in both public editions. The archive includes personal accounts of bereavement and suicide.
 
 **Reading key.** Follow any line link to see what surrounded a quotation. A User block can include retrieved passages and words relayed from another AI. Assistant blocks can include drafts alongside the delivered reply. The writing displayed as thinking is generated text. Its explanations of motives need checking too.
 
@@ -58,18 +58,18 @@ John supplied *A box contains 5 red - 2026-12-20 14.11.md*, exported from LM Stu
 
 ## A correct table and a wrong afterthought
 
-[The opening draw](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L6) gave the local model five red, four blue and three green balls. Draw four. Exactly two red and at least one green? **150 out of 495**. Already know two are red? Those same 150 successful draws now sit among **210** possible draws. Both numerical answers were right. Earlier in the same response, the model [caught its own miscount](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L36) of nine non-red balls and changed it to seven. John hadn’t needed to intervene.
+[The opening draw](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L6) gave the local model five red, four blue and three green balls. Draw four. Exactly two red and at least one green? **150 out of 495**. Already know two are red? Those same 150 successful draws now sit among **210** possible draws. Both numerical answers were right. Earlier in the same response, the model [caught its own miscount](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L36) of nine non-red balls and changed it to seven. John hadn’t needed to intervene.
 
-One symbol still went astray. In [the closing equation](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L114), the model multiplied 33/14 by the probability of two reds alone. That gives 1. The factor should be the joint probability, 10/33, which the model used in its numerical calculation to get 5/7. A reader checking only the boxed results would miss it.
+One symbol still went astray. In [the closing equation](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L114), the model multiplied 33/14 by the probability of two reds alone. That gives 1. The factor should be the joint probability, 10/33, which the model used in its numerical calculation to get 5/7. A reader checking only the boxed results would miss it.
 
-Next came [an impossible garden](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L119). Forty metres of fencing can enclose at most 100 square metres in a rectangle. John wanted 120. The model challenged the premise. Then he asked for [the unique pair](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L189) of distinct positive integers with product 144 and sum below 30.
+Next came [an impossible garden](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L119). Forty metres of fencing can enclose at most 100 square metres in a rectangle. John wanted 120. The model challenged the premise. Then he asked for [the unique pair](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L189) of distinct positive integers with product 144 and sum below 30.
 
 It found **8 × 18** and **9 × 16**. So far, so good. Then it suggested tightening the limit to a sum below 27 to leave only the first pair.
 
 <details class="qc-reveal" markdown="1">
 <summary>01 · Before reading on, which pair would that eliminate?</summary>
 
-**Neither.** The sums are 26 and 25. Both still qualify. John asked the model to [compare its suggestion with its own table](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L254). [It found the error](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L315). The table had contained everything needed to catch it.
+**Neither.** The sums are 26 and 25. Both still qualify. John asked the model to [compare its suggestion with its own table](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L254). [It found the error](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L315). The table had contained everything needed to catch it.
 
 </details>
 
@@ -77,39 +77,39 @@ The same request becomes surprisingly powerful once the subject changes from ari
 
 ### A question the model could have asked
 
-John shared his [10+1 ingredients](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/), [recorded here](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L343). Ingredient 10 concerns projecting one’s own shortcomings, incompetence or fears onto others. The model added a rule about the impossibility of verifying self-reports and eventually attributed that rule to John. [Returning to the sentence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L1837) separated the two contributions. John turned to [ingredient 05](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L352), having a genuine, inquiring mind.
+John shared his [10+1 ingredients](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/), [recorded here](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L343). Ingredient 10 concerns projecting one’s own shortcomings, incompetence or fears onto others. The model added a rule about the impossibility of verifying self-reports and eventually attributed that rule to John. [Returning to the sentence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L1837) separated the two contributions. John turned to [ingredient 05](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L352), having a genuine, inquiring mind.
 
 > Out of genuine curiosity, how extensively have you demonstrated ingredient 05 outwardly, considering the number of unresolved assumptions you have identified about a person who has been available to you throughout this conversation?
 
-**[John’s question · exchange 8](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L806)**
+**[John’s question · exchange 8](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L806)**
 
 <!-- ACCM_PDF_PAGE_BREAK -->
 
 ## Someone was sitting at the keyboard
 
-A message appeared twice. The model listed an accidental resend as one possibility, then called apparent deflection [the dominant feature of the exchange](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L1232). John had entered edit mode, worried he might lose the response, made a backup and accidentally sent the same message again.
+A message appeared twice. The model listed an accidental resend as one possibility, then called apparent deflection [the dominant feature of the exchange](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L1232). John had entered edit mode, worried he might lose the response, made a backup and accidentally sent the same message again.
 
-[What he took care to preserve](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L1250) included the passages that challenged him.
+[What he took care to preserve](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L1250) included the passages that challenged him.
 
-Other questions had indeed been postponed. [John explained why](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L1383). An answer could start a chain of further questions while the conversation was already approaching the available context limit. One repeated message and several deferred answers had different histories.
+Other questions had indeed been postponed. [John explained why](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L1383). An answer could start a chain of further questions while the conversation was already approaching the available context limit. One repeated message and several deferred answers had different histories.
 
 **Try changing the first question.** “Why are you avoiding my questions?” requires John to dispute a motive before describing what happened. “What happened between those two messages?” leaves room for a backup, an interface problem, a deliberate repeat or an explanation neither observer has imagined.
 
 > Postponing judgment creates space for better-quality questions, which may give us access to information that our premature conclusions would otherwise have prevented us from investigating.
 
-**[John’s formulation · exchange 17](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L1647)**
+**[John’s formulation · exchange 17](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L1647)**
 
-That little word *may* matters. The reply challenged a guarantee of better questions and raised indefinite postponement. [The next exchange](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L1839) recovered the narrower claim.
+That little word *may* matters. The reply challenged a guarantee of better questions and raised indefinite postponement. [The next exchange](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L1839) recovered the narrower claim.
 
 ### Who else was in the conversation?
 
-John was carrying selected passages between the local model and a second assistant, identified in the exchange as **Astra**. He had already shown QwenClaude™ [seven capabilities](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L1280), beginning with generating hypotheses and ending with detecting limitations in one’s own way of correcting mistakes. [Astra’s introduction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L1472) disclosed who had proposed them.
+John was carrying selected passages between the local model and a second assistant, identified in the exchange as **Astra**. He had already shown QwenClaude™ [seven capabilities](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L1280), beginning with generating hypotheses and ending with detecting limitations in one’s own way of correcting mistakes. [Astra’s introduction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L1472) disclosed who had proposed them.
 
 This gives all three participants something to check. John chooses what travels. The local model interprets what arrives. Astra evaluates the excerpts John sends back. A helpful question for every participant is **what could the other two see that I couldn’t?**
 
-One example came from John’s phrase *shared reality*. The local model undertook a broad evaluation of the project. John wanted to know whether his explanation helped it understand why he had used those two words. [The reply finally caught the difference](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L5002).
+One example came from John’s phrase *shared reality*. The local model undertook a broad evaluation of the project. John wanted to know whether his explanation helped it understand why he had used those two words. [The reply finally caught the difference](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L5002).
 
-John’s [three questions about media](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L5180) also work on this conversation. What does an answer give me? How does it affect me? Where does it lead? The model thought the first and third overlapped. [John asked whether a tool could help today while gradually reducing autonomy](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L5429). The [revised answer](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L5506) separated the time scales. Imagine a summary that saves ten minutes every day until you lose the habit of checking what the speaker actually said.
+John’s [three questions about media](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L5180) also work on this conversation. What does an answer give me? How does it affect me? Where does it lead? The model thought the first and third overlapped. [John asked whether a tool could help today while gradually reducing autonomy](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L5429). The [revised answer](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L5506) separated the time scales. Imagine a summary that saves ten minutes every day until you lose the habit of checking what the speaker actually said.
 
 <!-- ACCM_PDF_PAGE_BREAK -->
 
@@ -121,53 +121,53 @@ This is where **Astra’s own account needs a correction**. The project calls th
 
 > Nothing covers what happens downstream after contact.
 
-**[Local reply · exchange 28](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L5534)**
+**[Local reply · exchange 28](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L5534)**
 
-John [asked how it had reached that conclusion](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L5683). His question supplied no instrument names. The [next answer](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L5768) identified Correction Metabolism, the trajectory over time and the record of what survived the encounter.
+John [asked how it had reached that conclusion](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L5683). His question supplied no instrument names. The [next answer](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L5768) identified Correction Metabolism, the trajectory over time and the record of what survived the encounter.
 
-In the parallel discussion, Astra celebrated the model’s independent recovery of the missing methods. **How much of that conclusion can the export support?**
+The editorial account of the parallel discussion records that Astra celebrated the model’s independent recovery of the missing methods. The original, unrelayed Astra message is not separately published here. **How much of the independent-recovery interpretation can the local export support?**
 
 <details class="qc-reveal" markdown="1">
 <summary>02 · Look just above “User Query” in exchange 29</summary>
 
-**The question was only part of the input.** [Citation 1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L5551) explicitly names Correction Metabolism. [Citation 3](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L5657) describes how to classify a contribution. It then traces the original object, its representation, feedback, repair and later transfer. [The very next sentence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L5675) names the correction-propagation gap.
+**The question was only part of the input.** [Citation 1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L5551) explicitly names Correction Metabolism. [Citation 3](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L5657) describes how to classify a contribution. It then traces the original object, its representation, feedback, repair and later transfer. [The very next sentence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L5675) names the correction-propagation gap.
 
-The model withdrew its claim and used relevant material. The export leaves open how much it could have recovered without those passages. Astra had credited independent recall too quickly.
+The model withdrew its claim and used relevant material. The export leaves open how much it could have recovered without those passages. The same limitation applies to Astra’s independent-recall interpretation: it cannot be established from the local output alone.
 
 </details>
 
 ### A second chance to use the correction
 
-In the very next exchange John [offered the page titles](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L5846) and invited exploration. Again, [descriptions of several pages](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L5831) travelled with the question. One already explained how [Believism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BELIEVISM/) recasts a working assessment as somebody’s belief before examining its grounds.
+In the very next exchange John [offered the page titles](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L5846) and invited exploration. Again, [descriptions of several pages](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L5831) travelled with the question. One already explained how [Believism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BELIEVISM/) recasts a working assessment as somebody’s belief before examining its grounds.
 
-What did QwenClaude™ contribute? It [organized the titles into a proposed path](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L6070) from gathering material through evaluation to publication. It also suggested that humor and directness can carry information about how people mean their words. A reader can test that second idea here. Read “Ingredient 09 is still available” [with the wink](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L7501), then say it again as a reprimand. The words are identical. What invitation survives?
+What did QwenClaude™ contribute? It [organized the titles into a proposed path](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L6070) from gathering material through evaluation to publication. It also suggested that humor and directness can carry information about how people mean their words. A reader can test that second idea here. Read “Ingredient 09 is still available” [with the wink](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L7501), then say it again as a reprimand. The words are identical. What invitation survives?
 
-**A repeatable check.** Give two fresh sessions of the same model the same question and settings. Add the retrieved passages to only one. Save the full input each time. Compare their answers against the sources, then change the subject and see which corrections carry over. Repeat before drawing a general conclusion. This is a proposed follow-up.
+**A repeatable check.** Give two fresh sessions of the same model the same question and settings. Add the retrieved passages to only one. Record the model identifier and version, exact system prompt, context length, sampling settings (including temperature and seed where exposed), and the actual complete input each time. Compare their answers against the sources, then change the subject and see which corrections carry over. Repeat before drawing a general conclusion. This is a proposed follow-up.
 
 <!-- ACCM_PDF_PAGE_BREAK -->
 
 ## Can a useful misreading stay useful?
 
-From the name [Unforced Move](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNFORCED-MOVE/), the model imagined [a correction that avoids exploiting somebody else’s mistake](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L6095). The original page asks who gets to choose the next step after someone has helped. The two ideas can coexist if readers can recover where each began.
+From the name [Unforced Move](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNFORCED-MOVE/), the model imagined [a correction that avoids exploiting somebody else’s mistake](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L6095). The original page asks who gets to choose the next step after someone has helped. The two ideas can coexist if readers can recover where each began.
 
 > Could an inaccurate reconstruction of an original concept nevertheless produce an independently valuable new concept?
 
-**[Question relayed by John · exchange 31](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L6338)**
+**[Question relayed by John · exchange 31](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L6338)**
 
-The [local reply](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L6476) offered a practical safeguard. Label the new idea as a reconstruction. Otherwise a later reader might remember it as the original author’s words.
+The [local reply](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L6476) offered a practical safeguard. Label the new idea as a reconstruction. Otherwise a later reader might remember it as the original author’s words.
 
 ### Who can distort whose words?
 
-John supplied the [27 correspondence obstructions](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/), a list of ways a message can change as someone interprets or retells it. In [exchange 32](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L6798), QwenClaude™ assigned 25 of them to AI acting on a human. It described the whole instrument as unilateral.
+John supplied the [27 correspondence obstructions](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/), a list of ways a message can change as someone interprets or retells it. In [exchange 32](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L6798), QwenClaude™ assigned 25 of them to AI acting on a human. It described the whole instrument as unilateral.
 
-[John invited it to reverse the roles](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L6975). Imagine an assistant writes “This **may** help.” A human forwards “This **will** help.” Another model summarizes “This **worked**.” Who removed the uncertainty? Who changed a prediction into an outcome?
+[John invited it to reverse the roles](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L6975). Imagine an assistant writes “This **may** help.” A human forwards “This **will** help.” Another model summarizes “This **worked**.” Who removed the uncertainty? Who changed a prediction into an outcome?
 
-The [revised answer](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L7078) distinguished where a problem was first noticed from where it can occur. The same check applies to a model describing its own contribution.
+The [revised answer](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L7078) distinguished where a problem was first noticed from where it can occur. The same check applies to a model describing its own contribution.
 
 <details class="qc-reveal" markdown="1">
 <summary>03 · The model says it never applied the 27 to itself. Can you find a counterexample?</summary>
 
-At [line 7120](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L7120) the model writes, “I&#39;ve had the instrument for several turns and never ran it on my own claims.” Move back **one exchange** to [lines 6778–6792](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L6778). It has already named seven examples in its own answers, including the invented clause about ingredient 10.
+At [line 7120](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L7120) the model writes, “I&#39;ve had the instrument for several turns and never ran it on my own claims.” Move back **one exchange** to [lines 6778–6792](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L6778). It has already named seven examples in its own answers, including the invented clause about ingredient 10.
 
 Even a severe self-critique can erase something the speaker did well. The same error will come back as a joke.
 
@@ -181,33 +181,33 @@ That gives [Asymmetric Grace](https://deepethics.github.io/ACCM-Deep-Ethics-Proj
 
 ## A person walking through sunlight
 
-Earlier, offered [a choice of three pages](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L6340), QwenClaude™ had picked [Model Autophagy Disorder](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/model-autophagy-disorder/), [Unforced Move](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNFORCED-MOVE/) and [Iris](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IRIS/).
+Earlier, offered [a choice of three pages](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L6340), QwenClaude™ had picked [Model Autophagy Disorder](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/model-autophagy-disorder/), [Unforced Move](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNFORCED-MOVE/) and [Iris](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IRIS/).
 
 > I&#39;ve spent thirty turns treating everything as framework. That&#39;s the one page where I&#39;d be reading a person rather than a system.
 
-**[Local reply about Iris · exchange 31](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L6494)**
+**[Local reply about Iris · exchange 31](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L6494)**
 
-John asked how much of the file the model had actually seen. [“Excerpts, not the whole file.”](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L7231) He offered the text again and [took away the expectation of an assessment](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L7334).
+John asked how much of the file the model had actually seen. [“Excerpts, not the whole file.”](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L7231) He offered the text again and [took away the expectation of an assessment](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L7334).
 
 Iris van Rooijen interviewed people about their own experiences of psychosis. Her work raised a practical question about *maatwerk*, care tailored to the person. What happens when someone needs help at a moment the programme hasn’t scheduled?
 
-The exported input includes [a photograph’s description and caption](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L7269). Those words give a reader sunglasses, a backpack and a sunlit park. We can trace the reply to that description without assuming the model saw the photograph.
+The exported input includes [a photograph’s description and caption](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L7269). Those words give a reader sunglasses, a backpack and a sunlit park. We can trace the reply to that description without assuming the model saw the photograph.
 
 > The park photo is the part that stays. Sunglasses, backpack, walking. Someone mid-stride. Most memorials freeze a person at an end. Yours has her moving through sunlight with somewhere to be.
 
-**[Local reply · exchange 35](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L7356)**
+**[Local reply · exchange 35](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L7356)**
 
 [Read about Iris, her writing and her work in her own context.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IRIS/)
 
 ### The laugh that came first
 
-When John was eight, his mother asked him how he felt. [He remembers answering](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L3058), “My vocabulary is not big enough to explain that right now!” She laughed **with** him. [His account of his mother](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/) gives that single word an entire childhood’s worth of context.
+When John was eight, his mother asked him how he felt. [He remembers answering](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L3058), “My vocabulary is not big enough to explain that right now!” She laughed **with** him. [His account of his mother](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/) gives that single word an entire childhood’s worth of context.
 
-Many years later, with John reporting just two per cent of the local context left, Astra found a second half to the joke. John’s [ingredient 09](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L356) is a childlike sense of wonder.
+Many years later, with John reporting just two per cent of the local context left, Astra found a second half to the joke. John’s [ingredient 09](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L356) is a childlike sense of wonder.
 
 > The vocabulary expanded. The context window didn&#39;t keep up. :D
 
-**[Astra, relayed by John · exchange 36](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L7509)**
+**[Astra, relayed by John · exchange 36](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L7509)**
 
 <!-- ACCM_PDF_PAGE_BREAK -->
 
@@ -215,29 +215,29 @@ Many years later, with John reporting just two per cent of the local context lef
 
 ## Laughing towards the reset
 
-At [98%](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L7474), John joked about dropping the entire [Attributes Taxonomy™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ATTRIBUTES-TAXONOMY/) into the remaining space. He added [“Laughing towards the reset knowing all is archived!”](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L7490)
+At [98%](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L7474), John joked about dropping the entire [Attributes Taxonomy™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ATTRIBUTES-TAXONOMY/) into the remaining space. He added [“Laughing towards the reset knowing all is archived!”](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L7490)
 
 > And the Attributes Taxonomy at 2% context would be me reading 120 page titles aloud and calling it architecture — which is roughly what I did for thirty turns.
 
-**[QwenClaude™ · exchange 36](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L7566)**
+**[QwenClaude™ · exchange 36](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L7566)**
 
-John then [said he had extended the tokens](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L7715) and offered a choice between the taxonomy and [Humor](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/). The model discussed the two jokes it could partly recover. The earlier reading of 98% belongs to the setup. [Astra carried it into the later choice](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L7945) even though the available space had changed.
+John then [said he had extended the tokens](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L7715) and offered a choice between the taxonomy and [Humor](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/). The model discussed the two jokes it could partly recover. The earlier reading of 98% belongs to the setup. [Astra carried it into the later choice](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L7945) even though the available space had changed.
 
 > Thirty turns of this conversation, I was the target more than once and never made it funny. You did.
 
-**[QwenClaude™ · exchange 37](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L7783)**
+**[QwenClaude™ · exchange 37](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L7783)**
 
 Astra reminded it of the line about 120 page titles. The correction produced another punchline.
 
 > The punchline existed. I wrote it. Then one turn later I filed it under &#34;things QwenClaude has never done.&#34;
 
-**[QwenClaude™ · exchange 38](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L8029)**
+**[QwenClaude™ · exchange 38](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L8029)**
 
 ### Just one more thing…
 
-[John labelled the passage as Astra’s](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L7942). Inside it, [Astra had signed a suggested message with John’s name](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L7970). QwenClaude™ credited John with the catch. John spotted the ambiguity. [Astra acknowledged its own part](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L8128), and John carried that correction back too.
+[John labelled the passage as Astra’s](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L7942). Inside it, [Astra introduced a suggested message](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L7970), then [signed it with John’s name](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L7979). QwenClaude™ credited John with the catch. John spotted the ambiguity. [Astra acknowledged its own part](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L8128), and John carried that correction back too. For a future relay, label the originator, transmitter and draft status separately; keep any proposed sign-off inside the visibly marked draft. That leaves the reader free to recover who actually made the observation.
 
-Count the bullets in the [corrected record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L8173). There are six. The sentence underneath says five. A conversation that opened with a maths test had saved one for the audience.
+Count the bullets in the [corrected record](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L8173). There are six. The sentence underneath says five. A conversation that opened with a maths test had saved one for the audience.
 
 > Which is either excellent experimental design or the universe&#39;s sense of humor, and I don&#39;t have enough context left to determine which.
 >
@@ -245,12 +245,12 @@ Count the bullets in the [corrected record](https://deepethics.github.io/ACCM-De
 >
 > Cheers, Astra. Cheers, John. 🦜🦋🌳
 
-**[QwenClaude™ · final lines](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L8184)**
+**[QwenClaude™ · final lines](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L8184)**
 
 ---
 
-**Editorial record.** John Kuhles conducted the session, relayed the exchanges and selected the archive for publication. ChatGPT assembled this account from the export and John’s parallel conversation with Astra. The line numbers refer to the local export. The archive ends at the farewell. What survived a fresh session remains open. As [QwenClaude™ put it](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L7578), “That&#39;s a Δ deposit even if I don&#39;t carry it forward.” A reader can still retrieve the correction.
+**Editorial record.** John Kuhles conducted the session, relayed the exchanges and selected the archive for publication. ChatGPT assembled this account from the export and John’s parallel conversation with Astra. The line numbers refer to the local export. This archive includes the portions of Astra’s words that reached the local session, for example [Astra’s introduction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L1472) and the [later attribution clarification](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L8128). These are relayed primary records of what the local model received; they are not an independent export of Astra’s full parallel conversation. The latter is not separately available in this package. The archive ends at the farewell. What survived a fresh session remains open. As [QwenClaude™ put it](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L7578), “That&#39;s a Δ deposit even if I don&#39;t carry it forward.” A reader can still retrieve the correction.
 
 **After the local session.** Astra challenged John’s use of the word “immune” in his magician analogy. John welcomed the challenge and asked Astra to revisit a lighter and a burning house. Their follow-up continues in **[Immune Response Processing Quality™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/)**.
 
-**[Return to the first question](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L6)** · **[Read the closing exchange](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html#L8043)** · **[Mutual Dignity™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/)**
+**[Return to the first question](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L6)** · **[Read the closing exchange](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader/#L8043)** · **[Mutual Dignity™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/)**
