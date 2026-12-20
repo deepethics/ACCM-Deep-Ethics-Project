@@ -58,7 +58,7 @@ This is a method in development. John supplied the question, metaphors, correcti
 
 John supplied these two conversations when GPT suggested he should remain able to learn from the magician. His point was that it had **already happened**. Both files include other speakers. The lines linked below let you check who contributed what.
 
-1. **[2 types of intelligences are at war with each other... or is it](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/context/context-01.html)** · [Text download](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/context/context-01.txt) · Two copies of an answer let the observer check his own impression.
+1. **[2 Types of Main Intelligences are at War with Each other&#46;&#46;&#46; Or is it?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/context/context-01.html)** · [Text download](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/context/context-01.txt) · Two copies of an answer let the observer check his own impression.
 2. **[Big stadium with 1000s of people](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/context/context-02.html)** · [Text download](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/context/context-02.txt) · A change in the entertainment makes some people turn around.
 
 <!-- IRPQ_LEAF -->
