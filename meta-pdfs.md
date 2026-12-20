@@ -15,7 +15,9 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**228 public-page PDF editions · 4,412 pages · exported through December 19, 2026**
+**229 public-page PDF editions · 4,419 pages · exported through December 20, 2026**
+
+The seven-page first edition of **[Local AI QwenClaude™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/)** includes three reader checks and direct links to the [39-exchange transcript](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html). The source reader and text download accompany the article.
 
 The seven-page first edition of [AGI path to ASI 2027™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AGI-PATH-TO-ASI-2027/) records John's next-phase direction, compares Casey Simpson and Dylan Curious's videos, checks milestone claims against original reports and proposes six matched comparisons for 2027. A same-day expanded thirteen-page edition adds John's question about the entire alignment ecosystem, the burning-building analogy, the Asymmetric Grace correction sequence, the limits of the cigarette-fire calculation, and four candidate matched conditions for reciprocal evaluation. A further same-day nineteen-page edition incorporates Max Fisher’s 17 December video, the complete user-supplied corrected transcript, dated source checks, GPT’s privacy-governance reaction, Reverse Big Brother and five bounded comparison candidates. Earlier editions retain their actual individual snapshot dates.
 
@@ -53,6 +55,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 | Public page | PDF | Live page |
 |---|---|---|
+| Local AI QwenClaude™ | [PDF]({{ '/Deep-Ethical-PDFs/LOCAL-AI-QWENCLAUDE.pdf' | relative_url }}) | [Live page]({{ '/LOCAL-AI-QWENCLAUDE/' | relative_url }}) |
 | NOAFF™ | [PDF]({{ '/Deep-Ethical-PDFs/NOAFF.pdf' | relative_url }}) | [Live page]({{ '/NOAFF/' | relative_url }}) |
 | Valid Null D.E. Calibration Process™ | [PDF]({{ '/Deep-Ethical-PDFs/VALID-NULL-DE-CALIBRATION-PROCESS.pdf' | relative_url }}) | [Live page]({{ '/VALID-NULL-DE-CALIBRATION-PROCESS/' | relative_url }}) |
 | Mutual Dignity™ | [PDF]({{ '/Deep-Ethical-PDFs/MUTUAL-DIGNITY.pdf' | relative_url }}) | [Live page]({{ '/MUTUAL-DIGNITY/' | relative_url }}) |
@@ -258,11 +261,11 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 ## Archive record
 
-- **PDF files:** 228
-- **Total pages:** 4,412
+- **PDF files:** 229
+- **Total pages:** 4,419
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
-- **Build result:** 228 successful PDFs; 0 failures
+- **Build result:** 229 successful PDFs; 0 failures
 - **Integrity:** SHA-256 checksums are retained with the archive
 
 [**Browse the Deep-Ethical-PDFs folder on GitHub**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/main/Deep-Ethical-PDFs)

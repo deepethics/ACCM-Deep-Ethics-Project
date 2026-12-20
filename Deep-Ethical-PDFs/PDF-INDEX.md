@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 228
+**Public pages exported:** 229
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -128,6 +128,7 @@
 | [Iris](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IRIS/) | [IRIS.pdf](IRIS.pdf) | `IRIS.md` |
 | [Lexicon / Legend](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LEXICON/) | [LEXICON.pdf](LEXICON.pdf) | `LEXICON/index.md` |
 | [About the Lexicon](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LEXICON/ABOUT/) | [LEXICON-ABOUT.pdf](LEXICON-ABOUT.pdf) | `LEXICON/about-site.md` |
+| [Local AI QwenClaude™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/) | [LOCAL-AI-QWENCLAUDE.pdf](LOCAL-AI-QWENCLAUDE.pdf) | `LOCAL-AI-QWENCLAUDE.md` |
 | [Message in a Bottle](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MESSAGE-IN-A-BOTTLE/) | [MESSAGE-IN-A-BOTTLE.pdf](MESSAGE-IN-A-BOTTLE.pdf) | `MESSAGE-IN-A-BOTTLE.md` |
 | [Meta Correspondence Summarizer™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-CORRESPONDENCE-SUMMARIZER/) | [META-CORRESPONDENCE-SUMMARIZER.pdf](META-CORRESPONDENCE-SUMMARIZER.pdf) | `META-CORRESPONDENCE-SUMMARIZER.md` |
 | [Meta-PDFs](https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-PDFS/) | [META-PDFS.pdf](META-PDFS.pdf) | `meta-pdfs.md` |

@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 20 December 2026 · Local AI QwenClaude™
+
+John Kuhles conducted and supplied the LM Studio conversation and commissioned **[Local AI QwenClaude™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/)**. ChatGPT assembled the case, illustration, comparison questions and line-linked [reader](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html). Preserve all 39 exchanges and label six withheld local attachment paths. The nickname records a conflict between the export label and generated self-identification. Retrieved context in exchanges 29 and 30 changes what can be inferred about independent recall. Distinguish Astra’s authorship from John’s relay and include the correction to the observers. Register the first PDF so the new page has a working download on publication. Existing PDF snapshots remain unchanged.
+
 ## 20 December 2026 · NOAFF™
 
 [NOAFF™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NOAFF/) — Neutral Observer Awareness Field Flux. John Kuhles asks what recognizes unfairness and what happens when the observer’s own conduct comes into view. Dedicated page and linked context extracts. Preserve the December 16 Arbiter section and distinguish the experience, metaphysical proposal and test of quotation repair. Initial linked PDF rendered with ReportLab.

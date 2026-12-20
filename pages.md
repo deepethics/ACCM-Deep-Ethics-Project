@@ -35,6 +35,8 @@ Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Current development
 
 ## Current development routes {#current-development-routes}
 
+**20 December 2026 · [Local AI QwenClaude™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/)** — Twelve coloured balls, a disputed name and a joke at 98%. Check three claims against the [39-exchange LM Studio transcript](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/context/reader.html), including a correction to Astra’s own account.
+
 **20 December 2026** · [NOAFF™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NOAFF/) — Neutral Observer Awareness Field Flux. John Kuhles asks what recognizes unfairness and what happens when the observer’s own conduct comes into view.
 
 **19 December 2026 · [Valid Null D.E. Calibration Process™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALID-NULL-DE-CALIBRATION-PROCESS/)** — John’s two uses of A/B/C, the fifty-year question, and how to examine a disputed flag before and after new evidence.
@@ -380,6 +382,7 @@ John’s own records. The public pages above are not a substitute for these.
 
 - **[Canonical Ground Zero Moment](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CANONICAL-SOURCES/CANONICAL/questions-perspectives-theories-and-hypotheses/Canonical%20Ground%20Zero%20Moment%20ACCM%20Deep%20Ethics%20Project/)**
 - **[Hypotheses and theories](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CANONICAL-SOURCES/CANONICAL/questions-perspectives-theories-and-hypotheses/Hypotheses-and-theories/)**
+- **[Local AI QwenClaude™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/)** — John Kuhles, a local model and Astra. Follow a correction into the next exchange and inspect the retrieved text above the question.
 - **[Arena deep session, 17–18 September 2026](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CANONICAL-SOURCES/CANONICAL/questions-perspectives-theories-and-hypotheses/John-Testing-Arena-Multiple-AIs-Deep-Session-2026-09-17-and-18/)**
 - **[A Deeper Introduction — Before the Verdict](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEPER-INTRODUCTION/)**
 - **[Biography and the conditions behind the project](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BIOGRAPHY/)**

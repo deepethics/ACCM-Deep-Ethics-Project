@@ -186,6 +186,8 @@
   url: /BIOGRAPHY/
 - label: Lexicon
   url: /LEXICON/
+- label: "Local AI QwenClaude™"
+  url: /LOCAL-AI-QWENCLAUDE/
 - label: MAD
   url: /NETWORK/model-autophagy-disorder/
 - label: Message in a Bottle
