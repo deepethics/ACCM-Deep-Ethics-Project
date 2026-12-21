@@ -680,7 +680,7 @@ A locally operated intelligence gives researchers another environment in which t
 
 [Full source reader]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/2026-12-21/' | relative_url }}) · [Original ODT]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/2026-12-21/source.odt' | relative_url }}) · [Original PDF (13 pages)]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/2026-12-21/source.pdf' | relative_url }}) · [TXT]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/2026-12-21/transcript.txt' | relative_url }}) · [SHA-256 checksums]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/context/2026-12-21/SHA256SUMS.txt' | relative_url }})
 
-**Source correspondence.** The 12 turns are reproduced from the supplied ODT, in their original order, with the supplied PDF as a parallel reading edition. The source files are unchanged. The added turn labels, paragraph anchors and table markup are editorial; tracking-only link parameters are omitted from the HTML. The first reply uses “ACM Deep Ethics Project™” in the original; this apparent missing C is retained in the record. Historical counts and projections are preserved as statements made during the exchange.
+**Source correspondence.** The 12 turns are reproduced from the supplied ODT, in their original order, with the supplied PDF as a parallel reading edition. The source files are unchanged. The added turn labels, paragraph anchors and table markup are editorial; the transcript’s ChatGPT tracking parameters are removed from the HTML source (the site may apply its own first-party link tags). The first reply uses “ACM Deep Ethics Project™” in the original; this apparent missing C is retained in the record. Historical counts and projections are preserved as statements made during the exchange.
 
 <a id="correspondence-2026-12-21"></a>
 
