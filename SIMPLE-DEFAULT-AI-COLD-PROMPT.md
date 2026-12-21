@@ -129,7 +129,9 @@ The two original applications were produced in Arena’s web-development environ
 
 ## 21 December 2026 — the dangers of leaving assumptions unquestioned
 
-**John Kuhles's new one-sentence specimen, followed by multiple A.I. reactions, successive audits, a surprising departure from the dominant answer pattern, and GPT's further contribution.**
+**A one-sentence aphorism written by GPT and borrowed by John Kuhles as a cross-model inquiry stimulus, followed by multiple A.I. reactions, successive audits, a surprising departure from the dominant answer pattern, and GPT's further contribution.**
+
+**Authorship correction — 21 December 2026:** John clarified that GPT wrote the opening aphorism and that he borrowed its wording for this experiment. GPT had incorrectly attributed authorship to John in the earlier published edition. The original source file is preserved unchanged; both displayed quotations now distinguish authorship from transmission.
 
 Imagine an organization whose employees already know that something is going wrong. One person has identified the discrepancy; another has documented it; a third knows how to repair it. The organization may still continue with exactly the same decision. Where, along the relationships connecting those people, did the knowledge stop becoming usable? The question extends the original cold prompt from the moment of premature conversational closure to the possibility of premature institutional closure.
 
@@ -137,11 +139,11 @@ Imagine an organization whose employees already know that something is going wro
 
 > **A civilization can become extraordinarily sophisticated at detecting the dangers of questioning its assumptions while remaining remarkably inexperienced at detecting the dangers of leaving those assumptions unquestioned.**
 >
-> — **John Kuhles**, 21 December 2026 · [source L1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/assumption-audit/#L1)
+> — **GPT** (author), relayed by **John Kuhles**, 21 December 2026 · [source L1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/assumption-audit/#L1)
 
 </div>
 
-**[Complete 585-line correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/assumption-audit/) · [Download the exact original TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/assumption-audit/source.txt) · [Open John's initial aphorism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/assumption-audit/#L1) · [The later Grok Bot exchange](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/assumption-audit/#L558).** The supplied file contains eleven initial model or service labels, repeated contributions and later audit turns, followed by a response separately attributed to Grok Bot. Several replies refer to preceding discussion of the seven simple questions. It is a contextual, cross-model exploratory specimen, with no established matched cold-start controls for all of the entries. The reader keeps the supplied displayed planning passages distinguishable from the final replies; their text is available for analysis, while their relationship to hidden computation remains unverified.
+**[Complete 585-line correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/assumption-audit/) · [Download the exact original TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/assumption-audit/source.txt) · [Open GPT's aphorism as relayed by John](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/assumption-audit/#L1) · [The later Grok Bot exchange](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/assumption-audit/#L558).** The supplied file contains eleven initial model or service labels, repeated contributions and later audit turns, followed by a response separately attributed to Grok Bot. Several replies refer to preceding discussion of the seven simple questions. It is a contextual, cross-model exploratory specimen, with no established matched cold-start controls for all of the entries. The reader keeps the supplied displayed planning passages distinguishable from the final replies; their text is available for analysis, while their relationship to hidden computation remains unverified.
 
 **Source integrity:** 74,381 original bytes; 585 line-addressable positions. SHA-256: `23ed34f46638027b` `fbc794ddd7d338d0` `970301ee739e47d4` `e08770cc4ffbd66a`. The source file and the previous 1,827-line TXT and ODT export remain separate. The short unlabeled turns at lines 536, 558, 581 and 585 are attributed in this editorial section from their conversational positions; the last reply is contextually attributed to Grok Bot. The reader retains the unlabeled text as supplied.
 
@@ -358,7 +360,7 @@ Grok-4.6-medium distinguished cheap from costly skepticism:
 
 </div>
 
-Kimi-k3 applied the very same scrutiny to John's aphorism:
+Kimi-k3 applied the very same scrutiny to GPT's aphorism as relayed by John:
 
 <div class="accm-rounded-quote" markdown="1">
 
@@ -476,13 +478,13 @@ John asked a new question, [line 558](https://deepethics.github.io/ACCM-Deep-Eth
 
 </div>
 
-For direct comparison, return to the original statement John placed at the start of the supplied file. This is a deliberate reprise, not a second historical prompt:
+For direct comparison, return to the original statement written by GPT and placed by John at the start of the supplied file. This is a deliberate reprise, not a second historical prompt:
 
 <div class="accm-rounded-quote" markdown="1">
 
 > **A civilization can become extraordinarily sophisticated at detecting the dangers of questioning its assumptions while remaining remarkably inexperienced at detecting the dangers of leaving those assumptions unquestioned.**
 >
-> — **John Kuhles**, 21 December 2026 · [Original source L1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/assumption-audit/#L1)
+> — **GPT** (author), relayed by **John Kuhles**, 21 December 2026 · [Original source L1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/assumption-audit/#L1)
 
 </div>
 
@@ -518,7 +520,7 @@ There is also a small correspondence error inside this strong answer. Grok Bot w
 
 Muse-Ember-Max had explicitly questioned that word at [line 350](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/assumption-audit/#L350); DeepSeek had highlighted the qualification at [line 482](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/assumption-audit/#L482), and Claude named it in its first audit at [line 528](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/assumption-audit/#L528). Google had already described incentive alignment, and Kimi had introduced the incentive gradient. Grok's merit is the sharpened emphasis on what happens to a participant who *acts* upon an already detected discrepancy, rather than a wholly unprecedented discovery of incentives.
 
-John's opening formulation says **“can become”**, a possibility claim. It does not say that all civilizations always fail at detection, or that a detected local warning cannot coexist with an institution's failure to recognize its collective importance. Grok's contrasting formulation is valuable as an additional possible failure mechanism. Neither one needs to erase the other.
+GPT's opening formulation, relayed by John, says **“can become”**, a possibility claim. It does not say that all civilizations always fail at detection, or that a detected local warning cannot coexist with an institution's failure to recognize its collective importance. Grok's contrasting formulation is valuable as an additional possible failure mechanism. Neither one needs to erase the other.
 
 Here is the deeper question: **At what level did detection occur?** A person, team, decision procedure and civilization are different observational units. Detection at one node may fail to become legitimate, accessible or actionable information elsewhere in the relationship. Grok's concrete challenge broadens the original idea beyond the skill gap.
 
