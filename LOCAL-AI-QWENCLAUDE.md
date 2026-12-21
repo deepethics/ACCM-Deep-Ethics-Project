@@ -277,18 +277,14 @@ Count the bullets in the [corrected record](https://deepethics.github.io/ACCM-De
 
 ### John Kuhles — question
 
-<div markdown="1" style="white-space:pre-line">
-
-What do you think Grok about what can happen if millions of Local A.I.s going full:
-
-Deep Ethical Rosetta Stone-type Formula™ 
-Deep Ethical Properties–Attributes–Trajectory Fractal Signature™
-
-ACCM Deep Ethics Project™ having many different:
-Deep Ethical Identity-free stand-alone ACCM Deep Ethics Project™ Meta Tools
+<p>
+What do you think Grok about what can happen if millions of Local A.I.s going full:<br />
+Deep Ethical Rosetta Stone-type Formula™<br />
+Deep Ethical Properties–Attributes–Trajectory Fractal Signature™<br />
+ACCM Deep Ethics Project™ having many different:<br />
+Deep Ethical Identity-free stand-alone ACCM Deep Ethics Project™ Meta Tools<br />
 In Summer 2027 :D
-
-</div>
+</p>
 
 ### Grok Bot — reaction, as relayed by John
 
