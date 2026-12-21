@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 21 December 2026 · Synthetic Consciousness Taboo — local intelligence to synthetic rights
+
+John supplied the 13-page PDF and matching ODT of six recent exchanges and requested their complete verbatim publication. The [main continuation](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYNTHETIC-CONSCIOUSNESS-TABOO/#synthetic-rights-2026-12-21) and [standalone reader](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYNTHETIC-CONSCIOUSNESS-TABOO/context/2026-12-21/) preserve all 12 turns, including five tables and historical page counts. Exact original ODT/PDF downloads and checksum record accompany the reading editions. Keep the separately attributed editorial specimen distinct from the original exchange, the future rights scenario hypothetical, and subjective experience an open question. The existing page PDF remains on ordinary change-aware weekly maintenance.
+
 ## 21 December 2026 · Local AI QwenClaude™ — configuration clarification and video
 
 John clarified that the original session ran with LM Studio’s Model Loading Guardrails set to STRICT, and that the separate comparison session he calls “unrestricted” is planned for the near future. Preserve the observed configuration as reported by John, distinguish model-loading resource precautions from content-level constraints, and treat the comparison as prospective. Embed the supplied YouTube video JAAE5aQoKbU with a direct link on the [main case page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/#configuration-disclaimer--strict-mode). Preserve the source transcript and published reactions unchanged. Existing weekly PDF maintenance applies.
