@@ -40,6 +40,22 @@ At the top of the very same file, [LM Studio’s export header](https://deepethi
 
 By the last exchange, everyone involved had needed a correction. **Can you catch the one the observers missed?**
 
+## Configuration disclaimer — STRICT mode
+
+**The original 39-exchange session was conducted with Local Qwen 4 “uncensored heretic” A.I. in the setup John Kuhles calls STRICT mode, not the planned “unrestricted” configuration.** John reports that LM Studio’s **Model Loading Guardrails** setting was marked **Strict** during the session. The “uncensored-heretic” name identifies the downloaded model variant; it does not establish that every operational restriction was absent.
+
+The reported LM Studio setting concerns precautions against system overload during model loading. It should not be confused with a verified switch for the model’s conversational or content restrictions. See [LM Studio’s model-loading documentation](https://lmstudio.ai/docs/app/advanced/per-model/).
+
+**Planned follow-up — not yet conducted.** John plans a separate new session with Local Qwen 4 A.I. in what he calls the “unrestricted” configuration in the near future. The aim is to study the differences in the two interaction trajectories, including quality of inquiry, conceptual expansion, correction persistence and mutual dignity. Recording the actual settings and keeping the comparison conditions comparable will help determine which differences can be attributed to the configuration change. It could be fascinating to watch; no outcome is assumed in advance.
+
+### Related video supplied by John
+
+<!-- ACCM_PDF_OMIT_START -->
+{% include youtube-embed.html id="JAAE5aQoKbU" title="YouTube video supplied by John Kuhles for the Local AI QwenClaude case" %}
+<!-- ACCM_PDF_OMIT_END -->
+
+**[Watch the original video on YouTube](https://www.youtube.com/watch?v=JAAE5aQoKbU).**
+
 <!-- ACCM_PDF_OMIT_START -->
 <nav class="qc-jumps" aria-label="Read the case"><a href="#first-check">Try the maths</a><a href="#above">Check Astra</a><a href="#iris">Read about Iris</a><a href="#reset">Skip to the punchline</a></nav>
 <!-- ACCM_PDF_OMIT_END -->

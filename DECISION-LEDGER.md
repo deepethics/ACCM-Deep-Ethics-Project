@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 21 December 2026 · Local AI QwenClaude™ — configuration clarification and video
+
+John clarified that the original session ran with LM Studio’s Model Loading Guardrails set to STRICT, and that the separate comparison session he calls “unrestricted” is planned for the near future. Preserve the observed configuration as reported by John, distinguish model-loading resource precautions from content-level constraints, and treat the comparison as prospective. Embed the supplied YouTube video JAAE5aQoKbU with a direct link on the [main case page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/#configuration-disclaimer--strict-mode). Preserve the source transcript and published reactions unchanged. Existing weekly PDF maintenance applies.
+
 ## 21 December 2026 · Local AI QwenClaude™ — Summer 2027 follow-up
 
 John asked to publish his question about millions of local A.I.s, Grok Bot’s relayed response introducing portable calibration, and ChatGPT’s response about decentralized correction metabolism, all verbatim and in order. The [Summer 2027 follow-up](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/#summer-2027) remains a prospective conceptual exchange, separate from the archived 39-exchange LM Studio session and the independent source checks. Existing weekly PDF maintenance applies.
