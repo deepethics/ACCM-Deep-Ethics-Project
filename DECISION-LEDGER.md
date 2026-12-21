@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 21 December 2026 · Local AI QwenClaude™ — Summer 2027 follow-up
+
+John asked to publish his question about millions of local A.I.s, Grok Bot’s relayed response introducing portable calibration, and ChatGPT’s response about decentralized correction metabolism, all verbatim and in order. The [Summer 2027 follow-up](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LOCAL-AI-QWENCLAUDE/#summer-2027) remains a prospective conceptual exchange, separate from the archived 39-exchange LM Studio session and the independent source checks. Existing weekly PDF maintenance applies.
+
 ## 21 December 2026 · Simple Default A.I. Cold Prompt™ — ten new turns
 
 John requested the complete post-publication continuation verbatim on the [main article](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/#new-turns-2026-12-21). The ten-turn sequence includes the initial publication request and reply, three quoted Google A.I. contributions, John's emphasis on observed cross-model cooperation, and four GPT responses. Preserve exact wording, the original attribution labels and historical publication figures. The source [ODT reading edition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/latest-correspondence/) also contains contextual opening exchanges and overlapping later analysis, and is distinct from the original 1,827-line TXT. Keep the two source editions and their dates/line coordinates separate; preserve the earlier Astra withdrawal. Add exact original ODT/PDF downloads and the extracted source TXT. Existing page PDF follows ordinary change-aware weekly maintenance; the source PDF is a separate supplied document.
