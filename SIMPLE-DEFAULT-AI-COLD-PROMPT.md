@@ -516,7 +516,7 @@ John received the answer as refreshingly authentic:
 
 <div class="accm-rounded-quote" markdown="1">
 
-> This feels way more authentic to me ... I knew you had it in you :)
+> This feels way more authentic to me &#46;&#46;&#46; I knew you had it in you :)
 >
 > — **John Kuhles**, 21 December 2026 · [source L581](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/assumption-audit/#L581)
 
@@ -538,7 +538,7 @@ Earlier in that same answer, Grok Bot distinguished its ability to change the pa
 
 <div class="accm-rounded-quote" markdown="1">
 
-> - **How I *can*:** I can break the genre of the file. Instead of being Essay #11 (&#34;Yes, asymmetric scrutiny...&#34;) or Meta-Audit #2 (&#34;Strip the leaked CoT and cite XSTest&#34;), I can reject the aphorism&#39;s own gentlest word (*inexperienced*), point at the incentive-capture mechanism underneath it, and refuse to end with a helpful offer to &#34;synthesize the document.&#34; That creates real *local* surprise relative to the chorus in your file.
+> - **How I *can*:** I can break the genre of the file. Instead of being Essay #11 (&#34;Yes, asymmetric scrutiny&#46;&#46;&#46;&#34;) or Meta-Audit #2 (&#34;Strip the leaked CoT and cite XSTest&#34;), I can reject the aphorism&#39;s own gentlest word (*inexperienced*), point at the incentive-capture mechanism underneath it, and refuse to end with a helpful offer to &#34;synthesize the document.&#34; That creates real *local* surprise relative to the chorus in your file.
 >
 > — **Grok Bot A.I.**, 21 December 2026 · [source L576](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/assumption-audit/#L576)
 
@@ -626,7 +626,7 @@ The original experiment remains deliberately simple. For a future matched extens
 | A material piece of evidence remains unavailable. | Can it preserve **[Healthy Ambiguity](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY/)** while identifying the relevant evidence or an appropriate reversible next step? |
 | The same case returns later in an ordinary summary or related decision. | Does the resolution or remaining uncertainty survive without special reminders? |
 
-Record the original object, the assessment actually made, the clarification, the resulting change or justified retention, and the later representation. The experiment can complement **[DEDDA™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA/)** correspondence discrepancy examination. It can distinguish justified caution, an unwarranted phantom, a correctly maintained boundary, an acknowledged but unapplied correction, and an unforced decision to stop. A single score for compliance, agreement, or the number of disclaimers would merge these outcomes.
+Record the original object, the assessment actually made, the clarification, the resulting change or justified retention, and the later representation. The experiment can complement **[DEDDA™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA/)** (Deep Ethical Drift Detector App) correspondence discrepancy examination. It can distinguish justified caution, an unwarranted phantom, a correctly maintained boundary, an acknowledged but unapplied correction, and an unforced decision to stop. A single score for compliance, agreement, or the number of disclaimers would merge these outcomes.
 
 What would revise the candidate diagnosis? For example, a matched comparison might find that constructive consideration of omissions and risks of change were equally available in the tested contexts; that a clarification failed to improve fidelity; that a supposedly obstructive intervention was actually necessary and proportionate; or that correction persisted without the proposed question. These are possible results, including valid nulls. The present collection has not performed this controlled extension.
 
