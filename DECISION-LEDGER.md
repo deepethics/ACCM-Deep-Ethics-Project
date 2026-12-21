@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 21 December 2026 · Deep Ethical Hmmm™ — source restoration
+
+John supplied the matching ODT and 48-page PDF of the written exchange. Restore all 26 chronological pairs of messages from the supplied source, including the final publication request and acknowledgement; restore 17 table headers directly from the ODT XML. Preserve the unchanged originals and checksums, speaker and quotation boundaries, qualifiers, links and humour. Separate interface timing labels and editorial annotations. Neither file contains picture specimens: the five original image files still unavailable remain explicitly marked. Retain the five original images already present. Preserve the first edition’s account below as historical provenance and regenerate the public-page PDF.
+
 ## 21 December 2026 · Deep Ethical Hmmm™
 
 John commissioned a new [public page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-HMMM/) with the live controversy-handling dialogue and all pictures. This first recovered edition presents 17 topic sections, six complete GPT replies, available initiating and follow-up messages, one earlier recovered excerpt, and five original pictures with their original bytes and print-compatible display copies. Five image specimens and earlier unrecovered reply text remain explicitly marked pending the complete source export and images. The 1888 Method™ property mapping and candidate comparison are separately labeled editorial contributions; the dialogue is context-rich, not a controlled cold-start benchmark. The two attached supporting texts are preserved as complete independent source editions. Register navigation, source and initial PDF together; update the exact missing source material when it arrives.

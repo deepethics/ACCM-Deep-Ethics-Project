@@ -15,9 +15,9 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**232 public-page PDF editions · 4,477 pages · exported through December 21, 2026**
+**232 public-page PDF editions · 4,499 pages · exported through December 21, 2026**
 
-The 32-page first recovered edition of **[Deep Ethical Hmmm™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-HMMM/)** includes the attributed dialogue, five original picture specimens, the mapped fourteen intelligence properties and a proposed comparison. Earlier reply and picture recovery gaps are explicitly marked on the page; the complete source is awaited. The PDF preserves selectable text and active links. Existing individual PDF dates remain unchanged.
+The 54-page restored edition of **[Deep Ethical Hmmm™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-HMMM/)** contains all 26 message pairs in the supplied export, including the final publication request and acknowledgement; five original picture specimens, 17 restored table headings, the fourteen intelligence properties and a proposed comparison. The source ODT and 48-page PDF remain independently downloadable, while the five unavailable picture specimens are explicitly marked. The new page PDF preserves selectable text, a navigable contents section and active links. Existing unrelated PDF dates remain unchanged.
 
 The 17-page first edition of **[Simple Default A.I. Cold Prompt™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/)** records John Kuhles’s single-question cold-start experiment across 22 tested turns, plus the later correction to the auditor’s own inference. All source archives, line-linked readers and three interactive teaching companions accompany the [live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/#uploaded-context-text-files).
 
@@ -271,7 +271,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 ## Archive record
 
 - **PDF files:** 232
-- **Total pages:** 4,477
+- **Total pages:** 4,499
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
 - **Build result:** 232 successful PDFs; 0 failures
