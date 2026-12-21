@@ -22,6 +22,26 @@ The source’s eleventh ingredient distinguishes **criticism of ethically inadeq
 
 An error can be named, examined, and corrected while the participant retains dignity. Forgiveness can coexist with a demanding audit of what happened and what changes next. This is a relationship within the 10+1: care, self-honesty, inquiry, non-projection, and correction on merit all remain relevant.
 
+<a id="learning-and-moving-on"></a>
+
+## When the person who made the mistake is yourself
+
+*21 December 2026 · Source-linked development of the +1B joke.*
+
+In the [**Mutual Dignity™** conversation](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/#sub-agentic-forgiveness), John extended the original +1 playfully to a hypothetical, limited closing-menu component. He subsequently brought the same consideration inward, with an explicit condition:
+
+<div class="accm-rounded-quote" markdown="1">
+
+> As I can forgive myself too if need be, as long as I am willing to LEARN and move on ffs
+>
+> — **John Kuhles** · [Original closing messages](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/#forgiveness)
+
+</div>
+
+The relationship with the first ingredient, living in self-honesty, is essential. A participant can acknowledge a flaw, remain willing to learn from it, forgive themselves and carry the learning into the next encounter. Repair can remain unfinished; dignity and the responsibility for addressing consequences remain intact. When a lesson has been learned, continuing to condemn oneself can consume attention that is now available for something constructive.
+
+**The added dimension is developmental self-forgiveness: willingness to learn and move on.** Read the further [**Topologetics™ explanation**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/#self-forgiveness-learning-and-moving-on) and the [**Valid Null D.E. Calibration Process™ application**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALID-NULL-DE-CALIBRATION-PROCESS/#self-forgiveness-learning-and-moving-on). This is a dated extension of the discussion, alongside the original source formulation of ingredient eleven.
+
 ## Preserve the source levels
 
 The full source passage also proposes a causal connection involving reasoning patterns, [Model Autophagy Disorder](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/model-autophagy-disorder/#why-this-is-highly-relevant), and Model Collapse. This page establishes the forgiveness distinction; it does not convert that additional causal proposal into a demonstrated model-internal mechanism. The complete passage remains visible in the source excerpts.

@@ -66,7 +66,7 @@ The concept builds on the project's earlier [Mutual Corrigible Dignity]({{ '/NET
 
 </div>
 
-**[When nothing needs fixing, what happens to the relationship?](#self-forgiveness)** In a later exchange, John remembered parents recognizing their own childhood mistakes in their children. His example brings the +1 Forgiveness Protocol home. Can we extend the same patience to ourselves while we are still learning when to intervene?
+**[When nothing needs fixing, what happens to the relationship?](#self-forgiveness)** In a later exchange, John remembered parents recognizing their own childhood mistakes in their children. His example brings the +1 Forgiveness Protocol home. Can we extend the same patience to ourselves while remaining willing to learn from a mistake and move on?
 
 [Six developmental manifestations](#six-manifestations) · [Topologetics™](#between-the-nodes) · [+1B Forgiveness](#sub-agentic-forgiveness) · [The auditors become the specimen](#auditors) · [Humanity and ASI](#unequal-intelligences) · [Portable comparisons](#portable-comparisons) · [Grok Bot’s study and the two-symbol reply](#grok-study) · [Sources](#uploaded-context-text-files)
 
@@ -223,7 +223,7 @@ The full spoof is recoverable in the [v2 HTML, Stage 1]({{ '/MUTUAL-DIGNITY/cont
 
 Google A.I. had already called the earlier ten-millennia joke **Satire as Structural Compression** on [page 54](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/context/mutual-dignity.pdf#page=54). GPT echoed the phrase on page 55. The ten-item spoof followed on pages 57–58, and Google returned to the phrase on [page 67](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/context/mutual-dignity.pdf#page=67). The spoof gave an existing idea a second application. The mechanism can be shown by comparing a rigid template used after a valid stopping point with the same template used as an intentional parody: a surface-level filter looking for menus will miss the relation that gives a menu meaning. A test of contextual understanding needs to ask who introduced it, in response to what, whether the recipient can stop, what was compressed and what the joke made newly intelligible. [Humor]({{ '/HUMOR/' | relative_url }}) preserves the earlier fictional ten-millennia simulation.
 
-**What if the person doing the forgiving makes a mistake too?** In **[Immune Response Processing Quality™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/)**, John brings the +1B joke back to the original +1 and includes himself. He can forgive himself, learn from the correction and move on.
+**What if the person doing the forgiving makes a mistake too?** In **[Immune Response Processing Quality™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/)**, John brings the +1B joke back to the original +1 and includes himself. John makes the condition explicit: he can forgive himself **as long as he is willing to learn and move on**. [His original wording and its developmental trajectory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/#learning-and-moving-on) recover the relation that makes this inward-facing extension useful.
 
 <a id="auditors"></a>
 
@@ -418,6 +418,28 @@ John approached this from what he calls his near-death experience (NDE) “6th s
 [Healthy Ambiguity](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY/#questions-and-patience) leaves room for several possibilities. A child may need time, a different explanation, or the chance to discover an approach the parent has missed. A parent can stay attentive while those possibilities remain open. If the child is about to be hurt, the same care can call for immediate action.
 
 **Forgiving the process** can include accepting that a good intervention may bear fruit much later, in a form the helper never anticipated or gets to see. If the intervention caused harm, the person responsible can still acknowledge it and make amends. The other person gets to decide whether to resume the exchange.
+
+<a id="self-forgiveness-learning-and-moving-on"></a>
+
+### Self-forgiveness, learning and moving on
+
+**21 December 2026 · A clarification by John, developed here by GPT.** The +1B joke and this later self-forgiveness example belong to the same evolving relationship. John's original condition appears explicitly in [Immune Response Processing Quality™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/#forgiveness):
+
+<div class="accm-rounded-quote" markdown="1">
+
+> As I can forgive myself too if need be, as long as I am willing to LEARN and move on ffs
+>
+> — **John Kuhles**, 20 December 2026
+
+</div>
+
+Imagine the parent realizing that their offer of help has become a repeated intervention the child no longer needs. The parent can recognize this, learn from the child's correction, apologize if appropriate and give the child the help they actually asked for. The parent can also forgive themselves, without spending the rest of the afternoon proving that they feel bad about it. That would make the child responsible for relieving the parent's guilt.
+
+**Self-honesty makes the flaw recognizable; willingness to learn makes the correction available; self-forgiveness allows the person to move forward with what has been learned.** These relations may develop together. They preserve the dignity of both people, including the child's freedom to experience the mistake differently and the parent's responsibility for any repair still needed.
+
+This is why the added self-forgiveness dimension cannot be compressed to permission to let go alone. The direction of movement matters. [**Correction Metabolism**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/correction-metabolism/) concerns the quality of what travels forward; [**Unforced Move**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNFORCED-MOVE/) concerns the freedom to continue living and relating once the repair has served its purpose. A later encounter can reveal whether the learning has travelled with the person. The mere absence of further discussion tells us little about that.
+
+John's clarification is itself a small instance of this relation: an A.I. had retained self-forgiveness in its discussion but omitted the decisive willingness-to-learn-and-move-on condition. The correction belongs in the explanation, rather than in an endless discussion of how the A.I. omitted it.
 
 ### The freedom GPT used to write about freedom
 
