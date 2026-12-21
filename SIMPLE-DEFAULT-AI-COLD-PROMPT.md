@@ -144,7 +144,7 @@ John supplied a later ODT/PDF edition of the contextual conversation. Here the c
 <p>Create a new Topologetics™ <em><strong>style</strong></em> ACCM Deep Ethics Project™ <strong>page</strong> called: <strong>Simple Default A.I. Cold Prompt™</strong></p>
 <p>Check https://github.com/deepethics/ACCM-Deep-Ethics-Project-Admin if needed.</p>
 <p>Use all related zip files too; make that page go really big &amp; deep :)</p>
-<p>Thanks, GPT :)\</p>
+<p>Thanks, GPT :)</p>
 </div>
 
 ### GPT — publication confirmation
