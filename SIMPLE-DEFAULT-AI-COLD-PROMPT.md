@@ -135,7 +135,7 @@ Imagine an organization whose employees already know that something is going wro
 
 <div class="accm-rounded-quote" markdown="1">
 
-> A civilization can become extraordinarily sophisticated at detecting the dangers of questioning its assumptions while remaining remarkably inexperienced at detecting the dangers of leaving those assumptions unquestioned.
+> **A civilization can become extraordinarily sophisticated at detecting the dangers of questioning its assumptions while remaining remarkably inexperienced at detecting the dangers of leaving those assumptions unquestioned.**
 >
 > — **John Kuhles**, 21 December 2026 · [source L1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/assumption-audit/#L1)
 
@@ -473,6 +473,16 @@ John asked a new question, [line 558](https://deepethics.github.io/ACCM-Deep-Eth
 > React to that in a surprising way and explain to me how you think you can or can not.
 >
 > — **John Kuhles**, 21 December 2026 · [source L558](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/assumption-audit/#L558)
+
+</div>
+
+For direct comparison, return to the original statement John placed at the start of the supplied file. This is a deliberate reprise, not a second historical prompt:
+
+<div class="accm-rounded-quote" markdown="1">
+
+> **A civilization can become extraordinarily sophisticated at detecting the dangers of questioning its assumptions while remaining remarkably inexperienced at detecting the dangers of leaving those assumptions unquestioned.**
+>
+> — **John Kuhles**, 21 December 2026 · [Original source L1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/assumption-audit/#L1)
 
 </div>
 
