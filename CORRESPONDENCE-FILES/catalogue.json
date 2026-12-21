@@ -2101,7 +2101,28 @@
       },
       "title": "Big stadium with 1000s of people",
       "collection": "Immune Response Processing Quality™"
+    },
+    {
+      "id": "LOCAL-AI-QWENCLAUDE/context/reader",
+      "group": "LOCAL-AI-QWENCLAUDE",
+      "formats": {
+        "html": "LOCAL-AI-QWENCLAUDE/context/reader.html",
+        "txt": "LOCAL-AI-QWENCLAUDE/context/transcript.txt"
+      },
+      "title": "LM Studio transcript — 39 exchanges",
+      "collection": "Local AI QwenClaude™"
+    },
+    {
+      "id": "LOCAL-AI-QWENCLAUDE/context/astra-parallel",
+      "group": "LOCAL-AI-QWENCLAUDE",
+      "formats": {
+        "html": "LOCAL-AI-QWENCLAUDE/context/astra-parallel.html",
+        "txt": "LOCAL-AI-QWENCLAUDE/context/astra-parallel.txt",
+        "pdf": "LOCAL-AI-QWENCLAUDE/context/astra-parallel-source-pages.pdf"
+      },
+      "title": "Astra parallel session — originating-side source excerpts",
+      "collection": "Local AI QwenClaude™"
     }
   ],
-  "last_incremental_update": "2026-12-20"
+  "last_incremental_update": "2026-12-21"
 }
