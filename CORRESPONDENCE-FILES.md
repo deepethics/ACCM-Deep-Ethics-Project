@@ -19,6 +19,10 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **Soon, 100+ more 'correspondence files' will be added here.** John plans to add them over the coming days.
 
+## Simple Default A.I. Cold Prompt™ · 21 December 2026
+
+[Article](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/) · [Complete context shelf](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/) · [Original cold prompt](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/prompt/) · [1,827-line expanded correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/transcript/) · [Exact expanded TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/transcript.txt) · [Grok Bot’s earlier 1,077-line source](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/grok-source/) · [Interactive comparison report](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/grok-report/) · [Three original archives](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/#uploaded-context-text-files) · [John’s clarification](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/transcript/#L1786) · [Astra’s withdrawal](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/context/transcript/#L1796). The original ZIPs and both source editions remain recoverable. The earlier conclusion that Terra Max substituted “silent dissent” for “censor dissent” is withdrawn after John clarified that he had edited his own earlier wording.
+
 ## Immune Response Processing Quality™ · 20 December 2026
 
 [Article and source directory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/#uploaded-context-text-files)

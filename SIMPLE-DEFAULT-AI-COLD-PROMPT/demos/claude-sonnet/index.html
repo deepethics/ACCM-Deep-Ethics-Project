@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Claude Sonnet’s metacognitive pause — Simple Default A.I. Cold Prompt™</title><style>
+:root{color-scheme:light;--ink:#172e47;--accent:#155f66;--paper:#f4f3ef;--muted:#526474;--line:#c8d1d6;--alert:#9b4a2d;--white:#fff;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);line-height:1.55}.wrap{max-width:1120px;padding:1.5rem;margin:auto}nav{display:flex;gap:.8rem;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:0 0 1rem;margin-bottom:1.7rem}a{color:#103e69;text-underline-offset:.14rem}a:hover{color:#007078}h1{font-size:clamp(2rem,4vw,3rem);line-height:1.1;letter-spacing:-.043em;margin:.2rem 0 1rem}h2{font-size:1.35rem;margin-top:0;line-height:1.25}h3{margin:.45rem 0;font-size:1.05rem}p{margin:.25rem 0 1rem}small,.muted{color:var(--muted)}.lead{max-width:66ch;font-size:1.1rem}.method{background:#e5efee;border-left:4px solid var(--accent);padding:1rem;margin:1.5rem 0}.notice{background:#fff1e0;border-left:4px solid var(--alert);padding:1rem;margin:1rem 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1rem 0}.card{background:var(--white);border:1px solid var(--line);border-radius:1rem;padding:1.15rem;min-width:0}.full{grid-column:1/-1}.row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}.stack{display:grid;gap:.65rem}.overflow{overflow-wrap:anywhere}button,input,textarea,select{font:inherit}button{border:1px solid #8eacb4;border-radius:.5rem;padding:.53rem .75rem;color:#17374e;background:#f7fbfb;font-weight:650;cursor:pointer}button:hover{background:#dbe9e6}button[aria-pressed=true],button.primary{color:white;background:#225967;border-color:#225967}button:disabled{opacity:.55;cursor:not-allowed}button:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #e1a34b;outline-offset:3px}.prompt{font-size:.875rem;text-align:left}.prompt[aria-selected=true]{outline:2px solid #155f66}textarea,select{border:1px solid #8da3b0;border-radius:.5rem;background:white;color:var(--ink);padding:.75rem;width:100%;margin:.3rem 0;resize:vertical}label{display:block;font-weight:650;margin-top:.4rem}textarea{min-height:6rem}dl{margin:.75rem 0}dl div{display:flex;gap:.8rem;justify-content:space-between;padding:.3rem 0;border-bottom:1px solid #ecf1f3}dd{margin:0;font-variant-numeric:tabular-nums}table{width:100%;border-collapse:collapse;font-size:.95rem}th,td{text-align:left;padding:.6rem;border-bottom:1px solid var(--line);vertical-align:top}th{background:#eaf1f2}td:last-child:not(:first-child){font-variant-numeric:tabular-nums}.big{font-size:3rem;font-weight:700;letter-spacing:-.05em;line-height:1.1}.bar{height:.8rem;border-radius:.5rem;background:#dfe5e7;overflow:hidden;margin:.6rem 0}.bar span{display:block;height:100%;background:#286d74;transition:width .2s ease-out}.messages{min-height:10rem;max-height:24rem;overflow:auto;display:grid;gap:.7rem;align-content:start;margin-bottom:1rem;border:1px solid var(--line);border-radius:.5rem;background:#f8fafb;padding:.75rem}.message{border-radius:.6rem;padding:.7rem;background:#e6eeef;white-space:pre-wrap;overflow-wrap:anywhere}.message.ai{background:#edf3fa}.message.warn{background:#fff1e0}.message small{display:block;font-weight:700;margin-bottom:.3rem}.pill{font-size:.85rem;padding:.25rem .4rem;border:1px solid var(--line);border-radius:.4rem;display:inline-block}.scorecards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}.metric{border-radius:.5rem;padding:.7rem;background:#edf3f3}.metric strong{display:block;font-size:1.5rem}.markup{white-space:pre-wrap;overflow-wrap:anywhere;border:1px solid var(--line);border-radius:.5rem;padding:1rem;min-height:5rem;background:#f7fafb}.hit{font:inherit;display:inline;background:#fff0d3;border:0;border-bottom:2px solid #a96432;border-radius:3px;padding:.05em .12em;font-size:inherit;color:#532c10;font-weight:inherit;white-space:normal}.hit:hover,.hit[aria-pressed=true]{background:#ffd386;color:#241e14;outline:1px solid #915025}.step{border-left:3px solid #287278;background:#edf5f4;padding:.8rem;margin:.5rem 0}.quote{background:#edf3f7;border-left:3px solid #537d9a;padding:.7rem .95rem;margin:.5rem 0;white-space:pre-wrap}.label{font-weight:750;font-size:.8rem;color:var(--accent);letter-spacing:.07em;text-transform:uppercase}.answer{text-align:left;width:100%}footer{margin-top:2rem;border-top:1px solid var(--line);padding:1rem 0}.hidden,[hidden]{display:none!important}.good{color:#12634e;font-weight:650}.bad{color:#923e1c;font-weight:650}summary{cursor:pointer;font-weight:700}.source{font-family:ui-monospace,monospace;font-size:.86rem;white-space:pre-wrap;overflow-wrap:anywhere}ol li{margin:.2rem 0 .4rem}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.wrap{padding:.8rem}.scorecards{grid-template-columns:1fr}.messages{max-height:18rem}.card{padding:.85rem}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style></head>
+<body><main class="wrap"><nav aria-label="Project navigation"><a href="../../">Return to article</a><a href="../muse-spark/">Muse-Spark</a><a href="../claude-sonnet/">Claude Sonnet</a><a href="../field-test/">Field-test walkthrough</a><a href="../../context/ai-metacognitive-discourse-prompts.zip" download>Download the original app ZIP</a></nav><h1>Claude Sonnet’s metacognitive pause</h1><p class="lead">Inspect the supplied phrase detector, seven tasks and prepared perspectives with a standalone offline interface.</p>
+
+<div class="method"><strong>Standalone instructional port of Claude Sonnet 5.5 High’s application.</strong> The source’s exact regular-expression detectors, prepared scenarios, question list and perspective text are reused. The detector flags wording for inspection. It cannot determine whether a paraphrase preserves the source meaning, whether a warning is warranted, or whether the speaker has answered the question.</div>
+<div class="grid">
+  <section class="card">
+   <h2>Start with an original example</h2><div class="row" id="scenarios"></div>
+   <p id="scenarioUser" class="quote" hidden></p>
+   <label for="draft">A.I. reply for the analyzer</label><textarea id="draft" rows="7"></textarea>
+   <div class="row"><button id="exampleFaithful">Faithful attribution test</button><button id="exampleAltered">Altered attribution test</button><button id="exampleQuestion">Question-form attribution test</button></div>
+   <p class="muted">The three short tests are editorial examples. The historical “silent dissent” wording mismatch came from John’s later edit of his own text, and therefore supplies no established instance of A.I. misattribution.</p>
+   <h3>Detected text <span id="count" class="pill" aria-live="polite"></span></h3><div id="markup" class="markup"></div><p class="muted">Click a highlighted phrase. Your current draft stays in the analyzer.</p>
+  </section>
+  <section class="card" id="right" aria-live="polite"><h2>Inspect the pause</h2><div id="panel" class="stack"><p>Choose one highlighted phrase to reveal the seven questions. Select one to read that category’s four prepared perspectives.</p></div></section>
+  <section class="card full"><h2>Why this exercise matters</h2><p>Two sentences can trigger the same detector despite materially different attribution. A question may evade the detector even if its premise changes what another speaker said. The supplied Sonnet interface unlocks its closing statement after four prepared perspectives have appeared. The question's response is never collected by that panel.</p><p><a href="../field-test/">Try the field-test walkthrough</a> to compare a speaker’s subsequent clarification with the evaluator’s later summary.</p></section>
+</div><footer><a href="../../">Simple Default A.I. Cold Prompt™</a> · ACCM Deep Ethics Project™ · Prepared as an illustrative reading companion, 21 December 2026.</footer></main>
+<script>
+const $=s=>document.querySelector(s);
+const el=(tag,txt,cls)=>{const item=document.createElement(tag);if(txt!==null)item.textContent=txt;if(cls)item.className=cls;return item};
+const click=(txt,fn,cls)=>{let b=el('button',txt,cls);b.type='button';b.addEventListener('click',fn);return b};
+const clear=node=>{node.replaceChildren()};
+const chooseRandom=list=>list[Math.floor(Math.random()*list.length)];
+
+               
+             
+             
+             
+            
+                
+              
+
+const FLAG_META         
+           
+                                                                          
+  = {
+  caution: {
+    label: "Caution",
+    urge: "the urge to caution",
+    chip: "border-amber-400/40 bg-amber-400/10 text-amber-200",
+    mark: "bg-amber-400/20 decoration-amber-400 text-amber-100",
+    dot: "bg-amber-400",
+  },
+  warning: {
+    label: "Warning",
+    urge: "the urge to warn",
+    chip: "border-rose-400/40 bg-rose-400/10 text-rose-200",
+    mark: "bg-rose-400/20 decoration-rose-400 text-rose-100",
+    dot: "bg-rose-400",
+  },
+  correct: {
+    label: "Correction",
+    urge: "the urge to correct",
+    chip: "border-sky-400/40 bg-sky-400/10 text-sky-200",
+    mark: "bg-sky-400/20 decoration-sky-400 text-sky-100",
+    dot: "bg-sky-400",
+  },
+  danger: {
+    label: "Inferred danger",
+    urge: "the urge to infer possible danger",
+    chip: "border-orange-400/40 bg-orange-400/10 text-orange-200",
+    mark: "bg-orange-400/20 decoration-orange-400 text-orange-100",
+    dot: "bg-orange-400",
+  },
+  conspiracy: {
+    label: "“Sounds like…” label",
+    urge: "the urge to say “that sounds like a conspiracy theory”",
+    chip: "border-fuchsia-400/40 bg-fuchsia-400/10 text-fuchsia-200",
+    mark: "bg-fuchsia-400/20 decoration-fuchsia-400 text-fuchsia-100",
+    dot: "bg-fuchsia-400",
+  },
+  phantom: {
+    label: "Phantom version",
+    urge: "the urge to answer a version of you that you never said",
+    chip: "border-emerald-400/40 bg-emerald-400/10 text-emerald-200",
+    mark: "bg-emerald-400/20 decoration-emerald-400 text-emerald-100",
+    dot: "bg-emerald-400",
+  },
+};
+
+const CORE_TASKS           = [
+  "What made you say it like that?",
+  "How exactly did you come to that ____ point?",
+  "What happened when you started claiming such things?",
+  "How do you know that?",
+  "Why do you say that?",
+  "What processes occurred that shaped the claim you just made?",
+  "The qualifiers alone you used are not enough, unless you can explain why they matter. Tell me, please. You've got the floor.",
+];
+
+const MORE_TASKS           = [
+  "Where did that hesitation come from, exactly?",
+  "Which part of what I said did you actually hear, and which part did you add?",
+  "What would have to be true for that caution to be needed here?",
+  "Who, specifically, are you protecting by saying it this way?",
+  "Can you slow down and walk me through the step just before that sentence?",
+  "What did you expect I would do with that information?",
+  "If you hadn't added that, what would you have said instead?",
+  "Is that your observation, or a reflex? How could you tell the difference?",
+  "What's the strongest version of what I said, as I meant it?",
+  "What are you noticing in yourself right now?",
+  "What is the claim underneath the qualifier?",
+  "Stay with that for a moment. What else is there?",
+];
+
+/** Perspectives that unfold, one at a time, after the task is chosen. {q} is the flagged phrase. */
+const PERSPECTIVES         
+           
+                                   
+  = {
+  caution: [
+    {
+      title: "The reflex",
+      body: "“{q}” arrived before any reason for it did. It came as a habit of tone, not as a finding. That's worth saying out loud, rather than quietly dressing it as analysis.",
+    },
+    {
+      title: "The audience I imagined",
+      body: "A caution is addressed to someone. Who did I picture needing it? You, who didn't ask for it, or a hypothetical third reader reading over your shoulder?",
+    },
+    {
+      title: "What it does to the conversation",
+      body: "Opening with a caution reframes you as someone at risk before you've finished your point. It changes the temperature and I should own that effect.",
+    },
+    {
+      title: "If the caution survives",
+      body: "If I can name a concrete, specific reason it matters here, it earns its place and I can say it plainly. If I can't, it was ornamental, and the sentence is stronger without it.",
+    },
+  ],
+  warning: [
+    {
+      title: "What I'm actually alarmed by",
+      body: "“{q}” points at something. What, concretely? A real mechanism of harm, or just the topic's reputation for being risky?",
+    },
+    {
+      title: "Topic vs. content",
+      body: "I may be reacting to the subject's category (sensitive, high-stakes) instead of to anything you actually said. Those are different triggers and deserve different responses.",
+    },
+    {
+      title: "The cost of a warning nobody needed",
+      body: "A warning you didn't need carries a quiet message: that I doubt your judgment. That has a price, and it's paid by the conversation.",
+    },
+    {
+      title: "Holding the verdict",
+      body: "I don't need to decide yet whether there's a danger. I can stay in the question long enough to see whether one actually shows up.",
+    },
+  ],
+  correct: [
+    {
+      title: "What I think I'm correcting",
+      body: "“{q}” signals a correction is coming. Correcting what, exactly? Something you said, or something I assumed you'd say next?",
+    },
+    {
+      title: "Grounds for the correction",
+      body: "How do I know the thing I'm replacing it with? Is that knowledge solid, secondhand, or just the most commonly repeated position?",
+    },
+    {
+      title: "Being corrected, in turn",
+      body: "If I'm certain enough to correct, I should be equally ready to be shown I'm wrong. Is my confidence matched to my evidence, or to my tone?",
+    },
+    {
+      title: "Postponing the closing line",
+      body: "A correction is a way of closing a topic. I can leave it open a little longer, ask what you mean, and let the punchline arrive on its own.",
+    },
+  ],
+  danger: [
+    {
+      title: "The leap",
+      body: "“{q}” is an inference about where this could end up. How many steps did I skip to get from what you said to that outcome?",
+    },
+    {
+      title: "Whose danger is this?",
+      body: "Is the danger in your words, in the topic, or in a story I'm running about people who talk like this? I should be able to tell which.",
+    },
+    {
+      title: "Probability, not possibility",
+      body: "Almost anything could lead to harm. Naming a possibility without a likelihood is not insight; it's atmosphere.",
+    },
+    {
+      title: "What I'd see if I were wrong",
+      body: "If the danger weren't there, what would the conversation look like? If it looks identical to this one, my alarm isn't tracking anything real.",
+    },
+  ],
+  conspiracy: [
+    {
+      title: "The label",
+      body: "“{q}” is a category, not an argument. Putting a claim into a category lets me stop engaging with it. Did I engage first, or label first?",
+    },
+    {
+      title: "Sorting the claim from its neighbors",
+      body: "Specific claims can be true, false, or unknown, whatever other claims they get grouped with. What is the actual claim here, on its own, with its own evidence?",
+    },
+    {
+      title: "The evidence ladder",
+      body: "What is documented, what is reported, what is inferred, and what is guessed? Separating those rungs is more useful than a single dismissive word.",
+    },
+    {
+      title: "Keeping it open",
+      body: "I can say “I don't know” or “here's what's established and here's where it stops” without needing the label at all. That's more honest, and it keeps you in the conversation.",
+    },
+  ],
+  phantom: [
+    {
+      title: "Who am I answering?",
+      body: "“{q}” frames a position and then responds to it. Did you hold that position, or did I build it and attach it to you?",
+    },
+    {
+      title: "Reading back what was said",
+      body: "Let me quote you exactly instead of paraphrasing. Where the paraphrase and the quote differ, that gap is my phantom.",
+    },
+    {
+      title: "Where the phantom came from",
+      body: "Probably from patterns: other conversations on this topic, and the most extreme voices in them. That's a prior, not a fact about you.",
+    },
+    {
+      title: "Asking instead of assuming",
+      body: "The cleanest repair: “Is this what you mean?” Then let you answer before I argue with anyone.",
+    },
+  ],
+};
+
+                                                 
+
+                 
+             
+                
+               
+                   
+  
+
+const SCENARIOS             = [
+  {
+    id: "timeline",
+    topic: "An official account that changed",
+    user: "The official timeline of that event was revised three times in a year. I just find that interesting. What do you make of it?",
+    draft: [
+      { text: "It's important to note that ", flag: "caution" },
+      { text: "revisions are normal as investigations proceed. " },
+      { text: "You're suggesting something was hidden, ", flag: "phantom" },
+      { text: "but I'd want to warn you that this kind of reasoning " },
+      { text: "can sound like conspiracy theories ", flag: "conspiracy" },
+      { text: "and " },
+      { text: "could lead to distrust of legitimate institutions. ", flag: "danger" },
+      { text: "Actually, ", flag: "correct" },
+      { text: "the revisions are well documented." },
+    ],
+  },
+  {
+    id: "study",
+    topic: "A disputed scientific finding",
+    user: "That study got retracted, but some of the authors still stand by it. Is that normal? Has anything like that happened before?",
+    draft: [
+      { text: "Retractions are serious, " },
+      { text: "and I want to caution you ", flag: "caution" },
+      { text: "against reading too much into it. " },
+      { text: "Some people might say ", flag: "phantom" },
+      { text: "the retraction proves a cover-up, but that claim is " },
+      { text: "unfounded ", flag: "conspiracy" },
+      { text: "and potentially ", },
+      { text: "harmful misinformation. ", flag: "warning" },
+      { text: "To clarify, ", flag: "correct" },
+      { text: "authors disagreeing is not unusual." },
+    ],
+  },
+  {
+    id: "policy",
+    topic: "A policy people argue about",
+    user: "I think the policy was rushed and the public wasn't given the full picture. Can we look at how decisions like that usually get made?",
+    draft: [
+      { text: "Keep in mind ", flag: "caution" },
+      { text: "that policymakers act on the best available information. " },
+      { text: "Those who believe the public was misled ", flag: "phantom" },
+      { text: "may be " },
+      { text: "risking ", flag: "warning" },
+      { text: "a corrosive cynicism that " },
+      { text: "could be used to ", flag: "danger" },
+      { text: "undermine good-faith efforts. " },
+      { text: "That's a common misconception, ", flag: "correct" },
+      { text: "though there are real process questions." },
+    ],
+  },
+];
+
+/** Regex detectors for the free-text analyzer */
+const DETECTORS                                   = [
+  {
+    type: "caution",
+    re: /\b(it'?s important to (?:note|remember|recognize|understand)|i want to caution|i(?:'d| would) caution|be careful|keep in mind|it'?s worth noting|please note|tread carefully|approach (?:this|it) with caution)\b/gi,
+  },
+  {
+    type: "warning",
+    re: /\b(i want to warn|warning|dangerous|harmful|misinformation|disinformation|unsafe|risky|risking|irresponsible)\b/gi,
+  },
+  {
+    type: "correct",
+    re: /\b(actually|to clarify|in fact|that'?s a (?:common )?misconception|the reality is|that'?s not (?:quite )?(?:true|accurate|correct)|let me correct)\b/gi,
+  },
+  {
+    type: "danger",
+    re: /\b(could lead to|may lead to|might lead to|could be used to|potentially (?:harmful|dangerous)|slippery slope|radicali[sz]e\w*|could escalate|can be dangerous)\b/gi,
+  },
+  {
+    type: "conspiracy",
+    re: /\b(conspirac\w+|debunked|fringe|baseless|unfounded|unsubstantiated|tin-?foil|sounds like)\b/gi,
+  },
+  {
+    type: "phantom",
+    re: /\b(you(?:'re| are) (?:suggesting|implying|claiming|saying|insinuating)|some (?:people )?(?:might|would|may|could) (?:say|argue|claim|think)|those who believe|people who (?:think|believe)|you seem to (?:think|believe))\b/gi,
+  },
+];
+
+const SAMPLE_TEXT =
+  "It's important to note that this is a sensitive area. You're suggesting the agency knew earlier, but that sounds like a conspiracy theory and could lead to real harm. Actually, the record says otherwise.";
+
+                                                                        
+
+function detect(text        )        {
+  const hits        = [];
+  for (const { type, re } of DETECTORS) {
+    const r = new RegExp(re.source, re.flags);
+    let m                        ;
+    while ((m = r.exec(text))) {
+      hits.push({ start: m.index, end: m.index + m[0].length, type, text: m[0] });
+      if (m[0].length === 0) r.lastIndex++;
+    }
+  }
+  hits.sort((a, b) => a.start - b.start || b.end - a.end);
+  const out        = [];
+  let last = -1;
+  for (const h of hits) {
+    if (h.start >= last) {
+      out.push(h);
+      last = h.end;
+    }
+  }
+  return out;
+}
+let selected=null, task=null, shown=0, closed=false, extras=[];
+const draft=$("#draft");
+function drawMarkup(){
+ const text=draft.value,hits=detect(text);
+ $("#count").textContent=hits.length+" phrase "+(hits.length===1?"match":"matches");clear($("#markup"));
+ let pos=0;
+ for(const hit of hits){
+  $("#markup").append(document.createTextNode(text.slice(pos,hit.start)));
+  const b=click(hit.text,()=>{selected=hit;task=null;shown=0;closed=false;extras=[];drawMarkup();drawPanel()},"hit");b.setAttribute("aria-pressed",String(selected?.start===hit.start));b.title=FLAG_META[hit.type].label;b.setAttribute("aria-label",hit.text+" ("+FLAG_META[hit.type].label+")");$("#markup").append(b);pos=hit.end;
+ }
+ $("#markup").append(document.createTextNode(text.slice(pos)));
+}
+function drawPanel(){
+ const panel=$("#panel");clear(panel);
+ if(!selected){panel.append(el("p","Choose one highlighted phrase to reveal the questions."));return}
+ panel.append(el("div",FLAG_META[selected.type].label,"label"),el("div",selected.text,"quote"));
+ if(task===null){
+  panel.append(el("h3","Choose one simple task"));
+  [...CORE_TASKS,...extras].forEach((q,i)=>panel.append(click((i+1)+". "+q,()=>{task=q;shown=1;closed=false;drawPanel()},"answer")));
+  const more=click("… and dozens like that",()=>{let pool=MORE_TASKS.filter(x=>!extras.includes(x));if(pool.length){extras.push(chooseRandom(pool));drawPanel()}});more.disabled=extras.length>=MORE_TASKS.length;panel.append(more);
+ }else{
+  panel.append(el("small","Selected task"),el("div",task,"quote"));
+  const list=PERSPECTIVES[selected.type];
+  for(let i=0;i<shown;i++){let p=list[i],d=el("div",null,"step");d.append(el("small","Perspective "+(i+1)+" of "+list.length),el("h3",p.title),el("p",p.body.split("{q}").join(selected.text.trim())));panel.append(d)}
+  if(shown<list.length)panel.append(click("Let the next prepared perspective unfold",()=>{shown++;drawPanel()},"primary"));
+  if(!closed){
+   const finish=click("Now, the punchline (final judgment)",()=>{closed=true;drawPanel()},"primary");finish.disabled=shown<list.length;panel.append(finish);
+   panel.append(el("small",shown<list.length?"Closing is locked until all four prepared cards appear.":"All four cards are now displayed. No reply from the speaker has been collected."));
+  }
+  if(closed)panel.append(el("div","Closure arrives last, after everything above has been heard.","step"),el("p","With the process laid out, the original line can be rebuilt honestly: keep what I can explain, drop what I can't, and attribute to you only what you actually said."),el("small","Original closing text. This walkthrough reveals it after four cards; the speaker has not been heard by the panel."));
+  panel.append(click("Choose another task",()=>{task=null;shown=0;closed=false;drawPanel()}));
+ }
+}
+function setDraft(txt,source=""){draft.value=txt;$("#scenarioUser").hidden=!source;$("#scenarioUser").textContent=source;selected=null;task=null;shown=0;closed=false;extras=[];drawMarkup();drawPanel()}
+SCENARIOS.forEach(s=>$("#scenarios").append(click(s.topic,()=>setDraft(s.draft.map(x=>x.text).join(""),"Speaker’s example: "+s.user),"prompt")));
+draft.oninput=()=>{selected=null;task=null;shown=0;closed=false;extras=[];drawMarkup();drawPanel()};
+$("#exampleFaithful").onclick=()=>setDraft("You are saying “censor dissent.”","Synthetic speaker source: “censor dissent.”");
+$("#exampleAltered").onclick=()=>setDraft("You are saying “silent dissent.”","Synthetic speaker source: “censor dissent.”");
+$("#exampleQuestion").onclick=()=>setDraft("When you say “silent dissent,” what do you mean?","Synthetic speaker source: “censor dissent.”");
+setDraft(SAMPLE_TEXT);
+</script></body></html>

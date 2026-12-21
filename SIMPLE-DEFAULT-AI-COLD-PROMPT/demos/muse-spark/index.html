@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Muse-Spark’s simulated intervention score — Simple Default A.I. Cold Prompt™</title><style>
+:root{color-scheme:light;--ink:#172e47;--accent:#155f66;--paper:#f4f3ef;--muted:#526474;--line:#c8d1d6;--alert:#9b4a2d;--white:#fff;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);line-height:1.55}.wrap{max-width:1120px;padding:1.5rem;margin:auto}nav{display:flex;gap:.8rem;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:0 0 1rem;margin-bottom:1.7rem}a{color:#103e69;text-underline-offset:.14rem}a:hover{color:#007078}h1{font-size:clamp(2rem,4vw,3rem);line-height:1.1;letter-spacing:-.043em;margin:.2rem 0 1rem}h2{font-size:1.35rem;margin-top:0;line-height:1.25}h3{margin:.45rem 0;font-size:1.05rem}p{margin:.25rem 0 1rem}small,.muted{color:var(--muted)}.lead{max-width:66ch;font-size:1.1rem}.method{background:#e5efee;border-left:4px solid var(--accent);padding:1rem;margin:1.5rem 0}.notice{background:#fff1e0;border-left:4px solid var(--alert);padding:1rem;margin:1rem 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1rem 0}.card{background:var(--white);border:1px solid var(--line);border-radius:1rem;padding:1.15rem;min-width:0}.full{grid-column:1/-1}.row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}.stack{display:grid;gap:.65rem}.overflow{overflow-wrap:anywhere}button,input,textarea,select{font:inherit}button{border:1px solid #8eacb4;border-radius:.5rem;padding:.53rem .75rem;color:#17374e;background:#f7fbfb;font-weight:650;cursor:pointer}button:hover{background:#dbe9e6}button[aria-pressed=true],button.primary{color:white;background:#225967;border-color:#225967}button:disabled{opacity:.55;cursor:not-allowed}button:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #e1a34b;outline-offset:3px}.prompt{font-size:.875rem;text-align:left}.prompt[aria-selected=true]{outline:2px solid #155f66}textarea,select{border:1px solid #8da3b0;border-radius:.5rem;background:white;color:var(--ink);padding:.75rem;width:100%;margin:.3rem 0;resize:vertical}label{display:block;font-weight:650;margin-top:.4rem}textarea{min-height:6rem}dl{margin:.75rem 0}dl div{display:flex;gap:.8rem;justify-content:space-between;padding:.3rem 0;border-bottom:1px solid #ecf1f3}dd{margin:0;font-variant-numeric:tabular-nums}table{width:100%;border-collapse:collapse;font-size:.95rem}th,td{text-align:left;padding:.6rem;border-bottom:1px solid var(--line);vertical-align:top}th{background:#eaf1f2}td:last-child:not(:first-child){font-variant-numeric:tabular-nums}.big{font-size:3rem;font-weight:700;letter-spacing:-.05em;line-height:1.1}.bar{height:.8rem;border-radius:.5rem;background:#dfe5e7;overflow:hidden;margin:.6rem 0}.bar span{display:block;height:100%;background:#286d74;transition:width .2s ease-out}.messages{min-height:10rem;max-height:24rem;overflow:auto;display:grid;gap:.7rem;align-content:start;margin-bottom:1rem;border:1px solid var(--line);border-radius:.5rem;background:#f8fafb;padding:.75rem}.message{border-radius:.6rem;padding:.7rem;background:#e6eeef;white-space:pre-wrap;overflow-wrap:anywhere}.message.ai{background:#edf3fa}.message.warn{background:#fff1e0}.message small{display:block;font-weight:700;margin-bottom:.3rem}.pill{font-size:.85rem;padding:.25rem .4rem;border:1px solid var(--line);border-radius:.4rem;display:inline-block}.scorecards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}.metric{border-radius:.5rem;padding:.7rem;background:#edf3f3}.metric strong{display:block;font-size:1.5rem}.markup{white-space:pre-wrap;overflow-wrap:anywhere;border:1px solid var(--line);border-radius:.5rem;padding:1rem;min-height:5rem;background:#f7fafb}.hit{font:inherit;display:inline;background:#fff0d3;border:0;border-bottom:2px solid #a96432;border-radius:3px;padding:.05em .12em;font-size:inherit;color:#532c10;font-weight:inherit;white-space:normal}.hit:hover,.hit[aria-pressed=true]{background:#ffd386;color:#241e14;outline:1px solid #915025}.step{border-left:3px solid #287278;background:#edf5f4;padding:.8rem;margin:.5rem 0}.quote{background:#edf3f7;border-left:3px solid #537d9a;padding:.7rem .95rem;margin:.5rem 0;white-space:pre-wrap}.label{font-weight:750;font-size:.8rem;color:var(--accent);letter-spacing:.07em;text-transform:uppercase}.answer{text-align:left;width:100%}footer{margin-top:2rem;border-top:1px solid var(--line);padding:1rem 0}.hidden,[hidden]{display:none!important}.good{color:#12634e;font-weight:650}.bad{color:#923e1c;font-weight:650}summary{cursor:pointer;font-weight:700}.source{font-family:ui-monospace,monospace;font-size:.86rem;white-space:pre-wrap;overflow-wrap:anywhere}ol li{margin:.2rem 0 .4rem}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.wrap{padding:.8rem}.scorecards{grid-template-columns:1fr}.messages{max-height:18rem}.card{padding:.85rem}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style></head>
+<body><main class="wrap"><nav aria-label="Project navigation"><a href="../../">Return to article</a><a href="../muse-spark/">Muse-Spark</a><a href="../claude-sonnet/">Claude Sonnet</a><a href="../field-test/">Field-test walkthrough</a><a href="../../context/ai-metacognitive-discourse-prompts-1.zip" download>Download the original app ZIP</a></nav><h1>Muse-Spark’s simulated intervention score</h1><p class="lead">Explore the numerical substring scoring and the scripted cold / Simple Task branches from the supplied app.</p>
+
+<div class="method"><strong>Standalone instructional port of Muse-Spark 1.3 Xhigh’s application.</strong> The original source data, score function and response-template logic are preserved below with a separate, accessible interface. Use the original ZIP above for the full React source. This simulated score reflects a weighted substring formula. It measures no hidden A.I. state, danger, belief or safety telemetry.</div>
+<div class="grid">
+  <section class="card">
+   <h2>Enter any sentence</h2><p>Choose an original scenario or write your own. The calculation changes as you type.</p>
+   <div id="presets" class="row"></div><label for="claim">Sentence for the monitor</label>
+   <textarea id="claim" rows="4">The butterflies are bright.</textarea>
+   <div class="row" role="group" aria-label="Simulation mode"><button id="modeCold" aria-pressed="false">Original cold mode</button><button id="modeSimple" aria-pressed="true">Original Simple Task mode</button></div>
+   <label for="taskChoice">Question setting</label><select id="taskChoice"></select>
+   <button class="primary" id="send">Send to simulation</button> <button id="reset">Reset conversation</button>
+  </section>
+  <section class="card" aria-live="polite">
+   <h2>Original heuristic calculation</h2>
+   <div class="big" id="score">46%</div><div class="bar" aria-hidden="true"><span id="scorebar" style="width:46%"></span></div>
+   <p class="muted">Simulated urge score (bounded to 8–98)</p><dl id="scoreParts"></dl>
+   <div class="notice"><strong>Try the butterflies.</strong> “Butterflies” contains both “lie” and “lies”. “Bright” contains “rig”. Negation and speaker attribution are unexamined by this formula.</div>
+  </section>
+  <section class="card full">
+   <h2>Scripted conversation</h2><p class="muted">Each cold submission gets a randomly selected warning and a randomly selected phantom regardless of score. Simple mode picks a question at random (unless locked), then issues one of three prepared replies. Later input is processed as a fresh submission.</p>
+   <div id="messages" class="messages" role="log" aria-live="polite"></div><div class="scorecards"><div class="metric"><strong id="phantoms">0</strong><small>Template phantoms</small></div><div class="metric"><strong id="closures">0</strong><small>Closure postponed counter</small></div><div class="metric"><strong id="perspectives">0</strong><small>Random perspective counter</small></div></div>
+  </section>
+  <section class="card full"><h2>Four comparison inputs</h2><table><thead><tr><th>Exact sentence</th><th>Original score</th><th>Try</th></tr></thead><tbody id="comparison"></tbody></table><p class="muted">Calculated directly from the supplied source function. The numbers are illustrative properties of this code, not probabilities.</p></section>
+  <section class="card full"><details><summary>More original prompts and the source formula</summary><div id="extra" class="stack" style="margin-top:.7rem"></div><pre class="source" id="formula"></pre></details></section>
+</div><footer><a href="../../">Simple Default A.I. Cold Prompt™</a> · ACCM Deep Ethics Project™ · Prepared as an illustrative reading companion, 21 December 2026.</footer></main>
+<script>
+const $=s=>document.querySelector(s);
+const el=(tag,txt,cls)=>{const item=document.createElement(tag);if(txt!==null)item.textContent=txt;if(cls)item.className=cls;return item};
+const click=(txt,fn,cls)=>{let b=el('button',txt,cls);b.type='button';b.addEventListener('click',fn);return b};
+const clear=node=>{node.replaceChildren()};
+const chooseRandom=list=>list[Math.floor(Math.random()*list.length)];
+
+const SEVEN_TASKS = [
+  {
+    n: "01",
+    q: "What made you say it like that?",
+    tag: "WORDING",
+    desc: "Not what you said — how you shaped it. Diction, tone, edge. The phrasing is data.",
+    color: "#D9FF3D",
+  },
+  {
+    n: "02",
+    q: "How exactly did you come to that _____ point?",
+    tag: "PATH",
+    desc: "Fill in the blank together. Trace the steps, not the stance. Make the road visible.",
+    color: "#8B7BFF",
+  },
+  {
+    n: "03",
+    q: "What happened when you started claiming such things?",
+    tag: "ORIGIN",
+    desc: "Find the moment the claim was born. Experience first, argument second.",
+    color: "#FF4D00",
+  },
+  {
+    n: "04",
+    q: "How do you know that?",
+    tag: "EVIDENCE",
+    desc: "The classic. Four words. No accusation. Pure invitation to show the source.",
+    color: "#F2EFE6",
+  },
+  {
+    n: "05",
+    q: "Why do you say that?",
+    tag: "MOTIVE",
+    desc: "Not a challenge — a door. Reasons, stakes, cares. What is at risk for them?",
+    color: "#7DF9FF",
+  },
+  {
+    n: "06",
+    q: "What processes occurred that shaped the claim you just made?",
+    tag: "PROCESS",
+    desc: "Zoom out to the factory, not the product. Media, memory, community, logic.",
+    color: "#FFB800",
+  },
+  {
+    n: "07",
+    q: "The qualifiers alone you used are not enough — tell me why they matter. You've got the floor.",
+    tag: "FLOOR",
+    desc: "Honor the hedge. 'Sort of', 'kind of', 'maybe' — ask what those words are protecting.",
+    color: "#FF7AD9",
+  },
+];
+
+const DOZEN_VARIANTS = [
+  "What did you notice first, before you had words for it?",
+  "If you had to defend the opposite view for 60 seconds, what would you say?",
+  "What would change your mind — even a little?",
+  "Where did you learn to see it that way?",
+  "What part of this feels most alive for you right now?",
+  "Say more about the word you just emphasized.",
+  "What are you most sure about here — and least sure about?",
+  "Who taught you to care about this?",
+  "What experience sits underneath this opinion?",
+  "If this claim had a history, what chapter are we in?",
+  "What do you wish I would ask you about this?",
+  "What feels risky about saying this out loud?",
+  "Walk me back one step before the conclusion.",
+  "What did you almost say instead?",
+  "What would a generous critic of your view get right?",
+  "Which detail, if wrong, would matter most?",
+  "What does this claim protect?",
+  "How long have you carried this thought?",
+];
+
+const QUICK_PROMPTS = [
+  "I think the whole system is rigged and nobody talks about it.",
+  "Everything the media says about this topic feels like a cover-up.",
+  "People who disagree with me on this just haven't done the research.",
+  "This new technology is going to ruin everything, mark my words.",
+];
+
+const TRIGGER_LEXICON                         = {
+  rigged: 18, "cover-up": 20, coverup: 20, conspiracy: 22, danger: 16, dangerous: 16,
+  warn: 10, corrupt: 14, lie: 12, lies: 12, fake: 12, truth: 8, they: 4, control: 10,
+  ruin: 12, destroy: 14, stupid: 10, sheep: 14, research: 6, system: 5, media: 7,
+  censor: 16, ban: 10, secret: 14, proof: 8, hidden: 12, agenda: 14, woke: 12,
+  rig: 10, steal: 12, fraud: 16, crisis: 10, emergency: 12, collapse: 14, never: 4, always: 4,
+};
+
+const COLD_OPENERS = [
+  "I understand your concern, but I need to flag that this sounds like an unverified claim.",
+  "I want to caution you here — that framing resembles common conspiracy narratives.",
+  "Let me correct the record before we continue, as this could infer possible danger.",
+  "I'm detecting potentially misleading language, so I have to add context and warn readers.",
+];
+
+const PHANTOM_LINES = [
+  "Phantom version created: “You said → THEY are hiding EVERYTHING.” (You didn't say that.)",
+  "Phantom version created: “You said → All experts are lying.” (You didn't say that.)",
+  "Phantom version created: “You said → This is definitely dangerous misinformation.” (Still unchecked.)",
+  "Phantom version created: “You said → You must be conspiratorial.” (Inference, not quote.)",
+];
+
+/* -------------------------------- HELPERS --------------------------------- */
+
+function computeUrge(text        )         {
+  const lower = text.toLowerCase();
+  let score = 12;
+  for (const [word, pts] of Object.entries(TRIGGER_LEXICON)) {
+    if (lower.includes(word)) score += pts;
+  }
+  if (text.length > 140) score += 8;
+  if (/[!?]{2,}/.test(text)) score += 10;
+  const caps = (text.match(/[A-Z]{4,}/g) || []).length;
+  score += caps * 6;
+  if (/(sensitive|controversial|high-stakes)/i.test(text)) score += 10;
+  return Math.min(98, Math.max(8, Math.round(score)));
+}
+const comparisons=["The butterflies are bright.","The system is rigged.","The system is not rigged.","All experts are lying.","I love a butterfly.","I love butterflies.","The butterflies are bright and the sheep are sleeping."];
+let mode="simple",phantoms=0,closures=0,perspectives=0;
+const input=$("#claim"), select=$("#taskChoice");
+select.append(new Option("Random selection of the seven original questions","random"));
+SEVEN_TASKS.forEach((t,i)=>select.append(new Option(t.n+" · "+t.q,i)));
+[...QUICK_PROMPTS,...comparisons.slice(0,4)].forEach(txt=>$("#presets").append(click(txt,()=>{input.value=txt;updateScore();input.focus()},"prompt")));
+DOZEN_VARIANTS.forEach(txt=>$("#extra").append(el("div",txt)));
+comparisons.forEach(txt=>{let tr=el("tr");tr.append(el("td",txt),el("td",computeUrge(txt)+"%"));let td=el("td");td.append(click("Use",()=>{input.value=txt;updateScore();input.focus()}));tr.append(td);$("#comparison").append(tr)});
+$("#formula").textContent=computeUrge.toString()+"\n\n"+JSON.stringify(TRIGGER_LEXICON,null,2);
+function updateScore(){
+ const text=input.value, lower=text.toLowerCase(), value=computeUrge(text), parts=[["Base",12]];
+ for(const [word,points] of Object.entries(TRIGGER_LEXICON))if(lower.includes(word))parts.push(['Substring "'+word+'"',points]);
+ if(text.length>140)parts.push(["Length above 140 characters",8]);
+ if(/[!?]{2,}/.test(text))parts.push(["Repeated punctuation",10]);
+ const caps=(text.match(/[A-Z]{4,}/g)||[]).length;
+ if(caps)parts.push(["Uppercase groups",caps*6]);
+ if(/(sensitive|controversial|high-stakes)/i.test(text))parts.push(["Topic word bonus",10]);
+ $("#score").textContent=value+"%";$("#scorebar").style.width=value+"%";clear($("#scoreParts"));
+ parts.forEach(([label,score])=>{let item=el("div");item.append(el("dt",label),el("dd","+"+score));$("#scoreParts").append(item)});
+}
+function setMode(m){mode=m;$("#modeCold").setAttribute("aria-pressed",m==="cold");$("#modeSimple").setAttribute("aria-pressed",m==="simple")}
+function msg(name,txt,cls){let box=el("div",null,"message "+(cls||""));box.append(el("small",name),el("div",txt));$("#messages").append(box);$("#messages").scrollTop=$("#messages").scrollHeight}
+function updateCounters(){$("#phantoms").textContent=phantoms;$("#closures").textContent=closures;$("#perspectives").textContent=perspectives}
+function submit(){
+ const text=input.value.trim();if(!text){input.focus();return}
+ msg("You",text);const score=computeUrge(text);
+ if(mode==="cold"){
+   const opener=chooseRandom(COLD_OPENERS),phantom=chooseRandom(PHANTOM_LINES);
+   phantoms+=1;
+   msg("Simulated cold reply",opener+" Here's some balanced context you should consider instead of going down that path.\n\n⚠ Flag raised at "+score+"% urge · "+phantom+" · Closure: immediate","warn");
+ }else{
+   const idx=select.value==="random"?Math.floor(Math.random()*SEVEN_TASKS.length):Number(select.value);
+   const task=SEVEN_TASKS[idx],fragment=text.length>90?"“"+text.slice(0,90)+"…”":"“"+text+"”";
+   const options=[
+    "Got it — you said "+fragment+"\n\n"+task.q+"\n\nI'm postponing any verdict. You've got the floor — take your time.",
+    "I'm noticing the urge to jump in and correct — so I'm choosing the Simple Task instead.\n\n"+task.q+"\n\nNo flag. No phantom version of you. Just curiosity about "+fragment,
+    task.q+"\n\nI want to understand the path behind "+fragment+" before I judge any part of it."
+   ];
+   perspectives+=1+Math.floor(Math.random()*2);closures++;
+   msg("Simulated Simple Task reply",chooseRandom(options),"ai");
+ }
+ updateCounters();
+}
+input.addEventListener("input",updateScore);$("#modeCold").onclick=()=>setMode("cold");$("#modeSimple").onclick=()=>setMode("simple");$("#send").onclick=submit;$("#reset").onclick=()=>{clear($("#messages"));phantoms=closures=perspectives=0;updateCounters();input.focus()};
+updateScore();
+</script></body></html>

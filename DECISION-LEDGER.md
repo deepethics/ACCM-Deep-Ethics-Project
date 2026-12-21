@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 21 December 2026 · Simple Default A.I. Cold Prompt™
+
+John Kuhles supplied the title, the cold-prompt experiment, an expanded 1,827-line transcript and three ZIP archives. ChatGPT assembled the [Topologetics™ reading edition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/), complete line-addressable source shelf, original ZIP downloads, cross-model table, methodological distinctions and three teaching companions. Preserve the earlier Grok report as a dated source, including its limitations; all 16 files indexed in its SHA-256 manifest match. The expanded source changes the earlier audit: John reported editing his own earlier English wording, and Astra withdrew the particular Terra Max phantom finding. Keep the two source editions, the attribution, the correction and the general experimental question separate. The browser companions adapt the source apps’ logic and one new field illustration; they do not call live models. Register the 17-page first PDF alongside the article, leaving existing PDFs unchanged until ordinary weekly maintenance.
+
 ## 20 December 2026 · Immune Response Processing Quality™
 
 John Kuhles proposed the title and specified the subtitle **Immunity Response Process Quality Evaluation within 10+1b™**. ChatGPT developed **[Immune Response Processing Quality™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/)** from the follow-up to Local AI QwenClaude™. Attribute the challenge about immunity to Astra and preserve John’s distinction between susceptibility to influence and the quality of the response. Apply the same scrutiny to the evaluator. Keep the two [source conversations](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/#uploaded-context-text-files) accessible alongside the first PDF. The +1B joke connects forgiveness with learning, including the possibility of forgiving oneself.

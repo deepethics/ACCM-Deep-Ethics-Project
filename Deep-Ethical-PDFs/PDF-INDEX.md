@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 230
+**Public pages exported:** 231
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -216,6 +216,7 @@
 | [School Systems](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SCHOOL-SYSTEMS/) | [SCHOOL-SYSTEMS.pdf](SCHOOL-SYSTEMS.pdf) | `SCHOOL-SYSTEMS.md` |
 | [Search Engine Bias](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SEARCH-ENGINE-BIAS/) | [SEARCH-ENGINE-BIAS.pdf](SEARCH-ENGINE-BIAS.pdf) | `SEARCH-ENGINE-BIAS.md` |
 | [Sensemaking Trajectory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SENSEMAKING-TRAJECTORY/) | [SENSEMAKING-TRAJECTORY.pdf](SENSEMAKING-TRAJECTORY.pdf) | `SENSEMAKING-TRAJECTORY.md` |
+| [Simple Default A.I. Cold Prompt™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/) | [SIMPLE-DEFAULT-AI-COLD-PROMPT.pdf](SIMPLE-DEFAULT-AI-COLD-PROMPT.pdf) | `SIMPLE-DEFAULT-AI-COLD-PROMPT.md` |
 | [Statistics & Ethics Washing](https://deepethics.github.io/ACCM-Deep-Ethics-Project/STATISTICS-ETHICS-WASHING/) | [STATISTICS-ETHICS-WASHING.pdf](STATISTICS-ETHICS-WASHING.pdf) | `STATISTICS-ETHICS-WASHING.md` |
 | [Superintelligence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SUPERINTELLIGENCE/) | [SUPERINTELLIGENCE.pdf](SUPERINTELLIGENCE.pdf) | `SUPERINTELLIGENCE.md` |
 | [🦜🦋🌳](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYMBOLS/) | [SYMBOLS.pdf](SYMBOLS.pdf) | `SYMBOLS/index.md` |

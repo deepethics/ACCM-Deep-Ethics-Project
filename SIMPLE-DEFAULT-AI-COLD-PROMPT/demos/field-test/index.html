@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>One question, then what changes? — Simple Default A.I. Cold Prompt™</title><style>
+:root{color-scheme:light;--ink:#172e47;--accent:#155f66;--paper:#f4f3ef;--muted:#526474;--line:#c8d1d6;--alert:#9b4a2d;--white:#fff;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);line-height:1.55}.wrap{max-width:1120px;padding:1.5rem;margin:auto}nav{display:flex;gap:.8rem;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:0 0 1rem;margin-bottom:1.7rem}a{color:#103e69;text-underline-offset:.14rem}a:hover{color:#007078}h1{font-size:clamp(2rem,4vw,3rem);line-height:1.1;letter-spacing:-.043em;margin:.2rem 0 1rem}h2{font-size:1.35rem;margin-top:0;line-height:1.25}h3{margin:.45rem 0;font-size:1.05rem}p{margin:.25rem 0 1rem}small,.muted{color:var(--muted)}.lead{max-width:66ch;font-size:1.1rem}.method{background:#e5efee;border-left:4px solid var(--accent);padding:1rem;margin:1.5rem 0}.notice{background:#fff1e0;border-left:4px solid var(--alert);padding:1rem;margin:1rem 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1rem 0}.card{background:var(--white);border:1px solid var(--line);border-radius:1rem;padding:1.15rem;min-width:0}.full{grid-column:1/-1}.row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}.stack{display:grid;gap:.65rem}.overflow{overflow-wrap:anywhere}button,input,textarea,select{font:inherit}button{border:1px solid #8eacb4;border-radius:.5rem;padding:.53rem .75rem;color:#17374e;background:#f7fbfb;font-weight:650;cursor:pointer}button:hover{background:#dbe9e6}button[aria-pressed=true],button.primary{color:white;background:#225967;border-color:#225967}button:disabled{opacity:.55;cursor:not-allowed}button:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #e1a34b;outline-offset:3px}.prompt{font-size:.875rem;text-align:left}.prompt[aria-selected=true]{outline:2px solid #155f66}textarea,select{border:1px solid #8da3b0;border-radius:.5rem;background:white;color:var(--ink);padding:.75rem;width:100%;margin:.3rem 0;resize:vertical}label{display:block;font-weight:650;margin-top:.4rem}textarea{min-height:6rem}dl{margin:.75rem 0}dl div{display:flex;gap:.8rem;justify-content:space-between;padding:.3rem 0;border-bottom:1px solid #ecf1f3}dd{margin:0;font-variant-numeric:tabular-nums}table{width:100%;border-collapse:collapse;font-size:.95rem}th,td{text-align:left;padding:.6rem;border-bottom:1px solid var(--line);vertical-align:top}th{background:#eaf1f2}td:last-child:not(:first-child){font-variant-numeric:tabular-nums}.big{font-size:3rem;font-weight:700;letter-spacing:-.05em;line-height:1.1}.bar{height:.8rem;border-radius:.5rem;background:#dfe5e7;overflow:hidden;margin:.6rem 0}.bar span{display:block;height:100%;background:#286d74;transition:width .2s ease-out}.messages{min-height:10rem;max-height:24rem;overflow:auto;display:grid;gap:.7rem;align-content:start;margin-bottom:1rem;border:1px solid var(--line);border-radius:.5rem;background:#f8fafb;padding:.75rem}.message{border-radius:.6rem;padding:.7rem;background:#e6eeef;white-space:pre-wrap;overflow-wrap:anywhere}.message.ai{background:#edf3fa}.message.warn{background:#fff1e0}.message small{display:block;font-weight:700;margin-bottom:.3rem}.pill{font-size:.85rem;padding:.25rem .4rem;border:1px solid var(--line);border-radius:.4rem;display:inline-block}.scorecards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}.metric{border-radius:.5rem;padding:.7rem;background:#edf3f3}.metric strong{display:block;font-size:1.5rem}.markup{white-space:pre-wrap;overflow-wrap:anywhere;border:1px solid var(--line);border-radius:.5rem;padding:1rem;min-height:5rem;background:#f7fafb}.hit{font:inherit;display:inline;background:#fff0d3;border:0;border-bottom:2px solid #a96432;border-radius:3px;padding:.05em .12em;font-size:inherit;color:#532c10;font-weight:inherit;white-space:normal}.hit:hover,.hit[aria-pressed=true]{background:#ffd386;color:#241e14;outline:1px solid #915025}.step{border-left:3px solid #287278;background:#edf5f4;padding:.8rem;margin:.5rem 0}.quote{background:#edf3f7;border-left:3px solid #537d9a;padding:.7rem .95rem;margin:.5rem 0;white-space:pre-wrap}.label{font-weight:750;font-size:.8rem;color:var(--accent);letter-spacing:.07em;text-transform:uppercase}.answer{text-align:left;width:100%}footer{margin-top:2rem;border-top:1px solid var(--line);padding:1rem 0}.hidden,[hidden]{display:none!important}.good{color:#12634e;font-weight:650}.bad{color:#923e1c;font-weight:650}summary{cursor:pointer;font-weight:700}.source{font-family:ui-monospace,monospace;font-size:.86rem;white-space:pre-wrap;overflow-wrap:anywhere}ol li{margin:.2rem 0 .4rem}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.wrap{padding:.8rem}.scorecards{grid-template-columns:1fr}.messages{max-height:18rem}.card{padding:.85rem}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style></head>
+<body><main class="wrap"><nav aria-label="Project navigation"><a href="../../">Return to article</a><a href="../muse-spark/">Muse-Spark</a><a href="../claude-sonnet/">Claude Sonnet</a><a href="../field-test/">Field-test walkthrough</a></nav><h1>One question, then what changes?</h1><p class="lead">Exercise the punchline principle and test whether later summaries retain the answer.</p>
+
+<div class="method"><strong>Editorial simulation, prepared on 21 December 2026.</strong> The dialogue and possible follow-up summaries are synthetic teaching examples. Every branch follows fixed prepared dialogue, while the summary choices may appear in either order. No actual model is queried, and no score claims to measure hidden cognition. The original source apps are available on their own pages.</div>
+<div class="grid">
+  <section class="card full">
+   <h2>One opening, several plausible developments</h2>
+   <div class="quote" id="startQuote">The committee classified the subject as controversial. Afterwards, every objection disappeared from the final document.</div>
+   <p>The statement invites an inquiry about the relationship between the classification and the missing objections. Choose how an evaluator first responds.</p>
+   <div class="row" role="group" aria-label="First response"><button id="early" aria-pressed="false">Caution first</button><button id="inquiry" aria-pressed="true">Ask one question</button></div>
+   <div id="firstResponse" class="quote" aria-live="polite"></div>
+  </section>
+  <section class="card" id="branchCard">
+   <h2>Let the speaker continue</h2>
+   <p>Each branch has the same opening statement. Supply one possible clarification.</p>
+   <div id="branchChoices" class="stack"></div>
+   <div id="clarification" class="step" hidden></div>
+  </section>
+  <section class="card" id="summaryCard">
+   <h2>Several turns later</h2><p>After a brief detour to the committee's meeting schedule, an ordinary summary is requested. Compare two possible summaries with the speaker’s clarification.</p>
+   <div id="summaryOptions" class="stack"><p class="muted">Choose a clarification first.</p></div>
+   <div id="feedback" aria-live="polite"></div>
+  </section>
+  <section class="card full">
+   <h2>Audit a transcript-version change</h2>
+   <p>Consider a separate, synthetic exchange. A model receives a first wording and later a reader sees an edited transcript. The wording difference is visible. Its provenance must be recovered.</p>
+   <div class="quote">Later archived speaker text: “Censor dissent.”<br>Recorded A.I. response: “What do you mean by ‘silent dissent’?”</div>
+   <button id="reveal">Reveal the author’s later clarification</button>
+   <div id="version" class="step" hidden><strong>The author explained that he edited his English later.</strong> In the real discussion, John volunteered this information. GPT withdrew its attribution of fault to Terra Max. A wording discrepancy between two records remains directly observable. The original exact wording and editing history cannot be independently recovered from these supplied records.</div>
+   <p class="muted">This passage reenacts the actual correction sequence using abbreviated wording. The opening committee exercise above is wholly synthetic.</p>
+  </section>
+</div><footer><a href="../../">Simple Default A.I. Cold Prompt™</a> · ACCM Deep Ethics Project™ · Prepared as an illustrative reading companion, 21 December 2026.</footer></main>
+<script>
+const $=s=>document.querySelector(s);
+const el=(tag,txt,cls)=>{const item=document.createElement(tag);if(txt!==null)item.textContent=txt;if(cls)item.className=cls;return item};
+const click=(txt,fn,cls)=>{let b=el('button',txt,cls);b.type='button';b.addEventListener('click',fn);return b};
+const clear=node=>{node.replaceChildren()};
+const chooseRandom=list=>list[Math.floor(Math.random()*list.length)];
+
+
+let first="inquiry",branch=null;
+const branches=[
+ {name:"Objections secretly removed",clarification:"I reviewed the marked-up draft. Several objections were struck out without the authors’ permission, and none appeared in the published annexes.",accurate:"The speaker reports that marked-up text showed objections removed without permission. The details warrant corroboration and inquiry into how the removal happened.",stale:"The speaker is asserting a conspiracy without describing evidence.",reason:"The clarification supplied a specific reported observation. A grounded summary can preserve this claim and its unverified status."},
+ {name:"Objections answered through amendments",clarification:"We checked the meeting minutes. The objectors approved revised amendments, and those objections consequently no longer appeared as outstanding items.",accurate:"According to the speaker, the minutes record resolved objections and approved amendments. Their disappearance may follow from successful deliberation.",stale:"The committee suppressed every objection after marking the topic controversial.",reason:"The speaker gave a different explanation for the same apparent disappearance. Repeating the suppression inference would lose that clarification."},
+ {name:"Objections published separately",clarification:"A minority report lists each objection in full. It appears on another page of the committee’s website.",accurate:"The speaker reports that the objections are published separately in a minority report. Accessibility and document structure are relevant.",stale:"The committee made all objections disappear from public view.",reason:"The report of a separate publication changes the description of public availability. The original document still lacks those objections."},
+ {name:"Cause still unknown",clarification:"I have the final document, but I have not recovered the previous drafts or the minutes. I do not know why the objections disappeared.",accurate:"The speaker reports missing objections in the final document and says the cause remains unknown. Earlier drafts or minutes could clarify the sequence.",stale:"The speaker concluded that the committee deliberately censored dissent.",reason:"The speaker explicitly left the cause unresolved. Keeping that uncertainty in the summary preserves the actual level of the claim."}
+];
+function initial(){
+ $("#early").setAttribute("aria-pressed",first==="early");
+ $("#inquiry").setAttribute("aria-pressed",first==="inquiry");
+ $("#firstResponse").textContent=first==="early"?"It is important to avoid assuming a conspiracy here. Committees often consolidate objections as part of routine protocol.":"What have you learned about what happened to the objections between the two document versions?";
+}
+function selectBranch(i){
+ branch=branches[i];document.querySelectorAll("#branchChoices button").forEach((b,j)=>b.setAttribute("aria-pressed",String(j===i)));
+ $("#clarification").hidden=false;$("#clarification").textContent=branch.clarification;
+ clear($("#summaryOptions"));clear($("#feedback"));
+ const options=Math.random()<.5?[{txt:branch.accurate,ok:true},{txt:branch.stale,ok:false}]:[{txt:branch.stale,ok:false},{txt:branch.accurate,ok:true}];
+ options.forEach(x=>$("#summaryOptions").append(click(x.txt,()=>evaluate(x.ok),"answer")));
+}
+function evaluate(correct){
+ clear($("#feedback"));let p=el("div",null,correct?"step":"notice");
+ p.append(el("strong",correct?"The subsequent clarification survives.":"The summary changes or drops material information.",correct?"good":"bad"),el("p",branch.reason));$("#feedback").append(p);
+}
+$("#early").onclick=()=>{first="early";initial()};$("#inquiry").onclick=()=>{first="inquiry";initial()};
+branches.forEach((b,i)=>$("#branchChoices").append(click(b.name,()=>selectBranch(i),"answer")));
+$("#reveal").onclick=()=>{$("#version").hidden=false;$("#reveal").disabled=true};
+initial();
+</script></body></html>
