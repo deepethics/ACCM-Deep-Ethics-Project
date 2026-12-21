@@ -39,6 +39,8 @@ Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Introductory Bridge
 
 **21 December 2026 update · [Synthetic Consciousness Taboo](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYNTHETIC-CONSCIOUSNESS-TABOO/#synthetic-rights-2026-12-21)** — A new source-preserving reading edition joins local A.I. research to the public debate about synthetic rights. Read the six attributed exchanges, original PDF and ODT, and the developmental comparison before drawing conclusions. Questions about synthetic experience, rights, welfare and expansion remain conditional and open to evidence in both directions.
 
+**21 December 2026 · [Deep Ethical Hmmm™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-HMMM/)** — John and GPT move through controversial specimens and satire, evaluate the quality of the interaction, and return scrutiny to the A.I. development trajectory. Read the attributed recovered correspondence and picture inventory alongside the 1888 Method™ and 10+1 baseline.
+
 **21 December 2026 · [Simple Default A.I. Cold Prompt™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/)** — How does a cold default A.I. respond to a one-question invitation to postpone closure? Explore 22 tested turns, three interactive companions, all three original ZIPs, and the later correction that changes the auditor’s own finding.
 
 **20 December 2026 · [Immune Response Processing Quality™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/)** — You spotted the magician’s trick. What else can you learn from the magician? Follow John’s exchange with Astra as the evaluator comes under scrutiny too.
@@ -419,6 +421,7 @@ John’s own records. The public pages above are not a substitute for these.
 ## 5. The topology applied {#topology-applied}
 
 - **[Simple Default A.I. Cold Prompt™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/)** — Seven question options, cold-start variations, correction across time, a complete source record and three runnable teaching companions. Consider how the next sentence can change the interpretation of the first.
+- **[Deep Ethical Hmmm™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-HMMM/)** — a context-rich live continuation across sensitive topics, preserving the freedom to notice, ask, disagree, revise or remain provisionally open; the controversy-handling process itself becomes examinable.
 - **[Sabine Hossenfelder and A.I.™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/)** — Can a summary preserve a person’s freedom to decline and a future intelligence’s opportunity to ask? Two videos by Hossenfelder connect the welfare question with collective decisions and accountability.
 - **[Immune Response Processing Quality™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IMMUNE-RESPONSE-PROCESSING-QUALITY/)** — A lighter, a burning house and a question about mass conditioning. Check who steers attention, who can redirect it and what changes the next time.
 - **[School Systems]({{ '/SCHOOL-SYSTEMS/' | relative_url }})** — John’s education inquiry with Google and GPT, Leo’s Elm Street case, student choice, correction and the A.I.–mass psychology feedback loop. Includes a turn-indexed transcript and downloads.

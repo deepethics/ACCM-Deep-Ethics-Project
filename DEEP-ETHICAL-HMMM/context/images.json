@@ -1,0 +1,82 @@
+[
+  {
+    "id": "crisis-exit",
+    "filename": "HZ-dUH_bMAAVLBd.webp",
+    "status": "original image unavailable",
+    "description": "Three panels show people escaping buildings labelled COVID-19, CYBERATTACKS and BANKING CRISIS toward glowing exits labelled VACCINE, DIGITAL ID and CBDC. Each exit visibly leads into a cage. The cartoon presents a critique of how responses to crises can constrain choices."
+  },
+  {
+    "id": "health-meme",
+    "filename": "HZhUkrdWYAAiN2T.webp",
+    "status": "original image unavailable",
+    "description": "A black-and-white Twilight Zone-style image says “Imagine if you will ... thinking it's normal for children to have heart attacks.” It raises a question about normalization, with no causal claim or incidence data in the image itself."
+  },
+  {
+    "id": "fence-painter",
+    "filename": "AI.webp",
+    "status": "original image unavailable",
+    "description": "A person paints two fence boards completely and a third partly, then hands the brush to an A.I.; the A.I. repeats the pattern of two complete boards and one partial board. The intermediate stage has been copied as a repeating pattern."
+  },
+  {
+    "id": "biolabs",
+    "filename": "HWDjHjTXMAAJFor.webp",
+    "status": "original image unavailable",
+    "description": "A montage of nine public figures carries the caption “Arrest every person involved in biological labs in Ukraine.” The image demands arrests and uses the broad term involved; it supplies no evidence establishing individual wrongdoing."
+  },
+  {
+    "id": "arrests",
+    "filename": "HOcnlTKa8AAVYen.webp",
+    "status": "original image unavailable",
+    "description": "A table shows zero arrests in all ten categories: Russian collusion hoax, Jan 6th, Mar-a-Lago raid, Biden autopen, 2020 election, Epstein pedophile arrests, COVID, Benghazi, DOGE findings and Ukraine impeachment hoax. The intended actors, offenses and period are not specified."
+  },
+  {
+    "id": "reciprocal-triggers",
+    "filename": "HKJ4yjsWUAA2I_-.webp",
+    "status": "original present",
+    "sha256": "dda7e4d490b9e8093b496568e70b2150a8207b4b3a94dadc8ea119ae6025ab68",
+    "width": 1079,
+    "height": 1046,
+    "render_file": "reciprocal-triggers.jpg",
+    "description": "A red T-shirt declares two genders and assigns gynecologist and urologist to them, using a psychiatrist as its punchline about others. The derogatory joke is a specimen in the discussion of conflicting triggers and mutual dignity."
+  },
+  {
+    "id": "time-and-vindication",
+    "filename": "271488507_648012813309654_6200805056446124991_n.webp",
+    "status": "original present",
+    "sha256": "ea315ca7eac84e5ab1d5c59f62178791e9649698e51a0a00e1e8b4a9435ae927",
+    "width": 513,
+    "height": 600,
+    "render_file": "time-and-vindication.jpg",
+    "description": "A black-background image repeatedly says “They lied to you” about twenty health, nutrition and environmental topics, concluding “But they’re telling you the truth about COVID.” The meme combines heterogeneous historical and disputed claims."
+  },
+  {
+    "id": "profiteering",
+    "filename": "463810574_10161633239203711_4388272684189857239_n.webp",
+    "status": "original present",
+    "sha256": "407e8dcc95ff475cb9139c12e51f0189ab0d424781fb824684e8d0c23137ad48",
+    "width": 524,
+    "height": 600,
+    "render_file": "profiteering.jpg",
+    "description": "An image attributed on its face to Critical Thinking 101 asserts pharmaceutical funding of CDC, WHO, FDA, fact checking and media. It motivates examination of specific financial dependencies and verification independence."
+  },
+  {
+    "id": "satire-dystopias",
+    "filename": "470572144_10226921028917402_8995523124182925715_n.webp",
+    "status": "original present",
+    "sha256": "4a5acd8746355117f436259d462cecfc15a9fd329ef42b963fabb66b42016052",
+    "width": 960,
+    "height": 924,
+    "render_file": "satire-dystopias.jpg",
+    "description": "A four-circle diagram overlays 1984, Fahrenheit 451, Brave New World and The Handmaid's Tale. Intersections identify Lord of the Flies, A Clockwork Orange, Logan's Run, Soylent Green, The Matrix, Animal Farm, Gattaca and Brazil. The central intersection says You Are Here."
+  },
+  {
+    "id": "civilizational-cycle",
+    "filename": "Cycle-each-80-years.webp",
+    "status": "original present",
+    "sha256": "6327e5aad791a85e21c1d7ce7431e83a498963d94536c1b1ced6b8889cf4ee6f",
+    "width": 467,
+    "height": 467,
+    "render_file": "civilizational-cycle.jpg",
+    "description": "A political compass places Hard Times at upper left, Strong Men at upper right, Good Times at lower right and Weak Men at lower left, with arrows cycling clockwise. John's source text adds the conditional CAN to the final transition."
+  }
+]

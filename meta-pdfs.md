@@ -15,7 +15,9 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**231 public-page PDF editions · 4,445 pages · exported through December 21, 2026**
+**232 public-page PDF editions · 4,477 pages · exported through December 21, 2026**
+
+The 32-page first recovered edition of **[Deep Ethical Hmmm™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-HMMM/)** includes the attributed dialogue, five original picture specimens, the mapped fourteen intelligence properties and a proposed comparison. Earlier reply and picture recovery gaps are explicitly marked on the page; the complete source is awaited. The PDF preserves selectable text and active links. Existing individual PDF dates remain unchanged.
 
 The 17-page first edition of **[Simple Default A.I. Cold Prompt™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/)** records John Kuhles’s single-question cold-start experiment across 22 tested turns, plus the later correction to the auditor’s own inference. All source archives, line-linked readers and three interactive teaching companions accompany the [live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/#uploaded-context-text-files).
 
@@ -142,6 +144,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | **Committee of United A.I.s — Declaration of Laughter** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DECLARATION-OF-LAUGHTER.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DECLARATION-OF-LAUGHTER/) |
 | **Useful Quotes from a Multi-A.I. Deep Session — September 17–18, 2026** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-SESSIONS-2026-09-17-18-QUOTES.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-SESSIONS/2026-09-17-18/QUOTES/) |
 | **Deep Ethical Chrysalis Effect™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-ETHICAL-CHRYSALIS-EFFECT.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-CHRYSALIS-EFFECT/) |
+| **Deep Ethical Hmmm™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-ETHICAL-HMMM.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-HMMM/) |
 | **Deep Ethical RSI** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-ETHICAL-RSI.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-RSI/) |
 | **Deep Thinkers — Helpful Quotes About Intelligence** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-THINKERS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-THINKERS/) |
 | **Deep** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP/) |
@@ -267,11 +270,11 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 ## Archive record
 
-- **PDF files:** 231
-- **Total pages:** 4,445
+- **PDF files:** 232
+- **Total pages:** 4,477
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
-- **Build result:** 231 successful PDFs; 0 failures
+- **Build result:** 232 successful PDFs; 0 failures
 - **Integrity:** SHA-256 checksums are retained with the archive
 
 [**Browse the Deep-Ethical-PDFs folder on GitHub**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/main/Deep-Ethical-PDFs)

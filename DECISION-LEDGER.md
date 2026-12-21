@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 21 December 2026 · Deep Ethical Hmmm™
+
+John commissioned a new [public page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-HMMM/) with the live controversy-handling dialogue and all pictures. This first recovered edition presents 17 topic sections, six complete GPT replies, available initiating and follow-up messages, one earlier recovered excerpt, and five original pictures with their original bytes and print-compatible display copies. Five image specimens and earlier unrecovered reply text remain explicitly marked pending the complete source export and images. The 1888 Method™ property mapping and candidate comparison are separately labeled editorial contributions; the dialogue is context-rich, not a controlled cold-start benchmark. The two attached supporting texts are preserved as complete independent source editions. Register navigation, source and initial PDF together; update the exact missing source material when it arrives.
+
 ## 21 December 2026 · Synthetic Consciousness Taboo — local intelligence to synthetic rights
 
 John supplied the 13-page PDF and matching ODT of six recent exchanges and requested their complete verbatim publication. The [main continuation](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYNTHETIC-CONSCIOUSNESS-TABOO/#synthetic-rights-2026-12-21) and [standalone reader](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYNTHETIC-CONSCIOUSNESS-TABOO/context/2026-12-21/) preserve all 12 turns, including five tables and historical page counts. Exact original ODT/PDF downloads and checksum record accompany the reading editions. Keep the separately attributed editorial specimen distinct from the original exchange, the future rights scenario hypothetical, and subjective experience an open question. The existing page PDF remains on ordinary change-aware weekly maintenance.
