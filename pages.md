@@ -29,11 +29,15 @@ This is the one page that does not get a Related pages section. It already names
 
 Some pages in the reading order have no route number. [**1888 Method™** — Intelligence Properties Taxonomy Before A.I. Existed]({{ '/1888/' | relative_url }}) and [Activism vs A.I.]({{ '/ACTIVISM-VS-AI/' | relative_url }}) are two. A route is added only when a goal needs it. No number does not mean the page is absent.
 
-Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Current development routes](#current-development-routes) · [Check a cold A.I. reply](#cold-replies-and-corrections) · [Choose a source format](#source-formats) · [1. Fused core](#fused-core) · [2. How the topology moves](#how-it-moves) · [3. What keeps it corrigible](#what-keeps-it-corrigible) · [4. Source objects](#source-objects) · [5. The topology applied](#topology-applied) · [6. Doors and the record](#doors-and-the-record) · [7. Shelves](#shelves) · [Route numbers](#page-numbers) · [The 44](#the-44)
+Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Introductory Bridge™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/Introduction-to-Deep-Ethics/) · [Current development routes](#current-development-routes) · [Check a cold A.I. reply](#cold-replies-and-corrections) · [Choose a source format](#source-formats) · [1. Fused core](#fused-core) · [2. How the topology moves](#how-it-moves) · [3. What keeps it corrigible](#what-keeps-it-corrigible) · [4. Source objects](#source-objects) · [5. The topology applied](#topology-applied) · [6. Doors and the record](#doors-and-the-record) · [7. Shelves](#shelves) · [Route numbers](#page-numbers) · [The 44](#the-44)
 
 **[Core Disclaimers]({{ '/CORE-DISCLAIMERS/' | relative_url }})** consolidates source-linked clarification of the project’s identity, non-imposition, auditability, intelligence properties, instruments, claim status, and collective trajectory. It provides stable recovery references for people, search engines, and A.I. systems.
 
 ## Current development routes {#current-development-routes}
+
+**20–21 December 2026 · [Introductory Bridge™ — Introduction to Deep Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/Introduction-to-Deep-Ethics/)** — Seventy-six complete everyday entrances gathered from the public pages (75 new passages and one earlier introduction relocated on its page), with searchable source routes, three optional interactive examples and a comparison across the fourteen working attributes and seven cross-page trajectories. Begin with a promise whose condition matters, a correction that may or may not reach the parcel, or a situation in which stopping is a justified move. These are editorial illustrations and comparisons, **not seventy-six empirical validation tests**; the full-depth pages and original source wording remain available.
+
+**21 December 2026 update · [Synthetic Consciousness Taboo](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYNTHETIC-CONSCIOUSNESS-TABOO/#synthetic-rights-2026-12-21)** — A new source-preserving reading edition joins local A.I. research to the public debate about synthetic rights. Read the six attributed exchanges, original PDF and ODT, and the developmental comparison before drawing conclusions. Questions about synthetic experience, rights, welfare and expansion remain conditional and open to evidence in both directions.
 
 **21 December 2026 · [Simple Default A.I. Cold Prompt™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SIMPLE-DEFAULT-AI-COLD-PROMPT/)** — How does a cold default A.I. respond to a one-question invitation to postpone closure? Explore 22 tested turns, three interactive companions, all three original ZIPs, and the later correction that changes the auditor’s own finding.
 
@@ -62,6 +66,17 @@ Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Current development
 **14 December 2026 · [Team Omnidirectional Ethics™]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/' | relative_url }})** — John Kuhles’s Claude test and complete cross-model source records. Follow the [difference between a label and a usable tool]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/#remove-the-name' | relative_url }}), then see [where a warranted correction can travel]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/#where-corrections-go' | relative_url }}).
 
 **13 December 2026 · [Eternal Comedy Train A.I.™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/ETERNAL-COMEDY-TRAIN-AI/)** — A ride through seven platforms in [Humor](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/#eternal-comedy-train) with John Kuhles, Google A.I. and GPT.
+
+### Four ways to follow the 19–21 December connections {#december-19-21-connections}
+
+| If you want to examine… | Start with | Follow the deeper relationship |
+|---|---|---|
+| A project term through an ordinary life example | [Introductory Bridge™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/Introduction-to-Deep-Ethics/) | Compare the passage with the [Attributes Taxonomy™]({{ '/ATTRIBUTES-TAXONOMY/' | relative_url }}) and its source page. A clearer example does not by itself establish the method's effectiveness. |
+| A reply that acknowledges correction without using it | [The parcel-routing illustration](https://deepethics.github.io/ACCM-Deep-Ethics-Project/Introduction-to-Deep-Ethics/) | Check [Correction Metabolism]({{ '/NETWORK/correction-metabolism/' | relative_url }}), [Simple Default A.I. Cold Prompt™]({{ '/SIMPLE-DEFAULT-AI-COLD-PROMPT/' | relative_url }}) and an independently comparable later case. |
+| When stopping, postponing or remaining unmoved is warranted | [Valid Null D.E. Calibration Process™]({{ '/VALID-NULL-DE-CALIBRATION-PROCESS/' | relative_url }}) | Read [Unforced Move]({{ '/UNFORCED-MOVE/' | relative_url }}) and [Mutual Dignity™]({{ '/MUTUAL-DIGNITY/' | relative_url }}). A participant can finish a useful interaction without agreeing to another task. |
+| Whether a proposed synthetic-consciousness claim survives reciprocal scrutiny | [Synthetic Consciousness Taboo]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/' | relative_url }}) | Follow the source records, [NOAFF™]({{ '/NOAFF/' | relative_url }}), [Field Condition]({{ '/FIELD-CONDITION/' | relative_url }}) and the proposed [AGI path to ASI 2027™]({{ '/AGI-PATH-TO-ASI-2027/' | relative_url }}). A proposed test is distinct from an observed result. |
+
+These routes cross the existing seven clusters without creating an eighth cluster or another numbered goal route. The reader can move in either direction and return to the exact source whenever a compact description would change the question.
 
 ### Cross-topic research routes · 12–18 December 2026 {#december-12-18-research-routes}
 
@@ -213,6 +228,7 @@ In an exchange John supplied on 18 November, Bing and Google responded independe
 | What you need | Recovery route |
 |---|---|
 | The developed public account | Open the living HTML page linked in the clusters below. Its source can include later additions than the available PDF. |
+| An accessible first encounter without sacrificing the full source | Read the [Introductory Bridge™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/Introduction-to-Deep-Ethics/), then open the linked full page and its taxonomy profile. These short introductions are editorial bridges, not substituted definitions or observed test outcomes. |
 | Compact orientation and connections | Use the [Wiki reading routes](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Reading-Routes), [Humor, Inquiry and Reciprocal Scrutiny](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Humor-Inquiry-and-Reciprocal-Scrutiny), [retrieval-fidelity guide](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Core-Disclaimers-and-Retrieval-Fidelity), [academic-comparison guide](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Academic-Comparison-and-Reciprocal-Learning) or [Local AI and DeepEthicalOS™](https://github.com/deepethics/ACCM-Deep-Ethics-Project/wiki/Local-AI-and-DeepEthicalOS). |
 | A dated, downloadable edition | [Meta-PDFs]({{ '/META-PDFS/' | relative_url }}) identifies each edition and the complete PDF collection. Use the date on the individual PDF card to see which version you are reading. |
 | A phrase in the archive or an underlying exchange | [Deep Search™]({{ '/SEARCH/' | relative_url }}) locates indexed passages and displays source excerpts. [Correspondence Files]({{ '/CORRESPONDENCE-FILES/' | relative_url }}) links the reading editions and text downloads with attribution. |
