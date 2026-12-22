@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 22 December 2026 · LLMs Epigenetic Inheritance Focus Issues™
+
+[What did the next reader inherit?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LLMS-EPIGENETIC-INHERITANCE-FOCUS-ISSUES/#parallel-focus) follows the 8 December review with John Kuhles’s proposal for voluntary parallel focus sharing. The John–Google A.I.–GPT exchange distinguishes a corrected attribution from the lost first encounter and the inquiry that could still continue. GPT proposed the working name Deep Ethical Parallel Focus Management™ and a [handoff experiment](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LLMS-EPIGENETIC-INHERITANCE-FOCUS-ISSUES/#focus-handoff-test) that separates the order of information from the timing of disclosure. The six transmission pathways and the 6 Intent Liability Mechanics™ serve different questions. The example records a conversational shift. The effects of the display and transfer across model generations remain open. Original dialogue, illustrations, Grok Bot report and review preserved.
+
 ## 21 December 2026 · Deep Ethical Hmmm™ — source restoration
 
 John supplied the matching ODT and 48-page PDF of the written exchange. Restore all 26 chronological pairs of messages from the supplied source, including the final publication request and acknowledgement; restore 17 table headers directly from the ODT XML. Preserve the unchanged originals and checksums, speaker and quotation boundaries, qualifiers, links and humour. Separate interface timing labels and editorial annotations. Neither file contains picture specimens: the five original image files still unavailable remain explicitly marked. Retain the five original images already present. Preserve the first edition’s account below as historical provenance and regenerate the public-page PDF.

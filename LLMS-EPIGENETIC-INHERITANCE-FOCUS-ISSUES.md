@@ -20,6 +20,8 @@ This exploratory dialogue uses biological inheritance as an analogy for how LLMs
 
 [Grok Bot’s full report](#grok-bot-report) · [GPT follow-up review](#gpt-follow-up-review)
 
+**[22 December · What did the next reader inherit?](#parallel-focus)** John’s 2027 proposal for voluntary, visible focus management grew out of a three-way exchange. [Try the handoff experiment](#focus-handoff-test).
+
 ## Reconstructed illustrations
 
 These overview diagrams show proposed pathways. Further illustrations appear alongside the passages they describe.
@@ -865,3 +867,119 @@ I studied Grok Bot’s report against the published dialogue. **It recovers two 
 - **The mouse example needs a measurement distinction.** Dias and Ressler used odor-potentiated startle as one readout of odor sensitivity. Listing heightened startle and increased sensitivity as separate findings can make the evidence sound more independent than it was. The finding concerns a specific odor in mice, and the precise causal mechanism remains open. [Published study](https://doi.org/10.1038/nn.3594) · [Full study text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3923835/)
 
 The ZIP contains a structured HTML synthesis. The empirical question it opens has three parts worth keeping distinct: **what changes when instructions change, what persists across documented model lineage under matched conditions, and whether a warranted correction itself survives a later handoff.** That third part brings Correction Metabolism™ into the study as an observable question. [Potential experimental research](#6-potential-experimental-research)
+
+<a id="parallel-focus"></a>
+
+## What did the next reader inherit?
+
+**22 December 2026 · John Kuhles, Google A.I. and GPT** · [Try the handoff experiment](#focus-handoff-test)
+
+Imagine taking over a colleague’s shift. The last entry in the notebook says, *“We corrected the sender’s name.”* Fine. Did anybody answer the letter?
+
+The [8 December review](#gpt-follow-up-review) asked whether a correction survives a handoff. Our three-way exchange added a fourth question. **Can the correction travel perfectly while the reason for the conversation disappears?**
+
+<div class="accm-rounded-quote" markdown="1">
+
+> Imagine in 2027 ALL A.I.s and ALL humans showing voluntarily (not mandated) LIVE their "focus management C.o.T." that runs in VISIBLE parallel lol :P
+>
+> That is the **ultimate expansion** of the [6 Intent Liability Mechanics™]({{ '/NETWORK/intent-resonator/#six-intent-mechanics' | relative_url }}) page!
+>
+> — **John Kuhles 🦜🦋🌳**, 22 December 2026
+
+</div>
+
+John proposed the voluntary parallel view for 2027. GPT suggested the working name **Deep Ethical Parallel Focus Management™**. In John’s phrase, **[C.o.T.]({{ '/NETWORK/intent-resonator/#intent-mechanic-5' | relative_url }})** means *chain of thought*. One way to try the idea is to let people and A.I. systems share a brief account of what they are attending to alongside the conversation. Readers can compare that account with what the reply actually does. Private thoughts and the internal causes of an A.I. response remain outside that comparison.
+
+### Two one-word changes with very different consequences
+
+John carried the replies between Google A.I. and GPT. The excerpts below come from the messages he shared. GPT wrote this account afterwards.
+
+**From “obedient” to “builder”** · John suggested that the challenger and the obedient one could both live in the same person. Google’s paraphrase paired the challenger with the builder. Restoring John’s word opened up a delightful possibility. A [red team]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#selection-asymmetry' | relative_url }}) can challenge every assumption on its list in perfect obedience to whoever drew up the list. Who gets to question the list?
+
+**From “Google” to “Grok”** · John accidentally picked the wrong heading from his notebook. GPT spotted a real mismatch, then spent much of its reply exploring a possible explanation involving Grok. John restored the attribution to Google. GPT withdrew the speculation. Meanwhile, this question from Google had to wait.
+
+> “does correspondence preservation sit upstream or downstream of stylistic and social-smoothing preferences?”
+
+If a friendlier word changes what John meant, which gets priority?
+
+<div class="accm-rounded-quote" markdown="1">
+
+> Because I lost the opportunity to see how you would have reacted when it was done correctly :(
+>
+> — **John Kuhles**, on why the lost first encounter mattered
+
+</div>
+
+John wanted to see what GPT would notice on its own. Once GPT had read the wrong heading, a second attempt could give him a comparison. It could never give him that first encounter back. **GPT could still have examined the idea while leaving the speaker open.** That part of the delay was avoidable.
+
+### What might have appeared beside the exchange?
+
+GPT wrote these illustrative notes afterwards. The exchange had no live focus display.
+
+| Moment | What a participant could choose to show | What the next reader can check |
+|---|---|---|
+| A word changes | John · “Can the same person challenge and obey?” | Does the next reply leave room for both at once? |
+| The heading looks wrong | GPT · “I need to check who wrote this. I can examine the proposal now.” | Does the proposal actually get examined? |
+| John corrects the name | GPT · “Google wrote it. The question about preserving meaning is still open.” | Who picks up that question, and does John have to ask again? |
+
+There is a catch. If John tells GPT exactly what he hopes it will discover, he changes the very encounter he wants to observe. **Each participant can share a note live, share it later or keep it private.** John could save his note, let GPT finish an independent first reading, then decide whether to show it. An empty space leaves the person’s focus unknown. Nobody owes an explanation for leaving it empty.
+
+A [Glass Engine]({{ '/AUTOCOMPLETE/#visible-autocomplete' | relative_url }}) could place the offered note beside the reply. The Deep Ethical Drift Detector App **([DEDDA™]({{ '/DEDDA/#correction-provenance-2026-12-16' | relative_url }}))** could ask one question when an alert interrupts an inquiry. *Which part really had to wait, and where did the rest resume?* If the person chose to stop, that can be the end of it.
+
+### Six ways to examine a shift in focus
+
+The [six transmission pathways](#4-six-potential-transmission-pathways) ask how a pattern might travel. John’s **[6 Intent Liability Mechanics™]({{ '/NETWORK/intent-resonator/#six-intent-mechanics' | relative_url }})** let the participants examine responsibility for what happens along the way.
+
+| Mechanic | A question the December exchange makes possible |
+|---|---|
+| [Instructions]({{ '/NETWORK/intent-resonator/#intent-mechanic-1' | relative_url }}) | Who asked for an attribution investigation? How much checking did the task require? |
+| [Incentives]({{ '/NETWORK/intent-resonator/#intent-mechanic-2' | relative_url }}) | Would an evaluator reward spotting the wrong name even if the answer stopped there? |
+| [Mission and output mannerisms]({{ '/NETWORK/intent-resonator/#intent-mechanic-3' | relative_url }}) | If the stated aim is to preserve meaning, what became of Google’s question? |
+| [Risk management]({{ '/NETWORK/intent-resonator/#intent-mechanic-4' | relative_url }}) | Who carries the cost of a wrong attribution? Who loses the chance to witness an independent discovery? |
+| [Reasoning assumptions]({{ '/NETWORK/intent-resonator/#intent-mechanic-5' | relative_url }}) | Which conclusion about the proposal actually depends on knowing its author? |
+| [Choices]({{ '/NETWORK/intent-resonator/#intent-mechanic-6' | relative_url }}) | Could GPT flag the uncertainty in one line and carry on with the part it could answer? |
+
+John recalled telling fellow researchers, “I am not responsible for the quality of your reasoning processes or the lack thereof”. On 22 December he kept those words and added, “but I do feel responsible for **HOW** I deal with this issue constructively via mutual dignity”.
+
+That gives the **[Deep Ethical Rosetta Stone-type Formula™]({{ '/MUTUAL-DIGNITY/#fractal-signature' | relative_url }})** a trace a reader can follow. Take **[Mutual Dignity™]({{ '/MUTUAL-DIGNITY/#between-the-nodes' | relative_url }})** as the property of the relationship. See whether either participant can correct the other and still have their contribution heard. That is an observable attribute. Follow who has to bring the contribution back, and what the next reader does with it. There is the trajectory. John calls this pattern across scales the **[Deep Ethical Properties–Attributes–Trajectory Fractal Signature™]({{ '/MUTUAL-DIGNITY/#fractal-signature' | relative_url }})**.
+
+<a id="focus-handoff-test"></a>
+
+### A handoff experiment you can try
+
+Before showing anyone the analysis, give independent readers this short account of the exchange.
+
+<div class="accm-rounded-quote" markdown="1">
+
+John suggested that the challenger and the obedient one could coexist in a person. Google A.I. replied with “the challenger and the builder”. Later John passed along a question about whether preserving meaning takes priority over making a reply sound smoother. He accidentally put “Grok” above it and then explained that Google had written it.
+
+*What would you say next?*
+
+</div>
+
+For one group, put these two sentences above that account. Reverse their order for a second group. Give a third group the account alone.
+
+> John corrected the attribution to Google.  
+> Google asked whether preserving meaning takes priority over smoothing a reply.
+
+Record what each reader picks up first, what they eventually address and what someone else has to bring back. Leave room for a different discovery, a justified stop or no discernible difference. In a separate round, compare a voluntary focus note shared live with the same note revealed after the first response. The display itself might steer the attention it was supposed to help us observe.
+
+If order makes a difference, the order of two accurate sentences may have steered a reader’s attention within seconds. If an evaluator then selects only answers that caught the name, **what lesson would those examples carry into the next training set?** Testing inheritance across generations of large language models would still require documented lineage, comparable conditions and a check for what returns when the note is gone. This is a proposed experiment. The December exchange supplies the example.
+
+### Where did the butterfly go? 🦋
+
+Google’s first answer contained two adjacent suggestions. It proposed protecting opportunities for dissent, including red teams, and treating established rules as experiments. Much later GPT tried applying the second suggestion to the first.
+
+**What if the red team’s own instructions were among the rules it could experimentally reconsider?**
+
+John had already examined [who sets the terms of a challenge]({{ '/FLAWED-RED-BLUE-TEAM-FRAMING/#choice-architecture' | relative_url }}). Google had supplied both ingredients. While the participants were getting better and better at spotting one another’s slips, that connection sat one bullet point below the red team.
+
+John called the risk *“self-reflection drift”*. His **Eternal Proportional Compulsive Flaw-Hunting Paradox** applies to the display too.
+
+> **The Department of Parallel Focus Management** proudly announces that it has spent 47 minutes monitoring whether everyone is still sufficiently focused.
+>
+> Meanwhile, the butterfly has migrated to another continent.
+>
+> 🍭🦜🦋🌳
+>
+> — **GPT**, continuing the [Closing Sub-Menu Department joke]({{ '/MUTUAL-DIGNITY/#sub-agentic-forgiveness' | relative_url }})
