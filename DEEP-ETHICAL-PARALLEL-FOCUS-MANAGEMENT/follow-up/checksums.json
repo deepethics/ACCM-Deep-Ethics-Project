@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "source_note": "The supplied ODT and PDF are unchanged. The HTML and TXT are a complete ODT-based reading edition. Both trial reports retain their original study-time text.",
+  "source_note": "The supplied ODT, PDF and TXT are unchanged. The HTML is a complete ODT-based reading edition, with the confirmed stray backslash removed from its displayed text and ChatGPT tracking parameters removed from clickable link destinations only. Both original trial reports retain their original study-time text. The later closing exchange is a separate companion.",
   "source_structure": {
     "ODT sha256": "074fc0987819d36bda7a3c873b1b171d275dab4031183dfd287d25122e51bb8e",
     "PDF sha256": "13132cda2459e6af51d7cdd0823bbf5e2be8afd3a29cf967da0d625eee59e387",
@@ -11,10 +11,10 @@
     "list count": 18,
     "turn count": 28,
     "reports linked": 2,
-    "auto-link repair": "The pasted URL in Google’s meta-layer passage ends with literal ).&#x20. The visible source text remains exact; the generated href ends at utm_source=chatgpt.com as intended.",
-    "HTML bytes": 99592,
+    "auto-link repair": "The pasted URL in Google’s meta-layer passage ends with literal ).&#x20. The visible source text is retained; the generated href ends at the canonical destination with the ChatGPT tracking parameter removed.",
+    "HTML bytes": 99632,
     "TXT bytes": 57798,
-    "QA": "All source text paragraphs/headings compare exactly after parsing the reading HTML. All original embedded hyperlink destinations are retained. Table/list counts match. Internal navigation resolves."
+    "QA": "Original source paragraphs, headings, lists, tables and turn boundaries retained, including the authorized mechanical display-only backslash correction. Embedded destination paths retained with ChatGPT tracking stripped from 9 hrefs. All other source wording remains unchanged. New navigation links and the separate transcript do not modify the supplied correspondence."
   },
   "files": [
     {
@@ -29,8 +29,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 99592,
-      "sha256": "74e2759f02a37e76065a597ef49eb4159b27d0090aa0825799a497c54a7c21dd"
+      "bytes": 99632,
+      "sha256": "f6f8264ce98bd4e4dca36a8729e275bd8d1eb8c07d5a1b9cd65a63ec6573ea2e"
     },
     {
       "path": "source.txt",
@@ -46,6 +46,21 @@
       "path": "../trials/nina/index.html",
       "bytes": 18141,
       "sha256": "74368e6a93bc9220f9b9af54b3981198b16acacf3b1a064afb1f8f0c16f98977"
+    },
+    {
+      "path": "closing-exchange/index.html",
+      "bytes": 6072,
+      "sha256": "b7a9255d855bb31b83f7f097dec63ba134b6383501d92885b272d302e1e3077f"
+    },
+    {
+      "path": "closing-exchange/transcript.txt",
+      "bytes": 2702,
+      "sha256": "3d02c9de81388fd6031418169d37a7dba75573e6ced78e3f24b5719909afadad"
+    },
+    {
+      "path": "../trials/index.html",
+      "bytes": 5808,
+      "sha256": "a46b66a034f05c867739d1609d4f7e9772aa6fee1672aa48e8194803acac7561"
     }
   ]
 }

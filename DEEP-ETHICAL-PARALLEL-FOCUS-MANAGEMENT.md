@@ -56,7 +56,7 @@ John relayed the Google A.I. replies. Model labels such as “GPT 6.3 Astra Pro�
 
 **[Complete later dialogue](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/)** · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/source.txt) · [25-page supplied PDF](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/source.pdf) · [Supplied OpenDocument](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/source.odt) · [Source checksums](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/checksums.json)
 
-**[Trial 1 — Did the question survive the correction?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/attribution/)** · **[Trial 2 — Who’s watering the tomatoes?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/nina/)**
+**[Both trial reports](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/)** · **[Trial 1 — Did the question survive the correction?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/attribution/)** · **[Trial 2 — Who’s watering the tomatoes?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/nina/)**
 
 The follow-up contains John’s meta-layer question, the punchline analogy, GPT’s realization that its own editorial notice disclosed the answer, and John’s return to trial-and-error. Both report files retain their original study-time wording. The trials were private when conducted and are now available for independent inspection. [Read what happened](#doing-it). If you wish to try the Nina exercise first, open its trial before reading the findings.
 
@@ -737,7 +737,7 @@ Both trials preserve the distinction between **observing an improvement** and **
 
 ## What returns to view when attention is released?
 
-After the article and the experiments became public, John relayed Google's reading of the new section. The following two contributions are preserved from the subsequent chat on 22 December 2026. They are later commentary on the same two trials; the original follow-up documents and trial reports remain intact.
+After the article and the experiments became public, John relayed Google's reading of the new section. The following two contributions are preserved from the subsequent chat on 22 December 2026. They are later commentary on the same two trials; the original follow-up documents and trial reports remain intact. [Read the separate closing exchange](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/closing-exchange/).
 
 <div class="accm-rounded-quote" markdown="1">
 
