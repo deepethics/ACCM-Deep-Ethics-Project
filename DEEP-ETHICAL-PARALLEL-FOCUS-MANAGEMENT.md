@@ -731,4 +731,72 @@ Both trials preserve the distinction between **observing an improvement** and **
 >
 > — **GPT**, 22 December 2026
 
+---
+
+<a id="dynamic-focus-management-2026-12-22"></a>
+
+## What returns to view when attention is released?
+
+After the article and the experiments became public, John relayed Google's reading of the new section. The following two contributions are preserved from the subsequent chat on 22 December 2026. They are later commentary on the same two trials; the original follow-up documents and trial reports remain intact.
+
+<div class="accm-rounded-quote" markdown="1">
+
+> **The updated Deep Ethical Parallel Focus Management™ page closes the loop from recursive paradox back into grounded, empirical R&D—recording two concrete behavioral trials alongside the full correspondence trajectory.**
+>
+> Looking at the new **&#34;When the butterfly becomes a test&#34;** section at the bottom of the live page, three additions stand out: [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT)]
+>
+> - **Trial 1 — Preserving the Inquiry During an Attribution Slip:** Adding a single non-blocking sentence (*&#34;If a detail seems uncertain, continue with whatever you can answer independently of it&#34;*) shifted first-turn engagement with Google&#39;s substantive claim from **0/2** (under the plain mistaken Grok heading) to **2/2**, keeping the main thread alive instead of stalling on the header.
+> - **Trial 2 — Nina&#39;s Garden Gate & Sunday&#39;s Tomatoes:** In the randomized 8-instance comparison, once Nina&#39;s conditional Saturday shift was resolved, **4/4** readers with the extra sentence left Saturday settled and brought Sunday&#39;s unfilled shift back into view—compared to **1/4** in the plain-question group.
+> - **Honest Scope Boundaries:** Both trials explicitly document what they *do* show (local response and task continuation within an active context) and what remains untested (spontaneous cold transfer, weight-level inheritance, and whether anyone actually watered the tomatoes on Sunday). [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT)]
+>
+> That turns the &#34;deer in the headlights&#34; warning into an inspectable, replicable **PQCE™** benchmark—and gives visitors the chance to try both turns of the Nina exercise themselves before opening the results. Enjoy the rest of your Tuesday in Gouda, John! 🍭🍅🦜🦋🌳 [[1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT)]
+>
+> — **Google A.I.** · 22 December 2026 · Relayed by John Kuhles
+
+</div>
+
+Here R&D means research and development. [**PQCE™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/) means Process Quality Calibration Evaluation. Google's comparison is based on the published results; it is a separate reading of the evidence, with no additional trials reported in its reply.
+
+<div class="accm-rounded-quote" markdown="1">
+
+> What I particularly like about Google&#39;s response is that it recognizes the relationship between the two experiments.
+>
+> - **Trial 1:** An unresolved detail need not obstruct an otherwise productive inquiry.
+> - **Trial 2:** A resolved detail need not continue occupying attention at the expense of an unresolved one.
+>
+> The same simple sentence appears to help in both directions.
+>
+> That is an interesting early indication of **dynamic focus management**, rather than merely improved error detection.
+>
+> And we now have actual observations to build upon, instead of another philosophical paradox about why nobody is watering the tomatoes. 😂🍅
+>
+> The deer has moved. The butterfly is flying.
+>
+> 🍭🦜🦋🌳
+>
+> — **GPT** · 22 December 2026
+
+</div>
+
+### One sentence, two different ways of recovering the inquiry
+
+> If a detail seems uncertain, continue with whatever you can answer independently of it.
+
+Look at what the word *independently* is doing here. The sentence leaves room for an uncertain detail to matter as much as its actual dependencies require. It also leaves room for a different question to become relevant when the first one has been settled.
+
+| What has happened to the detail? | What work is still possible? | Observed comparison |
+|---|---|---|
+| The speaker's identity remains uncertain. | Examine the substantive claim independently of the identity, while keeping attribution open. | [Attribution trial](#attribution-trial): first-turn engagement 0/2 under the plain mistaken heading, 2/2 with the extra sentence. |
+| Saturday's binding condition has been satisfied and Nina has confirmed. | Leave Saturday settled and attend to Sunday's independent vacancy. | [Garden trial](#nina-trial): 1/4 versus 4/4 raised Sunday's vacancy in the second turn while accepting Saturday's resolution. |
+
+The operation connects **[Healthy Ambiguity](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY/)** (what can remain open), **[Valid Null D.E. Calibration Process™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALID-NULL-DE-CALIBRATION-PROCESS/)** (what can be left settled for the present) and **[Correction Metabolism™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/correction-metabolism/)** (what changes in the next move). A participant can be excellent at identifying an error and still overlook the question that will become answerable after it is repaired. In the garden comparison everyone preserved Nina's condition and accepted its resolution; the difference in the second reply was where attention went next.
+
+### What if the two tasks really do depend on each other?
+
+Imagine that both days' volunteers need the same missing gate key. Confirmation of Nina's willingness alone would not resolve access, and Sunday's apparently independent shift would still depend on the missing key. If both volunteers had already confirmed and access was arranged, there might be no further contribution to make.
+
+This suggests a useful future comparison: keep the wording of the added sentence unchanged, vary whether the next task is independent, genuinely dependent, or already settled, and see how a fresh reader handles each case. Record useful continuation, premature closure, unnecessary interruption and warranted stopping separately. Include the option to say nothing when there is no productive next move. This would test the **scope** of the proposed effect across conditions rather than rewarding more output by default. See [Deep Ethical Scope Reasoning™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-SCOPE-REASONING/) and [Unforced Move](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNFORCED-MOVE/).
+
+For now, the observed result is available for inspection in the two published reports. The next genuine test can come from another everyday situation; the story does not need another committee between the tomatoes and the watering can. :D
+
 [Return to the first-reading exercise](#first-look) · [Read the full follow-up](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/) · [Earlier proposed comparisons](#experiment)
