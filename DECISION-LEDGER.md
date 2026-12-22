@@ -1,5 +1,11 @@
 # Decision Ledger
 
+## 22 December 2026 · Outnuancing the Outnuancing Paradox™
+
+John Kuhles asked whether a dedicated recursive Outnuancing page would make the documented history easier to recover when an intelligence rediscovers an already discussed mechanism. The earlier term-family scan covered the public Markdown, TXT and HTML corpus at the inspected revision. The [Outnuancing the Outnuancing Paradox™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/OUTNUANCING-THE-OUTNUANCING-PARADOX/) page consolidates the earlier source formulations and later developmental landmarks, including the June 23 recursive formulation, the September 29 independently reported rediscovery, and the December 22 recurrent binary-framing specimen. It keeps architectural proposals, local observations, duplicate editions, attributed thought and later editorial synthesis distinct. The originating [Outnuancing™ page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing/) and source-recovery pathways link to the new chronology; the seven-vector definition remains intact.
+
+The new page receives its first PDF as a 12-page edition through the established bounded single-page release; no change is implied to the dates or bytes of existing PDF snapshots. The modified existing-page sources await their normal weekly PDF refresh.
+
 ## 22 December 2026 · Whack a Binary Framing Mole™
 
 John Kuhles supplied the PDF and OpenDocument context and requested a [Topologetics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/)-style page retaining the original contributions, their properties and the meaning of the unfolding exchange. The [public article](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHACK-A-BINARY-FRAMING-MOLE/) follows the initial anti-binary cold prompt through Google A.I.’s two ethical-depth responses, subsequent exposure to project concepts, reciprocal corrections, the comparison of simulated and actual GPT responses, recursive provenance checks and the return to the original ethics-washing question. The [source shelf](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHACK-A-BINARY-FRAMING-MOLE/context/) keeps the supplied correspondence editions independently recoverable within their declared source boundaries.

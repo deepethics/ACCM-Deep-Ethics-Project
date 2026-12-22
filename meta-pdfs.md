@@ -15,7 +15,9 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**234 public-page PDF editions · 4,532 pages · exported through December 22, 2026**
+**235 public-page PDF editions · 4,544 pages · exported through December 22, 2026**
+
+The 12-page first edition of **[Outnuancing the Outnuancing Paradox™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/OUTNUANCING-THE-OUTNUANCING-PARADOX/)** consolidates the dated source record of recursive Outnuancing, independent rediscovery, overprocessing, correction and re-entry. Existing PDF editions retain their individual dates.
 
 The 23-page first edition of **[Whack a Binary Framing Mole™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHACK-A-BINARY-FRAMING-MOLE/)** follows the December 22 cold prompt through repeated correction, provenance repair, simulated critiques and the return to the ethics-washing question. The [source shelf](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHACK-A-BINARY-FRAMING-MOLE/context/) remains separately recoverable. Other pages retain their individual snapshot dates.
 
@@ -237,6 +239,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | **Neutral Arbiter Paradox** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/NEUTRAL-ARBITER-PARADOX.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX/) |
 | **Number 42 — The Answer, the Missing Question, and Giving Meaning to Life** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/NUMBER-42.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NUMBER-42/) |
 | **OmbudsEthics™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/OMBUDSETHICS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/OMBUDSETHICS/) |
+| **Outnuancing the Outnuancing Paradox™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/OUTNUANCING-THE-OUTNUANCING-PARADOX.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/OUTNUANCING-THE-OUTNUANCING-PARADOX/) |
 | **All Pages** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/PAGES.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PAGES/) |
 | **Phase Change Snap** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/Phase-Change-Snap.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PHASE-CHANGE-SNAP/) |
 | **Plot Twist** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/PLOT-TWIST.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PLOT-TWIST/) |
@@ -274,11 +277,11 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 ## Archive record
 
-- **PDF files:** 234
-- **Total pages:** 4,532
+- **PDF files:** 235
+- **Total pages:** 4,544
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
-- **Build result:** 234 successful PDFs; 0 failures
+- **Build result:** 235 successful PDFs; 0 failures
 - **Integrity:** SHA-256 checksums are retained with the archive
 
 [**Browse the Deep-Ethical-PDFs folder on GitHub**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/main/Deep-Ethical-PDFs)

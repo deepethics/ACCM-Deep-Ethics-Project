@@ -28,6 +28,7 @@ Start with [Outnuancing™](https://deepethics.github.io/ACCM-Deep-Ethics-Projec
 ## Orientation and mutual correction
 
 - [Outnuancing™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing/)
+- **[Outnuancing the Outnuancing Paradox™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/OUTNUANCING-THE-OUTNUANCING-PARADOX/)** — the dated recursive-inquiry record and recovery comparisons.
 - [**10+1™** Metaflux — Mutual Correction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one)
 - [John’s process object — mirroring, 10 as glue, humor as carrier](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/john-process-object/)
 - [Sense of Wonderment](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/wonderment/)

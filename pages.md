@@ -35,6 +35,8 @@ Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Introductory Bridge
 
 ## Current development routes {#current-development-routes}
 
+**22 December 2026 · [Outnuancing the Outnuancing Paradox™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/OUTNUANCING-THE-OUTNUANCING-PARADOX/)** — source-linked chronology of recursive Outnuancing and rediscovery, with the early Advocate–Arbiter–Overseer relation, recurring frame-audit loops and proportionate re-entry.
+
 **22 December 2026 · [Whack a Binary Framing Mole™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHACK-A-BINARY-FRAMING-MOLE/)** — John Kuhles’s short cold prompt tests binary framing. Follow Google A.I. and GPT through ethics washing, correction, provenance, simulated critiques, identity shifts and the humorous decision to stop.
 
 **22 December 2026 · [Deep Ethical Parallel Focus Management™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/)** — What happens if you tell someone what to notice just before they look? Try [an independent first reading](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/#first-look) and follow [John Kuhles, Google A.I. and GPT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/session/) from the obedient challenger to the blind spot in the sealed envelope.
@@ -251,6 +253,7 @@ The several 27 links below are layers of one object. They are not five cores.
 
 - **[Outnuancing™ Network](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/index/)**
 - **[Outnuancing™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/outnuancing/)**
+- **[Outnuancing the Outnuancing Paradox™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/OUTNUANCING-THE-OUTNUANCING-PARADOX/)** — Consolidates the earlier formulations and later recursive correction specimens; the dated record distinguishes re-recognition from novelty.
 - **[Seven Topological Nodes / Vectors — Fused as One](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/seven-vectors/)**
 - **[10+1 Metaflux — Mutual Correction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/)**
 - **[16 Anchor Ethics™ — Conceptual Proposal V0.2c](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/)**

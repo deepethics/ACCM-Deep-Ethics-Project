@@ -12,6 +12,8 @@ permalink: /PROVENANCE/OUTNUANCING-SOURCES/
 
 # Outnuancing Network — Sources and Transformations
 
+**Related historical consolidation:** [Outnuancing the Outnuancing Paradox™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/OUTNUANCING-THE-OUTNUANCING-PARADOX/) connects these early sources to later instances of recursive Outnuancing, rediscovery, proportionate correction and re-entry. This source-excerpt edition remains independently inspectable.
+
 **BETA — selected source excerpts, preserved attribution, inspectable transformations**
 
 This expansion derives from three files supplied by John Kuhles and his September 14, 2026 instruction identifying the connected matrix as the Outnuancing Network via the deep ethical path.
