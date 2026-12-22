@@ -15,7 +15,7 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**232 public-page PDF editions · 4,499 pages · exported through December 21, 2026**
+**233 public-page PDF editions · 4,509 pages · exported through December 22, 2026**
 
 The 54-page restored edition of **[Deep Ethical Hmmm™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-HMMM/)** contains all 26 message pairs in the supplied export, including the final publication request and acknowledgement; five original picture specimens, 17 restored table headings, the fourteen intelligence properties and a proposed comparison. The source ODT and 48-page PDF remain independently downloadable, while the five unavailable picture specimens are explicitly marked. The new page PDF preserves selectable text, a navigable contents section and active links. Existing unrelated PDF dates remain unchanged.
 
@@ -271,11 +271,11 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 ## Archive record
 
-- **PDF files:** 232
-- **Total pages:** 4,499
+- **PDF files:** 233
+- **Total pages:** 4,509
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
-- **Build result:** 232 successful PDFs; 0 failures
+- **Build result:** 233 successful PDFs; 0 failures
 - **Integrity:** SHA-256 checksums are retained with the archive
 
 [**Browse the Deep-Ethical-PDFs folder on GitHub**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/main/Deep-Ethical-PDFs)
