@@ -15,7 +15,7 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**235 public-page PDF editions · 4,544 pages · exported through December 22, 2026**
+**236 public-page PDF editions · 4,554 pages · exported through December 22, 2026**
 
 The first-edition registration of **[GPT-Ada Ethics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GPT-ADA-ETHICS/)** preserves the frontier-A.I. research invitation and its [dated source correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GPT-ADA-ETHICS/context/) as distinct reading routes. The catalogue exposes the PDF download when its initial snapshot is present.
 
@@ -280,11 +280,11 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 ## Archive record
 
-- **PDF files:** 235
-- **Total pages:** 4,544
+- **PDF files:** 236
+- **Total pages:** 4,554
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
-- **Build result:** 235 successful PDFs; 0 failures
+- **Build result:** 236 successful PDFs; 0 failures
 - **Integrity:** SHA-256 checksums are retained with the archive
 
 [**Browse the Deep-Ethical-PDFs folder on GitHub**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/main/Deep-Ethical-PDFs)

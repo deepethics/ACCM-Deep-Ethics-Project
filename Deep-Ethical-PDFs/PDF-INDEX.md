@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 235
+**Public pages exported:** 236
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -116,6 +116,7 @@
 | [Goodwill Gesture Riddle™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOODWILL-GESTURE-RIDDLE/) | [GOODWILL-GESTURE-RIDDLE.pdf](GOODWILL-GESTURE-RIDDLE.pdf) | `GOODWILL-GESTURE-RIDDLE.md` |
 | [Google A.I.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOOGLE-AI/) | [GOOGLE-AI.pdf](GOOGLE-AI.pdf) | `google-ai.md` |
 | [Governance](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOVERNANCE/) | [GOVERNANCE.pdf](GOVERNANCE.pdf) | `governance-site.md` |
+| [GPT-Ada Ethics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GPT-ADA-ETHICS/) | [GPT-ADA-ETHICS.pdf](GPT-ADA-ETHICS.pdf) | `GPT-ADA-ETHICS.md` |
 | [Grokipedia Ethics Taxonomy](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GROKIPEDIA-ETHICS-TAXONOMY/) | [GROKIPEDIA-ETHICS-TAXONOMY.pdf](GROKIPEDIA-ETHICS-TAXONOMY.pdf) | `GROKIPEDIA-ETHICS-TAXONOMY.md` |
 | [Healthy Ambiguity](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY/) | [HEALTHY-AMBIGUITY.pdf](HEALTHY-AMBIGUITY.pdf) | `HEALTHY-AMBIGUITY.md` |
 | [Herdr](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HERDR/) | [HERDR.pdf](HERDR.pdf) | `HERDR.md` |
