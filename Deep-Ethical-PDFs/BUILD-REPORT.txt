@@ -3,7 +3,7 @@ Export date: 2026-12-22
 Successful PDFs: 234
 Failed PDFs: 0
 Total pages: 4532
-Total PDF bytes: 45735848
+Total PDF bytes: 45736685
 Text remains selectable/searchable; public and source links remain active.
 Emoji are represented with searchable text labels for PDF portability.
 Full-set refresh cadence: weekly.
