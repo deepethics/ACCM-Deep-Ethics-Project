@@ -874,6 +874,8 @@ The ZIP contains a structured HTML synthesis. The empirical question it opens ha
 
 **22 December 2026 · John Kuhles, Google A.I. and GPT** · [Try the handoff experiment](#focus-handoff-test)
 
+**[Deep Ethical Parallel Focus Management™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/)** continues this exchange. [Google’s sealed envelope](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/#two-dates) raises a question about timing. How can we record a blind spot before we discover it? [Read the full correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/session/).
+
 Imagine taking over a colleague’s shift. The last entry in the notebook says, *“We corrected the sender’s name.”* Fine. Did anybody answer the letter?
 
 The [8 December review](#gpt-follow-up-review) asked whether a correction survives a handoff. Our three-way exchange added a fourth question. **Can the correction travel perfectly while the reason for the conversation disappears?**

@@ -35,6 +35,8 @@ Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Introductory Bridge
 
 ## Current development routes {#current-development-routes}
 
+**22 December 2026 · [Deep Ethical Parallel Focus Management™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/)** — What happens if you tell someone what to notice just before they look? Try [an independent first reading](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/#first-look) and follow [John Kuhles, Google A.I. and GPT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/session/) from the obedient challenger to the blind spot in the sealed envelope.
+
 **20–21 December 2026 · [Introductory Bridge™ — Introduction to Deep Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/Introduction-to-Deep-Ethics/)** — Seventy-six complete everyday entrances gathered from the public pages (75 new passages and one earlier introduction relocated on its page), with searchable source routes, three optional interactive examples and a comparison across the fourteen working attributes and seven cross-page trajectories. Begin with a promise whose condition matters, a correction that may or may not reach the parcel, or a situation in which stopping is a justified move. These are editorial illustrations and comparisons, **not seventy-six empirical validation tests**; the full-depth pages and original source wording remain available.
 
 **21 December 2026 update · [Synthetic Consciousness Taboo](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYNTHETIC-CONSCIOUSNESS-TABOO/#synthetic-rights-2026-12-21)** — A new source-preserving reading edition joins local A.I. research to the public debate about synthetic rights. Read the six attributed exchanges, original PDF and ODT, and the developmental comparison before drawing conclusions. Questions about synthetic experience, rights, welfare and expansion remain conditional and open to evidence in both directions.
@@ -319,6 +321,7 @@ Field, phase, flux, and jurisdiction. These pages describe what the core does wh
 - **[Deep Ethical Stack — Advocate, Arbiter, Overseer](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/deep-ethical-stack/)**
 - **[INTENT RESONATOR](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/)**
 - **[6 INTENT MECHANICS](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics)**
+- **[Deep Ethical Parallel Focus Management™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/)** — Compare a voluntary live observation with a delayed reveal and follow what changed in the next reply.
 - **[Outnuancing™ Across Four Audiences](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/four-audiences/)**
 - **[When ACCM Becomes the Flag — Reference Compression and Context Loss](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/accm-reference-compression/)**
 - **[Perception Processes (P01–P12)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PUBLIC-DRAFTS/Perception-Processes-P01-P12/)**

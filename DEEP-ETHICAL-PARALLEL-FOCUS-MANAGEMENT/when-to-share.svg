@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="428" viewBox="0 0 640 428" role="img" aria-labelledby="dr-title dr-desc">
+<title id="dr-title">When does the other reading arrive?</title>
+<desc id="dr-desc">Two voluntary routes. Live: A shares while B is reading, so the note can influence B's initial reply. Delayed: A and B make first notes separately. They decide what to share before comparing. Both can keep their notes private.</desc>
+<rect width="640" height="428" rx="18" fill="#f3f7f8"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#163853">
+<g font-weight="bold" font-size="20">
+<text x="24" y="34" fill="#11635a">LIVE</text>
+<text x="24" y="207" fill="#874628">DELAYED</text>
+</g>
+<g font-size="18"><text x="95" y="33">An observation can change a first reply</text><text x="145" y="206">Two first readings before comparison</text></g>
+<g fill="#fff" stroke="#719eab" stroke-width="1.5">
+<rect x="22" y="62" width="132" height="76" rx="10"/><rect x="204" y="62" width="188" height="76" rx="10"/><rect x="445" y="62" width="172" height="76" rx="10" fill="#dbeee8" stroke="#347e75"/>
+<rect x="22" y="267" width="132" height="74" rx="10"/>
+<rect x="204" y="231" width="188" height="58" rx="10"/><rect x="204" y="320" width="188" height="58" rx="10"/>
+<rect x="446" y="255" width="171" height="99" rx="10" fill="#faecd9" stroke="#a4632c"/>
+</g>
+<g stroke="#196f68" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M155 100 H197 M188 94 L197 100 L188 106 M393 100 H438 M429 94 L438 100 L429 106"/>
+<path d="M22 168 H617" stroke="#c0d2db" stroke-width="1.5"/>
+<path stroke="#945320" d="M155 304 H177 V260 H197 M188 254 L197 260 L188 266 M177 304 V349 H197 M188 343 L197 349 L188 355 M393 260 H418 V285 H439 M430 279 L439 285 L430 291 M393 349 H418 V324 H439 M430 318 L439 324 L430 330"/>
+</g>
+<g text-anchor="middle" font-size="19">
+<text x="88" y="93">Same<tspan x="88" dy="24">message</tspan></text>
+<text x="298" y="93">A shares while<tspan x="298" dy="24">B is reading</tspan></text>
+<text x="531" y="93">B replies after<tspan x="531" dy="24">seeing A’s note</tspan></text>
+<text x="88" y="297">Same<tspan x="88" dy="24">message</tspan></text>
+<text x="298" y="267">A’s own note</text><text x="298" y="356">B’s own note</text>
+<text x="531" y="287">Each chooses<tspan x="531" dy="24">what to share</tspan><tspan x="531" dy="24">and compare</tspan></text>
+<text x="320" y="410" font-size="17" font-style="italic">Either reader can also keep a note private or skip it entirely.</text>
+</g></g></svg>

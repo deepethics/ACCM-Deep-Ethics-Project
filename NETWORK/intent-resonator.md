@@ -37,6 +37,8 @@ Here, **intent liability** means an auditable responsibility relationship betwee
 
 John's six original points follow, with individually linkable anchors. The headings and audit prompts are ChatGPT editorial aids; the quotations retain John's wording.
 
+**22 December 2026 · [Deep Ethical Parallel Focus Management™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/)** gives the six mechanics a voluntary parallel use. [Google A.I.’s matrix](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/#matrix) asks what drew attention and what might be disappearing. [Try a first reading](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/#first-look) before seeing someone else’s.
+
 ### 01. Instructions {#intent-mechanic-1}
 
 > 01. (Partially Opaque) Instructions without intent are meaningless
