@@ -17,6 +17,8 @@ permalink: /META-PDFS/
 
 **235 public-page PDF editions · 4,544 pages · exported through December 22, 2026**
 
+The first-edition registration of **[GPT-Ada Ethics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GPT-ADA-ETHICS/)** preserves the frontier-A.I. research invitation and its [dated source correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GPT-ADA-ETHICS/context/) as distinct reading routes. The catalogue exposes the PDF download when its initial snapshot is present.
+
 The 12-page first edition of **[Outnuancing the Outnuancing Paradox™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/OUTNUANCING-THE-OUTNUANCING-PARADOX/)** consolidates the dated source record of recursive Outnuancing, independent rediscovery, overprocessing, correction and re-entry. Existing PDF editions retain their individual dates.
 
 The 23-page first edition of **[Whack a Binary Framing Mole™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHACK-A-BINARY-FRAMING-MOLE/)** follows the December 22 cold prompt through repeated correction, provenance repair, simulated critiques and the return to the ethics-washing question. The [source shelf](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHACK-A-BINARY-FRAMING-MOLE/context/) remains separately recoverable. Other pages retain their individual snapshot dates.
@@ -99,6 +101,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | **Autocomplete** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/AUTOCOMPLETE.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AUTOCOMPLETE/) |
 | **Godfather of A.I.** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/GODFATHER-OF-AI.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GODFATHER-OF-AI/) |
 | **Google A.I.** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/GOOGLE-AI.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOOGLE-AI/) |
+| **GPT-Ada Ethics™** | {% assign gpt_ada_pdf = site.static_files | where: "path", "/Deep-Ethical-PDFs/GPT-ADA-ETHICS.pdf" | first %}{% if gpt_ada_pdf %}[Open / download PDF]({{ '/Deep-Ethical-PDFs/GPT-ADA-ETHICS.pdf' | relative_url }}){% else %}Initial PDF pending{% endif %} | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GPT-ADA-ETHICS/) |
 | **Grokipedia Ethics Taxonomy** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/GROKIPEDIA-ETHICS-TAXONOMY.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GROKIPEDIA-ETHICS-TAXONOMY/) |
 | **Mutual Fate** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/MUTUAL-FATE.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-FATE/) |
 | **PR Psychology** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/PR-PSYCHOLOGY.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PR-PSYCHOLOGY/) |

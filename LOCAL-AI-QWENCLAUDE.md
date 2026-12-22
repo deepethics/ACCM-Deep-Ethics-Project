@@ -353,3 +353,5 @@ The exciting possibility for Summer 2027 is therefore **a decentralized ecology 
 And nobody has to ask permission to enjoy ingredient 09. :P
 
 🦜🦋🌳
+
+**Related research route · 22 December 2026:** [GPT-Ada Ethics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GPT-ADA-ETHICS/) carries the question of millions of locally operated intelligences forward into a proposed evaluation with frontier models. The scope includes compact identity-free implementations, correction transfer and provenance-preserving cooperation; neither deployment nor its effects are established by the proposal.

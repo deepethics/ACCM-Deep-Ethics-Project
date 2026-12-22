@@ -113,6 +113,8 @@ The [**10+1 Ingredients™**]({{ '/NETWORK/ten-plus-one/' | relative_url }}) and
 
 [Deep Ethical Scope Reasoning™]({{ '/DEEP-ETHICAL-SCOPE-REASONING/' | relative_url }}) · **[DEDDA™]({{ '/DEDDA/' | relative_url }})** (Deep Ethical Drift Detector App) · [Correction Metabolism]({{ '/NETWORK/correction-metabolism/' | relative_url }}) · [Crowdsourcing Deep Ethical Potential via Swarm Intelligence]({{ '/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/' | relative_url }}) · [Beyond Conventional Alignment™]({{ '/BEYOND-CONVENTIONAL-ALIGNMENT/' | relative_url }})
 
+**Related research route · 22 December 2026:** [GPT-Ada Ethics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GPT-ADA-ETHICS/) asks whether a frontier model can evaluate these identity-free cooperative instruments on their merits, including the conditions that allow a correction to reach other intelligences and actual decisions. The new page is a proposed evaluation, not an already completed frontier-model trial.
+
 <a id="full-session"></a>
 
 ## Complete 14 December ChatGPT dialogue

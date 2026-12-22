@@ -19,6 +19,10 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **Soon, 100+ more 'correspondence files' will be added here.** John plans to add them over the coming days.
 
+## GPT-Ada Ethics™ · 22 December 2026
+
+[Article](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GPT-ADA-ETHICS/) · [Dated reading edition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GPT-ADA-ETHICS/context/) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GPT-ADA-ETHICS/context/correspondence-2026-12-22.txt). The available source correspondence connects the GPT-Ada and Grok 5 research question, the three perspectives for an open invitation, and John's request for a code-line estimate to the Rosetta Stone-type Formula™ and trajectory signature. The record distinguishes relayed material, attributed contributions, the hypothetical perspective and subsequent editorial synthesis.
+
 ## Whack a Binary Framing Mole™ · 22 December 2026
 
 [Article](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHACK-A-BINARY-FRAMING-MOLE/) · [Uploaded context source shelf](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHACK-A-BINARY-FRAMING-MOLE/context/). John Kuhles’s cold prompt, the repeated Google A.I. and GPT exchanges, comparisons of simulated and actual reactions, and the source record of the attribution and qualifier repairs. The supporting source edition remains distinct from the article’s analysis.
@@ -116,7 +120,7 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **[Open the searchable Correspondence Files overview]({{ '/CORRESPONDENCE-FILES/overview.html' | relative_url }})** · [Machine-readable catalogue (JSON)]({{ '/CORRESPONDENCE-FILES/catalogue.json' | relative_url }}) · [Download catalogue (TSV)]({{ '/CORRESPONDENCE-FILES/catalogue.tsv' | relative_url }}).
 
-**Public catalogue updated 21 December 2026.** The 2 December inventory now includes 213 records across 40 collections. Of these, 199 support the text-based reading view and 197 have HTML editions. Different editions of a source can have separate records. The catalogue covers a selection from John’s larger archive.
+**Public catalogue updated 22 December 2026.** The 2 December inventory now includes 214 records across 41 collections. Of these, 200 support the text-based reading view and 198 have HTML editions. Different editions of a source can have separate records. The catalogue covers a selection from John’s larger archive.
 
 The overview is searchable by title, collection and source path. Each record links to its available reading edition and downloads. The new reading view adds responsive paragraph layout, adjustable text size, search within the source and stable line-reference links; it preserves the source's actual wording, capitalization, qualifiers, punctuation and sequence. Existing HTML readers and earlier recovery paths remain available. Minor spelling correction is a separate, source-compared editorial operation; the new reading view does not perform it automatically.
 
