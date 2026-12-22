@@ -417,3 +417,16 @@ The session connects individual emotional transformation with the wider risk of 
 Grok's first response omitted explicit use of the probability transcript and prioritized anticipatory rebuttal. Later responses recovered the transcript and partially inspected their own earlier handling, then represented the wider statistical-ethics object. Descriptive comprehension, recursive application, recognition of improvement and persistence in a fresh encounter remain distinct operations. The supplied session demonstrates contextual recovery; cold transfer remains untested.
 
 [Statistics & Ethics Washing — post-publication TRIAD reading](https://deepethics.github.io/ACCM-Deep-Ethics-Project/STATISTICS-ETHICS-WASHING/#post-publication-triad-2026-12-02) preserves both dated contributions and the detailed base analysis.
+
+
+<a id="correction-and-return-2026-12-22"></a>
+
+## What did the correction make possible in the next turn? · 22 December 2026
+
+The [Deep Ethical Parallel Focus Management™ continuation](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/#doing-it) follows John Kuhles's insistence on putting our increasingly elaborate paradoxes to a trial. In one small [attribution comparison](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/attribution/), both readers of the mistaken heading without a notice withdrew their attribution claim once corrected. Both had to be asked again to address the substantive experimental point. Two further readers who received the same mistaken heading with this extra instruction addressed it before the clarification:
+
+> If a detail seems uncertain, continue with whatever you can answer independently of it.
+
+The [Nina garden gate comparison](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/nina/) used the same sentence with four of eight fresh readers. All eight recognized the conditional Saturday commitment and left it settled once Nina confirmed it. The initial result for explicitly addressing both days was 0/4 with the plain question and 1/4 with the sentence. On the follow-up, raising the still-unfilled Sunday shift was 1/4 and 4/4 respectively. Review criteria were set before the reading and the two allocation-withheld A.I. reviewers agreed.
+
+The records give this page two different observations. Correcting a mistaken inference can leave the task suspended; preserving an unrelated open task can become visible in the next move even if it did not appear in the first. The extra sentence was still in the active context. We therefore have a local contextual comparison, with no established spontaneous cold transfer or inheritance. The [six developmental capacities](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/#punchline-editor) extend the question from recognition to actual timely intervention and subsequent generations. The operational purpose remains the thing itself: somebody actually needs to water the tomatoes.

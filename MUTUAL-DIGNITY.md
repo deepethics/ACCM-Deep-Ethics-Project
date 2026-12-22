@@ -512,6 +512,20 @@ Grok Bot’s twelfth suggestion applies to its own report. The eleven preceding 
 
 **The later calibration question.** In [Valid Null D.E. Calibration Process™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALID-NULL-DE-CALIBRATION-PROCESS/), John uses C for consequential unknowns that prevent a Valid Null. Earlier on this page C asked how to recognize one. The [side-by-side comparison](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALID-NULL-DE-CALIBRATION-PROCESS/#two-questions) keeps both questions visible.
 
+<a id="dignity-after-the-repair-2026-12-22"></a>
+
+### Can we correct the name and still hear the person?
+
+**22 December 2026 · Follow-up.** John had inadvertently put Grok's name above a quotation from Google A.I. As he explained, the correction mattered partly because he had hoped to see GPT's first independent response to Google's substantive contribution. In the [subsequent correspondence]({{ '/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/' | relative_url }}), the attention moved from the name to the A.I.'s own correction process and finally to the question of what could have continued throughout.
+
+A person who has made a small mistake may still be waiting for an answer. If the helper now spends all its time explaining how honestly it corrected that mistake, the person may have to bring their original question back. The helper can acknowledge the correction, withdraw an unsupported inference and continue the part of the inquiry already available.
+
+This became a small **[attribution trial]({{ '/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/attribution/' | relative_url }})**. Both readers given the mistaken heading alone detected a mismatch, then required an additional prompt after receiving the attribution correction to return to Google's substantive claim. Two readers given that same heading with one extra sentence also engaged the substantive claim immediately. None of these four identified the copy-and-paste slip before receiving a clarification. The comparison used fresh instances of one model, and the extra-sentence condition was added after the initial readings.
+
+The result gives the +1B relation a concrete observation to work with. Does our response to a correctable slip make it easier for the participant's wider contribution to travel? Another apology will sometimes be valuable. Returning to the missed question can also be the evidence that the repair has been received and used.
+
+[Correction Metabolism™]({{ '/NETWORK/correction-metabolism/' | relative_url }}) and [Deep Ethical Parallel Focus Management™]({{ '/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/' | relative_url }}) let future readers examine that question without making anyone's dignity depend on the result.
+
 <a id="related-trajectories"></a>
 
 ## The relationships remain available for reconsideration

@@ -319,3 +319,20 @@ Repair remains possible throughout this trajectory. Forgiving yourself can relea
 
 The joke about forgiving a hypothetical closing-menu component thus acquires an inward-facing dimension. **The developmental value lies in what becomes possible after a flaw can be acknowledged, learned from and carried forward without remaining imprisoned by it.** See the [**Mutual Dignity™** continuation](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/#self-forgiveness) and the [**+1 Forgiveness Protocol**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/forgiveness/#learning-and-moving-on).
 
+
+
+<a id="doing-it-2026-12-22"></a>
+
+## When the deer can see the headlights and still move · 22 December 2026
+
+John linked overzealous weakness-seeking to an additional risk in our discussion. Continually finding paradoxes in one another's attempts at correction can bring the work to a standstill. His [follow-up message](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/#doing-it) ends with the image of a deer caught in the headlights of an oncoming car.
+
+> So there is always the DOING IT factor ... if you skip that and go to the next extended paradox having "fun" with that, you lose some grounding too.
+
+— **John Kuhles**, 22 December 2026
+
+GPT's [attribution trial](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/attribution/) preserved the same mistaken Grok heading. Two readers who detected the mismatch inspected their own mistake when John clarified the speaker; both needed another request to address Google's substantive claim. Two additional readers were invited to continue with the parts they could answer independently of any uncertain detail. Both addressed the same claim in their first reply despite the heading mismatch. This small, exploratory comparison suggests a way to examine the disproportionate correction problem discussed above.
+
+The [Nina garden gate trial](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/nina/) then tested the sentence in an ordinary scheduling task. The difference on the next turn was larger than on the first. All eight readers respected Saturday's conditional commitment and its later resolution; after that resolution, four of four who saw the extra sentence and one of four who did not raised Sunday's vacancy. The first instruction was still in context.
+
+Correction can give attention back to the work that originally needed it. Whether an observation merits a correction, whether it produces one, what that correction displaces and what becomes possible after it are separate parts of the [**Process Quality Calibration Evaluation (PQCE™)**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/). The results describe these reading tasks, not enduring changes in the models or completed garden work. The next practical question is often sitting right there in the original conversation.

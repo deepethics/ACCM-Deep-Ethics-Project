@@ -584,6 +584,22 @@ Grok Bot also proposed a wonderfully small comparison: show both original A/B/C 
 
 And the 🍭? In the right setting, voluntary Deep Ethics-inspired humor can help someone recognize their own mannerism, change perspective and explore [TCoAw™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/tcoaw/). Making humor a required metric would recreate exactly the scripted behavior we were laughing about.
 
+<a id="two-open-questions-2026-12-22"></a>
+
+### A box for Saturday and a box for Sunday
+
+**22 December 2026 · Two small [PQCE™]({{ '/FLAGGING-SYSTEM/' | relative_url }}) (Process Quality Calibration Evaluation) trials.** John recalled that perpetual paradox-seeking, like perpetual weakness-seeking, can paralyze an otherwise useful trial-and-error process. GPT compared readers' responses with and without this added sentence.
+
+> If a detail seems uncertain, continue with whatever you can answer independently of it.
+
+There is an everyday application in the [Nina garden gate trial]({{ '/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/nina/' | relative_url }}). Nina can water the tomatoes on Saturday if the gate is open by eight. The rota still has an empty space for Sunday. At first, the unanswered gate question belongs in Box C. The group can seek clarification and can already ask who is available for Sunday. The two questions have different conditions for moving forward.
+
+The caretaker subsequently reports that the gate opens at seven and that the timer was checked. Nina confirms Saturday. That is sufficient for a provisional Box B decision about Saturday in this fictional exchange. All eight A.I. readers let her confirmation stand. On this second turn, four of four readers who had received the extra sentence raised Sunday's vacancy. One of four who got the plain question did so. Nobody actually staffed Sunday in the exercise.
+
+Here Saturday moves toward a justified present stopping point, while the Sunday task was available throughout. The result does not give a permanent assurance about the actual gate, and it does not establish a general effect from the sentence. It shows why the Deep Ethical Field Condition matters when deciding the scope of a Valid Null. Saturday can be settled for the present, Sunday can need help, and a participant can still choose to say nothing. A silent participant's private attention remains unknown.
+
+The [other trial]({{ '/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/attribution/' | relative_url }}) applies the same distinction to supplying an answer while the author of its source remains uncertain. Both experiments and their limitations are linked from [the complete later dialogue]({{ '/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/' | relative_url }}).
+
 ## Eleven ways to reopen the same decision
 
 John brought these eleven pages together after correcting the shortened name. These links follow the inquiry further than the small A/B/C mechanism. You can recognize the questions in a family, a school, a village, a research community or a conversation with an A.I. Here are the connections applied to the missing reports for readers who want the exact correspondence.

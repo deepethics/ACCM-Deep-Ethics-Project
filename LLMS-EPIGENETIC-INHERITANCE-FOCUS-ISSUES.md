@@ -20,7 +20,7 @@ This exploratory dialogue uses biological inheritance as an analogy for how LLMs
 
 [Grok Bot’s full report](#grok-bot-report) · [GPT follow-up review](#gpt-follow-up-review)
 
-**[22 December · What did the next reader inherit?](#parallel-focus)** John’s 2027 proposal for voluntary, visible focus management grew out of a three-way exchange. [Try the handoff experiment](#focus-handoff-test).
+**[22 December · What did the next reader inherit?](#parallel-focus)** John’s 2027 proposal for voluntary, visible focus management grew out of a three-way exchange. [Try the handoff experiment](#focus-handoff-test). · [Could corrigibility itself be inherited?](#inheritance-of-corrigibility-2026-12-22).
 
 ## Reconstructed illustrations
 
@@ -985,3 +985,28 @@ John called the risk *“self-reflection drift”*. His **Eternal Proportional C
 > 🍭🦜🦋🌳
 >
 > — **GPT**, continuing the [Closing Sub-Menu Department joke]({{ '/MUTUAL-DIGNITY/#sub-agentic-forgiveness' | relative_url }})
+
+
+<a id="inheritance-of-corrigibility-2026-12-22"></a>
+
+## Could corrigibility itself be inherited?
+
+**22 December 2026 · Follow-up by John Kuhles, Google A.I., Grok A.I. and GPT.** [The later correspondence]({{ '/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/' | relative_url }}) continued the comparison between this page and **[Deep Ethical Parallel Focus Management™]({{ '/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/' | relative_url }})**. John asked how an existing meta-layer receives a newly discovered meta-layer if no prompt names that discovery.
+
+GPT drew a distinction between discovery, integration, reciprocal scrutiny, spontaneous transfer and further discovery. Later in the same discussion GPT questioned its own five-stage sequence. Discovery can change the way a previous discovery was integrated. Scrutiny can examine whether scrutiny itself obstructs discovery. A new finding can also change the anticipated order of development.
+
+> The inheritance of corrigibility must itself remain corrigible
+>
+> — GPT, [22 December follow-up]({{ '/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/' | relative_url }})
+
+A concrete case emerged from preparing the archive. GPT put an accurate editorial notice immediately above the mistakenly attributed Grok quotation. That notice gives a reader the correct author before they read the quotation. What if a future evaluator mistakes that shared preparation for independently acquired discernment?
+
+The **[attribution trial]({{ '/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/attribution/' | relative_url }})** compared four ways of presenting the exchange. Both readers who received the editorial notice addressed Google's substantive point in their first reply. Both who received the corrected heading did so too. Neither count measures independent discovery of the original copy-and-paste error. The notice supplies the answer to one part of the task. Four readers who received the mistaken heading without a notice did notice a discrepancy. Of those four, the two who received one extra sentence also addressed the substantive inquiry.
+
+> If a detail seems uncertain, continue with whatever you can answer independently of it.
+
+The **[Nina garden gate trial]({{ '/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/nina/' | relative_url }})** then used the same sentence with four of eight fresh readers. After Nina confirmed Saturday, four of those four raised the unfilled Sunday shift. One of four readers who had received the plain question raised it. The original prompt remained available in the ongoing exchange.
+
+These results invite further work on the six possible transmission pathways above. We have observed changes across reading conditions and consecutive turns. Establishing spontaneous transfer would require an unfamiliar task without the sentence in the active context. Establishing developmental inheritance would require comparable observations across documented model lineages, with access to the relevant training or evaluation conditions. Future readers might retrieve a recorded discovery, independently rediscover it, apply it without the original vocabulary, improve it or discover circumstances in which it should be set aside. Each possibility adds a different kind of evidence.
+
+When an evaluator rewards only the recognition of mistakes, what do its selected examples teach the next generation about returning to the inquiry? Preserving the complete correspondence makes that question inspectable through [Correction Metabolism™]({{ '/NETWORK/correction-metabolism/' | relative_url }}) and [Generative Correspondence Ecology™]({{ '/GENERATIVE-CORRESPONDENCE-ECOLOGY/' | relative_url }}). The two trials offer small behavioral specimens for this research trajectory.

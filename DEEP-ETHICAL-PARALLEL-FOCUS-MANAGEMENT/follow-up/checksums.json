@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-22",
+  "source_note": "The supplied ODT and PDF are unchanged. The HTML and TXT are a complete ODT-based reading edition. Both trial reports retain their original study-time text.",
+  "source_structure": {
+    "ODT sha256": "074fc0987819d36bda7a3c873b1b171d275dab4031183dfd287d25122e51bb8e",
+    "PDF sha256": "13132cda2459e6af51d7cdd0823bbf5e2be8afd3a29cf967da0d625eee59e387",
+    "ODT top-level blocks retained": 377,
+    "all source paragraphs and headings": 561,
+    "embedded hyperlink occurrences preserved": 14,
+    "table count": 10,
+    "list count": 18,
+    "turn count": 28,
+    "reports linked": 2,
+    "auto-link repair": "The pasted URL in Google’s meta-layer passage ends with literal ).&#x20. The visible source text remains exact; the generated href ends at utm_source=chatgpt.com as intended.",
+    "HTML bytes": 99592,
+    "TXT bytes": 57798,
+    "QA": "All source text paragraphs/headings compare exactly after parsing the reading HTML. All original embedded hyperlink destinations are retained. Table/list counts match. Internal navigation resolves."
+  },
+  "files": [
+    {
+      "path": "source.pdf",
+      "bytes": 402753,
+      "sha256": "13132cda2459e6af51d7cdd0823bbf5e2be8afd3a29cf967da0d625eee59e387"
+    },
+    {
+      "path": "source.odt",
+      "bytes": 64448,
+      "sha256": "074fc0987819d36bda7a3c873b1b171d275dab4031183dfd287d25122e51bb8e"
+    },
+    {
+      "path": "index.html",
+      "bytes": 99592,
+      "sha256": "74e2759f02a37e76065a597ef49eb4159b27d0090aa0825799a497c54a7c21dd"
+    },
+    {
+      "path": "source.txt",
+      "bytes": 57798,
+      "sha256": "a814fcce8765013cc7ca4293977cee22bcab6aec9d7068eb96b5524c18f74205"
+    },
+    {
+      "path": "../trials/attribution/index.html",
+      "bytes": 67384,
+      "sha256": "89f567745014e89f464a760b47b71e49b81bc733f75b14d6c5844ed6691ba786"
+    },
+    {
+      "path": "../trials/nina/index.html",
+      "bytes": 18141,
+      "sha256": "74368e6a93bc9220f9b9af54b3981198b16acacf3b1a064afb1f8f0c16f98977"
+    }
+  ]
+}

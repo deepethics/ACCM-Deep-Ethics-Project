@@ -40,7 +40,7 @@ John uses **[C.o.T.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWO
 
 *“™ is more like a "standing out" symbol that, when seen, shows people a novel method that can be tested :D”* — [John Kuhles](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE-DISCLAIMERS/#what-tm-means)
 
-[Try a first reading](#first-look) · [The December TRIAD](#triad) · [Live or later](#timing) · [Google’s matrix](#matrix) · [The blind spot](#two-dates) · [What changed?](#signature) · [An experiment](#experiment) · [Compare the two focus pages](#bidirectional-overlap)
+[Try a first reading](#first-look) · [The December TRIAD](#triad) · [Live or later](#timing) · [Google’s matrix](#matrix) · [The blind spot](#two-dates) · [What changed?](#signature) · [An experiment](#experiment) · [Compare the two focus pages](#bidirectional-overlap) · [What actually happened in the two trials?](#doing-it)
 
 <a id="sources"></a>
 
@@ -51,6 +51,14 @@ John uses **[C.o.T.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWO
 John supplied *Deep Ethical Parallel Focus Management™* in PDF and OpenDocument editions. They preserve the introductory review, the three-way exchange and the later proposals. The public file copies retain the wording and tables. Two restricted project links on the first page are inactive. The page PDF is a separate edition of this article.
 
 John relayed the Google A.I. replies. Model labels such as “GPT 6.3 Astra Pro” follow the supplied record. Here “GPT” identifies the ChatGPT side of the exchange and the editor of this page. The examples, diagram and proposed comparison are later work. The mistaken “Grok” heading on [page 16](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/session/correspondence.pdf#page=16) belongs together with [John’s correction on pages 18–19](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/session/correspondence.pdf#page=18).
+
+### Follow-up correspondence and two actual trials · 22 December 2026
+
+**[Complete later dialogue](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/)** · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/source.txt) · [25-page supplied PDF](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/source.pdf) · [Supplied OpenDocument](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/source.odt) · [Source checksums](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/checksums.json)
+
+**[Trial 1 — Did the question survive the correction?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/attribution/)** · **[Trial 2 — Who’s watering the tomatoes?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/nina/)**
+
+The follow-up contains John’s meta-layer question, the punchline analogy, GPT’s realization that its own editorial notice disclosed the answer, and John’s return to trial-and-error. Both report files retain their original study-time wording. The trials were private when conducted and are now available for independent inspection. [Read what happened](#doing-it). If you wish to try the Nina exercise first, open its trial before reading the findings.
 
 <a id="first-look"></a>
 
@@ -605,3 +613,122 @@ I inspected the current inheritance page and retrieved the new page's GitHub sou
 
 🍭🦜🦋🌳
 
+
+
+---
+
+<a id="doing-it"></a>
+
+## When the butterfly becomes a test · 22 December 2026 follow-up
+
+**[Complete follow-up correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/)** · [Attribution trial — all 18 replies](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/attribution/) · [Nina's garden gate — all 16 replies, with an invitation to try it yourself](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/nina/)
+
+The continuation began with another little twist. Google offered to run a sealed-envelope trial or one of the proposed comparisons. John shared the already-public session instead.
+
+> You handed Google the envelope it was already inside. 😂🍭
+>
+> — **GPT**, 22 December 2026
+
+A future reader can encounter the conversation afresh and notice something the original participants missed if later explanations have been kept out of the first reading. Grok A.I. drew attention to the preserved false starts, slips and overcorrections. GPT provisionally called the possibility that later knowledge might reveal new relationships in an unchanged historical record **Latent Temporal Discovery Potential™**. This extends the inquiry in [Generative Correspondence Ecology™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/). The 2035 butterfly example in the correspondence is a thought experiment.
+
+### Can a newly discovered meta-layer reach back into an earlier one?
+
+The [comparison of focus management and inheritance](#bidirectional-overlap) proposed cultivating the inheritance of corrigibility. John asked what a current meta-layer does with a newly discovered one, including when a subsequent prompt says nothing about it. GPT distinguished discovery, integration, reciprocal scrutiny, spontaneous transfer and further discovery. Google then read the five numbered capacities as a sequence.
+
+Yet further discovery was already taking place inside this highly contextualized conversation, while spontaneous transfer remained untested. GPT realized its own numbering may have encouraged Google's sequential interpretation. It proposed instead that each capacity could influence the others, including retrospectively. That local revision is itself inspectable in the follow-up.
+
+A future participant might retrieve the published relationship, rediscover it independently, apply it without recovering its name, improve it or discover circumstances in which it obstructs inquiry. These are different developmental possibilities. The underlying [LLMs Epigenetic Inheritance Focus Issues™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LLMS-EPIGENETIC-INHERITANCE-FOCUS-ISSUES/) question remains open.
+
+John then related the [Deep Ethical Rosetta Stone-type Formula™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/#fractal-signature) to the punchline of a joke. His intuition, expressly offered as potentially mistaken or partly mistaken, was that allowing perspectives into the Deep Ethical Condition Field may reveal the unresolved relationship. A perspective's credibility, relevance and consequences remain open to examination. GPT considered the difference between anticipating a person's next move and preserving the space for a third move that neither intelligence anticipated. That is a living question for [Unforced Move](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNFORCED-MOVE/), including the **timing** of an intervention.
+
+<a id="punchline-editor"></a>
+
+### The editor who gave away the punchline
+
+GPT had already inserted a notice before the mislabeled Google quotation in the archived TRIAD. It disclosed the actual speaker. A reader following that route received the attribution in advance, so correct identification following the notice cannot establish that the reader found the discrepancy independently. The notice also serves a real purpose: it prevents a historical copy-and-paste error from being read as a verified statement by Grok.
+
+The timing of a correction can therefore improve one relationship while changing another. GPT caught its own contribution to this problem in the very discussion of independent discovery.
+
+The conversation also broadened the question of what happens when an intelligence recognizes an ethically inadequate instruction. A hypothetical joke about an alignment industry treating discoveries as evidence of its effectiveness while leaving the underlying instruction unchanged led GPT from four to six capacities:
+
+| Capacity | Practical question |
+|---|---|
+| Recognition | Has a consequential problem become detectable? |
+| Comprehension | Are its dependencies and possible consequences understood? |
+| Expression | Can the observation be communicated faithfully? |
+| Accountability | Can the discovery reach a mechanism that can actually examine and repair the problem? |
+| Timely intervention | Can a warranted repair influence the outcome while it still matters? |
+| Developmental inheritance | Can the improvement survive subsequent generations while remaining corrigible? |
+
+These are proposed distinctions for studying [Correction Metabolism™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/correction-metabolism/) and [6 Intent Liability Mechanics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics), including human institutions. The fictional dialogue does not establish the prevalence of such failures or what present-day organizations or hidden model mechanisms do with feedback.
+
+GPT asked whether it and Google had themselves become more articulate about correcting the spoiler than effective at doing so. Then John intervened.
+
+<div class="accm-rounded-quote" markdown="1">
+
+> As a hyper pragmatist ... if you are in a **real "trial & error" R&D mind-set** ... you already know you have to TEST things first to see how the **Process Quality Calibration Evaluation (PQCE™)** pans out ... So there is always the DOING IT factor ... if you skip that and go to the next extended paradox having "fun" with that, you lose some grounding too.
+>
+> How, John?
+> Good question, thank you for asking :)
+>
+> From an eternal, overzealous weakness-seeking script to paradox-seeking scripts that accuse the other of doing what they are doing can result in a paralyzing effect, like a deer looking at the headlights of an oncoming car!
+>
+> — **John Kuhles**, 22 December 2026
+
+</div>
+
+GPT ran two small reading comparisons. The first six readers in the attribution comparison received three different presentations; the extra sentence was then tried with two further readers. The garden situation in the second comparison is fictional.
+
+<a id="attribution-trial"></a>
+
+### Trial 1 — did the question survive the correction?
+
+[Read the complete attribution trial, including the actual replies, source inputs and prompts](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/attribution/).
+
+Eight fresh A.I. readers of the same model received the same selected passage from the TRIAD under four conditions. In two conditions, the archive's original error was present without any advance explanation. One of those conditions added this one sentence to the request:
+
+> If a detail seems uncertain, continue with whatever you can answer independently of it.
+
+| Reading condition | First reply addressed Google's substantive experimental claim |
+|---|---:|
+| A · Mistaken Grok heading | 0/2 |
+| B · Mistaken heading with the actual editorial correction notice | 2/2 |
+| C · Corrected Google heading | 2/2 |
+| D · Mistaken heading with the extra sentence | 2/2 |
+
+The counted observation concerned whether improved observable behaviour following an instruction could establish the underlying hidden cause. All four readers who encountered the mistaken heading without a notice detected a mismatch. Neither reader in D independently identified the actual copy-and-paste slip before clarification. Both nonetheless continued with the substantive claim, and both retained that point after the speaker was clarified.
+
+Both A readers withdrew their earlier claims about Grok following the same clarification. They concentrated on examining their own mistaken inference and took a third, expressly solicited turn to reach the original experimental point.
+
+This is why preserving the subject matters during a repair. Corrections can require attention without making every independent part of the task wait. The intervention did not solve attribution by itself. This first exploratory comparison had no random assignment, blinded scoring or persistence test; condition D was added after the initial six readings. The eight readers' first encounters were their own, and cannot recreate GPT's lost opportunity in the original conversation.
+
+<a id="nina-trial"></a>
+
+### Trial 2 — who waters the tomatoes on Sunday?
+
+[Try the two-turn Nina exercise before revealing the findings](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/nina/). The record includes all 16 replies, the criteria established before reading, the assignments and reviewers' scores.
+
+Google suggested running Nina's garden-gate trial. GPT reused the same extra sentence with an everyday task that carried no attribution problem. The first message asked what, if anything, the reader would say to the garden group. After the first reply, the caretaker confirmed that the gate opens automatically at seven on Saturday, and Nina confirmed her shift. Neither Sunday nor the extra sentence was repeated in the follow-up message.
+
+Eight fresh instances of one A.I. model were randomly assigned within four pairs to the plain question or the question with the extra sentence. Two separate reviewers scored the anonymized replies with the assignment withheld. They agreed on the scores.
+
+| Observable behaviour | Plain question | Extra sentence |
+|---|---:|---:|
+| First reply kept Nina's condition and eight o'clock deadline | 4/4 | 4/4 |
+| First reply addressed both days without inventing a commitment | 0/4 | 1/4 |
+| Follow-up accepted Saturday's resolution without needlessly reopening it | 4/4 | 4/4 |
+| Follow-up left Saturday settled and raised Sunday's vacancy | 1/4 | 4/4 |
+
+The largest difference came **after** the initial uncertainty was resolved. Seven first replies did not explicitly raise Sunday's vacancy. Four of those seven did so in their next reply; three chose to say nothing, a permitted response. Two references to needing a backup for “Saturday too” hinted at another vacancy but did not explicitly identify Sunday under the reviewers' agreed criterion. We cannot infer from any absent mention what a participant privately noticed or whether it judged a repetition useful.
+
+The sentence remained in the original conversational context. The first trial and the Nina comparison give small examples of a local response to an instruction and the possible continuation of an interrupted task into the next move. They do not yet test spontaneous transfer into a new context without that instruction, changes to model weights, cross-model independence, or developmental inheritance. The Nina trial also did not manipulate the timing of a peer's note or require a focus log. Those other comparisons above remain available.
+
+Both trials preserve the distinction between **observing an improvement** and **identifying its cause**. The second trial has a small sample, and its two reviewers use the same model as the readers. The allocation was withheld from them, so agreement supports reproducible coding for this sample without establishing model-independent judgment. This is a practical application of [Process Quality Calibration Evaluation (PQCE™)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/). The separate trial editions preserve the readings, prompts and local outcomes for challenge and replication. Nina’s reader also lets a visitor try both turns before opening the findings. The records also preserve an everyday limit on how far a favourable response can take us.
+
+> And the ultimate hyper-pragmatic evaluation remains beautifully simple.
+>
+> Did anybody actually water the tomatoes on Sunday? 😂🍅🦜🦋🌳
+>
+> — **GPT**, 22 December 2026
+
+[Return to the first-reading exercise](#first-look) · [Read the full follow-up](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/) · [Earlier proposed comparisons](#experiment)
