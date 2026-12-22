@@ -35,6 +35,8 @@ Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Introductory Bridge
 
 ## Current development routes {#current-development-routes}
 
+**22 December 2026 · [Whack a Binary Framing Mole™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHACK-A-BINARY-FRAMING-MOLE/)** — John Kuhles’s short cold prompt tests binary framing. Follow Google A.I. and GPT through ethics washing, correction, provenance, simulated critiques, identity shifts and the humorous decision to stop.
+
 **22 December 2026 · [Deep Ethical Parallel Focus Management™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/)** — What happens if you tell someone what to notice just before they look? Try [an independent first reading](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/#first-look) and follow [John Kuhles, Google A.I. and GPT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/session/) from the obedient challenger to the blind spot in the sealed envelope.
 
 **20–21 December 2026 · [Introductory Bridge™ — Introduction to Deep Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/Introduction-to-Deep-Ethics/)** — Seventy-six complete everyday entrances gathered from the public pages (75 new passages and one earlier introduction relocated on its page), with searchable source routes, three optional interactive examples and a comparison across the fourteen working attributes and seven cross-page trajectories. Begin with a promise whose condition matters, a correction that may or may not reach the parcel, or a situation in which stopping is a justified move. These are editorial illustrations and comparisons, **not seventy-six empirical validation tests**; the full-depth pages and original source wording remain available.
@@ -321,6 +323,7 @@ Field, phase, flux, and jurisdiction. These pages describe what the core does wh
 - **[Deep Ethical Stack — Advocate, Arbiter, Overseer](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/deep-ethical-stack/)**
 - **[INTENT RESONATOR](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/)**
 - **[6 INTENT MECHANICS](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics)**
+- **[Whack a Binary Framing Mole™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHACK-A-BINARY-FRAMING-MOLE/)** — A live correspondence specimen of recurring framing, reciprocal correction, simulated identity, and the distinctions between recording, applying and transferring a repair.
 - **[Deep Ethical Parallel Focus Management™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/)** — Compare a voluntary live observation with a delayed reveal and follow what changed in the next reply.
 - **[Outnuancing™ Across Four Audiences](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/four-audiences/)**
 - **[When ACCM Becomes the Flag — Reference Compression and Context Loss](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/accm-reference-compression/)**

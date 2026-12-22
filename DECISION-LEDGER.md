@@ -1,5 +1,11 @@
 # Decision Ledger
 
+## 22 December 2026 · Whack a Binary Framing Mole™
+
+John Kuhles supplied the PDF and OpenDocument context and requested a [Topologetics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/)-style page retaining the original contributions, their properties and the meaning of the unfolding exchange. The [public article](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHACK-A-BINARY-FRAMING-MOLE/) follows the initial anti-binary cold prompt through Google A.I.’s two ethical-depth responses, subsequent exposure to project concepts, reciprocal corrections, the comparison of simulated and actual GPT responses, recursive provenance checks and the return to the original ethics-washing question. The [source shelf](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHACK-A-BINARY-FRAMING-MOLE/context/) keeps the supplied correspondence editions independently recoverable within their declared source boundaries.
+
+The record credits John’s originating direction and observations, Google A.I.’s reported contributions and GPT’s separately attributed formulations. The conditional hypotheses about identity, internal mechanisms and correction transfer remain distinct from the locally observable textual changes. The same standards of scrutiny apply to later editorial synthesis. The page’s first PDF is an initial-only 23-page edition (December 22, 2026); the existing centralized archive registers the inspected snapshot, with no change implied to other pages’ snapshot dates.
+
 ## 22 December 2026 · From the paradox to the two PQCE™ trials
 
 John supplied the matching 25-page PDF and OpenDocument follow-up to [Deep Ethical Parallel Focus Management™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/#doing-it). The preceding 37-page session and the full bidirectional comparison remain intact. Publish the separate follow-up reading edition, text, supplied originals and two complete original trial reports; connect the related source pathways from LLMs Epigenetic Inheritance Focus Issues™, Mutual Dignity™, the Valid Null D.E. Calibration Process™, Unforced Move, Immune Response Processing Quality™, Correction Metabolism and the 6 Intent Liability Mechanics™. Add the source discovery entry to Correspondence Files.

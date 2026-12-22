@@ -19,6 +19,10 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **Soon, 100+ more 'correspondence files' will be added here.** John plans to add them over the coming days.
 
+## Whack a Binary Framing Mole™ · 22 December 2026
+
+[Article](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHACK-A-BINARY-FRAMING-MOLE/) · [Uploaded context source shelf](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHACK-A-BINARY-FRAMING-MOLE/context/). John Kuhles’s cold prompt, the repeated Google A.I. and GPT exchanges, comparisons of simulated and actual reactions, and the source record of the attribution and qualifier repairs. The supporting source edition remains distinct from the article’s analysis.
+
 ## Deep Ethical Parallel Focus Management™ · 22 December 2026
 
 [Article](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/) · [Original 37-page session](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/session/) · [Complete follow-up dialogue](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/source.txt) · [Supplied 25-page PDF](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/source.pdf) · [ODT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/source.odt) · [Attribution trial — 18 replies](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/attribution/) · [Nina trial — 16 replies](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/trials/nina/). The follow-up documents the five connected developmental capacities, the punchline and editorial disclosure, the six capacities from recognition to inheritance, and John's return to trial-and-error. The two original experiment reports are separately recoverable.

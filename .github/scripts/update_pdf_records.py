@@ -18,6 +18,7 @@ BASE = "https://deepethics.github.io/ACCM-Deep-Ethics-Project"
 PROJECT_TITLE = re.compile(r"ACCM Deep Ethics Project(?:™)?(?![\w™]| (?:Lite|Admin)\b)")
 # Nested source inventory: initial PDF registration also covers stable W-number anchors.
 ADDITIONS = [
+    ("Whack a Binary Framing Mole™", f"{BASE}/WHACK-A-BINARY-FRAMING-MOLE/", "WHACK-A-BINARY-FRAMING-MOLE.pdf", "WHACK-A-BINARY-FRAMING-MOLE.md"),
     ("Deep Ethical Parallel Focus Management™", f"{BASE}/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/", "DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT.pdf", "DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT.md"),
     ("Deep Ethical Hmmm™", f"{BASE}/DEEP-ETHICAL-HMMM/", "DEEP-ETHICAL-HMMM.pdf", "DEEP-ETHICAL-HMMM.md"),
     ("Simple Default A.I. Cold Prompt™", f"{BASE}/SIMPLE-DEFAULT-AI-COLD-PROMPT/", "SIMPLE-DEFAULT-AI-COLD-PROMPT.pdf", "SIMPLE-DEFAULT-AI-COLD-PROMPT.md"),

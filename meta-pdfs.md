@@ -15,7 +15,9 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**233 public-page PDF editions · 4,509 pages · exported through December 22, 2026**
+**234 public-page PDF editions · 4,532 pages · exported through December 22, 2026**
+
+The 23-page first edition of **[Whack a Binary Framing Mole™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHACK-A-BINARY-FRAMING-MOLE/)** follows the December 22 cold prompt through repeated correction, provenance repair, simulated critiques and the return to the ethics-washing question. The [source shelf](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHACK-A-BINARY-FRAMING-MOLE/context/) remains separately recoverable. Other pages retain their individual snapshot dates.
 
 The 54-page restored edition of **[Deep Ethical Hmmm™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-HMMM/)** contains all 26 message pairs in the supplied export, including the final publication request and acknowledgement; five original picture specimens, 17 restored table headings, the fourteen intelligence properties and a proposed comparison. The source ODT and 48-page PDF remain independently downloadable, while the five unavailable picture specimens are explicitly marked. The new page PDF preserves selectable text, a navigable contents section and active links. Existing unrelated PDF dates remain unchanged.
 
@@ -265,17 +267,18 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | **Unownable** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/UNOWNABLE.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE/) |
 | **Veto Paradox Solved** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/VETO-PARADOX.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VETO-PARADOX/) |
 | **V.C.R.A.S.** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/VCRAS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VCRAS/) |
+| **Whack a Binary Framing Mole™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/WHACK-A-BINARY-FRAMING-MOLE.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHACK-A-BINARY-FRAMING-MOLE/) |
 | **YouTube Transcripts** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/YOUTUBE-TRANSCRIPTS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/) |
 
 ---
 
 ## Archive record
 
-- **PDF files:** 233
-- **Total pages:** 4,509
+- **PDF files:** 234
+- **Total pages:** 4,532
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
-- **Build result:** 233 successful PDFs; 0 failures
+- **Build result:** 234 successful PDFs; 0 failures
 - **Integrity:** SHA-256 checksums are retained with the archive
 
 [**Browse the Deep-Ethical-PDFs folder on GitHub**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/main/Deep-Ethical-PDFs)

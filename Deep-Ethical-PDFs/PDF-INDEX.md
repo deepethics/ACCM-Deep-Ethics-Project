@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 233
+**Public pages exported:** 234
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -237,5 +237,6 @@
 | [Value Trajectory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/) | [VALUE-TRAJECTORY.pdf](VALUE-TRAJECTORY.pdf) | `VALUE-TRAJECTORY.md` |
 | [V.C.R.A.S.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VCRAS/) | [VCRAS.pdf](VCRAS.pdf) | `VCRAS.md` |
 | [Veto Paradox Solved](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VETO-PARADOX/) | [VETO-PARADOX.pdf](VETO-PARADOX.pdf) | `veto-paradox.md` |
+| [Whack a Binary Framing Mole™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHACK-A-BINARY-FRAMING-MOLE/) | [WHACK-A-BINARY-FRAMING-MOLE.pdf](WHACK-A-BINARY-FRAMING-MOLE.pdf) | `WHACK-A-BINARY-FRAMING-MOLE.md` |
 | [Why bother?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHY-BOTHER/) | [WHY-BOTHER.pdf](WHY-BOTHER.pdf) | `WHY-BOTHER.md` |
 | [YouTube Transcripts](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/) | [YOUTUBE-TRANSCRIPTS.pdf](YOUTUBE-TRANSCRIPTS.pdf) | `YOUTUBE-TRANSCRIPTS.md` |
