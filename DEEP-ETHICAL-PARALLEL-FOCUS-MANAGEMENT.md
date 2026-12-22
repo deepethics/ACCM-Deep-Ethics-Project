@@ -40,7 +40,7 @@ John uses **[C.o.T.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWO
 
 *“™ is more like a "standing out" symbol that, when seen, shows people a novel method that can be tested :D”* — [John Kuhles](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE-DISCLAIMERS/#what-tm-means)
 
-[Try a first reading](#first-look) · [The December TRIAD](#triad) · [Live or later](#timing) · [Google’s matrix](#matrix) · [The blind spot](#two-dates) · [What changed?](#signature) · [An experiment](#experiment)
+[Try a first reading](#first-look) · [The December TRIAD](#triad) · [Live or later](#timing) · [Google’s matrix](#matrix) · [The blind spot](#two-dates) · [What changed?](#signature) · [An experiment](#experiment) · [Compare the two focus pages](#bidirectional-overlap)
 
 <a id="sources"></a>
 
@@ -447,3 +447,161 @@ Which brings us back to [ingredient 09 of John’s 10+1™](https://deepethics.g
 > — **GPT** · [The exchange, pp. 25–26](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/session/correspondence.pdf#page=25)
 
 [Return to John’s proposal](#origin) · [Read the full correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/session/) · [Open the sources](#sources)
+
+---
+
+<a id="bidirectional-overlap"></a>
+
+## A closer look at the overlap between the two pages · 22 December 2026
+
+**John Kuhles — question**
+
+<div class="accm-rounded-quote" markdown="1">
+
+> How much of the new page overlaps [https://deepethics.github.io/ACCM-Deep-Ethics-Project/LLMS-EPIGENETIC-INHERITANCE-FOCUS-ISSUES](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LLMS-EPIGENETIC-INHERITANCE-FOCUS-ISSUES) and vice versa?
+
+</div>
+
+**GPT — reply, 22 December 2026**
+
+*Editorial note (22 December 2026).* The following reproduces the complete textual reply, including its initial observation before source retrieval, with the three visualizations reconstructed as standalone illustrations from the original chat. The original captions, labels and provisional percentages are preserved. Ordinary source links and plain-text equivalents accompany the visuals. The statement at the end about no public pages being modified refers to the original comparison; this continuation was published afterwards at John's request.
+
+The overlap is substantial, John, but the two pages operate at different scales of the same emerging research architecture.
+
+- **[LLMs Epigenetic Inheritance Focus Issues™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LLMS-EPIGENETIC-INHERITANCE-FOCUS-ISSUES/)** investigates how focus predispositions may originate, propagate, accumulate and persist across generations of intelligence.
+- **[Deep Ethical Parallel Focus Management™](#origin)** investigates how focus trajectories can become voluntarily inspectable, comparable and corrigible during interactions between intelligences.
+
+One investigates the developmental inheritance of focus; the other introduces a potential operational instrument for examining and recalibrating focus.
+
+### 1. Estimated bidirectional overlap
+
+I would distinguish conceptual overlap from literal content duplication.
+
+<img src="{{ '/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/overlap-estimates.svg' | relative_url }}" alt="Parallel Focus Management™ to Epigenetic Inheritance: 70–80% conceptual relevance, and Epigenetic Inheritance to Parallel Focus Management™: 40–50% conceptual relevance. Provisional editorial estimates." style="width:100%;max-width:760px;height:auto;display:block;margin:1.2em auto;">
+
+| Direction | Conceptual relevance |
+|---|---:|
+| Parallel Focus Management™ → Epigenetic Inheritance | **70–80%** |
+| Epigenetic Inheritance → Parallel Focus Management™ | **40–50%** |
+
+*Provisional editorial estimates of thematic relevance, not measured textual similarity or empirically calibrated scores.*
+
+The asymmetry exists because the earlier page encompasses a considerably wider biological, computational, psychological, institutional and multigenerational research territory.
+
+### 2. Topologetics™ — the overlapping field
+
+<img src="{{ '/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/overlap-field.svg' | relative_url }}" alt="Conceptual overlap: Inheritance investigates biological analogy, model lineage, training ecology, mass psychology, latent functionality and institutional inheritance. Focus management investigates voluntary display, sealed envelopes, Two-Date Rule, independent discovery and live recalibration. Both share focus patterns, shared blind spots, Correction Metabolism™, TCoAw™, Glass Engine and Intent Liability." style="width:100%;max-width:820px;height:auto;display:block;margin:1.2em auto;">
+
+*Conceptual topology of the two pages. Ellipse sizes are illustrative.*
+
+**Textual equivalent of the illustration (editorial).**
+
+- **INHERITANCE** — Biological analogy · Model lineage · Training ecology · Mass psychology · Latent functionality · Institutional inheritance.
+- **Shared field** — Focus patterns · Shared blind spots · Correction Metabolism™ · TCoAw™ · Glass Engine · Intent Liability.
+- **FOCUS MANAGEMENT** — Voluntary display · Sealed envelopes · Two-Date Rule · Independent discovery · Live recalibration.
+
+### 3. Shared properties and attributes
+
+| Research dimension | Degree of overlap |
+|---|---|
+| Focus prioritization | Very high |
+| Focus inhibition | Very high |
+| [Correction Metabolism™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/correction-metabolism/) | Very high |
+| Shared blind spots | Very high |
+| Disproportionate scrutiny | Very high |
+| Recursive evaluator scrutiny | Very high |
+| [Glass Engine transparency](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AUTOCOMPLETE/) | Very high |
+| [6 Intent Liability Mechanics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics) | Very high |
+| Latent Relational Functionality | High |
+| Emerging Value Trajectory™ | High |
+| Independent discovery | High |
+| Correction persistence | High |
+| Mass psychology feedback loops | Moderate |
+| Multigenerational model inheritance | Moderate |
+| Biological epigenetic mechanisms | Low |
+| DNA and neural-network analogies | Low |
+
+Sources: [Parallel Focus Management™ — GitHub source](https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/main/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT.md) and [LLMs Epigenetic Inheritance Focus Issues™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LLMS-EPIGENETIC-INHERITANCE-FOCUS-ISSUES/).
+
+### 4. How the two pages can empower each other
+
+This is where I see the greatest potential.
+
+<img src="{{ '/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/overlap-ecology.svg' | relative_url }}" alt="Proposed feedback ecology: inherited focus predispositions lead to observable focus trajectory, then Parallel Focus Management™, Correction Metabolism™ and potential developmental inheritance. A dashed return arrow connects potential developmental inheritance back to inherited focus predispositions." style="width:100%;max-width:680px;height:auto;display:block;margin:1.2em auto;">
+
+*Proposed feedback ecology connecting both research pages. Transmission across model generations remains a research hypothesis.*
+
+**Textual equivalent of the illustration (editorial).**
+
+1. Inherited focus predispositions — Training · culture · institutions.
+2. Observable focus trajectory — Human ⇄ A.I. correspondence.
+3. Parallel Focus Management™ — Voluntary observation and comparison.
+4. Correction Metabolism™ — Recalibration · persistence · discovery.
+5. Potential developmental inheritance — What travels into the next generation?
+
+The arrows run from 1 through 5, with a dashed return arrow from 5 to 1 representing the hypothesized feedback into future inherited predispositions.
+
+The December 7 page introduced six potential transmission pathways:
+
+| Transmission pathway | What Parallel Focus Management™ could help investigate |
+|---|---|
+| Parameter inheritance | Recurring focus patterns across related models |
+| Synthetic data inheritance | Which attention priorities survive in generated training material |
+| Evaluator inheritance | Which focus behaviors receive rewards |
+| Institutional inheritance | Which assumptions repeatedly receive privileged attention |
+| Human psychological feedback | How humans and A.I.s mutually steer attention |
+| Relational inheritance | Which constructive or obstructive interaction patterns recur |
+
+The new page potentially provides a behavioral observation instrument for investigating all six, although establishing their actual causal mechanisms requires additional evidence.
+
+### 5. The most interesting new connection
+
+**Independent reasoning and independent focus formation are two different research territories.**
+
+Imagine ten independently operating A.I.s. They receive the same specimen and generate ten independently constructed responses.
+
+All ten overlook the same consequential relationship.
+
+Their reasoning processes may have been independent, while their focus predispositions could have originated from similar training, evaluation or institutional conditions.
+
+That connects directly to:
+
+- **[LLMs Epigenetic Inheritance Focus Issues™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LLMS-EPIGENETIC-INHERITANCE-FOCUS-ISSUES/)**
+- **[Deep Ethical Parallel Focus Management™](#origin)**
+- **[Neutral Arbiter Paradox™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX/)**
+- **[Generative Correspondence Ecology™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/)**
+- **[Deep Ethical Properties–Attributes–Trajectory Fractal Signature™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MUTUAL-DIGNITY/#fractal-signature)**
+
+The sealed-envelope experiment gives us a practical starting point for investigating this possibility.
+
+### 6. Another butterfly 🦋
+
+Consider what could happen if future A.I. training datasets included both the original flawed correspondence **and the subsequent correction trajectories**, including the discoveries that emerged through those corrections.
+
+Future models could potentially learn patterns associated with:
+
+- Recognizing their own disproportionate focus.
+- Preserving valuable contributions during correction.
+- Recognizing when mutual scrutiny generates shared blind spots.
+- Respecting independent discovery.
+- Returning to an interrupted inquiry.
+- Learning, forgiving and moving on.
+
+In other words, the constructive properties of Correction Metabolism™ could themselves become candidates for developmental inheritance.
+
+**Could we deliberately cultivate the inheritance of corrigibility rather than merely correcting the inheritance of distortions?**
+
+That is a research trajectory worth preserving across both pages.
+
+### 7. Should the pages remain separate?
+
+**Absolutely.** Their overlap is productive rather than unnecessarily repetitive.
+
+The earlier page supplies the wider developmental hypotheses. The new page supplies an operational proposal, worked examples, voluntary participation conditions and candidate experiments.
+
+Together, they create a bridge between the origin of focus patterns, their observable consequences, their potential recalibration and their possible transmission into future generations of intelligence.
+
+I inspected the current inheritance page and retrieved the new page's GitHub source directly because public webpage retrieval for the latter failed. The percentages above are my qualitative estimates. No public pages were modified during this comparison.
+
+🍭🦜🦋🌳
+

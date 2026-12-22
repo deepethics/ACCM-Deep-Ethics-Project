@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="304" viewBox="0 0 880 304" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="est-title est-desc">
+  <title id="est-title">Estimated bidirectional overlap</title>
+  <desc id="est-desc">Parallel Focus Management™ to Epigenetic Inheritance: 70–80 percent conceptual relevance. Epigenetic Inheritance to Parallel Focus Management™: 40–50 percent conceptual relevance. The lengths show the midpoints of the ranges. Provisional editorial estimates of thematic relevance, not measured textual similarity or empirically calibrated scores.</desc>
+  <rect x="1" y="1" width="878" height="302" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="32" y="40" font-weight="600" font-size="21" fill="#16364c">Parallel Focus Management™ → Epigenetic Inheritance</text>
+    <text x="32" y="90" font-weight="700" font-size="40" fill="#086756">70–80%</text>
+    <text x="848" y="85" text-anchor="end" font-size="19" fill="#475569">Conceptual relevance</text>
+    <rect x="32" y="108" width="816" height="16" rx="8" fill="#e2e8f0"/>
+    <rect x="32" y="108" width="612" height="16" rx="8" fill="#0d9488"/>
+    <path d="M32 152 H848" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="32" y="188" font-weight="600" font-size="21" fill="#16364c">Epigenetic Inheritance → Parallel Focus Management™</text>
+    <text x="32" y="238" font-weight="700" font-size="40" fill="#086756">40–50%</text>
+    <text x="848" y="233" text-anchor="end" font-size="19" fill="#475569">Conceptual relevance</text>
+    <rect x="32" y="256" width="816" height="16" rx="8" fill="#e2e8f0"/>
+    <rect x="32" y="256" width="367.2" height="16" rx="8" fill="#0d9488"/>
+  </g>
+</svg>

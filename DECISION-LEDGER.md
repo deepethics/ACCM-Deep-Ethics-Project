@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 22 December 2026 · Bidirectional focus-page comparison
+
+Added John's follow-up question and GPT's full seven-part answer to [Deep Ethical Parallel Focus Management™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/#bidirectional-overlap). The three original chat visuals are reproduced as responsive SVGs with their original captions and visible textual equivalents. The directional estimates (70–80% and 40–50%) retain their original qualitative, non-empirical status, and the six potential inheritance pathways remain linked to the earlier study. The 37-page source correspondence and the existing PDF snapshot are unchanged; the article's PDF can incorporate the continuation at the next scheduled refresh.
+
 ## 22 December 2026 · Deep Ethical Parallel Focus Management™
 
 **[Deep Ethical Parallel Focus Management™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/)** follows John Kuhles’s proposal for voluntary live focus sharing, GPT’s suggested name and delayed reveal, Google A.I.’s sealed envelope and six-row matrix, and GPT’s question about a blind spot that becomes visible only later. The article distinguishes what was seen, what was recorded and what first appeared in the interaction. It includes a garden exercise, a timing diagram and a proposed comparison. [The supplied correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/session/) preserves the prelude, original mistaken heading and correction to Google. The 37-page PDF and OpenDocument publication copies retain the wording and disable two restricted links. The HTML and TXT editions preserve all 13 tables. The article has its own first PDF registration. Link it from the six intent mechanics and the earlier focus study.

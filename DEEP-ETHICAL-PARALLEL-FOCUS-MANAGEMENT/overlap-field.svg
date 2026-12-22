@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="field-title field-desc">
+  <title id="field-title">Topologetics™ — the overlapping field</title>
+  <desc id="field-desc">The Inheritance field contains biological analogy, model lineage, training ecology, mass psychology, latent functionality, and institutional inheritance. The Focus Management field contains voluntary display, sealed envelopes, Two-Date Rule, independent discovery, and live recalibration. The shared field contains focus patterns, shared blind spots, Correction Metabolism™, TCoAw™, Glass Engine, and Intent Liability. Conceptual topology of the two pages. Ellipse sizes are illustrative.</desc>
+  <rect x="1" y="1" width="998" height="498" rx="18" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <ellipse cx="335" cy="250" rx="313" ry="226" fill="#6366f1" fill-opacity="0.10" stroke="#6657ba" stroke-width="2.5"/>
+  <ellipse cx="665" cy="250" rx="313" ry="226" fill="#0d9488" fill-opacity="0.12" stroke="#087e75" stroke-width="2.5"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle" fill="#16364c">
+    <g font-weight="700" font-size="20">
+      <text x="197" y="131" fill="#4a3aa5">INHERITANCE</text>
+      <text x="775" y="131" fill="#086756">FOCUS MANAGEMENT</text>
+    </g>
+    <g font-size="20">
+      <text x="197" y="164">Biological analogy</text>
+      <text x="197" y="203">Model lineage</text>
+      <text x="197" y="242">Training ecology</text>
+      <text x="197" y="281">Mass psychology</text>
+      <text x="197" y="320">Latent functionality</text>
+      <text x="197" y="359">Institutional inheritance</text>
+      <text x="775" y="164">Voluntary display</text>
+      <text x="775" y="209">Sealed envelopes</text>
+      <text x="775" y="254">Two-Date Rule</text>
+      <text x="775" y="299">Independent discovery</text>
+      <text x="775" y="344">Live recalibration</text>
+    </g>
+    <g font-size="20" font-weight="600">
+      <text x="500" y="151">Focus patterns</text>
+      <text x="500" y="185">Shared blind spots</text>
+      <text x="500" y="219">Correction</text>
+      <text x="500" y="243">Metabolism™</text>
+      <text x="500" y="277">TCoAw™</text>
+      <text x="500" y="311">Glass Engine</text>
+      <text x="500" y="345">Intent Liability</text>
+    </g>
+  </g>
+</svg>

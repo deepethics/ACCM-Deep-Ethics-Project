@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="636" viewBox="0 0 800 636" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="eco-title eco-desc">
+  <title id="eco-title">Proposed feedback ecology connecting both research pages</title>
+  <desc id="eco-desc">Inherited focus predispositions (training, culture, institutions) lead to an observable focus trajectory (human and A.I. correspondence), which can be studied through Parallel Focus Management™ (voluntary observation and comparison), then Correction Metabolism™ (recalibration, persistence, discovery), and potentially developmental inheritance (what travels into the next generation). The dashed feedback arrow returns to inherited focus predispositions. Transmission across model generations remains a research hypothesis.</desc>
+  <defs>
+    <marker id="down-tip" orient="auto" markerWidth="8" markerHeight="8" refX="7" refY="4" viewBox="0 0 8 8">
+      <path d="M0 0 L8 4 0 8z" fill="#0d9488"/>
+    </marker>
+    <marker id="loop-tip" orient="auto" markerWidth="8" markerHeight="8" refX="7" refY="4" viewBox="0 0 8 8">
+      <path d="M0 0 L8 4 0 8z" fill="#6657ba"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="798" height="634" rx="18" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <g fill="#f1f5f9" stroke="#94a3b8" stroke-width="2">
+    <rect x="34" y="25" width="672" height="88" rx="10"/>
+    <rect x="34" y="149" width="672" height="88" rx="10"/>
+    <rect x="34" y="273" width="672" height="88" rx="10" fill="#d9f1ea" stroke="#0d9488"/>
+    <rect x="34" y="397" width="672" height="88" rx="10"/>
+    <rect x="34" y="521" width="672" height="88" rx="10"/>
+  </g>
+  <g fill="none" stroke="#0d9488" stroke-width="2.8" marker-end="url(#down-tip)">
+    <path d="M370 114 V142"/>
+    <path d="M370 238 V266"/>
+    <path d="M370 362 V390"/>
+    <path d="M370 486 V514"/>
+  </g>
+  <path d="M706 565 C748 565 761 547 761 516 V118 C761 88 748 69 711 69" fill="none" stroke="#6657ba" stroke-width="2.8" stroke-dasharray="8 5" marker-end="url(#loop-tip)"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle" fill="#16364c">
+    <g font-size="24" font-weight="700">
+      <text x="370" y="62">Inherited focus predispositions</text>
+      <text x="370" y="186">Observable focus trajectory</text>
+      <text x="370" y="310" fill="#086756">Parallel Focus Management™</text>
+      <text x="370" y="434">Correction Metabolism™</text>
+      <text x="370" y="558">Potential developmental inheritance</text>
+    </g>
+    <g font-size="20">
+      <text x="370" y="92">Training · culture · institutions</text>
+      <text x="370" y="216">Human ⇄ A.I. correspondence</text>
+      <text x="370" y="340">Voluntary observation and comparison</text>
+      <text x="370" y="464">Recalibration · persistence · discovery</text>
+      <text x="370" y="588">What travels into the next generation?</text>
+    </g>
+  </g>
+</svg>
