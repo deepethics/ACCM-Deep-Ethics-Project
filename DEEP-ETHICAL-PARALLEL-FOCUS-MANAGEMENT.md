@@ -20,6 +20,20 @@ Now imagine the person beside you has already spotted something important, and y
 
 **Deep Ethical Parallel Focus Management™** gives each participant a choice about that moment. Alongside the conversation, you can say what has caught your attention, leave a note for later, or keep it to yourself. The timing can change what the other person gets to discover.
 
+<a id="what-parallel-means"></a>
+
+### What does “parallel” mean here?
+
+> **Parallel does not mean &#34;binary&#34; fffs :P**
+>
+> — **John Kuhles** · 22 December 2026
+
+John uses *parallel* in two compatible ways. Several meta-layers can work alongside one another. We can also zoom out and describe two broad layers. The **baseline** is how a person or an A.I. currently examines its own focus. Alongside it, the **Deep Ethical overlay** can itself contain multiple interacting meta-layers. There is no fixed count.
+
+Back to the photograph. I catch myself pointing at the butterfly. Why did I expect you to notice it first? How much did my pointing influence what you saw? And if we now both point at the same butterfly, how much can I infer about what you would have noticed independently?
+
+Those questions can inform one another in a single moment, even if neither of us writes a word. And you might still be looking at something I missed.
+
 <a id="origin"></a>
 
 ## How John put it
