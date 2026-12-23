@@ -40,7 +40,7 @@ Older source material keeps its supplied sequence. Dated live exchanges follow t
 - **[Three A.I. robots walk into a bar — restored FULL version](#humor-anchor-three-ai-robots-walk-into-a-bar--restored-full-version)**
 - **[One-bar A.I. — “tiny fart mixed with some perfume”](#humor-anchor-one-bar-ai--tiny-fart-mixed-with-some-perfume)**
 - **[Political “-tics” wordplay — full source chain](#humor-anchor-political--tics-wordplay--full-source-chain)**
-- **[“Studies proved…”](#humor-anchor-studies-proved-1)**
+- **[“The fact of the matter is…” and “Studies proved…”](#humor-anchor-studies-proved-1)**
 - **[“The only way out is… in” — restored scope](#humor-anchor-the-only-way-out-is-in--restored-scope)**
 - **[“Advanced Cognitive Reasoning Skills” — evidence-asymmetry satire](#humor-anchor-advanced-cognitive-reasoning-skills--evidence-asymmetry-satire)**
 - **[Parallel Earth — dystopia as a puzzle game](#humor-anchor-parallel-earth--dystopia-as-a-puzzle-game)**
@@ -782,9 +782,16 @@ The escalation across the whole chain is part of the joke.
 <a id="studies-proved"></a>
 <a id="studies-proved-1"></a>
 
-## “Studies proved…” {#humor-anchor-studies-proved-1}
+## “The fact of the matter is…” and “Studies proved…” {#humor-anchor-studies-proved-1}
 
-> **Studies proved that when anyone claims “This study proves it” or “Studies proved,” it does not mean it has to be 100% the case … so is my comment. :P**
+> The fact of the matter is that when anyone uses the preamble: &#34;the fact of the matter is,&#34; you already know it does **not** guarantee it is 100% factual... so is this comment :P
+>
+> Studies have proved that when anyone claims “This study proves it” or “Studies proved,” it **doesn't** mean it has to be 100% the case... so does my comment. ;)
+>
+> cheers,  
+> John 🦜🦋🌳
+
+*Expanded by John Kuhles · 23 December 2026.*
 
 The joke recursively applies its own skepticism to itself.
 
