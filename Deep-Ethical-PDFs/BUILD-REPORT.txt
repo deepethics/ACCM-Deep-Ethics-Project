@@ -3,7 +3,7 @@ Export date: 2026-12-22
 Successful PDFs: 237
 Failed PDFs: 0
 Total pages: 4575
-Total PDF bytes: 46639388
+Total PDF bytes: 46639480
 Text remains selectable/searchable; public and source links remain active.
 Emoji are represented with searchable text labels for PDF portability.
 Incremental first edition: DEEP-ETHICAL-NEW-NORMALCY.pdf · 2026-12-25 · 21 pages.

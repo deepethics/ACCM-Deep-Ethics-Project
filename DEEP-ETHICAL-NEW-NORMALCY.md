@@ -336,6 +336,8 @@ can misinterpret someone's intentions.</p>
 <h4>Now look at the continuity</h4>
 
 <table>
+<thead><tr><th>Childhood practice</th>
+<th>Later Deep Ethics application</th></tr></thead>
 <tbody>
 <tr class="odd">
 <td>Detecting indirect hints</td>
