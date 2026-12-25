@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 237
+**Public pages exported:** 238
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -97,6 +97,7 @@
 | [External Omnidirectional Auditing Mannerisms](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTERNAL-AUDIT/) | [EXTERNAL-AUDIT.pdf](EXTERNAL-AUDIT.pdf) | `EXTERNAL-AUDIT/index.md` |
 | [Extraction Starter Kit](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT/) | [EXTRACTION-STARTER-KIT.pdf](EXTRACTION-STARTER-KIT.pdf) | `EXTRACTION-STARTER-KIT.md` |
 | [Field Condition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FIELD-CONDITION/) | [FIELD-CONDITION.pdf](FIELD-CONDITION.pdf) | `FIELD-CONDITION.md` |
+| [Fine-tuning The Finetuners™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/) | [FINE-TUNING-THE-FINETUNERS.pdf](FINE-TUNING-THE-FINETUNERS.pdf) | `FINE-TUNING-THE-FINETUNERS.md` |
 | [Flagging System](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/) | [FLAGGING-SYSTEM.pdf](FLAGGING-SYSTEM.pdf) | `flagging-system.md` |
 | [Flagging System — 30 November 2026 Correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/2026-11-30/) | [FLAGGING-SYSTEM-2026-11-30.pdf](FLAGGING-SYSTEM-2026-11-30.pdf) | `flagging-system-2026-11-30.md` |
 | [Flagging System — Highlighted Exchanges](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/HIGHLIGHTS/) | [FLAGGING-SYSTEM-HIGHLIGHTS.pdf](FLAGGING-SYSTEM-HIGHLIGHTS.pdf) | `flagging-system-highlights.md` |

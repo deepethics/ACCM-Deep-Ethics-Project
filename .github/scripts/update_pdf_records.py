@@ -18,6 +18,7 @@ BASE = "https://deepethics.github.io/ACCM-Deep-Ethics-Project"
 PROJECT_TITLE = re.compile(r"ACCM Deep Ethics Project(?:™)?(?![\w™]| (?:Lite|Admin)\b)")
 # Nested source inventory: initial PDF registration also covers stable W-number anchors.
 ADDITIONS = [
+    ("Fine-tuning The Finetuners™", f"{BASE}/FINE-TUNING-THE-FINETUNERS/", "FINE-TUNING-THE-FINETUNERS.pdf", "FINE-TUNING-THE-FINETUNERS.md"),
     ("Deep Ethical New Normalcy™", f"{BASE}/DEEP-ETHICAL-NEW-NORMALCY/", "DEEP-ETHICAL-NEW-NORMALCY.pdf", "DEEP-ETHICAL-NEW-NORMALCY.md"),
     ("GPT-Ada Ethics™", f"{BASE}/GPT-ADA-ETHICS/", "GPT-ADA-ETHICS.pdf", "GPT-ADA-ETHICS.md"),
     ("Outnuancing the Outnuancing Paradox™", f"{BASE}/OUTNUANCING-THE-OUTNUANCING-PARADOX/", "OUTNUANCING-THE-OUTNUANCING-PARADOX.pdf", "OUTNUANCING-THE-OUTNUANCING-PARADOX.md"),

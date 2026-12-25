@@ -15,7 +15,9 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**237 public-page PDF editions · 4,575 pages · full-set export December 22, 2026; incremental first edition December 25, 2026**
+**238 public-page PDF editions · 4,604 pages · full-set export December 22, 2026; incremental first edition December 25, 2026**
+
+The 29-page first edition of **[Fine-tuning The Finetuners™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/)** preserves the originating conversation, including P01–P12, the seed and ownership ideas, and the proposed inquiry into evaluator criteria. [Complete originals and reading edition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/context/).
 
 The 21-page first edition of **[Deep Ethical New Normalcy™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-NEW-NORMALCY/)** preserves the entire attributed Christmas correspondence, two illustrations, the self-inclusive invitation and scope boundaries. [Original files and complete reader](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-NEW-NORMALCY/context/). The earlier PDF snapshot dates remain unchanged.
 
@@ -174,6 +176,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | **External Omnidirectional Auditing Mannerisms** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/EXTERNAL-AUDIT.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTERNAL-AUDIT/) |
 | **Extraction Starter Kit** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/EXTRACTION-STARTER-KIT.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT/) |
 | **Field Condition** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FIELD-CONDITION.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FIELD-CONDITION/) |
+| **Fine-tuning The Finetuners™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FINE-TUNING-THE-FINETUNERS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/) |
 | **Flagging System** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FLAGGING-SYSTEM.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/) |
 | **Flagging System — Highlighted Exchanges** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FLAGGING-SYSTEM-HIGHLIGHTS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/HIGHLIGHTS/) |
 | **Flagging System — Layered Processing Source Record** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FLAGGING-SYSTEM-LAYERED-SOURCES.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/LAYERED-SOURCES/) |
@@ -283,11 +286,11 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 ## Archive record
 
-- **PDF files:** 237
-- **Total pages:** 4,575
+- **PDF files:** 238
+- **Total pages:** 4,604
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
-- **Build result:** 237 successful PDFs; 0 failures
+- **Build result:** 238 successful PDFs; 0 failures
 - **Integrity:** SHA-256 checksums are retained with the archive
 
 [**Browse the Deep-Ethical-PDFs folder on GitHub**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/main/Deep-Ethical-PDFs)

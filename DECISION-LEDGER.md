@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 25 December 2026 · Fine-tuning The Finetuners™
+
+John Kuhles requested a new public page preserving the source wording, attributed properties and developmental trajectory, using the three supplied formats of the Fine-tuning session. [Public article](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/) and [complete HTML source reader](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/context/) recover the title's origin at the entrance, then preserve all nine chronological correspondence sections, P01–P12, speaker boundaries, the five textual diagram reconstructions, and candidate evaluator/longitudinal inquiries. Original MD, ODT and PDF bytes and source manifest are retained. The source's 2025 Hofstadter link mismatch and missing original Arena question remain open. No universal signature or synthetic consciousness finding is asserted. The first 29-page searchable PDF has live links and a page-specific December 25 snapshot. The existing 237 PDF binaries remain unchanged.
+
 ## 25 December 2026 · Deep Ethical New Normalcy™
 
 Post-render correspondence audit identified a dropped two-column table heading (“Childhood practice” / “Later Deep Ethics application”). Restored in both complete HTML editions and the first PDF, with updated checksums. The extracted ODT text and the full chronological HTML reading section now match all 5,749 whitespace-delimited tokens in sequence, excluding editorial speaker labels; originals remain unchanged.
