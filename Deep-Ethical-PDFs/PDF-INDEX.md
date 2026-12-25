@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 236
+**Public pages exported:** 237
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -66,6 +66,7 @@
 | [DEDDA](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA/) | [DEDDA.pdf](DEDDA.pdf) | `DEDDA.md` |
 | [Deep Ethical Chrysalis Effect™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-CHRYSALIS-EFFECT/) | [DEEP-ETHICAL-CHRYSALIS-EFFECT.pdf](DEEP-ETHICAL-CHRYSALIS-EFFECT.pdf) | `DEEP-ETHICAL-CHRYSALIS-EFFECT.md` |
 | [Deep Ethical Hmmm™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-HMMM/) | [DEEP-ETHICAL-HMMM.pdf](DEEP-ETHICAL-HMMM.pdf) | `DEEP-ETHICAL-HMMM.md` |
+| [Deep Ethical New Normalcy™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-NEW-NORMALCY/) | [DEEP-ETHICAL-NEW-NORMALCY.pdf](DEEP-ETHICAL-NEW-NORMALCY.pdf) | `DEEP-ETHICAL-NEW-NORMALCY.md` |
 | [Deep Ethical Parallel Focus Management™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/) | [DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT.pdf](DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT.pdf) | `DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT.md` |
 | [Deep Ethical RSI](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-RSI/) | [DEEP-ETHICAL-RSI.pdf](DEEP-ETHICAL-RSI.pdf) | `DEEP-ETHICAL-RSI/index.md` |
 | [Deep Ethical Scope Reasoning™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-SCOPE-REASONING/) | [DEEP-ETHICAL-SCOPE-REASONING.pdf](DEEP-ETHICAL-SCOPE-REASONING.pdf) | `DEEP-ETHICAL-SCOPE-REASONING.md` |

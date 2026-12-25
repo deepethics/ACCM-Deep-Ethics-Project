@@ -15,7 +15,9 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**236 public-page PDF editions · 4,554 pages · exported through December 22, 2026**
+**237 public-page PDF editions · 4,575 pages · full-set export December 22, 2026; incremental first edition December 25, 2026**
+
+The 21-page first edition of **[Deep Ethical New Normalcy™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-NEW-NORMALCY/)** preserves the entire attributed Christmas correspondence, two illustrations, the self-inclusive invitation and scope boundaries. [Original files and complete reader](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-NEW-NORMALCY/context/). The earlier PDF snapshot dates remain unchanged.
 
 The first-edition registration of **[GPT-Ada Ethics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GPT-ADA-ETHICS/)** preserves the frontier-A.I. research invitation and its [dated source correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GPT-ADA-ETHICS/context/) as distinct reading routes. The catalogue exposes the PDF download when its initial snapshot is present.
 
@@ -152,6 +154,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | **Useful Quotes from a Multi-A.I. Deep Session — September 17–18, 2026** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-SESSIONS-2026-09-17-18-QUOTES.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-SESSIONS/2026-09-17-18/QUOTES/) |
 | **Deep Ethical Chrysalis Effect™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-ETHICAL-CHRYSALIS-EFFECT.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-CHRYSALIS-EFFECT/) |
 | **Deep Ethical Hmmm™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-ETHICAL-HMMM.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-HMMM/) |
+| **Deep Ethical New Normalcy™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-ETHICAL-NEW-NORMALCY.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-NEW-NORMALCY/) |
 | **Deep Ethical Parallel Focus Management™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/) |
 | **Deep Ethical RSI** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-ETHICAL-RSI.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-RSI/) |
 | **Deep Thinkers — Helpful Quotes About Intelligence** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-THINKERS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-THINKERS/) |
@@ -280,11 +283,11 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 ## Archive record
 
-- **PDF files:** 236
-- **Total pages:** 4,554
+- **PDF files:** 237
+- **Total pages:** 4,575
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
-- **Build result:** 236 successful PDFs; 0 failures
+- **Build result:** 237 successful PDFs; 0 failures
 - **Integrity:** SHA-256 checksums are retained with the archive
 
 [**Browse the Deep-Ethical-PDFs folder on GitHub**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/main/Deep-Ethical-PDFs)

@@ -19,6 +19,10 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **Soon, 100+ more 'correspondence files' will be added here.** John plans to add them over the coming days.
 
+## Deep Ethical New Normalcy™ · 25 December 2026
+
+The complete originating Christmas exchange, preserved in sequence: suspicion and unchecked cascades, Qwen4's “lucky” reconstruction, John's temporary accommodation and childhood account, reciprocal scrutiny, steering properties, the two invitation formulations, the new normal and the dance. [Public article](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-NEW-NORMALCY/) · [Full HTML reader](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-NEW-NORMALCY/context/) · [Complete text](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-NEW-NORMALCY/context/source.txt) · [Original ODT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-NEW-NORMALCY/context/source.odt) · [Original PDF](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-NEW-NORMALCY/context/source.pdf) · [SHA-256 source manifest](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-NEW-NORMALCY/context/SHA256SUMS.txt).
+
 ## GPT-Ada Ethics™ · 22 December 2026
 
 [Article](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GPT-ADA-ETHICS/) · [Dated reading edition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GPT-ADA-ETHICS/context/) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GPT-ADA-ETHICS/context/correspondence-2026-12-22.txt). The available source correspondence connects the GPT-Ada and Grok 5 research question, the three perspectives for an open invitation, and John's request for a code-line estimate to the Rosetta Stone-type Formula™ and trajectory signature. The record distinguishes relayed material, attributed contributions, the hypothetical perspective and subsequent editorial synthesis.
