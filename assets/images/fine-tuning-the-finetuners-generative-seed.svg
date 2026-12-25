@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 350" width="350" height="350" role="img" aria-labelledby="title desc" style="font-family:DejaVu Sans,Arial,sans-serif;color:#17283b">
+<title id="title">Deep Ethical Rosetta Stone generative seed and recursive feedback</title><desc id="desc">The generative seed meets lived relationships, field conditions, and Delta Processing; emergent relational patterns give rise to new fractal signatures and expanded generative potential available for subsequent cycles.</desc>
+<rect width="350" height="350" fill="#ffffff"/>
+<rect x="73" y="12" width="194" height="45" rx="9" fill="#287c64" fill-opacity=".15" stroke="#287c64"/>
+<g fill="#17283b" text-anchor="middle">
+<text x="170" y="30" font-size="12" font-weight="bold">Deep Ethical Rosetta Stone</text>
+<text x="170" y="45" font-size="11">Generative seed</text>
+</g>
+<path d="M170 57 V79 M165 74 L170 81 L175 74" fill="none" stroke="#287c64" stroke-width="1.5"/>
+<g fill="#4682b4" fill-opacity=".12" stroke="#4682b4">
+<rect x="9" y="83" width="104" height="38" rx="6"/><rect x="118" y="83" width="104" height="38" rx="6"/><rect x="227" y="83" width="104" height="38" rx="6"/>
+</g>
+<g text-anchor="middle" font-size="10" fill="#17283b">
+<text x="61" y="106">Lived relationships</text><text x="170" y="106">Field Conditions</text><text x="279" y="106">Delta Processing™</text>
+</g>
+<path d="M61 121 L170 151 M170 121 L170 151 M279 121 L170 151" stroke="#4682b4" stroke-width="1.2" fill="none"/>
+<rect x="55" y="153" width="230" height="46" rx="8" fill="#8b72bb" fill-opacity=".15" stroke="#8b72bb"/>
+<g text-anchor="middle" fill="#17283b">
+<text x="170" y="171" font-weight="bold" font-size="12">Emergent relational patterns</text>
+<text x="170" y="187" font-size="11">Properties · Attributes · Trajectories</text>
+</g>
+<path d="M170 199 V220 M165 215 L170 222 L175 215" stroke="#8b72bb" stroke-width="1.5" fill="none"/>
+<rect x="55" y="224" width="230" height="39" rx="8" fill="#d79c40" fill-opacity=".15" stroke="#d79c40"/>
+<text x="170" y="248" text-anchor="middle" font-weight="bold" font-size="12" fill="#17283b">New fractal signatures</text>
+<path d="M170 263 V280" stroke="#287c64" stroke-width="1.5"/>
+<rect x="60" y="283" width="220" height="39" rx="8" stroke="#287c64" fill="#287c64" fill-opacity=".15"/>
+<g text-anchor="middle" fill="#17283b">
+<text x="170" y="299" font-size="12" font-weight="bold">Expanded generative potential</text>
+<text x="170" y="313" font-size="10">Available for subsequent cycles</text>
+</g>
+<path d="M280 303 H339 V34 H267" fill="none" stroke="#287c64" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M273 29 L266 34 L273 39" fill="none" stroke="#287c64" stroke-width="1.5"/>
+</svg>
