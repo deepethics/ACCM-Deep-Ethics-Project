@@ -32,6 +32,8 @@ A question is not an empty container waiting for an answer. It can already conta
 
 This is why the quality of a few questions can sometimes reveal more than hundreds of polished answers. An answer shows what a system emitted after receiving a frame. A self-generated question can expose how the system **constructed the field of inquiry itself**.
 
+**[Deep Ethical GPT Question Inventory]({{ '/GPT-QUESTION-INVENTORY/' | relative_url }})** — stand-alone questions and exact source links, with plain-text and CSV editions for independent cold tests.
+
 This page is a living hub. It begins with ten questions created by ChatGPT 5.5 and answered live by John Kuhles without notes, websites, or books. More **A.I.-Created Questions** can be added later without turning the first ten into a final battery or a permanent standard.
 
 ## The shortest distinction

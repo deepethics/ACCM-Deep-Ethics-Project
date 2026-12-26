@@ -467,6 +467,7 @@ Specimens, tests, and humor. These show the taxonomy working on a particular obj
 - **[Inspecting the Inspector](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/inspect-the-inspector/)**
 - **[DEDDA™ — Deep Ethical Drift Detector App](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA/)** — concept for a personal, non-replacing third-party assistant that shows material correspondence drift or a valid null, then returns control to the person.
 - **[Questions — What the Question Reveals Before the Answer](https://deepethics.github.io/ACCM-Deep-Ethics-Project/QUESTIONS/)** — a living hub for A.I.-created questions, hidden premises, question correction, answer-changing uncertainty, valid nulls, and the ten-question GPT-5.5 specimen answered live by John Kuhles.
+- **[Deep Ethical GPT Question Inventory]({{ '/GPT-QUESTION-INVENTORY/' | relative_url }})** — stand-alone source-linked inventory and downloadable question lists.
 - **[Connor Leahy — DEDDA™ analysis specimen](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/Connor-Leahy/)** — triad analysis of a high-reach A.I. expert's reasoning, claims, forecasts, personal boundaries, and regulator/enforcer topology.
 - **[What the Dicks transcript is trying to convey](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/dicks-independent-representation/)**
 - **[Applying the 27 to a media object — Dan Dicks](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/dicks-independent-27/)**
