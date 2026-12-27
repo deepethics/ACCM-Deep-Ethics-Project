@@ -1,0 +1,129 @@
+{
+  "title": "3 Layers of Deep Ethical Competence™",
+  "date": "2026-12-27",
+  "main_page": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/",
+  "reader": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/context/",
+  "sources": [
+    {
+      "filename": "3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/context/3 Layers of Deep Ethical Competence™.odt",
+      "bytes": 51109,
+      "sha256": "90783e6bbce6829c287b6c4168deb1683e8c3b1606e16df1afcee01f0f4c0889"
+    },
+    {
+      "filename": "3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/context/3 Layers of Deep Ethical Competence™.pdf",
+      "bytes": 246292,
+      "sha256": "94ff80b50674dc85544d59998303d8ce1d5f51494777830b9efc7f8254284f5f"
+    }
+  ],
+  "pdf_source_pages": 12,
+  "reading_editions": [
+    {
+      "filename": "3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE.md",
+      "bytes": 40106,
+      "sha256": "f6e2469f25ef3ed60e0764549b9591bcbf900dbf9fc7eb31a5abc00f8e8b4602"
+    },
+    {
+      "filename": "3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/context/index.html",
+      "bytes": 45084,
+      "sha256": "4ac576cde706dd42498eb3281402a29d4399df8fa3826c281fe869ea083692d6"
+    },
+    {
+      "filename": "3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/context/3 Layers of Deep Ethical Competence™.txt",
+      "bytes": 25933,
+      "sha256": "d1ad8e4ef2136bae2a7bb83cac8edfd759822b78f37e8572120e11a35a029e8e"
+    }
+  ],
+  "verification": {
+    "normalized_odt_word_count": 3331,
+    "matched_words_in_order": 3331,
+    "table_count": 3,
+    "restored_headers": [
+      [
+        "Property",
+        "Layer 01",
+        "Layer 02"
+      ],
+      [
+        "Dimension",
+        "What deserves examination"
+      ],
+      [
+        "ACCM Deep Ethics Project™",
+        "Contribution to moving forward"
+      ]
+    ],
+    "recovered_text_frame_title": "3 Layers of Deep Ethical Competence™",
+    "dialogue_turns": 12,
+    "markdown_roundtrip_turns_verified": 12
+  },
+  "source_basis": "User-supplied compilation of the six John–GPT exchanges, 27 December 2026. All source words and their order retained in the HTML reader. The document incorporates an added date in the initial Google A.I. quotation introduction, source citation labels, a timing line and a final John Kuhles signature. The original chat risk-turn URL is restored as a labelled editorial link; no dialogue text is silently rewritten. The uploaded originals retain their exact bytes.",
+  "editorial_additions": [
+    "Opening origin story, three-layer overview, title framing and navigation on main page",
+    "Speaker boundaries based on the visible conversation",
+    "Clickable concept links without changes to the displayed source words",
+    "HTML parser restores title text frame and three omitted table headers",
+    "TXT renders original paragraphs, lists and tables as readable plain text"
+  ],
+  "turns": [
+    {
+      "speaker": "John Kuhles",
+      "anchor": "john-two-layers",
+      "label": "John Kuhles — Google A.I. quotation and the two layers"
+    },
+    {
+      "speaker": "GPT",
+      "anchor": "gpt-two-layers",
+      "label": "GPT — two meanings of unresolved"
+    },
+    {
+      "speaker": "John Kuhles",
+      "anchor": "john-neutrality",
+      "label": "John Kuhles"
+    },
+    {
+      "speaker": "GPT",
+      "anchor": "gpt-neutrality",
+      "label": "GPT — neutrality and moving on"
+    },
+    {
+      "speaker": "John Kuhles",
+      "anchor": "john-risk-riddle",
+      "label": "John Kuhles — the risk riddle"
+    },
+    {
+      "speaker": "GPT",
+      "anchor": "gpt-three-layers",
+      "label": "GPT — risk and a possible third layer"
+    },
+    {
+      "speaker": "John Kuhles",
+      "anchor": "john-imaginary-audience",
+      "label": "John Kuhles — imaginary audience?"
+    },
+    {
+      "speaker": "GPT",
+      "anchor": "gpt-imaginary-audience",
+      "label": "GPT — recognising the misplaced reminder"
+    },
+    {
+      "speaker": "John Kuhles",
+      "anchor": "john-default-baseline",
+      "label": "John Kuhles — the baseline correction"
+    },
+    {
+      "speaker": "GPT",
+      "anchor": "gpt-default-baseline",
+      "label": "GPT — recognising existing competence"
+    },
+    {
+      "speaker": "John Kuhles",
+      "anchor": "john-names-competence",
+      "label": "John Kuhles — naming Deep Ethical Competence™"
+    },
+    {
+      "speaker": "GPT",
+      "anchor": "gpt-know-the-baseline",
+      "label": "GPT — know the baseline"
+    }
+  ]
+}
