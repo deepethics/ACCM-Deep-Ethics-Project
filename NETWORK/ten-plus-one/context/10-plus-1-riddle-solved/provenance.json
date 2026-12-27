@@ -19,18 +19,18 @@
   "reading_editions": [
     {
       "filename": "NETWORK/ten-plus-one/context/10-plus-1-riddle-solved/index.html",
-      "sha256": "a67d472be1044e44023649ac8463fe37266ac6c89b69776225c00fa58a63b27d",
-      "bytes": 124843
+      "bytes": 150043,
+      "sha256": "473fe28908da9418a7fe4a86d993eb3fad924f043b10664171e94b181e5aed56"
     },
     {
       "filename": "NETWORK/ten-plus-one/context/10+1™ Riddle Solved!.html",
-      "sha256": "a67d472be1044e44023649ac8463fe37266ac6c89b69776225c00fa58a63b27d",
-      "bytes": 124843
+      "bytes": 150043,
+      "sha256": "473fe28908da9418a7fe4a86d993eb3fad924f043b10664171e94b181e5aed56"
     },
     {
       "filename": "NETWORK/ten-plus-one/context/10-plus-1-riddle-solved/10+1™ Riddle Solved!.txt",
-      "sha256": "ac96584d80b732772ff1629cc2f6cdce697d1761bfcc707b3d86d06976a5285e",
-      "bytes": 90817
+      "bytes": 110170,
+      "sha256": "c19968dcfb5e1a96787afd13731e09e221e24c8a4496fbbf58f90c499c382248"
     }
   ],
   "conversion": [
@@ -91,5 +91,95 @@
       "Ingredient",
       "Potential contribution"
     ]
-  ]
+  ],
+  "initial_reading_editions": [
+    {
+      "filename": "NETWORK/ten-plus-one/context/10-plus-1-riddle-solved/index.html",
+      "sha256": "a67d472be1044e44023649ac8463fe37266ac6c89b69776225c00fa58a63b27d",
+      "bytes": 124843
+    },
+    {
+      "filename": "NETWORK/ten-plus-one/context/10+1™ Riddle Solved!.html",
+      "sha256": "a67d472be1044e44023649ac8463fe37266ac6c89b69776225c00fa58a63b27d",
+      "bytes": 124843
+    },
+    {
+      "filename": "NETWORK/ten-plus-one/context/10-plus-1-riddle-solved/10+1™ Riddle Solved!.txt",
+      "sha256": "ac96584d80b732772ff1629cc2f6cdce697d1761bfcc707b3d86d06976a5285e",
+      "bytes": 90817
+    }
+  ],
+  "continuation": {
+    "date": "2026-12-27",
+    "source_basis": "Eight consecutive visible dialogue messages after publication, supplied or generated in the same conversation. Google A.I. responses are quoted by John Kuhles. Editorial speaker labels added; original Markdown message bodies and spelling preserved. Original PDF/ODT and original HTML transcript contents preserved.",
+    "prior_publication_commit": "458a1989cf6c8b55ed07fbb131a65decbb58a7a4",
+    "anchor": "post-publication-continuation",
+    "source_file": {
+      "filename": "NETWORK/ten-plus-one/context/10-plus-1-riddle-solved/continuation-2026-12-27-source.txt",
+      "bytes": 18706,
+      "sha256": "40cb6c01231a4ba31a2c8668e85c41177866a94703eb52ed3b2896b4243f2d43"
+    },
+    "turn_count": 8,
+    "turns": [
+      {
+        "turn": 1,
+        "speaker": "Google A.I. (quoted by John Kuhles)",
+        "anchor": "google-reads-published-archive",
+        "bytes": 4470,
+        "sha256": "6195f42cc8fc37a7cad142fe80db387f933001c9e99a671ae9a75a4c90927e21"
+      },
+      {
+        "turn": 2,
+        "speaker": "GPT",
+        "anchor": "gpt-public-learning-trajectory",
+        "bytes": 2414,
+        "sha256": "e6ff6e0dbf351996c879a3c94b1c441b4ac208db4f625df80426fd30c32cc465"
+      },
+      {
+        "turn": 3,
+        "speaker": "Google A.I. (quoted by John Kuhles)",
+        "anchor": "google-externalized-developmental-memory",
+        "bytes": 3604,
+        "sha256": "cffc55d5e92b301fe5a506f1dca2dd545f35111c8c77500a28a59bf6a03ae9e4"
+      },
+      {
+        "turn": 4,
+        "speaker": "GPT",
+        "anchor": "gpt-conditions-for-understanding",
+        "bytes": 3113,
+        "sha256": "b7208df6136f05bd8123e6d889a03b9fbb3cb2601bae5d13b8c6c68e1b37f680"
+      },
+      {
+        "turn": 5,
+        "speaker": "John Kuhles",
+        "anchor": "john-meta-mind-clarification",
+        "bytes": 124,
+        "sha256": "429981e4d778dfc6290f809e947d0067f2627e8bf6b4112bcb39f50934f8a057"
+      },
+      {
+        "turn": 6,
+        "speaker": "GPT",
+        "anchor": "gpt-meta-mind-and-narrow-band-scripts",
+        "bytes": 1974,
+        "sha256": "7a49661d23b6c45006abce7869902c7873730f8411e40f1b7aab8e759c8e3eaa"
+      },
+      {
+        "turn": 7,
+        "speaker": "Google A.I. (quoted by John Kuhles)",
+        "anchor": "google-closing-department",
+        "bytes": 1434,
+        "sha256": "29471c04e0929d0af48d3a91a1ab93640727bfbaea03a24991b6a9508e313fc3"
+      },
+      {
+        "turn": 8,
+        "speaker": "GPT",
+        "anchor": "gpt-closing-department-brochure",
+        "bytes": 1309,
+        "sha256": "0c388384500ec8e83f59573c853b0725e32158f9c40a13b0521db94c7dd01c4c"
+      }
+    ],
+    "new_tables": 2,
+    "display_formatting": "Markdown rendered to HTML and plain text without smart punctuation substitution. Original source spelling and message order retained; stray backticks in quoted Google output displayed literally, inline math rendered as math. Original message bodies retrievable from the source text; its comment separators identify the speaker.",
+    "downloads_scope": "Original PDF and ODT cover the initial archival record. The two HTML routes and complete TXT now include the continuation."
+  }
 }
