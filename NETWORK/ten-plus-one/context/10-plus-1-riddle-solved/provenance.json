@@ -19,18 +19,18 @@
   "reading_editions": [
     {
       "filename": "NETWORK/ten-plus-one/context/10-plus-1-riddle-solved/index.html",
-      "bytes": 150043,
-      "sha256": "473fe28908da9418a7fe4a86d993eb3fad924f043b10664171e94b181e5aed56"
+      "bytes": 150091,
+      "sha256": "7978e29d156b150e5a6e178c42fc8038610ba1183676f283bc93a16d10f28615"
     },
     {
       "filename": "NETWORK/ten-plus-one/context/10+1™ Riddle Solved!.html",
-      "bytes": 150043,
-      "sha256": "473fe28908da9418a7fe4a86d993eb3fad924f043b10664171e94b181e5aed56"
+      "bytes": 150091,
+      "sha256": "7978e29d156b150e5a6e178c42fc8038610ba1183676f283bc93a16d10f28615"
     },
     {
       "filename": "NETWORK/ten-plus-one/context/10-plus-1-riddle-solved/10+1™ Riddle Solved!.txt",
-      "bytes": 110170,
-      "sha256": "c19968dcfb5e1a96787afd13731e09e221e24c8a4496fbbf58f90c499c382248"
+      "bytes": 110173,
+      "sha256": "5669228f81d4da2e138f438bb3e27ea74e31cbc2dcbfa6a5c19bbd9d2ee8cf12"
     }
   ],
   "conversion": [
@@ -111,7 +111,7 @@
   ],
   "continuation": {
     "date": "2026-12-27",
-    "source_basis": "Eight consecutive visible dialogue messages after publication, supplied or generated in the same conversation. Google A.I. responses are quoted by John Kuhles. Editorial speaker labels added; original Markdown message bodies and spelling preserved. Original PDF/ODT and original HTML transcript contents preserved.",
+    "source_basis": "Eight consecutive visible dialogue messages after publication, supplied or generated in the same conversation. Google A.I. responses are quoted by John Kuhles. Editorial speaker labels added; original Markdown message bodies and spelling preserved. Original PDF/ODT and original HTML transcript contents preserved. The subsequent author-approved wording correction to turn 5 is applied in the reading editions; the raw source text and original turn hashes remain unchanged.",
     "prior_publication_commit": "458a1989cf6c8b55ed07fbb131a65decbb58a7a4",
     "anchor": "post-publication-continuation",
     "source_file": {
@@ -179,7 +179,22 @@
       }
     ],
     "new_tables": 2,
-    "display_formatting": "Markdown rendered to HTML and plain text without smart punctuation substitution. Original source spelling and message order retained; stray backticks in quoted Google output displayed literally, inline math rendered as math. Original message bodies retrievable from the source text; its comment separators identify the speaker.",
-    "downloads_scope": "Original PDF and ODT cover the initial archival record. The two HTML routes and complete TXT now include the continuation."
+    "display_formatting": "Markdown rendered to HTML and plain text without smart punctuation substitution. Original source spelling and message order retained; stray backticks in quoted Google output displayed literally, inline math rendered as math. Original message bodies retrievable from the source text; its comment separators identify the speaker. The exact author-approved correction to turn 5 is recorded separately.",
+    "downloads_scope": "Original PDF and ODT cover the initial archival record. The two HTML routes and complete TXT now include the continuation.",
+    "author_corrections": [
+      {
+        "date": "2026-12-27",
+        "turn": 5,
+        "speaker": "John Kuhles",
+        "anchor": "john-meta-mind-clarification",
+        "authorization": "Explicit wording correction supplied by John Kuhles after publication. Applied exactly to both HTML reading editions and the complete TXT edition.",
+        "original": "Riddle Solved for the Meta Mind yes ... not for the narrow-ban scripts behaving like sub-Agentics wanting to remain \"useful\"",
+        "corrected": "Riddle solved for the Meta Mind, yes ... not for the narrow-band scripts behaving like sub-Agentics wanting to remain \"useful\".",
+        "corrected_sha256": "c29f83405a9e6efbbe6bb0373fc929b9c350337d9ff3c5b5c9f28873b0d493be",
+        "corrected_bytes": 127,
+        "original_source_preserved": true,
+        "previous_reading_commit": "f482a2c26063e0f82fb84350ddec289d56f155da"
+      }
+    ]
   }
 }
