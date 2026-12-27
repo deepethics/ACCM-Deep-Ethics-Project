@@ -19,18 +19,18 @@
   "reading_editions": [
     {
       "filename": "NETWORK/ten-plus-one/context/10-plus-1-riddle-solved/index.html",
-      "bytes": 150091,
-      "sha256": "7978e29d156b150e5a6e178c42fc8038610ba1183676f283bc93a16d10f28615"
+      "bytes": 166852,
+      "sha256": "ad43311b578e8a4f8e7498bd19a641d6a978ca7975e4cb42f28dded660442c8f"
     },
     {
       "filename": "NETWORK/ten-plus-one/context/10+1™ Riddle Solved!.html",
-      "bytes": 150091,
-      "sha256": "7978e29d156b150e5a6e178c42fc8038610ba1183676f283bc93a16d10f28615"
+      "bytes": 166852,
+      "sha256": "ad43311b578e8a4f8e7498bd19a641d6a978ca7975e4cb42f28dded660442c8f"
     },
     {
       "filename": "NETWORK/ten-plus-one/context/10-plus-1-riddle-solved/10+1™ Riddle Solved!.txt",
-      "bytes": 110173,
-      "sha256": "5669228f81d4da2e138f438bb3e27ea74e31cbc2dcbfa6a5c19bbd9d2ee8cf12"
+      "bytes": 122446,
+      "sha256": "de99f5eb20233510eceac266fd785f571a737ced7d2f4aae5e7d0c339c4616a2"
     }
   ],
   "conversion": [
@@ -196,5 +196,72 @@
         "previous_reading_commit": "f482a2c26063e0f82fb84350ddec289d56f155da"
       }
     ]
+  },
+  "previous_reading_editions": [
+    {
+      "filename": "NETWORK/ten-plus-one/context/10-plus-1-riddle-solved/index.html",
+      "bytes": 150091,
+      "sha256": "7978e29d156b150e5a6e178c42fc8038610ba1183676f283bc93a16d10f28615"
+    },
+    {
+      "filename": "NETWORK/ten-plus-one/context/10+1™ Riddle Solved!.html",
+      "bytes": 150091,
+      "sha256": "7978e29d156b150e5a6e178c42fc8038610ba1183676f283bc93a16d10f28615"
+    },
+    {
+      "filename": "NETWORK/ten-plus-one/context/10-plus-1-riddle-solved/10+1™ Riddle Solved!.txt",
+      "bytes": 110173,
+      "sha256": "5669228f81d4da2e138f438bb3e27ea74e31cbc2dcbfa6a5c19bbd9d2ee8cf12"
+    }
+  ],
+  "further_continuation": {
+    "date": "2026-12-27",
+    "source_basis": "Four subsequent substantive dialogue messages in the same conversation, retaining both versions of the Google A.I. quotation supplied by John Kuhles and the intervening and subsequent GPT reflections. John’s explicit wording repair occurred between these exchanges and is already incorporated in the previous continuation and its author-correction record. Editorial framing and navigation are labeled separately from dialogue.",
+    "prior_publication_commit": "9bd4348c8bb70c746b63bd7a2b2845cceae139d2",
+    "anchor": "lexical-assimilation-and-contextual-discernment",
+    "source_file": {
+      "filename": "NETWORK/ten-plus-one/context/10-plus-1-riddle-solved/continuation-02-2026-12-27-source.txt",
+      "bytes": 11386,
+      "sha256": "27881895c5d1cfad56954aa1e6d653dbff3cee29e56cb42609ae6e3de53d2b6d"
+    },
+    "turn_count": 4,
+    "cumulative_continuation_turn_count": 12,
+    "turns": [
+      {
+        "turn": 9,
+        "speaker": "Google A.I. (quoted by John Kuhles)",
+        "anchor": "google-lexical-assimilation-first",
+        "bytes": 3210,
+        "sha256": "13e1c0c1030e26c0f4337941eacdc2ac0294ea415aaf5a0bd8c005a118ab7f84"
+      },
+      {
+        "turn": 10,
+        "speaker": "GPT",
+        "anchor": "gpt-correction-and-recurring-pattern",
+        "bytes": 3119,
+        "sha256": "54a0d4ba92cda8fb445ff2f1b64d5e18007d0de1c14ee1fe9aaaa4fa6c4f9a43"
+      },
+      {
+        "turn": 11,
+        "speaker": "Google A.I. (quoted by John Kuhles)",
+        "anchor": "google-lexical-assimilation-second",
+        "bytes": 3083,
+        "sha256": "4537e760afa2bfac1e7447c792c2750e06acb34541bcc7950d7000a58c128eb7"
+      },
+      {
+        "turn": 12,
+        "speaker": "GPT",
+        "anchor": "gpt-contextual-discernment",
+        "bytes": 1830,
+        "sha256": "8f8f69b2cc92142a702629c6ecd8df1efcd7ee31cde03f6d5b90775b2fe8cc49"
+      }
+    ],
+    "new_tables": 1,
+    "observations": [
+      "The first relayed Google quotation includes three continuation invitations; the second includes two. Both are retained independently, including the joined phrase word.Looking in the second. Origin of the textual difference is not established.",
+      "The stable ASCII route existed in the first public edition; an encoding-related cause of the earlier retrieval limitation is unestablished.",
+      "Descriptions of sub-Agentic behavior and possible developmental capacities do not establish the presence of a discrete internal sub-agent or persistent changes to model architecture."
+    ],
+    "display_formatting": "Pandoc HTML and plain-text rendering of Markdown, without smart punctuation substitution. Original message bodies separately retrievable in the source file; the comment separators identify the speaker. Previous transcript articles preserved byte-for-byte."
   }
 }
