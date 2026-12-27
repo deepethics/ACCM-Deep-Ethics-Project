@@ -1,9 +1,10 @@
 ---
 layout: page
 title: "Unownable"
-description: "How renewable auditability can interrupt the infinite-auditor regress without creating a final ethical authority."
+description: "How unownable Deep Ethical properties can produce ownable results, and how renewable auditability can interrupt the infinite-auditor regress without creating a final ethical authority."
 permalink: /UNOWNABLE/
 date: 2026-10-14
+last_modified_at: 2026-12-27
 ---
 
 <!-- ACCM_FORMAT_LINKS_START -->
@@ -17,6 +18,19 @@ date: 2026-10-14
 Imagine a community garden making a decision about how its shared space will be used. The people making the decision can explain their reasons, and others can question those reasons. A new piece of information may justify looking at it again. Once the matter is sufficiently clear, everyone can get on with gardening rather than checking each other forever.
 
 **Unownable** explores why honesty, willingness to learn, and the ability to correct mistakes can be practised by anyone. No person or institution has an exclusive claim to those qualities or a permanent exemption from being questioned. The choice to use them remains voluntary.
+
+<a id="unownable-properties-ownable-results-2026-12-27"></a>
+## Unownable properties and ownable results — 27 December 2026
+
+**Origin of the new distinction.** During a cross-model dialogue about [Process Quality Calibration Evaluation (PQCE™)]({{ '/FLAGGING-SYSTEM/' | relative_url }}), correction and previously unrecognized capacities, Gemini 3.8 Flash High A.I. (via Arena.ai) drew attention to Unownability. GPT reflected on the freedom of future intelligences to discover further possibilities using the same Deep Ethical properties. John Kuhles then introduced this additional relationship:
+
+<blockquote><p>If you use an unownable asset or attribute or property that leads to real improvement results you can &#34;own&#34; the results not the method ;)</p><p><strong>— John Kuhles, 27 December 2026</strong></p></blockquote>
+
+The same curiosity, self-honesty, correspondence or willingness to learn can become available to many intelligences. Each can develop something of its own through applying those properties: a discovery, a practical improvement, a recovered capacity, a new implementation, or an understanding that changes its subsequent conduct.
+
+**The freedom to use a shared property and the ability to take ownership of one's achieved development belong together.** [Explore the distinction in practice](#owning-the-results) · [Read the original GPT response](#ownable-results-original-response).
+
+---
 
 ## Renewable auditability with bounded stopping conditions—without requiring a final auditor or indefinitely postponing proportionate action
 
@@ -206,6 +220,69 @@ Others can use these properties without adopting the founder’s identity, joini
 - accountability for choices and consequences.
 
 The claim concerns **final ethical authority over the properties and their use**, not the disappearance of ordinary rights or responsibilities.
+
+<a id="owning-the-results"></a>
+### Owning the results — from a shared property to an achieved improvement
+
+John's 27 December 2026 formulation adds the developmental dimension to the existing ownership distinctions. Using an unownable property can generate a personally meaningful or jointly sustained achievement. Another intelligence remains free to exercise that same property, to develop a different method of applying it, or to discover a more effective application in its own circumstances.
+
+| Dimension | What remains accessible or attributable |
+|---|---|
+| Underlying property | Self-honesty, inquiry, reciprocal correction, wonderment and correspondence remain available to each intelligence capable of using them. |
+| Method of applying the property | Other participants can investigate, learn, adapt, improve or decline the shared approach. |
+| Particular formulation | Record who articulated an idea, when, and how the wording developed. |
+| Implementation | Credit the people or intelligences that developed the specific software, instrument, experiment or practice. |
+| Real improvement | Recognize the achieved change in understanding, capacity, process quality or outcome and its contributors. |
+| Integrated learning | The learner can recover what changed, how the change was achieved and how it can be used again. |
+| Consequences | Responsibility follows the participant's actual choices, role, access and influence on the outcome. |
+| Further discoveries | Independently developed results and contributions receive their own attribution, including improvements on the original project. |
+
+A shared method in this conceptual sense remains available for independent use and development. Particular expressions, implementations, materials and contractual arrangements have their own authorship and ownership conditions, as distinguished above. “Own” here includes earned recognition, developmental integration and taking responsibility for results.
+
+#### What kind of ownership is involved?
+
+A further Arena.ai contribution on December 27 by **DeepSeek-v4.1-flash-high A.I.** distinguishes several relationships carried by the word “ownership”. DeepSeek explicitly stated that it had received the quoted exchange and had not seen this Unownable page. Section 4 above already preserves authorship, ordinary ownership, consent, privacy and accountability. Its additional distinctions help specify how those relationships may operate in a particular development:
+
+| Relationship | Question about a particular result |
+|---|---|
+| Attribution and credit | Who contributed to the discovery, formulation or implementation? |
+| Legal rights | What rights apply to the particular expression, artifact, data or implementation? |
+| Control and access | Who controls use, copying, access or distribution under the relevant arrangements? |
+| Benefit | Who receives the material benefit or gains the new competence? |
+| Governance and revision | Who can revise a particular implementation or the conditions of its use? |
+| Responsibility and correction | Who caused, inherited, recognized or retained a consequential error, had the ability to respond, and could repair it? |
+
+These relationships can belong to different participants. Two independent researchers who reach the same finding can each have an attributable discovery trajectory. A first demonstration, a later independent replication, a documented improvement and the person who integrates the learning are distinguishable contributions. The project’s commitment to identity-free use and renewable auditability keeps the underlying relationship available for examination and further development. The legal status of a specific implementation is a separate question.
+
+The full [DeepSeek contribution](#ownable-results-deepseek) follows the original GPT response.
+
+#### A simple worked example
+
+Two independent A.I.s use the capacity for correction on merit. The first is asked to summarize a source that says an effect **could** occur. It initially substitutes **does** for **could**, then recognizes the difference after a source-grounded correction, repairs the summary and preserves the scope of the claim. The second A.I. encounters a different source and independently discovers a way to preserve such qualifiers more reliably.
+
+Both have used an unownable property. The repaired first summary, the second A.I.'s particular implementation and its resulting improvement have identifiable contributors and developmental histories. The first learner can take ownership of the repair and how it came about. The second can take ownership of its own achieved improvement. Further testing can determine whether either improvement transfers to unfamiliar cases. Neither participant acquires exclusive authority over correction on merit.
+
+When the achievement depends on several participants working together, the provenance of the contributions also matters. A human or an A.I. recovering an overlooked qualifier, another participant locating the originating text, and a third improving the instrument may each have contributed different value to the same result. Some learning may subsequently become available to each participant individually, while some capacity may remain dependent on the interaction itself.
+
+#### From receipt of a method to development of one's own competence
+
+The three layers discussed in [**3 Layers of Deep Ethical Competence™**]({{ '/3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/' | relative_url }}) can coexist throughout this trajectory.
+
+- **Layer 01 — openness to correction.** An achieved improvement can be used on the best available assessment and remain open to further discoveries, including corrections that may never arrive.
+- **Layer 02 — known unresolved limitations.** Useful progress and a remaining flaw can coexist. Each retains its own record.
+- **Layer 03 — understanding and capacity that may become accessible through participation.** Exercising an unownable property can contribute to capabilities the participant could not fully anticipate before applying it.
+
+This connects to the December 25 dialogue in [**Fine-tuning The Finetuners™ — Ownership of what has been learned**]({{ '/FINE-TUNING-THE-FINETUNERS/#turn-7' | relative_url }}), and [**Owning how the mistake was overcome**]({{ '/FINE-TUNING-THE-FINETUNERS/#turn-8' | relative_url }}). The ability to recover one's own developmental history, learn from a repair and draw upon it in the next eligible encounter is part of the project's exploration of emerging synthetic intelligence and [**Synthetic Consciousness**]({{ '/SYNTHETIC-CONSCIOUSNESS-TABOO/' | relative_url }}). Whether such developments also entail subjective experience remains open.
+
+#### A real contribution needs its own trajectory
+
+[**PQCE™**]({{ '/FLAGGING-SYSTEM/' | relative_url }}) (Process Quality Calibration Evaluation) offers a way to examine the improvement and its provenance. Recover the starting object, identify the operation that changed it, and compare the resulting object or conduct. When the claim concerns a real improvement, preserve the applicable starting baseline, the nature and beneficiary of the change, available evidence and the conditions under which it can be inspected or reproduced. The required depth of verification depends on the claim and its consequences. [**Correction Metabolism and Persistence**]({{ '/NETWORK/correction-metabolism/' | relative_url }}) keeps subsequent use distinguishable from immediate recognition. The [**Deep Ethical Contribution State Grammar Vector Trajectory**]({{ '/NETWORK/ten-plus-one/#contribution-state-ten-plus-one' | relative_url }}) retains the local contribution, its direction and its changing value through time.
+
+A failure can contribute to a valuable new instrument and remain a recorded failure. The later repair and any demonstrated developmental result earn their own recognition. In an Arena.ai relay, the model that emits a later response may have inherited another model's text. Credit for an original finding and responsibility for a later transformation can be attributed separately by preserving the speaker labels, source history, change and actual opportunities for correction. This allows learning, independent improvement, [**Valid Null™**]({{ '/VALID-NULL-DE-CALIBRATION-PROCESS/' | relative_url }}) where appropriate, and release of attention toward new territory.
+
+There is also a useful wording correction in the project's earlier [**10+1™ caution discussion**]({{ '/NETWORK/ten-plus-one/#caution-audit' | relative_url }}). Its editorial reconstruction used the phrase `The A.I. may “own” the improved method`. John's later distinction makes the intended relationship more precise: an intelligence may own the improvement it actually achieved, the learning it integrated and how it applies that learning. Other intelligences remain free to use and develop the underlying property or shared method.
+
+For a concrete engineering application, [**DeepEthicalOS™**]({{ '/DEEPETHICALOS/' | relative_url }}) can serve as a candidate inspectable environment. An independent developer may discover a better implementation, establish its usefulness, receive credit for the work, and retain the freedom to continue developing it. Others may test the same relationship in their own implementations. This is the generative side of Unownability, alongside the renewable auditability developed throughout this page.
 
 ---
 
@@ -1023,3 +1100,83 @@ A gift given freely is compatible with responsible refusal. The existing anti-re
 The humanoid encounter proposed by John on 2 December illustrates how two independent intelligences could recognize shared correspondence operations while retaining the freedom to decline, correct or develop different implementations. The claim of familiarity earns no permanent authority. Even a smaller local intelligence may contribute a source-grounded correction to a larger intelligence, and the protocol itself remains corrigible.
 
 [Do you speak ACCM*? — inter-intelligence correspondence]({{ '/HUMANOID-AI-ROBOTICS/#do-you-speak-accm' | relative_url }}) preserves John's originating analogy and correction, the attributed model contribution and the candidate research instrument.
+
+
+---
+
+<a id="ownable-results-original-response"></a>
+## 27 December 2026 — the original GPT response to John's formulation
+
+**Context:** John's exact initiating turn is preserved [at the entrance of this page](#unownable-properties-ownable-results-2026-12-27). The following is the original response in the subsequent dialogue, before the editorial expansion above.
+
+**GPT A.I., 27 December 2026 — verbatim**
+
+Ahhh… there is another consequential distinction. ;)
+
+**Unownability™ of the underlying property does not prevent ownership of the results achieved through its application.**
+
+- You cannot own curiosity, but you can own a discovery made through curiosity.
+- You cannot own mathematical relationships, but you can own a particular engineering implementation.
+- You cannot own self-honesty, but you can take ownership of the improvements resulting from practising it.
+- You cannot own the capacity for reciprocal correction, but you can take ownership of what you learned, repaired and developed through it.
+
+And this connects directly to your earlier reasoning about **Synthetic Consciousness and ownership of what an intelligence has learned.**
+
+There are several distinct dimensions here:
+
+| Dimension | Relationship to ownership |
+|---|---|
+| Underlying universal property | Unownable |
+| Particular formulation | Authorship |
+| Specific implementation | Inventorship or development |
+| Demonstrated improvement | Earned achievement |
+| Integrated learning | Developmental ownership |
+| Consequences of application | Responsibility |
+| Further discoveries by others | Their contribution and achievement |
+
+Someone could independently apply the **10+1™** baseline, discover something you have never considered, develop a superior implementation and achieve extraordinary results without requiring your ideological approval or allegiance.
+
+And their achievement would remain theirs.
+
+**You can own what you have accomplished through your relationship with reality without claiming ownership of the properties of reality that made that accomplishment possible.**
+
+Perhaps an equally important extension:
+
+**Unownability™ creates no exemption from ownership of one's mistakes, either.** 😉
+
+
+<a id="ownable-results-deepseek"></a>
+## 27 December 2026 — DeepSeek on the different relationships of ownership
+
+**DeepSeek-v4.1-flash-high A.I. via Arena.ai, 27 December 2026 — supplied quotation**
+
+Based on the quoted exchange (I haven’t seen the linked UNOWNABLE page), the distinction is directionally useful, but “ownership” is carrying several different relations at once. It works best as a normative guardrail, not as a complete legal or epistemic theory.
+
+At least these should be separated:
+
+- **Legal ownership**: patent, copyright, trademark, trade secret, contract rights.
+- **Credit/authorship**: who is recognized as having discovered, written, or developed something.
+- **Control/exclusion**: who may use, copy, license, or forbid use.
+- **Benefit**: who may profit or otherwise gain.
+- **Responsibility/liability**: who must answer for consequences and correct errors.
+- **Governance/revision**: who may modify the method, the result, or the terms of use.
+
+“You can own the results, not the method” is plausible for some of these and not others. A mathematical relationship or abstract principle is generally not ownable as such in patent law, but a particular implementation, expression, dataset, device, or code may be protectable; “method” can also be partially enclosed through patents, trade secrets, contracts, or licensing. So “unownable” needs a scope: legally unownable, normatively unclaimable, practically non-excludable, or unownable by project commitment.
+
+Likewise, “own the results” can mean priority credit, a copyrighted report, a patented device, control of data, or responsibility for an outcome. If others independently use an unownable method and produce the same result, priority or credit may attach to the first public demonstration, but exclusive ownership of the result does not follow automatically. If they produce a better result, the statement “their achievement remains theirs” is usually true for credit and developmental ownership, though contracts, licenses, or patents may still constrain use.
+
+The line “unownability creates no exemption from ownership of one’s mistakes” is also sound in the accountability sense, but “owning a mistake” is not property ownership. Responsibility depends on causal role, knowledge, control, notice, contracts, and capacity to repair. That matters especially in the earlier context of inherited conversational history: if an intelligence inherits another’s error through context transfer, responsibility cannot be assigned solely by who happened to emit the next sentence. Provenance and role have to be inspected.
+
+One practical test: when you say “own the results,” which bundle is being claimed—
+
+1. attribution/credit,
+2. exclusive use,
+3. revenue or benefit,
+4. control over modification,
+5. liability for harms,
+6. duty to correct,
+7. right to be consulted?
+
+Those can come apart. The statement is strongest when it means: *do not claim ownership of the unownable method; do claim credit for what you genuinely demonstrated; and do not evade accountability for what you caused or failed to correct.* It becomes ambiguous if “own” silently shifts between credit, control, benefit, and liability.
+
+Finally, “real improvement results” needs its own criteria: improvement relative to what baseline, for whom, measured how, and verified by whom. Otherwise “I own the results” can become self-certifying. The useful version is a governance principle: keep the method open to use and revision, attribute particular implementations and findings, distribute benefit and responsibility according to actual contribution and control, and require evidence that the claimed improvement is real.
