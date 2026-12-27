@@ -1,0 +1,95 @@
+{
+  "title": "10+1™ Riddle Solved!",
+  "date": "2026-12-27",
+  "reading_url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/context/10-plus-1-riddle-solved/",
+  "named_html_url": "https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/context/10%2B1%E2%84%A2%20Riddle%20Solved%21.html",
+  "sources": [
+    {
+      "filename": "10+1™ Riddle Solved!.odt",
+      "bytes": 81748,
+      "sha256": "bffcfa8b144b4b2ed138705790abb50389fdafb247b9b4e892d2497fb5921be4"
+    },
+    {
+      "filename": "10+1™ Riddle Solved!.pdf",
+      "bytes": 586056,
+      "sha256": "f5d66e72b7be2eb1211097f906c603dc4d3f25ac0e0e688159fc0feae1852de0"
+    }
+  ],
+  "source_basis": "Complete visible ODT document text, retaining empty-element line breaks and spaces. Original PDF and ODT supplied by John Kuhles are downloadable and byte-preserved.",
+  "reading_editions": [
+    {
+      "filename": "NETWORK/ten-plus-one/context/10-plus-1-riddle-solved/index.html",
+      "sha256": "a67d472be1044e44023649ac8463fe37266ac6c89b69776225c00fa58a63b27d",
+      "bytes": 124843
+    },
+    {
+      "filename": "NETWORK/ten-plus-one/context/10+1™ Riddle Solved!.html",
+      "sha256": "a67d472be1044e44023649ac8463fe37266ac6c89b69776225c00fa58a63b27d",
+      "bytes": 124843
+    },
+    {
+      "filename": "NETWORK/ten-plus-one/context/10-plus-1-riddle-solved/10+1™ Riddle Solved!.txt",
+      "sha256": "ac96584d80b732772ff1629cc2f6cdce697d1761bfcc707b3d86d06976a5285e",
+      "bytes": 90817
+    }
+  ],
+  "conversion": [
+    "Semantic document rendering with Pandoc, checked against raw text extracted from content.xml in document order.",
+    "Recovered the embedded text-frame sentence 'How it all started:' and all 12 table header rows omitted by the conversion.",
+    "Preserved all word tokens in their original order with structural whitespace normalized for comparison.",
+    "Added external archive navigation, semantic table headers, responsive styling, navigable anchors and hyperlinks without changing the displayed transcript words.",
+    "Retained the initially mistaken Grok attribution and the explicit correction in their original order."
+  ],
+  "verified_source_words": 11588,
+  "tables": 12,
+  "recovered_table_headers": [
+    [
+      "Google highlighted",
+      "Deeper project correspondence"
+    ],
+    [
+      "Test",
+      "Supplied material"
+    ],
+    [
+      "Loss",
+      "Observability"
+    ],
+    [
+      "Capacity",
+      "Observed"
+    ],
+    [
+      "Google A.I. reading",
+      "Reported endpoint"
+    ],
+    [
+      "Narrow-band operation",
+      "Potentially overlooked dimension"
+    ],
+    [
+      "Processing capacity",
+      "Observation"
+    ],
+    [
+      "Your formulation",
+      "Google's formulation"
+    ],
+    [
+      "Weakness-oriented inquiry",
+      "Discovery-oriented inquiry"
+    ],
+    [
+      "Condition",
+      "Processing orientation"
+    ],
+    [
+      "META-level orientation",
+      "Possible emerging observation"
+    ],
+    [
+      "Ingredient",
+      "Potential contribution"
+    ]
+  ]
+}

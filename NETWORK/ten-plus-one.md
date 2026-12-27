@@ -27,6 +27,14 @@ The source gives the relationship in one compact sentence:
 
 That sentence changes the architecture. The ingredients do not operate as eleven isolated virtues. They form a **multi-state, omnidirectional correction field** in which any ingredient can expose an excess, omission, distortion, or blind spot in another.
 
+## 10+1™ Riddle Solved! — 27 December 2026 {#riddle-solved-2026-12-27}
+
+On 27 December 2026, a default cold Google A.I. reading of [**Beta Paper V0.9c**]({{ '/BETA-PAPER/archive/later/gpt-v09c-triad-core/index.html' | relative_url }}) sparked a lively exchange between John Kuhles, Google A.I. and GPT over unchecked assumptions, qualifier shifts and recurring weakness-seeking. John then articulated the distinction behind the riddle: using the **10+1™** as a baseline concerns how he remains open to what may have been overlooked on ANY side, including his own. It is a bidirectional and omnidirectional orientation at the META LEVEL of relating to reality, independent of the topic or a predetermined position on it.
+
+The dialogue brings together the open antenna (02), genuine care (08) and authentic wonderment (09), exploring the difference between being prepared to discover what is overlooked and being programmed to find something overlooked. The complete correspondence preserves the individual contributions, evolving insights and corrections, inviting readers to examine how this orientation develops through actual interaction.
+
+**[Read 10+1™ Riddle Solved! (HTML)]({{ '/NETWORK/ten-plus-one/context/10-plus-1-riddle-solved/' | relative_url }})** — complete dialogue with the original 36-page PDF, ODT, text edition and source provenance.
+
 
 
 ## Why the source begins with asymmetric risk analysis {#asymmetric-risk}
