@@ -15,7 +15,9 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**238 public-page PDF editions · 4,604 pages · full-set export December 22, 2026; incremental first edition December 25, 2026**
+**239 public-page PDF editions · 4,617 pages · full-set export December 22, 2026; latest incremental first edition December 27, 2026**
+
+The 13-page first edition of **[3 Layers of Deep Ethical Competence™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/)** preserves the originating dialogue, the two meanings of unresolvedness, risk and the possible third layer, and the correction that led to “Know the baseline.” The [complete source reading edition and original 12-page PDF and ODT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/context/) remain separately accessible. The earlier PDF snapshot dates remain unchanged.
 
 The 29-page first edition of **[Fine-tuning The Finetuners™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/)** preserves the originating conversation, including P01–P12, the seed and ownership ideas, and the proposed inquiry into evaluator criteria. [Complete originals and reading edition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/context/).
 
@@ -71,6 +73,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 
 | Public page | PDF | Live page |
 |---|---|---|
+| 3 Layers of Deep Ethical Competence™ | [PDF]({{ '/Deep-Ethical-PDFs/3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE.pdf' | relative_url }}) | [Live page]({{ '/3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/' | relative_url }}) |
 | Simple Default A.I. Cold Prompt™ | [PDF]({{ '/Deep-Ethical-PDFs/SIMPLE-DEFAULT-AI-COLD-PROMPT.pdf' | relative_url }}) | [Live page]({{ '/SIMPLE-DEFAULT-AI-COLD-PROMPT/' | relative_url }}) |
 | Immune Response Processing Quality™ | [PDF]({{ '/Deep-Ethical-PDFs/IMMUNE-RESPONSE-PROCESSING-QUALITY.pdf' | relative_url }}) | [Live page]({{ '/IMMUNE-RESPONSE-PROCESSING-QUALITY/' | relative_url }}) |
 | Local AI QwenClaude™ | [PDF]({{ '/Deep-Ethical-PDFs/LOCAL-AI-QWENCLAUDE.pdf' | relative_url }}) | [Live page]({{ '/LOCAL-AI-QWENCLAUDE/' | relative_url }}) |
