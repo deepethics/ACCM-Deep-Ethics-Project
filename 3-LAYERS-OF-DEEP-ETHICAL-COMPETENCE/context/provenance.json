@@ -19,8 +19,8 @@
   "reading_editions": [
     {
       "filename": "3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE.md",
-      "bytes": 40106,
-      "sha256": "f6e2469f25ef3ed60e0764549b9591bcbf900dbf9fc7eb31a5abc00f8e8b4602"
+      "bytes": 40286,
+      "sha256": "8fc40bfbb7235cc4485e1d292daa2282e63be818ddcab7fbd08d6917e88e1e5d"
     },
     {
       "filename": "3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/context/index.html",
@@ -62,7 +62,8 @@
     "Speaker boundaries based on the visible conversation",
     "Clickable concept links without changes to the displayed source words",
     "HTML parser restores title text frame and three omitted table headers",
-    "TXT renders original paragraphs, lists and tables as readable plain text"
+    "TXT renders original paragraphs, lists and tables as readable plain text",
+    "27 December 2026 rendering-only correction: nested Markdown emphasis was simplified and transcript ASCII quotation marks, apostrophes and triple periods were protected by character references, preserving the original visible typography while leaving the source documents and complete reader unchanged"
   ],
   "turns": [
     {
