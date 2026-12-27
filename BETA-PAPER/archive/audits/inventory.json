@@ -1,0 +1,61 @@
+[
+  {
+    "path": "audits/v09a-reciprocal/index.html",
+    "label": "V0.9a — GPT vs. Grok reciprocal audit",
+    "source_zip": "GPT_vs_Grok_V09a_Reciprocal_Audit(1).zip",
+    "source_zip_bytes": 20855,
+    "source_zip_sha256": "18f5cc44b01e6ded272a332862743077309dd949b6aa90e9e71c3504b25fde7b",
+    "summary": "Supplied Mutual Dignity™ reciprocal audit: side-by-side comparison, joinability tests, caveats, interactive finding filters, and source quotations.",
+    "original_html": "GPT_vs_Grok_V09a_Reciprocal_Audit.html",
+    "original_html_sha256": "d082a8962b45688756faded3d3032042d0cae3e050db9887dbc3ceb79c1966fc",
+    "source_markdown": "GPT_vs_Grok_V09a_Reciprocal_Audit.md",
+    "summary_json": "reciprocal_audit_summary.json",
+    "verification_summary_json": "verification_summary.json",
+    "zip_download": "audits/v09a-reciprocal/GPT_vs_Grok_V09a_Reciprocal_Audit(1).zip",
+    "publication_note": "Index reader is supplied HTML plus archive navigation only. Original HTML and ZIP are byte-exact. Supplied audit claims are not independently validated by this archival step.",
+    "local_script_review": "Local display/theme only; no external resource requests; JavaScript syntax checked."
+  },
+  {
+    "path": "audits/v09b-gpt/index.html",
+    "label": "V0.9b — GPT audit and comparison",
+    "source_zip": "GPT_V09b_Audit_and_Comparison(1).zip",
+    "source_zip_bytes": 13964,
+    "source_zip_sha256": "c6e92e3047b16a4cee80319f7d9aaf0899fa4917047eb88f06a476af1b991e59",
+    "summary": "Supplied GPT 6.2 Sol Pro audit: V0.9b version comparison, verifier outcomes, provenance and pilot limitations.",
+    "original_html": "GPT_V09b_Audit_and_Comparison.html",
+    "original_html_sha256": "760748e11516218409fd851aec2243501c7d85c944aa8e54d12bea4b1e6cfc34",
+    "source_markdown": "GPT_V09b_Audit_and_Comparison.md",
+    "summary_json": "gpt_v09b_audit_summary.json",
+    "verification_summary_json": "verification_summary.json",
+    "zip_download": "audits/v09b-gpt/GPT_V09b_Audit_and_Comparison(1).zip",
+    "publication_note": "Index reader is supplied HTML plus archive navigation only. Original HTML and ZIP are byte-exact. Supplied audit claims are not independently validated by this archival step.",
+    "local_script_review": "Local display/theme only; no external resource requests; JavaScript syntax checked."
+  },
+  {
+    "path": "audits/v09c-gpt/index.html",
+    "label": "V0.9c — GPT audit and comparison",
+    "source_zip": "GPT_V09c_Audit_and_Comparison(1).zip",
+    "source_zip_bytes": 10666,
+    "source_zip_sha256": "2e9036c54db4fb14f82bb5d4ea65cc299c2d1dffabf3c6eb7707b04eef2f61a9",
+    "summary": "Supplied GPT 6.2 Sol Pro audit: V0.9c evidence and historical preservation comparison, verifier outcomes, and the reported deletion-counter discrepancy.",
+    "original_html": "GPT_V09c_Audit_and_Comparison.html",
+    "original_html_sha256": "ae12bdbf34127df54b964cc57abbc93d3f4b63d09ce80880ceacfe0b0dc93474",
+    "source_markdown": "GPT_V09c_Audit_and_Comparison.md",
+    "summary_json": "gpt_v09c_audit_summary.json",
+    "verification_summary_json": "verification_summary.json",
+    "zip_download": "audits/v09c-gpt/GPT_V09c_Audit_and_Comparison(1).zip",
+    "publication_note": "Index reader is supplied HTML plus archive navigation only. Original HTML and ZIP are byte-exact. Supplied audit claims are not independently validated by this archival step.",
+    "local_script_review": "Local display/theme only; no external resource requests; JavaScript syntax checked."
+  },
+  {
+    "path": "audits/v09c-grok-evidence/index.html",
+    "label": "V0.9c — Grok reproducible evidence package",
+    "source_zip": "Grok_V09c_Reproducible_Evidence_Package(1).zip",
+    "source_zip_bytes": 7462896,
+    "source_zip_sha256": "768764ba5e7e86b8d2ad11ed06b947b47c22646928888ac0521f1149f25dc97b",
+    "summary": "README, archive hash, aggregate inventory of 500 files, including 382 source snapshot Markdown files and evidence diffs. The raw snapshot and payloads are not republished.",
+    "inventory_json": "package-inventory.json",
+    "source_readme": "README.md",
+    "publication_note": "Overview only; source ZIP not downloadable from this subpage. Supplied experimental claims not independently verified."
+  }
+]

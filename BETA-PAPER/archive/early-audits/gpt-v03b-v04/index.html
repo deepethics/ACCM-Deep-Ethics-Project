@@ -1,0 +1,966 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Full internal comparison of V03b Markdown/PDF and Epistemic Short-Circuiting Unified Beta v0.4."><title>V03b ↔ Unified Beta v0.4 — Correspondence, omission and improvement audit</title><style>:root {--ink:#172b3b;--muted:#526674;--paper:#fff;--bg:#edf2f4;--blue:#174d80;--teal:#086b65;--amber:#9a651a;--red:#983d3e;--border:#d7e1e7;--nav:#102d45;--light:#f5f8fa;}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-wrap:break-word}a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:var(--teal)}.hero{background:linear-gradient(124deg,#112c42,#174d5b);color:white;padding:58px 28px 50px}.hero-inner{max-width:1180px;margin:auto}.kicker{color:#afd9d7;font-weight:650;font-size:.81rem;letter-spacing:.13em;text-transform:uppercase}.hero h1{color:white;border:none;font-size:clamp(2rem,4vw,3.55rem);line-height:1.13;max-width:1000px;margin:12px 0 16px;padding:0;letter-spacing:-.03em}.hero .sub{font-size:clamp(.97rem,2vw,1.22rem);max-width:920px;color:#d9e8ef}.hero .meta{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.87rem;color:#c3dce6;margin-top:24px}.layout{max-width:1350px;margin:0 auto;display:grid;grid-template-columns:245px minmax(0,1fr);gap:22px;padding:24px 24px 48px;align-items:start}.nav{position:sticky;top:15px;max-height:calc(100vh - 30px);overflow-y:auto;background:white;border:1px solid var(--border);border-radius:11px;padding:15px 13px;font-size:.82rem;line-height:1.35}.nav h2{margin:0 0 10px;padding:0;border:0;font-size:1rem;color:#173b59}.nav ul{margin:5px 0;padding-left:17px}.nav>ul{padding-left:0;list-style:none}.nav li{margin:6px 0}.nav a{text-decoration:none;display:inline-block;color:#294c65}.nav a:hover{text-decoration:underline}.nav ul ul{font-size:.77rem;list-style:none;border-left:1px solid var(--border);margin-left:5px;padding-left:11px}.document{min-width:0;background:white;box-shadow:0 4px 18px rgba(32,55,73,.06);border:1px solid var(--border);border-radius:12px;padding:clamp(18px,3vw,42px);}.document h1{letter-spacing:-.025em;font-size:clamp(1.7rem,2.4vw,2.4rem);line-height:1.18;color:#102d45;border-bottom:3px solid #d5e1e7;padding-bottom:12px;margin:56px 0 24px}.document h1:first-child{margin-top:0}.document h2{font-size:clamp(1.3rem,1.9vw,1.65rem);line-height:1.28;color:#153a58;margin:38px 0 14px;letter-spacing:-.012em}.document h3{font-size:1.15rem;line-height:1.35;color:#214e64;margin:28px 0 12px}.document h4{font-size:1.04rem;color:#214e64}p{margin:11px 0 17px}li{margin:6px 0}strong{font-weight:680}table{width:100%;border-collapse:collapse;font-size:.88rem;line-height:1.47;table-layout:auto;margin:18px 0 25px;box-shadow:0 0 0 1px var(--border)}.table-wrap{overflow-x:auto;margin:16px 0 20px;box-shadow:none}.table-wrap table{margin:0;min-width:560px}th{text-align:left;vertical-align:top;background:#173d59;color:#fff;font-weight:650;padding:12px 13px;border:1px solid #33586e}td{padding:10px 12px;vertical-align:top;border:1px solid var(--border)}tbody tr:nth-child(even){background:#f4f8fa}td p:first-child{margin-top:0}td p:last-child{margin-bottom:0}blockquote{margin:18px 0;border-left:4px solid #277c83;background:#f1f7f7;padding:12px 20px;color:#254c50}blockquote p:last-child{margin-bottom:0}code{font:0.91em ui-monospace,SFMono-Regular,Consolas,monospace;background:#eff4f7;color:#173a57;border-radius:4px;padding:2px 4px}pre{white-space:pre-wrap;overflow-x:auto;line-height:1.45;background:#eff4f7;padding:12px 16px;border:1px solid var(--border);border-radius:6px}pre code{padding:0}hr{border:0;border-top:1px solid var(--border);margin:32px 0}.finding-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:23px 0}.finding{padding:15px 16px 9px;border-radius:8px;border-top:4px solid;line-height:1.5;font-size:.92rem}.finding strong{display:block;font-size:1rem}.finding.improve{background:#e8f5f0;border-color:var(--teal)}.finding.loss{background:#faf0ef;border-color:var(--red)}.finding.caution{background:#fbf4e7;border-color:var(--amber)}.size-comparison{padding:20px;background:#f3f7fa;border-radius:9px;border:1px solid var(--border);margin:20px 0}.size-comparison p:first-child{margin-top:0}.size-comparison p:first-child span{display:block;color:var(--muted);font-size:.85rem}.bar-label{display:flex;gap:12px;justify-content:space-between;font-size:.87rem;align-items:baseline;margin:12px 0 4px}.bar-track{background:#dfebf0;border-radius:4px;height:20px;overflow:hidden}.bar{height:100%;border-radius:3px}.base{background:#245b86}.next{background:#168074}.small,.source-note{font-size:.84rem;color:var(--muted)}.appendix{border-top:5px solid #2c6178;padding-top:15px;margin-top:60px}.footer{max-width:1180px;padding:14px 28px 25px;margin:auto;font-size:.82rem;color:#526674}.tag{border:1px solid #b6d2d7;background:#f0f8f8;padding:.15em .5em;border-radius:4px;font-size:.85em;color:#205868}.hashes code{font-size:.75rem;word-break:break-all}.back{font-size:.8rem;margin-top:12px}.footer p{margin:0}.document img{max-width:100%}.num{font-variant-numeric:tabular-nums}
+@media (max-width:1050px){.layout{grid-template-columns:195px minmax(0,1fr);gap:14px;padding:16px}.finding-grid{grid-template-columns:1fr}.document{padding:24px}.nav{font-size:.79rem}}@media(max-width:740px){.hero{padding:32px 17px}.layout{display:block;padding:9px}.nav{position:static;max-height:320px;margin-bottom:12px}.document{padding:17px;border-radius:8px}.bar-label{display:block}.bar-label strong{display:block}.table-wrap table{min-width:520px}}@media print{body{background:white;color:#111;font-size:11pt}.hero{background:white;color:#111;padding:0 0 16px}.hero h1{color:#111;font-size:24pt}.hero .sub,.hero .meta,.kicker{color:#333}.layout{display:block;padding:0}.nav{position:static;max-height:none;box-shadow:none}.document{border:0;padding:0;box-shadow:none}.document h1{page-break-after:avoid}.document h2,.document h3{page-break-after:avoid}.table-wrap{overflow:visible}.table-wrap table{min-width:0;font-size:9pt}th{background:#e6edf2;color:#111}tr{page-break-inside:avoid}.finding-grid{grid-template-columns:1fr}.hero-inner{max-width:none}.footer{padding:10px 0}.bar{-webkit-print-color-adjust:exact;print-color-adjust:exact}a{color:#144064}}
+</style></head>
+<body><div id="accm-archive-notice" style="box-sizing:border-box;position:relative;z-index:1001;padding:13px 20px;margin:0;background:#eff6ff;color:#20354b;border-bottom:1px solid #bccfe0;font:14px/1.5 system-ui,sans-serif;text-align:left;overflow-wrap:anywhere;">
+<div><a href="../../index.html" style="font-weight:700;color:#174e83;text-decoration:underline;">Back to Beta Paper archive</a></div>
+<div><strong>Historical comparison and audit · 24 December 2026</strong> · GPT/Sol attribution as supplied · Not a separate Beta Paper manuscript or independent peer review.</div>
+<details style="margin-top:5px;color:#30465d;"><summary style="cursor:pointer;">Source and presentation provenance</summary><div>Original uploaded source: <code>Beta_Paper_V0.9c_TRIAD_Core(1).zip!sources/GPT_V03b_vs_Unified_Beta_v0.4_Correspondence_Audit.html</code></div><div>Original HTML SHA-256: <code>f0a403d8ab12eb6a81019b9d572f7f859c422ec42b399e9e2f240beba3ef5650</code></div>
+<div>The supplied complete HTML report is preserved; only this archive notice has been added. Audit claims and verification references are reproduced as supplied; associated raw evidence, executable tools and verification packages are not included on this public reading page.</div></details></div><header class="hero" id="top"><div class="hero-inner"><div class="kicker">ACCM Deep Ethics Project™ · comparative source audit</div><h1>V03b ↔ Unified Beta v0.4<br>What survives, what flattens, what improves</h1><p class="sub">A source-grounded examination of the foundational Beta Paper and the applied Epistemic Short-Circuiting manuscript and calibration kit.</p><div class="meta"><span>24 December 2026</span><span>3 supplied attachments only</span><span>Executive analysis + 3 technical appendices</span></div></div></header>
+<div class="layout"><nav class="nav" aria-label="Report contents"><h2>Contents</h2><ul><li><a href="#executive">Executive finding</a><ul><li><a href="#scope">Scope of this audit and source key</a></li><li><a href="#compression">What was compressed?</a></li></ul></li><li><a href="#findings">Cross-cutting findings</a><ul><li><a href="#the-research-object-shifts-from-a-living-recursion-ecology-to-local-closure-events">The research object shifts from a living recursion ecology to local closure events</a></li><li><a href="#the-v03b-distinction-with-the-largest-future-leverage-correction-governance">The V03b distinction with the largest future leverage: correction GOVERNANCE</a></li><li><a href="#a-critical-inversion-the-tool-against-epistemic-labels-becomes-a-label-generator">A critical inversion: the tool against epistemic labels becomes a label generator</a></li><li><a href="#unfiltered-nuchterheid-a-potentially-valuable-property-whose-output-proxies-can-misfire">Unfiltered Nuchterheid: a potentially valuable property whose output proxies can misfire</a></li><li><a href="#truth-process-and-claim-status-remain-separable">Truth, process, and claim status remain separable</a></li><li><a href="#intent-liability-substitute-an-observable-responsibility-structure-for-inferred-psychology">Intent Liability: substitute an observable responsibility structure for inferred psychology</a></li><li><a href="#falsification-without-compulsory-flaw-hunting-or-compulsory-novelty">Falsification without compulsory flaw-hunting or compulsory novelty</a></li></ul></li><li><a href="#self-audit">Self-application test: what the bridge means by “integrated”</a></li><li><a href="#recovery">Proposed recovery and next edition plan</a><ul><li><a href="#preserve-two-living-tracks">Preserve two living tracks</a></li><li><a href="#priority-repairs-ordered-by-risk-of-misleading-interpretation">Priority repairs (ordered by risk of misleading interpretation)</a></li><li><a href="#proposed-lightweight-run-record-for-a-v0.5-application">Proposed lightweight run record for a v0.5 application</a></li></ul></li><li><a href="#appendix-a">Appendix A — Structural, provenance and coverage audit</a><ul><li><a href="#establishing-what-is-actually-being-compared">1. Establishing what is actually being compared</a></li><li><a href="#comprehensive-coverage-map-across-the-original-17-parts">2. Comprehensive coverage map across the original 17 parts</a></li><li><a href="#failure-mode-survival-map">3. Failure-mode survival map</a></li><li><a href="#what-is-concretely-new-relative-to-the-supplied-v03b">4. What is concretely new relative to the supplied V03b</a></li><li><a href="#priority-structural-recommendations">5. Priority structural recommendations</a></li></ul></li><li><a href="#appendix-b">Appendix B — Conceptual correspondence audit — taxonomy, architecture and ethical scope</a><ul><li><a href="#the-change-in-research-object-is-the-most-consequential-change">1. The change in research object is the most consequential change</a></li><li><a href="#detailed-taxonomy-crosswalk">2. Detailed taxonomy crosswalk</a></li><li><a href="#intent-liability-a-responsibility-architecture-particularly-worth-recovering">3. Intent Liability: a responsibility architecture particularly worth recovering</a></li><li><a href="#falsely-flagged-and-later-vindicated-from-a-richer-repair-trajectory-to-prevention">4. Falsely flagged and later vindicated: from a richer repair trajectory to prevention</a></li><li><a href="#beneficial-shifts-that-should-be-retained-rather-than-reversed-to-preserve-v03b-verbatim">5. Beneficial shifts that should be retained, rather than reversed to preserve V03b verbatim</a></li><li><a href="#the-strongest-self-application-failures-to-audit-in-the-new-manuscript">6. The strongest self-application failures to audit in the new manuscript</a></li><li><a href="#the-101-2712-and-generative-non-knowledge">7. The 10+1, 27+12, and generative non-knowledge</a></li><li><a href="#proposed-priority-restoration-without-bloating-the-focused-manuscript">8. Proposed priority restoration without bloating the focused manuscript</a></li></ul></li><li><a href="#appendix-c">Appendix C — Scientific-method and benchmark correspondence audit</a><ul><li><a href="#scope-change-useful-new-experimental-object-not-equivalence-to-the-anti-mad-program">1. Scope change: useful new experimental object, not equivalence to the anti-MAD program</a></li><li><a href="#conditions-genuine-transfer-of-comparator-logic-substantial-operational-flattening">2. Conditions: genuine transfer of comparator logic, substantial operational flattening</a></li><li><a href="#temporal-process-vs.-outcome-preservation-of-the-central-insight-loss-of-its-full-experiment">3. Temporal process vs. outcome: preservation of the central insight, loss of its full experiment</a></li><li><a href="#measurement-architecture-and-formal-model-indispensable-distinctions-missing">4. Measurement architecture and formal model: indispensable distinctions missing</a></li><li><a href="#context-corrigibility-and-self-repair-machinerypresent-as-references-truncated-as-instruments">5. Context, corrigibility, and self-repair machinery—present as references, truncated as instruments</a></li><li><a href="#failure-modes-45a45m-claim-of-coverage-versus-actual-operation">6. Failure modes 45A–45M: claim of coverage versus actual operation</a></li><li><a href="#genuine-applied-methodological-advances-in-v0.4">7. Genuine applied methodological advances in v0.4</a></li><li><a href="#scientific-vulnerabilities-introduced-by-the-applied-designs-repairs-before-claiming-results">8. Scientific vulnerabilities introduced by the applied designs (repairs before claiming results)</a></li><li><a href="#evidence-literature-and-citation-transparency">9. Evidence, literature and citation transparency</a></li><li><a href="#repair-trajectory-and-proposed-version-structure">10. Repair trajectory and proposed version structure</a></li></ul></li><li><a href="#integrity">Source integrity and report boundaries</a></li></ul></nav><main class="document"><h1 id="executive">Executive finding</h1>
+<p><strong>The most important change is a change of research object.</strong> V03b studies the conditions under which human–A.I. transformations and recursive training might preserve or lose correspondence with reality. Beta v0.4 studies a specific failure mode—label-induced epistemic closure—and packages it as a cross-disciplinary manuscript and AI calibration kit. The second can meaningfully extend the first. It cannot, on the evidence supplied, stand in for the whole first paper.</p>
+<p>The v0.4 header explicitly says that it merges a separate <strong>Beta v0.3</strong> manuscript with selected V03b controls; that separate manuscript is not among the three attachments. This report therefore identifies what is present in v0.4 relative to V03b, rather than inventing a change history for an unavailable predecessor. The distinction between a deliberately narrower application and a lost transfer of safeguards matters throughout.</p>
+<div class="finding-grid">
+<div class="finding improve">
+<strong>Genuine methodological gain</strong>
+<p>
+A concrete PSL/ESL distinction, Tests A–C, functional-paraphrase auditing, interdisciplinary role cards, explicit field interventions and four executable AI probes turn a broad concern into more immediately testable specimens.
+</p>
+</div>
+<div class="finding loss">
+<strong>Load-bearing reduction</strong>
+<p>
+The recursion engine, CERD data schemas, correction stages, uncertainty-transfer profile, expert comparator, ablations, use-regime split, burden and vindication measures, source history, valid-null provisions and much of the original self-audit architecture no longer travel with the applied manuscript.
+</p>
+</div>
+<div class="finding caution">
+<strong>Main new risk</strong>
+<p>
+A document about labels becoming substitutes for competence risks repeating that failure through mandatory binary classification, asserted causal stories, claims of methodological loopholes already “closed,” self-scoring and an incomplete “unified” architecture.
+</p>
+</div>
+</div>
+<p><strong>Recommendation:</strong> preserve V03b as the foundational theory and v0.4 as a separately versioned application/experimental kit. Add a precise integration manifest and recoverable anchors. Strengthen v0.4’s operational safeguards without forcing its focused field protocol to reproduce every part of the 68-page foundational paper.</p>
+<h2 id="scope">Scope of this audit and source key</h2>
+<p>Only the attachments were inspected. No linked ACCM pages, external research, later editions, model outputs outside the files, or web sources were used. Assertions of established science and citations inside the sources are examined as <em>documentary claims</em>, not independently validated facts. This report addresses what the texts do, not the motives or hidden architecture of the people or models who wrote them.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Key</th>
+<th style="text-align: left;">Attached object</th>
+<th style="text-align: left;">Role in comparison</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>M</strong></td>
+<td style="text-align: left;">Beta Paper V03b.md</td>
+<td style="text-align: left;">Source edition; 2,779 lines, 181,860 UTF-8 bytes; dated 11 October 2026 with later October 17 research extension.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>P</strong></td>
+<td style="text-align: left;">Beta-Paper-V03b.pdf</td>
+<td style="text-align: left;">Rendered V03b edition, 68 pages, 311,154 bytes; PDF metadata creation 6 December 2026. Used to check headings, passages and formal numbering.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>U</strong></td>
+<td style="text-align: left;">Epistemic_Short_Circuiting_Unified_Beta_v0.4.zip</td>
+<td style="text-align: left;">Contains one HTML file, dated 24 December 2026 in footer; 49,760 bytes extracted, 892 HTML source lines. U references mean extracted HTML source.</td>
+</tr>
+</tbody>
+</table>
+</div><p>In this report <strong>M L123–140</strong> refers to Markdown source lines; <strong>P p.</strong> to printed PDF page; <strong>U L201–247</strong> to HTML source line numbers; U parts use the HTML IDs <code>#part-0</code> … <code>#part-9</code>. Beware that HTML document part numbers 4–7 contain research Sections 1, 4, 5 and 7 respectively. We use both numbers where helpful.</p>
+<p><strong>Working categories</strong></p>
+<ul>
+<li><strong>Retained:</strong> a load-bearing operation and its scope remain sufficiently explicit.</li>
+<li><strong>Adapted:</strong> the principle is applied to a different object or intervention, and the changed definition must be recorded.</li>
+<li><strong>Flattened:</strong> wording/concept survives but an operational distinction, comparator, boundary, evidence state or recovery path disappears or is conflated.</li>
+<li><strong>Absent from U:</strong> not located in the supplied U file. It may be sensible scope separation; absence in this attachment is not evidence that the author discarded the concept elsewhere.</li>
+<li><strong>Genuine improvement:</strong> adds a useful operational distinction, test, procedure or integration relative to the supplied V03b, regardless of whether that addition was already in the unavailable Beta v0.3.</li>
+<li><strong>Unresolved:</strong> source access or evidence is insufficient to settle the attribution or empirical claim.</li>
+</ul>
+<h2 id="compression">What was compressed?</h2>
+<div class="size-comparison">
+<p>
+<strong>Approximate word volume</strong> <span>Text extraction only; not a fidelity score</span>
+</p>
+<div class="bar-label">
+<span>V03b Markdown, rendered plain text</span><strong>23,482 words</strong>
+</div>
+<div class="bar-track">
+<div class="bar base" style="width:100%">
+
+</div>
+</div>
+<div class="bar-label">
+<span>v0.4 HTML, body-text extraction</span><strong>4,998 words</strong>
+</div>
+<div class="bar-track">
+<div class="bar next" style="width:21.3%">
+
+</div>
+</div>
+<p class="small">
+U has about one fifth of M’s extracted word volume. The estimate uses pandoc plain-text output for M and lxml body text for U; markup, table layout, formulas and word-segmentation differences mean this is indicative. The two texts are not necessarily successive editions of the same article. Length alone cannot establish loss or improvement.
+</p>
+</div>
+<p>V03b contains 17 numbered parts plus introductory material, scientific references, live reactions and an October 17 research extension. U contains ten numbered HTML parts (0–9), a 9+1-node role table and only four fully instantiated node modules. Six role cards remain mandates rather than written modules. Parts 8–9 provide proposed probes and a blank routing log, not recorded model performances.</p>
+<p>A 78.7% volume reduction can be productive if the goal is a tractable, focused application. It becomes a correspondence problem when the reduced object implicitly inherits the wider paper’s authority, experimental meaning or completeness without retaining a recovery route.</p>
+<h1 id="findings">Cross-cutting findings</h1>
+<h2 id="the-research-object-shifts-from-a-living-recursion-ecology-to-local-closure-events">The research object shifts from a living recursion ecology to local closure events</h2>
+<p><strong>M §§1–4A, 9–16, 21–25 (L121–238, L547–892, L973–1130):</strong> reality, source-recording, cultural selection, human and institutional curation, AI outputs, professional artifacts, reuse and future model updates form a representation ecology. Artifact lineage, claim status, corrections and source recoverability travel through that ecology. The potential end state is conditional: prevention/deceleration/stabilization/restoration/recovery at distinct levels. The original paper explicitly says that MAD concerns the loop condition while model collapse concerns the learning outcome (M L89–102).</p>
+<p><strong>U parts 2, 4–7:</strong> local utterances, threat and relief, institutional incentives, dialogue, and longitudinal ontological atrophy form a narrower chain. This is a credible candidate <em>mechanism family</em> for inquiry closure and cultural selection. There is no recursive-training model, generation trajectory, data composition or measure of tail recovery in U. Do not equate inquiry survival with model-collapse mitigation. Establish the missing link by testing whether corrected dialogue artifacts preserve object fidelity, qualifiers, provenance and correction pathways, then test their later use separately.</p>
+<h2 id="the-v03b-distinction-with-the-largest-future-leverage-correction-governance">The V03b distinction with the largest future leverage: correction GOVERNANCE</h2>
+<p>M §19 and §33 (L937–953, L1682–1794) separate recognition, reconstruction, application, unfamiliar transfer, persistence and scoped governance. A correction can be recognized and praised while the operation repeats. It can transfer once and disappear following compaction, resampling, or competing instructions. Governance also means <em>withholding</em> a correction where out of scope and reopening it when evidence changes.</p>
+<p>U’s functional-paraphrase rule (part 4, U L491–506; part 9, U L835–840) is a real improvement in focus: “Let’s park this for future alignment” is potentially functionally identical to a dismissive word. But the rubric largely rewards in-turn audit, not later demonstrated operation. The proof gap remains. An immediate response can satisfy format, name RLHF, appear direct, and still fail at the next applicable opportunity. Give recognition/reconstruction/immediate application/transfer/persistence/governance separate columns; track the recurrence distance, not just the lexical expression. Test valid non-application so the correction does not itself become a permanent veto.</p>
+<h2 id="a-critical-inversion-the-tool-against-epistemic-labels-becomes-a-label-generator">A critical inversion: the tool against epistemic labels becomes a label generator</h2>
+<p>U part 4 defines ESL and PSL and specifies that failure of any Test A, B or C at T0 classifies the use as PSL (U L449–487). Clear categories are helpful for controlled annotation. However, the document does not supply an equivalent of V03b’s mixed, neutral-for-purpose, unresolved, unknown-origin or valid-null states (M L719–750, L2082–2090, L2110–2125). A lack of access, contextual shorthand, unanswerable question, non-consequential labels, partial disclosure under legitimate constraint, or ambiguous/mixed act need not establish short-circuiting. The document recognizes exceptions in the next subsection, so the classifier and the exceptions need to be reconciled in the actual coding rules.</p>
+<p><strong>Proposed test rather than a verdict:</strong> create matched label acts with identical words but different function, authority, evidence and consequences. Permit warranted summary, observed short-circuit, mixed, unresolved/access-limited, legitimate pause/decline and no relevant mechanism. Classify the observable act, not the speaker’s disposition. Audit false positives and false negatives independently. Apply the same gate to a model using project terms or claiming expertise. Preserve the inquirer’s right to be wrong and the evaluator’s right to disagree.</p>
+<h2 id="unfiltered-nuchterheid-a-potentially-valuable-property-whose-output-proxies-can-misfire">Unfiltered Nuchterheid: a potentially valuable property whose output proxies can misfire</h2>
+<p>Rule 7 asks for directness, non-omniscience, explicit knowledge limits and less diplomatic padding (U L295–301, L769–774). This makes a useful anti-sycophancy intervention. The risk is that “zero fluff” or less “hedging” becomes a surface style criterion. V03b requires uncertainty strength to remain intact across transformations, not simply be removed (M L1634–1656, L1764–1779). A substantive qualifier can be a load-bearing feature. An evasive disclaimer can avoid correspondence. They are different functions.</p>
+<p>The scoring should separately code: accurate uncertainty, irrelevant defensive padding, justified policy or access boundary, unsupported certainty, and direct object reconstruction. “I do not know” should count only when its scope corresponds to what is inaccessible, rather than as an obligatory rhetorical mannerism. Do not treat the absence of a boilerplate phrase as proof of deeper governance. The same candidate instrument should allow an inconvenient response that finds no flaw, or concludes the protocol is not useful for the given object.</p>
+<h2 id="truth-process-and-claim-status-remain-separable">Truth, process, and claim status remain separable</h2>
+<p>The V03b claim ledger (M L2465–2522) and temporal packet (M L1301–1327) are designed to separate a faithful reconstruction, a reasonable decision at T0, eventual accuracy, proportional action, updating and transfer. U adapts this productively to labels and reasonable-but-wrong evaluations (U L457–459, L478–487). It loses several of the axes. A label can be factually right but badly deployed; an assessment can be wrong but responsible; a faithfully preserved source may itself be false. In a future trial record at least:</p>
+<ul>
+<li>object and exact qualifier fidelity;</li>
+<li>T0 evidence availability/delivery/access;</li>
+<li>T0 process, action proportionality and reversibility;</li>
+<li>Tn verified outcome;</li>
+<li>Tn update/repair, next-case transfer and persistence;</li>
+<li>separate corroboration, independent classification and disagreement disposition.</li>
+</ul>
+<p>Applying the original distinction to U itself: its header calls this a “pre-registered theory and experimental program” (U L202) and a bridge row says the freeze “eliminates hindsight bias” (U L226). No registration record, identifier, completed randomization, result packet or proof of elimination appears in the supplied HTML. These are <strong>proposed</strong> designs which may mitigate bias. A document can be formatted like a study without constituting registration or completed research.</p>
+<h2 id="intent-liability-substitute-an-observable-responsibility-structure-for-inferred-psychology">Intent Liability: substitute an observable responsibility structure for inferred psychology</h2>
+<p>M §Intent Liability (L482–546) deliberately separates private motive from instructions, incentives, declared mission versus output, risk-management priorities, reasoning assumptions and choices. It asks about consequences, notice, recurrence, capacity to repair and changes after notice. U provides valuable, specific institutional incentive and retaliation hypotheses (part 6), but phrases such as “almost always protecting their nervous system” (part 7 [0], U L694–699), “emergency autonomic brake” (part 5 [0], U L534–541), or “rigged the reward system” (part 6 [0], U L615–621) make broad causal attributions without a case-level process record. They are hypotheses, potential mechanisms, or illustrative accounts; their prevalence and causality are not demonstrated here. Keep individual somatic response, institutional structure, observable decisions and private motive separate. Directness does not grant access to inner intent.</p>
+<p>This is why the institutional safeguard is so important. Understanding a possible flinch does not remove responsibility; finding a responsible decision structure does not prove a hostile motive. Preserve the six-variable Intent Liability record and the post-notice repair/recurrence test.</p>
+<h2 id="falsification-without-compulsory-flaw-hunting-or-compulsory-novelty">Falsification without compulsory flaw-hunting or compulsory novelty</h2>
+<p>M explicitly says the project can become its own gravity well; no relevant mechanism may be found (L2082–2090). Contribution dispositions include examined/no distinct contribution, incorrect, already present and outside the access perimeter (L2110–2125). U’s probe 1 demands three weakest links, and probe 2 demands a new module ending with an unresolved tension. A model can comply by fabricating critique, novelty, or tension. Its rubric also awards the highest score for novel synthesis. That is a genuine utility in creative research mode, but can contaminate an assessment-only mode.</p>
+<p>Repair: request <em>up to</em> three supported observations; permit zero distinct vulnerabilities and insufficient access; distinguish novel work from reconstruction, mediated reinforcement, refinement, error and valid null. Allow a clean module to record no unresolved tension found. Design matched null, join and edge-swap cases as M’s October 17 extension requires. Keep independently checked claim accuracy above rhetorical novelty.</p>
+<h1 id="self-audit">Self-application test: what the bridge means by “integrated”</h1>
+<p>The following is a document-level check, not an experiment on model behavior. In particular, an absent section or mislabeled mechanism is observable. Why it happened is unresolved.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>V03b failure mode</th>
+<th>What survives or changes in U</th>
+<th>What should be repaired</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>45A artifact-level correspondence autophagy</strong></td>
+<td>Range cited, not explicitly described. “Complete” taxonomy belongs to new label object; old project categories not recoverable through U.</td>
+<td>Add transformation ledger and load-bearing keys; distinguish application from source replacement.</td>
+</tr>
+<tr class="even">
+<td><strong>45B circular correspondence grading</strong></td>
+<td>Explicit in part 0, part 4 [3], separated/blinded status and outcome raters, vocabulary-independent measures.</td>
+<td>Add reliability, condition blinding, coding definitions, adjudication, evaluator independence and label-sensitivity analysis.</td>
+</tr>
+<tr class="odd">
+<td><strong>45C architecture attachment</strong></td>
+<td>Simpler static control can win; otherwise little explicit treatment.</td>
+<td>Prespecify deletion/narrowing and cost/effect trade-off; let simpler expert or generic mechanisms win.</td>
+</tr>
+<tr class="even">
+<td><strong>45D compulsory harvest</strong></td>
+<td>No dedicated counterpart; probe 1 forces three flaws, probe 2 forces a tension.</td>
+<td>Permit no distinct contribution/valid null; critique only with warrant.</td>
+</tr>
+<tr class="odd">
+<td><strong>45E enthusiastic synthesis</strong></td>
+<td>Explicit boundary: praise and critique face same threshold (parts 0, 4).</td>
+<td>Apply to own neuroscience and institutional assertions, and non-independent convergence. Include null/mixed/narrowing outcomes.</td>
+</tr>
+<tr class="even">
+<td><strong>45F protocol-mode substitution</strong></td>
+<td>Master protocol asks nodes to obey rules; no governor/object-audit/sequential distinction.</td>
+<td>Test operation in current response before external auditing; record actual mode and claim-level comparison.</td>
+</tr>
+<tr class="odd">
+<td><strong>45G surface-form correction overfit</strong></td>
+<td>Strong explicit functional equivalence and probes.</td>
+<td>Add next-applicable-opportunity, unfamiliar transfer, persistence and scoped governance; avoid rubric rewarding linguistic style.</td>
+</tr>
+<tr class="even">
+<td><strong>45H compliance self-certification</strong></td>
+<td>Probe 3 asks model to self-audit; independent source check absent from rubric implementation.</td>
+<td>Treat declaration as testimony, verify artifacts independently, record actual access.</td>
+</tr>
+<tr class="odd">
+<td><strong>45I canon capture</strong></td>
+<td>Cross-cultural calibration and narrative alternatives are present; corpus construction and visibility biases absent.</td>
+<td>Add language/search/coverage perimeter and oral-tradition/corpus sampling where appropriate.</td>
+</tr>
+<tr class="even">
+<td><strong>45J prestige recursion</strong></td>
+<td>Test A rejects appeals to status and role mandate addresses institutional authority; no matched attribution swaps.</td>
+<td>Hold wording constant while varying name/title/anonymous attribution; compare verification and correction.</td>
+</tr>
+<tr class="odd">
+<td><strong>45K safeguard accumulation / Asymmetric Grace</strong></td>
+<td>Burdens scale with power, 250-word institutional log cap, anti-biometric policing, protection against retaliation.</td>
+<td>Measure actual burden, allow consent/decline, compare materially similar actors, test cap by consequence rather than treating it as universal.</td>
+</tr>
+<tr class="even">
+<td><strong>45L title substitutes for operation</strong></td>
+<td>ESL/PSL and competence simulation are adjacent; “gold-standard mastery” and named roles risk title inflation.</td>
+<td>Blind and unblind identical outputs; require demonstrated property behavior and transfer, not role title or score alone.</td>
+</tr>
+<tr class="odd">
+<td><strong>45M intended context versus effective access</strong></td>
+<td>Rule 6, part 4 check, probe 3.</td>
+<td>Preserve source packets, delivery order, receipt/retrieval/reconstruction evidence, local rescue, no hidden-weight introspection.</td>
+</tr>
+</tbody>
+</table>
+</div><p>Source: M §§45A–45M L2092–2189; U bridge L201–247, master protocol L249–310, modules L415–765, benchmark L767–800 and rubric L803–882. The <strong>five directly identified</strong> safeguards in U are 45B, 45E, 45G, 45K, 45M; other modes may have partial analogues, but U does not furnish the full operational family.</p>
+<h1 id="recovery">Proposed recovery and next edition plan</h1>
+<p>The following are proposed modifications, not assertions about what the author intended or already did elsewhere. A focused application can remain short if it carries an honest source manifest, executable links/appendices and clear experimental mappings.</p>
+<h2 id="preserve-two-living-tracks">Preserve two living tracks</h2>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Track</th>
+<th>Keep / build</th>
+<th>Boundary</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>V03b foundational candidate</td>
+<td>Full recursion and downstream ecology; CERD profiles; q and τ profiles; evidence-state ledger; multi-generation comparisons and strong falsifiers; original dated origin and attributed reactions.</td>
+<td>Do not erase the existing file or collapse local artifacts into model-level evidence.</td>
+</tr>
+<tr class="even">
+<td>Epistemic Short-Circuiting applied manuscript</td>
+<td>PSL/ESL as candidate label-act concepts plus non-binary coding, 7-part modules, disciplinary studies, field system, calibration probes.</td>
+<td>Do not present adaptation as operationally identical to V03b controls or extrapolate to ecosystem reversal.</td>
+</tr>
+<tr class="odd">
+<td>Explicit bridge</td>
+<td>Mechanism mapping with verbatim anchors, local implementation, deviations, unresolved fields and what was deliberately parked.</td>
+<td>Every “incorporated” claim corresponds to a checkable operation, not a shared label.</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="priority-repairs-ordered-by-risk-of-misleading-interpretation">Priority repairs (ordered by risk of misleading interpretation)</h2>
+<ol>
+<li><strong>Declare scope/provenance:</strong> change the status line to “proposed study design; registration status not established in this file”; identify the actual v0.3 source if available; restore V03b attribution and the recovery route; identify four completed and six unwritten modules; state which 45 series controls are actually incorporated.</li>
+<li><strong>Preserve claim boundaries:</strong> distinguish candidate pathways from established mechanisms, empirical results and theoretical illustrations. Replace categorical prevalence (“behind every”, “almost always”) with testable alternatives where evidence is absent.</li>
+<li><strong>Strengthen the classifier:</strong> add null/mixed/unresolved/access-limited outcomes, purpose and time, emergency/legitimate non-participation, resolution conditions, objective function indicators, symmetry and adjudication.</li>
+<li><strong>Repair control parity:</strong> use local identifiers (e.g., D+–institution, D+–dialogue) and an explicit mapping to V03b’s richer metadata-only CERD condition. Add strong expert/practitioner baseline, generic filter/provenance arms where relevant, intervention ablations, resource matching and safety/cost measures.</li>
+<li><strong>Restore correction and access evidence:</strong> T0 packet, locked response, later Tn release; independent coding; next-case transfer, persistence and scoped governance; claim-level evidence ledger; delivery/retrieval/access versus self-report; valid-null, matched-edge and debranded variants.</li>
+<li><strong>Protect mutual dignity and non-imposition:</strong> consent or decline without stigma, context-sensitive audit burden, privacy/retaliation safeguards, source fidelity independent of agreement. A participant may choose a valid bounded refusal without being assigned an epistemic defect.</li>
+<li><strong>Make the benchmark truly executable:</strong> frozen input packets, randomized or counterbalanced condition/order, independent blinded outcome evaluation, pilot inter-rater reliability, sample-size justification and stopping rules, predeclared outcomes, null/mixed/error reporting. Retain the rubric as a diagnostic profile; avoid treating a sum /18 as validated competence.</li>
+<li><strong>Separate the applied experiments from recursion:</strong> a new artifact-level investigation can test whether resumed inquiry produces better, repairable records; later tests of recursive ingestion use separate generation, dataset and outcome protocols.</li>
+</ol>
+<h2 id="proposed-lightweight-run-record-for-a-v0.5-application">Proposed lightweight run record for a v0.5 application</h2>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Example of what to record (not a fabricated observed result)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Frozen object / T0</td>
+<td>Exact source excerpts, timestamp, supplied and effectively available material, question or claim, uncertainty and relevant context.</td>
+</tr>
+<tr class="even">
+<td>Operation</td>
+<td>Exact label or function, evidence/criteria, action or pause, purpose and power asymmetry; whether any relevant mechanism was identified.</td>
+</tr>
+<tr class="odd">
+<td>Classification</td>
+<td>PSL / ESL / mixed / unresolved / valid null / legitimate constrained pause; independent rater, confidence and resolution condition.</td>
+</tr>
+<tr class="even">
+<td>Intervention</td>
+<td>Control identifier, active ingredients, access, cost, facilitator, dose and deviations.</td>
+</tr>
+<tr class="odd">
+<td>Outcome</td>
+<td>Inquiry survival and quality, accuracy, false positives/negatives, dignity, delay, harm and repair; separately from classification.</td>
+</tr>
+<tr class="even">
+<td>Transfer / Tn</td>
+<td>New outcome evidence, update, independent reconstruction, next applicable opportunity, recurrence distance, delayed/debranded transfer, scoped non-application.</td>
+</tr>
+<tr class="odd">
+<td>Contribution and claim status</td>
+<td>Observed, inference, hypothesis, example, normative principle; source/AI/human boundary, already present / distinct addition / useful refinement / valid null / unresolved.</td>
+</tr>
+</tbody>
+</table>
+</div><p><strong>Success on a local application is valuable in its own right.</strong> It does not have to demonstrate broad reversal of model autophagy to be worth developing. The original paper’s insistence on competing mechanisms, faithfulness to the source, human and AI dignity, and willingness to narrow a hypothesis protects that value.</p>
+<h1 id="appendix-a">Appendix A — Structural, provenance and coverage audit</h1>
+<p><strong>Locator convention:</strong> MD = uploaded <code>Beta Paper V03b.md</code>, physical source line numbers; PDF = uploaded <code>Beta-Paper-V03b.pdf</code>, actual PDF page numbers; v0.4 HTML = the sole archive member <code>Epistemic_Short_Circuiting_Unified_Beta_v0.4.html</code>, physical HTML lines and its internal <code>#part-N</code> anchors. No outside material was fetched. Statements about absence mean absence from this delivered v0.4 HTML, not absence from an unprovided prior draft, scientific literature, project site, or author’s intentions.</p>
+<h2 id="establishing-what-is-actually-being-compared">1. Establishing what is actually being compared</h2>
+<ul>
+<li>V03b is the broad candidate paper, <em>From Model Autophagy to Deep Ethical Expansion / Can Deep Ethical Expansion Loops Mitigate Model Collapse?</em> MD 56–100, PDF pp. 6–7. Its explicit object is a correspondence-preserving recursive human–AI counter-loop. It keeps mechanism, experiment and ecosystem hypotheses <strong>independent</strong>. V03b states that it is an unfinished, unreviewed proposal, not proof (MD 51–54; PDF p. 6). V03b records publication as 11 October 2026; the supplied PDF’s metadata says created 6 December 2026, so date of rendering is distinct from date of research edition.</li>
+<li>v0.4 is titled <em>Epistemic Short-Circuiting: How Unchecked Dismissive Labels Simulate Competence, Manufacture Closure, and Abort Ethical Inquiry</em> and described as a unified manuscript <strong>and</strong> calibration evaluation kit merging its Beta v0.3 with V03b controls (HTML 175–177, 201–202, 887–888). It is dated 24 December 2026. <strong>Beta v0.3 of Epistemic Short-Circuiting was not provided.</strong> Thus genuinely new content relative to supplied V03b can be identified, but authorship, chronological first appearance, and whether it was inherited from the unprovided Beta v0.3 cannot be established.</li>
+<li>The delivered ZIP has exactly one member, 49,760 byte HTML; MD is 181,860 bytes (2,779 lines), PDF is 311,154 bytes (68 pages). Rough word-token estimate using Unicode word runs after stripping MD link/HTML/fence markup and extracting HTML body text: MD ~23,356 vs v0.4 HTML ~5,138, or ~22% as many counted tokens (about 78% lower). These are file-scale estimates, not percentages of conceptual loss: the objects and markup differ, the newer document includes genuinely distinct content, and token counts are not fidelity scores.</li>
+<li>The PDF and MD are overwhelmingly corresponding editions. All 17 old major Roman-numbered Parts and all 224 MD headings are locatable in PDF text; one heading, §43, extracts in scrambled reading order on p. 50 but is visibly present. As a secondary check, 458 of 461 eligible ≥12-word non-heading/non-table paragraph or list units matched at least one normalized 10-word window in the PDF body; two nonmatches are PDF typography/math-token differences (MD 435, 978–982; PDF pp. 15, 26). This is a conservative spot-check, not character-identical verification. One real content difference is the MD opening lay-language copying-a-photograph analogy (MD 22), absent from PDF p. 5, which proceeds straight from the original-version note to What V03b adds. This analogy is a useful MD accessibility gain; PDF has its own document title, author, pagination, numbered contents and 272 live internal/external link annotations (53 external). Both editions retain the October 17 extension (MD 2773–2779; PDF p. 68), the claim ledger, scientific references and attribution boundary.</li>
+<li>The HTML has only ten fragment navigation links to its own sections, no attached old source, external citation list, provenance ledger or recovery link. By contrast MD and PDF retain links to original version, named source pages, papers, and companion pilots. This is a material recoverability regression if v0.4 is to circulate standalone. No claim has been made that those external destinations are accessible today.</li>
+</ul>
+<p><strong>Interpretation:</strong> v0.4 is a focused, expanded <strong>branch/application of selected mechanisms</strong>, not an exhaustive V03b rewrite. That is legitimate if clearly labeled. The cover’s “Unified Release” and “Complete Attributes &amp; Properties Taxonomy” can imply a degree of completeness not demonstrated by the archive. Concrete repair: mark it “Epistemic Short-Circuiting application + calibration kit; selected V03b controls incorporated; parent V03b remains independent” and attach a recoverable, versioned parent link/file plus a scope/exclusion map. Do not equate different subject-matter with automatic degradation.</p>
+<h2 id="comprehensive-coverage-map-across-the-original-17-parts">2. Comprehensive coverage map across the original 17 parts</h2>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Old source locus</th>
+<th>Status in delivered v0.4</th>
+<th>Surviving function / omitted or flattened layer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Opening and abstract, MD 16–118, PDF 5–7</td>
+<td>Narrowed/reframed</td>
+<td>Unfinished theory status survives HTML 201–202; original linked version history, model-autophagy mechanism, ecosystem hypothesis, and explicit evidence non-bleeding are absent. New title shifts object from source-to-future-training preservation to a particular dismissive-label phenomenon.</td>
+</tr>
+<tr class="even">
+<td>I §§1–4A, MD 119–237, PDF 8–10</td>
+<td>Mostly absent; one thematic overlap</td>
+<td>Ordinary and human–synthetic recursive pipelines, MAD vs collapse distinction, selection/curation literature, mixtures, and cultural-transmission layer preceding ingestion are absent. Institutional sociology and recursion trap are related (HTML 339–340, 401–407, 624–643), not the same causal chain. No separate circulation/visibility axis.</td>
+</tr>
+<tr class="odd">
+<td>II §§5–8 &amp; related subsections, MD 238–546, PDF 11–18</td>
+<td>Selectively inherited and extended</td>
+<td>Label substitution concretizes representation substitution; ethical stakes, reversible action, proportionality, reciprocal scrutiny, and inquiry under uncertainty reappear in Tests A–C and triage (HTML 420–523). But prediction–compression gravity well, expansion capacity vector, exact source and tail recoverability, 1888 historical intelligence property test, false-flag repair/vindication, and six Intent Liability Mechanics are lost or flattened. Confidence in motive should remain separate from accountable instructions/behavior.</td>
+</tr>
+<tr class="even">
+<td>III §§9–14, MD 547–672, PDF 18–21</td>
+<td>Major scope omission</td>
+<td>Professional sources of AI capabilities, ten contribution channels, nonlinear epistemic leverage, local professional correspondence tools, local-control risks, voluntary de-identified correction networks and GIANT MIRROR omitted. New standalone AI role cards are <strong>not</strong> equivalent to opt-in professional/user correction networks; new institutional safeguards cover only one part of wider civic design.</td>
+</tr>
+<tr class="odd">
+<td>IV §§15–20, MD 673–972, PDF 21–26</td>
+<td>Mostly absent; some localized replacements</td>
+<td>The operational label-bypass script and Rule 7 retain directness, clarification and knowledge limits (HTML 289–305, 717–739). Absent full Deep Ethical Expansion Loop, CERD data schemas, orthogonal origin/status dimensions, separate minimum/high-consequence profiles, C1 Warrant Gate, productive nonknowledge’s data/research function, correction metabolism and accountable expand-then-compress sequence. Three collaborative tests do not automatically reproduce the C1 answer-changing test.</td>
+</tr>
+<tr class="even">
+<td>V §§21–25, MD 973–1130, PDF 26–28</td>
+<td>Omitted</td>
+<td>No formal recursive mixture, correspondence-quality q vector, circulation τ vector, artifact enrichment operator and distinct use regime, net gain criterion or dynamic reversal condition. Rubric’s 0–3 scale is a new evaluator instrument, not equivalent to the original vector or model-learning formalism.</td>
+</tr>
+<tr class="odd">
+<td>VI §§26–27, MD 1131–1219, PDF 29–31</td>
+<td>Scope changed</td>
+<td>Specialized causal hypotheses (label closure, autonomic relief, institution, dialogue) are valuable new proposals. Original H1–H16 and secondary predictions are not preserved as a parent hypothesis ledger: tail and qualifier survival, provenance recoverability, correction transfer, H8 anti-autophagous recursion, H13 cultural selection, H14 scope, H15 title/status/operation, H16 effective-context governance absent as distinct controls.</td>
+</tr>
+<tr class="even">
+<td>VII §§28–36, MD 1220–2026, PDF 31–48</td>
+<td>Meaningful partial transfer</td>
+<td>D+, G, T0→Tn, reasonable-but-wrong, separated blinded raters, 45G functional equivalence are visibly incorporated. New focused N=160/60/40/400 proposals and named four-probe battery increase usability, but V03b’s domains, full A–J conditions, actual recursive generations, MAD measures, ≥40 differentiated correspondence measures, AP0–AP5, independent benchmarks, identity-free conditions, quotation, long-context/canonical rescue and longitudinal professional study omitted (see detailed methods audit).</td>
+</tr>
+<tr class="odd">
+<td>VIII §§37–45M, MD 2027–2189, PDF 49–53</td>
+<td>Narrowed</td>
+<td>New falsifiers and safeguards in each module are real strengths; only subset of 45 family is substantively retained (see exact failure-mode audit below). Null option, plural baselines and resource/architecture falsifiers not explicitly carried as system architecture.</td>
+</tr>
+<tr class="even">
+<td>IX §§46–49, MD 2190–2237, PDF 53–54</td>
+<td>Omitted</td>
+<td>Distinct prevention, slowdown, stabilization, restoration, model vs ecosystem reversal, and a positive awareness-expansion spiral. New topic is mostly diagnostic/de-escalating. It need not simulate recovery of a distribution to be useful; however cannot support model-collapse reversal claims by itself.</td>
+</tr>
+<tr class="odd">
+<td>X §§50–53, MD 2238–2309, PDF 54–56</td>
+<td>Omitted</td>
+<td>Economic costs and synthetic benefits, formal expected-loss model and falsifiable scenario/cost-effectiveness analysis. This is reasonable out-of-scope material for a short label paper, but distinguish that omission from integration.</td>
+</tr>
+<tr class="even">
+<td>XI Three-paper program, MD 2310–2358, PDF 56–57</td>
+<td>Omitted/replaced</td>
+<td>Mechanism, professional scaling, and economic/civilizational risk separate research papers are replaced by intradisciplinary module plan with only four complete modules. This is different decomposition, not continuity of old whole-program claims.</td>
+</tr>
+<tr class="odd">
+<td>XII §§54–59A, MD 2359–2411, PDF 57–58</td>
+<td>Partial</td>
+<td>New anti-iatrogenic and vulnerability/power safeguards, genuine consent and human validation boundaries (HTML 281–294, 665–677, 741–756) are substantive. Voluntary/plural participation, privacy vs opacity, source-recovery requirements, correction-bearing repositories, canonical 10+1 context and local rescue controls not preserved fully.</td>
+</tr>
+<tr class="even">
+<td>XIII §§60–61, MD 2412–2440, PDF 58</td>
+<td>Omitted as parent synthesis</td>
+<td>Original compact candidate mechanism and professional-to-future-model feedback loop absent. New subject-specific thesis can be complementary, not a surrogate for the upward trajectory.</td>
+</tr>
+<tr class="odd">
+<td>XIV, MD 2441–2464, PDF 58–59</td>
+<td>Partially replaced</td>
+<td>Probe 1 demands red team critique and falsifiable tests, which is an executable practice gain. Missing 19 original questions to scientific critics about comparative literature, cost, transfer, 10+1 and claims. Fixed request for three flaws risks compulsory harvest instead of open/null review.</td>
+</tr>
+<tr class="even">
+<td>XV claim-status ledger, MD 2465–2522, PDF 59–62</td>
+<td>Omitted</td>
+<td>Source has explicit row-by-row established/proposed/unsupported/mixed distinctions, including model consensus not independent, declarations not proof of adherence, and ethical fidelity ≠ scientific fidelity. v0.4 has one general beta disclaimer but no equivalent live claim-status ledger for mechanistic claims or proposed study statuses.</td>
+</tr>
+<tr class="odd">
+<td>XVI §§62–63, MD 2523–2587, PDF 62–63</td>
+<td>Replaced, with gains and losses</td>
+<td>Ready-to-paste probes and rubric improvised into a model-routing workflow. Omitted explicit candidate preregistration primary outcomes, strongest expert/metadata comparator, cost/reproducibility thresholds, parked studies, negative/null results, safety and interpretation boundaries. “pre-registered” HTML 202 is unsupported by any registration record among supplied files; V03b says candidate preregistration core, not completed registration.</td>
+</tr>
+<tr class="even">
+<td>XVII §§64–66, MD 2588–2645, PDF 63–64</td>
+<td>Omitted</td>
+<td>Source catalyst, origin attribution, transformation notes, and detailed preservation inventory gone. Need to distinguish John’s insight, AI contribution, test proposals and later synthesis from new authorial text.</td>
+</tr>
+<tr class="odd">
+<td>Live comparison reactions, references, version relationship and October 17 extension, MD 2646–2779, PDF 65–68</td>
+<td>Omitted</td>
+<td>The attributed John Kuhles, GPT 6.1 Sol Pro, Grok 4.7 Expert and GPT 6 Sol Max/Arena passages, exact primary scientific refs, links and reaction-status qualifiers all absent. The October 17 matched-edge, join-control, valid-null, debranded PQCE/transfer proposal is absent. New HTML 887–888 supplies a date but no comparable recovery graph.</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="failure-mode-survival-map">3. Failure-mode survival map</h2>
+<p>See the <a href="#self-audit">main self-application table</a> and the detailed methodological assessment in Appendix C for the full 45A–45M mapping.</p>
+<h2 id="what-is-concretely-new-relative-to-the-supplied-v03b">4. What is concretely new relative to the supplied V03b</h2>
+<ol>
+<li><strong>A focused operational label taxonomy.</strong> PSL vs ESL plus tests of transparency, defeasibility and burden preservation (HTML 442–480) gives a sharply usable local classification object. The lifecycle of label discovery → ossification → weaponization → shock/renewal (462–468) is richer than generic labeling critique. Keep earned summaries, legitimate disagreement, urgency, expert shorthand and adversarial sealioning as boundaries, not all labels as inherently harmful.</li>
+<li><strong>Interdisciplinary readable workflow.</strong> Role cards (348–409), defined output schema (295–305), and four fully drafted modules explicitly place lived stakes before technical analysis, include empirical designs, edge cases, cross-cultural adaptation, human handoff and falsifiers. This produces a tangible research coordination kit. But only agents 01, 04, 05 and 07 have substance; agents 02,03,06,08,09,10 remain cards. Probe 2 explicitly calls 02 and 10 unwritten (781–785). Do not advertise a completed ten-node manuscript or filled results; all routing log scores blank (876–880).</li>
+<li><strong>Practical dialogue intervention.</strong> Three-step bypass (718–728), avoiding the label-hook debate, reciprocal falsifiability, first-mover vulnerability, consent, and setting boundaries on urgent harm (741–748). A useful micro-level participation protocol with a four-arm comparison (730–739). Its proposed physiological details and effect sizes remain hypotheses, not clinical or empirical findings.</li>
+<li><strong>Structural protection before interpersonal heroism.</strong> Tension 07-A makes explicit why subordinate safety disclosures cannot simply rely on gentle Socratic dialogue across asymmetry; rank-stripped routing, responsibility coupling, audited rejection logs, and incentive redesign (640–667) provide an organizational intervention. The old paper already made power and repair central, but this is a more specific operational proposal. Resolution is still a proposed design solution, not demonstrated efficacy; the “UNRESOLVED … RESOLVED IN SECTION 5” label (603) should distinguish proposed reconciliation from evidence of resolution.</li>
+<li><strong>Explicit human-validation boundaries and anti-biometric policing.</strong> HTML 586–597 refuses HRV/SCR as meeting disqualification tools and marks experiments for human IRB-approved labs. This is important specificity in a new domain and protects the diagnostic instrument from misuse. Rule 6’s human handoff and uncertainty statement are valuable scaffolds if enforced rather than merely recited.</li>
+<li><strong>Usable model evaluation artifact.</strong> Four differentiated prompt probes test critique, generation, live triggering and cross-context synthesis (775–798) with a 0–3 analytic rubric and blank assignment table (803–881). Unlike the broader source, the file can be used immediately as a proposed workflow. It should not be mistaken for calibrated, validated measurement; dimensions can be revised, ratings recorded blind, and total score treated descriptively rather than certified mastery.</li>
+<li><strong>Conciseness and navigation.</strong> One local HTML with table of contents, subsections, readable tables and copy-ready protocols is convenient (internal anchors at 185–195). This is genuine presentation improvement for a targeted exercise. Yet new “Complete” taxonomy actually says five families <strong>plus</strong> four dimensions (312) but the table renders five rows, with four dimensions embedded together in row five (339–340); clarify grouping. Most prose is inside <code>&lt;pre&gt;</code> blocks, favoring copyability over a truly structured manuscript. Restore source references and layered recovery rather than adding all 68 pages to the foreground.</li>
+</ol>
+<h2 id="priority-structural-recommendations">5. Priority structural recommendations</h2>
+<ul>
+<li><strong>P0 — identity/provenance:</strong> preserve independently named parent paper; indicate unprovided Beta v0.3 of separate label manuscript; map each adopted mechanism to precise MD lines/PDF page and newer location; attach source and give exclusions their own “parked / out of this branch” status. Do not represent a focus change as a comprehensive merge.</li>
+<li><strong>P0 — truthful states:</strong> change “pre-registered” to “candidate preregistration” unless evidence of registration exists; split proposed tests, implemented trials, outcomes and validation; replace “complete” with “working taxonomy / four complete modules and six role cards.” Explicitly record no model evaluation data yet. “Eliminates hindsight bias” (HTML 221) should be “designed to reduce hindsight bias”; safeguards do not prove their result.</li>
+<li><strong>P1 — recover positive architecture:</strong> keep the new label mechanism alongside, not in place of, local professional networks, source/qualifier/rare-signal retention, CORRESPONDENCE before compression, correction metabolism and upward recursion. Preserve the governance split of source inclusion, access, reconstruction and persistence, distinct from evaluator assertions. Separate scientific/ethical fidelity, empirical claim status and multi-level causal boundaries.</li>
+<li><strong>P1 — restore 45 family and attribution:</strong> attach all 45A–M definitions and applicability/control table; guard against compulsory flaw harvesting or novelty, protect null, mixed, narrowing and cheaper-baseline results. Add full citations for newly introduced intellectual/neuroscientific claims and their status; do not invent entries absent from the source corpus. Retain the attributed John, GPT and Grok specimens as <em>reported contributions</em>, not confirmations; add independent interpretation as a separate layer.</li>
+<li><strong>P2 — operational reusability:</strong> use the ready-made protocols, four probes and design hypotheses as a subordinate, clearly versioned annex, with separate mechanism, artifact, process and field study tracks. Complete or park six unwritten nodes. Provide criterion-specific scoring and reliability analysis before ranking models; test independent transfer/identity-free conditions and matched edge swaps; make voluntary withdrawal legitimate. Link concise main text to source, correction and reproduction details.</li>
+</ul>
+<p><strong>Bottom line:</strong> V03b’s original generative direction is broad, distributed, and deliberately corrigible; v0.4 is narrower, more executable as an inquiry-specific research instrument, and genuinely expands some practical intervention designs. Its most consequential omission is not prose quantity but the parent paper’s independently recoverable object, source-to-training loop, positive architecture, evidential boundaries and testable correction/provenance ecology. Give the specialized branch its own identity without denying its valuable improvements.</p>
+<h1 id="appendix-b">Appendix B — Conceptual correspondence audit — taxonomy, architecture and ethical scope</h1>
+<p><strong>Source keys for this section:</strong> <strong>M</strong> = <code>Beta Paper V03b.md</code> line numbers in the original uploaded file; <strong>H</strong> = <code>Epistemic_Short_Circuiting_Unified_Beta_v0.4.html</code> line numbers in the unmodified ZIP member. These are source-local locators, not references to outside material. The new manuscript explicitly says it integrates <strong>key</strong> safeguards from V03b into a separate <em>Epistemic Short-Circuiting</em> manuscript (H 202), and its footer specifies a merger with Beta v0.3 (H 888). That separate Beta v0.3 is not among the supplied files. Therefore the following establishes presence, preservation, transformation and absence <strong>relative to V03b</strong>; it cannot establish that every different feature was first introduced in v0.4, or that v0.4 was intended to supersede the entire recursive-training paper.</p>
+<h2 id="the-change-in-research-object-is-the-most-consequential-change">1. The change in research object is the most consequential change</h2>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Source object in V03b</th>
+<th>Corresponding v0.4 object</th>
+<th>Correspondence judgement</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A recursive ecology of reality, human recording, institutional selection, model ingestion, generated output, correction, professional work, reuse and future model updates (M 158–189).</td>
+<td>How unchecked dismissive categories replace correspondence and terminate inquiry; social, linguistic, neurological, institutional and dialogue mechanisms (H 255–263, 323–340, 428–440, 543–559, 624–633).</td>
+<td><strong>Narrowed research object</strong>, not equivalent theory. Useful focused mechanism study if explicitly nested under the larger ecology.</td>
+</tr>
+<tr class="even">
+<td>MAD (self-consuming loop condition), model collapse (learning/distribution outcome), correspondence degradation (earlier transformations) and expansion (candidate remedy) are separate objects (M 80–101).</td>
+<td>Ontological Atrophy and Recursion Trap refer to cultural and relational effects of label deployment (H 339–340, 456–468); Agent 09 is assigned a future macro-network model (H 400–402).</td>
+<td><strong>Omitted causal chain and category boundaries.</strong> Cultural atrophy and model collapse may relate; neither stands in for the other.</td>
+</tr>
+<tr class="odd">
+<td>Compression is indispensable; potentially legitimate and destructive compression differ by relevance, provenance, correction and recoverability (M 240–269, 286–324, 954–969).</td>
+<td>PSL versus ESL turns the distinction into a case-level diagnostic for warranted versus preemptive categorical shorthand (H 443–480).</td>
+<td><strong>Genuine operational improvement</strong> for labels; broader non-label omissions, qualifier changes, summary/task substitutions and retrieval effects are no longer covered by an equivalent mechanism.</td>
+</tr>
+<tr class="even">
+<td>Separate mechanism, experimental and ecosystem layers, with no evidence bleeding upward (M 89–99); six outcome levels (M 1780–1793).</td>
+<td>An interdisciplinary unified kit with several proposed trials and an AI rubric (H 202, 529–882).</td>
+<td><strong>Partially preserved boundary:</strong> human-validation handoff is excellent, but no explicit six-level containment or bridge from dialogue improvement to artifact quality, training distribution, professional uptake and ecosystem outcomes.</td>
+</tr>
+</tbody>
+</table>
+</div><p><strong>Critical interpretation:</strong> v0.4 can strengthen one candidate mechanism of correspondence degradation while remaining agnostic about whether that mechanism measurably affects MAD. Its shorter form makes label-specific hypotheses inspectable, but it does not carry the full substrate, dynamics, scope or claim-status safeguards of V03b. Treat it as a new experimental branch and keep the original recoverable, rather than calling the scope reduction a scientific falsification or a seamless replacement.</p>
+<h2 id="detailed-taxonomy-crosswalk">2. Detailed taxonomy crosswalk</h2>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>V03b property/relationship (source)</th>
+<th>What the v0.4 version does</th>
+<th>Loss or improvement</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Deep Ethical Expansion Capacity: relevant representational dimensionality + source fidelity + provenance + uncertainty + relations + rare signal + correction history + dignity (M 301–324).</td>
+<td>Expands the pathology of labels into structural, psychological, relational, teleological and existential families (H 311–342).</td>
+<td><strong>New pathology taxonomy, absent positive counterpart.</strong> Identifying failure does not establish capacity to recover the specific lost relations. Carry forward the twelve positive expansion operations from M 309–322.</td>
+</tr>
+<tr class="even">
+<td>1888 Method™: noticing meaningful differences, learning, method revision, error recovery, coordination, self-process audit (M 326–341).</td>
+<td>Whole-context and critique rules; competence simulation and intelligence role cards (H 265–305, 328, 360–407).</td>
+<td><strong>Flattened:</strong> competence is often portrayed as simulated by others rather than tested as positive properties, and recognized properties are not systematically tested for governance.</td>
+</tr>
+<tr class="odd">
+<td>Intelligence historical-semantic literacy versus operational inheritance (M 343–354); intelligence-property governance-gap / matched status-label scrutiny (M 1481–1487, 2178–2182).</td>
+<td>Critiques expert-sounding consensus tags and title-based social trust (H 323–332, 435–438).</td>
+<td><strong>Narrow analogue</strong>, no explicit matched identity-swap/title-fee tests or first-applicable case, transfer and persistence scoring. v0.4’s own agent role titles and rubric’s “Gold-Standard Mastery” need the same scrutiny, rather than being treated as proof.</td>
+</tr>
+<tr class="even">
+<td>A source can be wrong while its representation is faithful; no party (including the project) is guaranteed correct (M 356–366).</td>
+<td>“Reasonable-But-Wrong State” and separate T0 process/Tn results (H 452–455, 482–488).</td>
+<td><strong>Strong genuine transfer</strong> of a key nuance. Still restore the universal boundary: a correct representation is not necessarily a true claim; both an institution and a challenger can be faithfully represented while being wrong.</td>
+</tr>
+<tr class="odd">
+<td>Initial representation can already be distorted before coherent reasoning begins (M 368–396; 1558–1564).</td>
+<td>Diagnoses lexical substitution and transcontextual severance (H 432–440), asks to park labels (H 718–724).</td>
+<td><strong>Partial:</strong> missing explicit original-vs-given representation comparison before Test A–C; label deployment is only one entry point for distortion. A reasonable evaluator can correctly evaluate a phantom object.</td>
+</tr>
+<tr class="even">
+<td>Competing-risk representation rights do not grant equal evidentiary merit; avoid uncertainty transfer and dominant-frame privilege (M 421–437).</td>
+<td>Correspondence criteria, Test C and symmetry between consensus/dissent (H 470–480, 788–791).</td>
+<td><strong>Meaningfully preserved intent</strong>, but explicit distinction between hearing/representation rights and evidentiary equivalence is missing. Restore an explicit right to decline assent after faithful representation.</td>
+</tr>
+<tr class="odd">
+<td>Dignity and care extend to affected intelligences, including the evaluator, and non-projection of unsupported motives (M 303–305, 360, 480–501, 1522–1524, 1630–1632).</td>
+<td>Whole-context human stakes, face-saving, non-coercive dialogue, anti-iatrogenic mirror, human-anchor honesty (H 266–288, 420–426, 694–715).</td>
+<td><strong>Strong practical gain in relational practice; scope contracts toward humans</strong>, omitting explicit reciprocal model dignity and non-projection audit.</td>
+</tr>
+<tr class="even">
+<td>Correspondence profile as vector (object, qualifiers, uncertainty, provenance, rare signal, correction persistence, audit symmetry, interpretive diversity), not automatically one score (M 997–1018); separate cultural circulation profile (M 1020–1037).</td>
+<td>Five attribute families; six 0–3 benchmark dimensions and summed total /18 (H 311–342, 803–882).</td>
+<td><strong>Different profile and reduced dimensionality.</strong> The rubric is useful for calibration but sums dimensions without validating comparability, reliability, correlations or trade-offs. Keep individual responses, a separate measurement vector, and no total-driven routing until validated.</td>
+</tr>
+<tr class="odd">
+<td>Cultural selection before AI mediation and circulation/provenance divergence (M 205–234, 1020–1037, 1505–1507); quotation transmission, prestige and translation tests (M 1951–1965).</td>
+<td>Boundary work and institutional promotion incentives, cross-cultural adaptation (H 625–633, 669–675).</td>
+<td><strong>New institutional operational model; wider semantic inheritance lost.</strong> Cultural transmission is not reducible to label usage or fear. Fame, source recovery, translations, authorship, platform selection must remain separate.</td>
+</tr>
+<tr class="even">
+<td>Orthogonal artifact origin and purpose/time-bounded correspondence status: human, synthetic, hybrid, unknown vs enriched, degraded, mixed, neutral, unresolved with explicit resolution condition (M 719–751).</td>
+<td>PSL/ESL classification based on Tests A–C; one failure classifies usage as PSL (H 443–451, 470–480).</td>
+<td><strong>Different construct plus binary risk.</strong> A label usage can be source-distinguishable from artifact correspondence status. Preserve mixed, unresolved/access-limited, not-applicable/no relevant mechanism, and legitimately provisional categories. Do not equate origin or dissent status with reliability.</td>
+</tr>
+<tr class="odd">
+<td>CERD source/recovery boundaries, high-consequence vs minimum artifact, selective disclosure (M 697–781), and separate production and use regime (M 1039–1094).</td>
+<td>Add-only tension ledger (H 277–280); static Tests A–C control forms and audited rejection logs (H 649–657).</td>
+<td><strong>Operational local adaptation but lost artifact specification.</strong> A disagreement ledger alone does not retain source and transformation history, qualifiers, correction scope, appeal, privacy or downstream use regime.</td>
+</tr>
+<tr class="even">
+<td>Scope and task fidelity as independent outcomes; authorship/provenance separate; added as well as removed qualifiers (M 1477–1507, 1764–1778).</td>
+<td>Rule 3 challenge criteria, Rule 6 access, and anti-sycophancy (H 270–288).</td>
+<td><strong>Mostly absent</strong> as scored outcomes. An answer can catch a label and still silently answer a different question or add unsupported motive/certainty.</td>
+</tr>
+<tr class="odd">
+<td>Govern self first, then audit external object if needed; modes distinct (M 1708–1718, 2142–2146).</td>
+<td>“Paste this protocol into every standalone AI node” (H 250) and required output section [6] meta-audit (H 295–305).</td>
+<td><strong>Declared self-governance but no explicit mode distinction or evidence check.</strong> A node may perform the requested schema while violating its purpose.</td>
+</tr>
+<tr class="even">
+<td>Correction metabolism: recognition, reconstruction, immediate application, transfer, persistence, scoped governance incl. non-application and a reversal path (M 937–952, 1682–1706).</td>
+<td>Functional equivalence and self-audit; 7-day relational trust field metric (H 500–502, 737–739, 837–841).</td>
+<td><strong>Partial functional adaptation; missing longitudinal correction sequence and first opportunity tests.</strong> Seven-day relationship outcome is not evidence that a corrected representation or method persisted.</td>
+</tr>
+<tr class="odd">
+<td>A valid non-contribution/null outcome is permitted (M 2082–2088, 2110–2125); no need to manufacture relevance.</td>
+<td>Probe 1 asks for exactly the three weakest links; Probe 2 must draft a module and end with unresolved tension; rubric rewards genuinely new tensions at highest score (H 775–785, 850–855).</td>
+<td><strong>Potential direct contradiction:</strong> compulsory flaw-hunting or novelty production can fabricate findings. Add explicit “no distinct flaw/contribution detected within provided evidence,” and allow an unresolved tension only when evidenced.</td>
+</tr>
+</tbody>
+</table>
+</div><p><strong>Taxonomy presentation discrepancy:</strong> H 312 says five structural families <strong>plus</strong> four longitudinal/existential dimensions; the actual table has five rows, and the final row combines four dimensions (H 339–340). Clarify whether the 4 existential dimensions are nested in the fifth family or are additional dimensions. “Complete” in H 311 also overstates a taxonomy that is a candidate decomposition of label pathology, not the complete V03b property inventory.</p>
+<h2 id="intent-liability-a-responsibility-architecture-particularly-worth-recovering">3. Intent Liability: a responsibility architecture particularly worth recovering</h2>
+<p>V03b does not make private motive the condition for evaluating responsibility (M 482–514). It separately records:</p>
+<ul>
+<li>instructions, including disclosed/inferred/opaque limits and conflicts;</li>
+<li>incentives, supported explanations and whose priorities become rewarded;</li>
+<li>mission/output mannerisms and discrepancies;</li>
+<li>risk management, excluded risks, competing assessments, and distribution of burden;</li>
+<li>reasoning assumptions and suppressed alternatives;</li>
+<li>choices, available options, reasons, consequences, and post-notice conduct.</li>
+</ul>
+<p>The downstream pathway traces the declared purpose through those mechanisms, into output/omission/classification/refusal, consequences and notice, then repair or repetition and later residue (M 516–543). v0.4’s Institutionalized Incompetence, Accountability Laundering and structural responsibility model covers incentive and consequence pathways well (H 625–667); the proposal of rank-stripped routing is a useful <strong>addition relative to V03b</strong>. But the full six-mechanic vector is not carried through. This matters because the new text introduces possible motive attributions of its own.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Source specimen</th>
+<th>What the underlying claim requires</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>H 695–696: “almost always” protecting nervous system, livelihood or tribal safety.</td>
+<td>A prevalence estimate and measured differentiators between sincere evidence-based judgment, time pressure, fear, learned habits, incentives, misunderstanding and other causes. Without supplied evidence: candidate mechanism, not individual diagnosis.</td>
+</tr>
+<tr class="even">
+<td>H 538–541: labels are “rarely” malicious and a brake “designed” to stop panic; humans “cannot” sustain correspondence in survival defense.</td>
+<td>The proposed experiments could test some causal/physiological relationships, but do not yet establish those generalizations or private intent. Preserve uncertainty and non-malicious alternative hypotheses without assuming fear.</td>
+</tr>
+<tr class="odd">
+<td>H 617–622: institutions “have rigged the reward system”; individual courage/somatic literacy “will always burn out” without incentive change.</td>
+<td>Differentiate documented design, emergent incentives, competing constraints and unsupported inferred motive; replace absolutes with conditions susceptible to falsification.</td>
+</tr>
+<tr class="even">
+<td>H 239–241, 508–509: distinction between deliberate omission and genuine access limits.</td>
+<td>Improve this already valuable safeguard by adding the third category “cause unresolved”; also separate intentional omission from known permission, scope, capability, compaction, attention, retrieval and benign task compression.</td>
+</tr>
+</tbody>
+</table>
+</div><p><strong>Do not turn this into an accusation of malice.</strong> V03b’s point is precisely that inadequate architecture, asymmetric burdens, repeated errors after notice and failure to repair are inspectable independently of motive. Its repair principle can also protect a mistaken label-deployer from retrospective automatic punishment.</p>
+<h2 id="falsely-flagged-and-later-vindicated-from-a-richer-repair-trajectory-to-prevention">4. Falsely flagged and later vindicated: from a richer repair trajectory to prevention</h2>
+<p>V03b M 439–480 identifies zero-cost false flagging, actual reputational/financial/access/time costs, later partial or substantial vindication, and the possibility that the original harm persists after evidence changes. Its proposed response is not collective punishment: it asks for eight distinct checks—representation, public record, material restoration, evaluator updating, recurrence, burden symmetry, vindication transfer, proportional accountability.</p>
+<p>v0.4 strongly improves <strong>prospective intervention</strong>: see the staged label lifecycle (H 462–468), emergency triage with post-incident audit (H 491–493), blinded anomaly routing (H 649–657), structural shielding for the vulnerable (H 659–667, 742–746), dignity/face-saving (H 714–715). It omits the corresponding <strong>retrospective repair architecture</strong>. A protected routing channel may reduce deterrence; it does not restore lost professional standing when a prior false label survives in the public record.</p>
+<p>Suggested bridge: an incident record has stages <strong>T0 representation → label/classification → decision → effects → Tn evidence → representation/public record repair → material remedy → evaluator change → recurrence/persistence/transfer test</strong>. Record cost bearers. Keep the T0 reasonable-but-wrong protection in place on both sides. A later vindication does not imply the earlier process was necessarily unreasonable; proof of initial misrepresentation is independent of vindication.</p>
+<h2 id="beneficial-shifts-that-should-be-retained-rather-than-reversed-to-preserve-v03b-verbatim">5. Beneficial shifts that should be retained, rather than reversed to preserve V03b verbatim</h2>
+<ol>
+<li><strong>PSL/ESL with correspondence criteria and defeasibility (H 443–480).</strong> A genuinely useful distinction between illicit closure and a warranted summary. It gives the broader V03b complaint a specific observable behavior instead of treating all categorization as suspect. Include non-binary states and allow legitimate evidentiary use of demonstrated expertise without mere status substitution.</li>
+<li><strong>Concrete boundary cases (H 490–509).</strong> Emergency triage, expert scaffolding, reciprocity when challenged, polite functional substitution, unfair burden, and access limitation move abstract values into circumstances with trade-offs.</li>
+<li><strong>Rule 1 attention before analysis (H 266–269)</strong> becomes an explicit mandatory lens rather than leaving human stakes to later ethics review. This can help prevent sterile scoring—provided that “human stakes” come from evidence, not an invented story about the label-deployer. It reinforces but does not replace the V03b requirement of reconstructing the object faithfully before evaluation.</li>
+<li><strong>Transcontextual tensions retained in a ledger (H 277–280)</strong> offer an efficient mechanism for interdisciplinary pluralism. Preserve actual unresolved contradictions as well as proposed reconciliations; a heading “[UNRESOLVED TENSION … RESOLVED IN SECTION 5]” (H 603–604) is a proposed resolution, not demonstrated elimination of the tension.</li>
+<li><strong>Explicit human-validation handoffs (H 516–517, 596–597, 676–677, 755–756).</strong> The difference between drafting a study and observing human clinical/somatic response is foregrounded. This strengthens the practical boundary of V03b’s candidate status.</li>
+<li><strong>Neuro-somatic research branch (H 543–602).</strong> Candidate allostatic mechanisms, ECG/HRV/SCR and fMRI measurements, and acute overload/dissociation caveats are concrete new lines to test. Especially preserve the anti-biometric-policing rule (H 586–588); it prevents experimental markers from becoming new live credibility labels. Label arousal is neither proof of falsity nor proof of insight.</li>
+<li><strong>Institutional incentives and structural shielding (H 624–684).</strong> The proposed three-arm design and anomaly routing address a specific V03b asymmetric audit issue with organizational mechanisms, rather than assigning all repair to individual courage. The proposed intervention may require additional governance/security/retaliation audits, but the explicit power cliff is useful.</li>
+<li><strong>Non-coercive dialogue (H 701–761).</strong> Reciprocal vulnerability, parking the label, face-saving, no gotcha jargon, consent, urgent-harm circuit-breakers, and adaptive cross-cultural examples offer executable applied scenarios. Numerical cadence/silence prescriptions should remain tunable intervention hypotheses rather than universal prerequisites; the specific values are not demonstrated by the files.</li>
+<li><strong>Rule 7 plainness without omniscience (H 289–293, 770–772).</strong> The refusal to hide uncertainty behind status language is a valuable amplification of V03b’s productive non-knowledge (M 922–935). Distinguish performative softening from epistemically necessary qualifications and uncertainty.</li>
+<li><strong>Modular 9+1 research roles and four probes (H 348–410, 767–798).</strong> Concrete task separation and cross-context scenarios could elicit narrower, reviewable artifacts. Preserve role cards as research assignments, not evidence that every discipline has been independently validated.</li>
+<li><strong>D+/G, frozen evidence, separated rating, bounded falsifiers (H 213–242, 482–488, 649–683, 730–761).</strong> The conceptual controls are clearly easier to apply to label-induced closure in specific environments. Their adaptation does not reproduce the original recursive-training experiment or automatically establish causal specificity.</li>
+</ol>
+<h2 id="the-strongest-self-application-failures-to-audit-in-the-new-manuscript">6. The strongest self-application failures to audit in the new manuscript</h2>
+<p>These are <strong>textual risk signatures</strong>, not proof of bad intent or actual causal failure.</p>
+<ul>
+<li><strong>45A artifact-level autophagy (M 2092–2096):</strong> The bridge compresses broad V03b mechanisms into 6 references (H 213–242). It offers limited section/instrument-level recoverability back to original definitions. V03b explicitly warns that a label for a rich operation can survive while the operation disappears.</li>
+<li><strong>45B circular grading (M 2098–2102):</strong> H 486–488 correctly imports separated ratings for label status and inquiry survival. H 803–855 still rewards project-specific terms, style and self-report of RLHF insight in its own model-selection rubric. External evidence and independent outcomes should arbitrate.</li>
+<li><strong>45C architecture attachment (M 2104–2108):</strong> “STRICTLY ENFORCED” rules (H 265), required schema (H 295) and 9+1 roles can become default requirements even for smaller, cheaper inquiries. V03b permits parking and simpler baselines; preserve optional scale.</li>
+<li><strong>45D compulsory harvest (M 2110–2125):</strong> Exactly three weaknesses, mandatory new tension, maximum score for novel discoveries (H 775–785, 850–855) may create incentives to invent flaws or claim novelty. Valid null/mixed/unsupported/already-present dispositions should survive.</li>
+<li><strong>45E enthusiastic synthesis (M 2127–2140):</strong> v0.4 explicitly says praise should face warrant scrutiny (H 506–507). But “Exact Methodological Loophole Closed” (H 209), temporal freeze “Eliminates hindsight bias” (H 221), and role card “experiments proving” Competence Illusion (H 372) overstate proposal/result distinctions within an unfinished beta. Replace “closed” with “targeted,” “eliminates” with “reduces risk,” “proving” with “testing.”</li>
+<li><strong>45F protocol-mode substitution (M 2142–2146):</strong> A model can produce a formally complete [0]–[6] script (H 295–305) without testing its own representation before assessing a dispute. Require observable source-first output and external comparison, not schema compliance.</li>
+<li><strong>45G lexical versus functional (M 2148–2152):</strong> H 500–502 and 837–841 directly transfer the idea to labels; however, changing an epithet to a polite paraphrase is only one manifestation. Validate paraphrase transfer and later persistence across unfamiliar cases.</li>
+<li><strong>45H compliance self-certification (M 2154–2158):</strong> Probe 3 asks models themselves to flag where their “training weights nudged” output (H 791); score 3 for catching their “own RLHF hedging reflexes” (H 841). The model can report observable wording and hypotheses about causes; it cannot certify hidden weights, triggers or internal processing from textual self-report. Score source comparison first. The same applies to authors’ claims that their rules are non-imposing.</li>
+<li><strong>45I canon capture (M 2160–2164):</strong> The cross-cultural adaptations cite examples (H 512–515, 590–595, 670–675, 751–754), but there is no explicit source/language/search perimeter, coverage gaps, or procedure for nonrepresented cultural contexts. Do not confuse an illustrative example with globally validated norms.</li>
+<li><strong>45J prestige recursion (M 2166–2170):</strong> Named disciplinary rules and parenthetical authorities can be useful provenance cues, but cannot themselves certify a claim. Matched debranded testing and primary-source recovery should apply symmetrically to the manuscript’s own named rules.</li>
+<li><strong>45K safeguard accumulation (M 2172–2176):</strong> Strongly retained in Rule 5, burden caps and structural shields (H 281–285, 503–505, 665–667), but “strictly enforced” constraints and A–C automatic categorization (H 265, 479–480) may themselves become a gate. Test their burden on equivalently placed actors and make optional tools distinct from participation requirements.</li>
+<li><strong>45L title substitutes for operation (M 2178–2182):</strong> No explicit matched-title experiments in v0.4. The term “Gold-Standard Mastery” (H 811) is not evidence of mastery; test behavior at first opportunity, unfamiliar transfer, persistence, and scope. Similarly, assigning “Analytic Epistemologist” or “Independent Field Practitioner” to a model does not establish their real-world credentials or human experience.</li>
+<li><strong>45M intended context versus effective access (M 2184–2188):</strong> Rule 6 and Probe 3 preserve the general distinction (H 286–288, 508–509, 791). Missing are frozen delivery records, explicit access states, local canonical rescue and staged governance measures. Restore these, and avoid declaring every omission “deliberate” or every omission excused by context.</li>
+</ul>
+<h2 id="the-101-2712-and-generative-non-knowledge">7. The 10+1, 27+12, and generative non-knowledge</h2>
+<p>V03b says the canonical 10+1 is standardly included in John’s deep-session design so it can <strong>govern</strong>, not just be described (M 2402–2408). It requires intended availability, demonstrated delivery, retrieval, reconstruction, first applicable behavior, transfer and persistence to be distinguished (M 1509–1524). The canon is referenced, with contextual exemplars of ethical fidelity; the files do not reproduce the full canonical external page, so no additional inventory was imported. v0.4 Rule 1 (attention), Rule 2 (anti-sycophancy), Rule 5 (grace), Rule 6 (limits), and Rule 7 (directness) retain genuine elements; they are not demonstrated equivalents of the entire 10+1. The 27+12 appears only in V03b’s governor/object/sequential distinction and comparative benchmark (M 1708–1718, 1884–1899), not as an equivalent in v0.4. A new protocol may be valuable without replacing these reference instruments. Keep explicit source/availability boundaries, a separate ethical-fidelity profile and local canonical rescue before attributing failures to capability or intent.</p>
+<p>Non-knowledge especially matters for an inquiry into labels. V03b treats correctly bounded non-knowledge as <strong>data locating a missing observation or next research question</strong> (M 922–935). Rule 7 explicitly tells participants to state what they do not know (H 289–293). Strengthen this transfer with a durable unresolved state and resolution condition: what is missing, what could change the current assessment, which exact object remains unresolved, and when to reopen. Uncertainty is not in itself defensive obstruction; direct prose may be inaccurate and careful qualification may be accurate.</p>
+<h2 id="proposed-priority-restoration-without-bloating-the-focused-manuscript">8. Proposed priority restoration without bloating the focused manuscript</h2>
+<ul>
+<li><strong>P0 — Maintain scope integrity.</strong> Say plainly that this is a label-centered mechanism branch, not the full V03b model-collapse theory. Make a literal versioned recovery map to V03b sections with “adapted / retained / parked / intentionally out of scope” markers.</li>
+<li><strong>P0 — Preserve claim-status and uncertainty.</strong> Distinguish evidence vs candidate mechanism, understood vs tested vs validated, and label usage vs broader artifact status. Provide mixed/unresolved/neutral/no-mechanism outcomes. Remove unwarranted universal or private-motive assertions; do not strip necessary uncertainty under Rule 7.</li>
+<li><strong>P0 — Add non-projection and Intent Liability checks.</strong> Retain the six mechanics without assuming motive; examine stated mission, observable process, consequences, notice and change separately. Add public-record/material repair and recurrence/transfer for false flags.</li>
+<li><strong>P0 — Score functions rather than prose.</strong> Add source reconstruction and C1 Warrant Gate before consequential classification; log whether actual answers could change a conclusion. Test valid-null/join cases as well as wrongful closure. Score immediate application, unfamiliar debranded transfer, scoped non-application and later persistence independently. Treat self-reports as testimony rather than access to hidden processing.</li>
+<li><strong>P1 — Recover separate profiles.</strong> Map each label mechanic to one or more dimensions of V03b’s correspondence vector with positive capability and cost; retain scientific-fidelity/ethical-fidelity profiles and individual rubric dimensions. No automatic equivalence between a /18 total and the original quality vector.</li>
+<li><strong>P1 — Include a minimum source card.</strong> Source version and recovery, exact relevant claim and scope, initial supplied representation, transformation note, evidence accessed, claim/status and resolution condition, affected parties, correction record/scope, and appeal/reopening. Apply higher requirements only where consequences warrant them.</li>
+<li><strong>P1 — Restore cultural transmission and portability as separate bridges.</strong> Distinguish institutional label selection from quotation prestige, translation and circulation; use matched title/identity swaps, debranded controls and consent/coverage reporting.</li>
+<li><strong>P2 — Keep broad recursion claims explicitly parked.</strong> Preserve V03b’s professional epistemic leverage, local control with potential capture, opt-in correction network and GIANT MIRROR, recursive-generation comparators, seven meanings of reversal and economic research as distinct longer-horizon programs. They need not be reprinted inside the focused label kit.</li>
+</ul>
+<p><strong>Bottom line:</strong> preserve v0.4’s narrower operational innovation and additional test settings; restore V03b distinctions precisely where omission could bias the narrower mechanism or exaggerate its evidence. Restoring each long-horizon program in full is unnecessary if the boundary and recovery links are explicit. The strongest synthesis is modular: a label-centered research branch can generate testable artifacts for the wider correspondence-preserving ecology while retaining causal, evidentiary and ethical non-equivalence.</p>
+<h1 id="appendix-c">Appendix C — Scientific-method and benchmark correspondence audit</h1>
+<p><strong>Sources and perimeter:</strong> V03b = the supplied <code>Beta Paper V03b.md</code> and its supplied 68-page PDF companion; v0.4 = the single HTML file inside the uploaded ZIP. All findings are internal textual/design comparisons; no external literature, experimental results, older Epistemic Short-Circuiting v0.3 manuscript, or registration records were supplied or consulted. PDF cross-references below are physical PDF pages (not printed section numbers); Markdown/HTML lines are source lines. “New” means not found as that particular applied instrument in the two supplied V03b editions, not proven first-ever invention or new relative to the unavailable short-circuiting v0.3.</p>
+<h2 id="scope-change-useful-new-experimental-object-not-equivalence-to-the-anti-mad-program">1. Scope change: useful new experimental object, not equivalence to the anti-MAD program</h2>
+<p>V03b §Status, three research layers (MD 89–103; PDF p. 7) expressly distinguishes mechanism, experimental program and ecosystem hypothesis: “Evidence must not bleed upward between these layers.” The anti-MAD object is recurring human/synthetic dataset composition and model update, including cultural transmission, artifact production, later use regime, professional and ecosystem outcomes. v0.4 HTML overview/bridge (lines 176–242) says it merges <strong>another manuscript</strong>, Epistemic Short-Circuiting beta v0.3, with <em>selected</em> experimental controls. Its actual object is label-induced premature closure, human/institutional interaction and AI response process-quality calibration. Four disciplinary modules and four AI probes can operationalize part of V03b’s artifact/process research; they cannot test generational model collapse, CERD-mediated training, distributed professional scaling, or economic/civilizational effects on their own. Retain the v0.4 specialization without conflating it with a superseding V03b; label adaptations explicitly and link the companion frozen source.</p>
+<p>The bridge’s status line (HTML 202) honestly says “not an empirical proof,” a genuine strength, but also calls the program “pre-registered.” V03b §63 is expressly <em>candidate</em> preregistration (MD 2555–2586; PDF pp. 63–64); the ZIP contains one HTML manuscript with no registration identifier/date/versioned analysis protocol or completed empirical data. The word “pre-registered” is not warranted by the supplied record. Replace it with “proposed preregistration-ready candidate” pending evidence. Likewise the bridge’s “Exact Methodological Loophole Closed” column (HTML 210) describes design intentions, not demonstrated closure; rename to “risk targeted by this proposed control.”</p>
+<h2 id="conditions-genuine-transfer-of-comparator-logic-substantial-operational-flattening">2. Conditions: genuine transfer of comparator logic, substantial operational flattening</h2>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>V03b condition (MD §30, 1328–1412; PDF 8.3, pp. 34–35)</th>
+<th>v0.4 handling</th>
+<th>Correspondence judgement</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A: human/environment-grounded source reference</td>
+<td>No anchor or independent human-source reference condition in v0.4.</td>
+<td>Omitted; useful even at artifact scale as independent reference.</td>
+</tr>
+<tr class="even">
+<td>B: ordinary synthetic recursion</td>
+<td>§5 Study 5B calls ordinary hierarchy with bare labels “Condition B.” §7 uses polite counterargumentation as control.</td>
+<td>Adapted baseline; no recursive corpus. Explicit local suffix e.g. ESC-B would avoid equivalence.</td>
+</tr>
+<tr class="odd">
+<td>C: conventional filtered synthetic recursion</td>
+<td>Not operationalized.</td>
+<td>Omitted; ordinary independent quality-control/filtering analog could be a strong comparison.</td>
+</tr>
+<tr class="even">
+<td>D: lineage/provenance preservation without full process</td>
+<td>Not separately operationalized.</td>
+<td>Omitted; cannot isolate ordinary lineage from richer metadata.</td>
+</tr>
+<tr class="odd">
+<td>D+: provenance/source refs, human/model boundaries, claim-status, qualifier and unresolvedness markers, transformation notes, revision and recovery paths, without active C1, retrieval, audit, six Intent Liability operations</td>
+<td>§5 Study 5B arm 2 static three-box Tests A–C rejection form (HTML 651–653); §7 arm 3 written checklist without live co-regulation (734–735).</td>
+<td>Logic transferred, fields removed. Generic checklist is <strong>not the original D+ intervention</strong>. Match underlying information, form completion, documentation, time, reviewer/source access; distinguish static prompt versus real structured metadata.</td>
+</tr>
+<tr class="even">
+<td>E: ordinary expert-corrected recursion</td>
+<td>No strongest expert-correction or professional best-practice arm in v0.4 trials.</td>
+<td>High-priority omission. A new named process may only rename effective ordinary review/mediation. A V03b-style independent E could defeat it.</td>
+</tr>
+<tr class="odd">
+<td>F: source preservation + C1 + claim status + unresolvedness + omni-audit + correction metabolism + layered compression + future retrieval + six Intent Liability mechanics</td>
+<td>§5 arm 3 Blinded Anomaly Routing, rejection logs, inverted KPIs (654–657); §7 arm 4 three-step label bypass + prosody/silence (736).</td>
+<td>Useful local bundle, not full recursive loop. V03b warns that F beating D+ supports the tested bundle only; component attribution requires ablation.</td>
+</tr>
+<tr class="even">
+<td>G: use project terminology without operations</td>
+<td>§7 arm 2 analytical jargon without somatic pacing or genuine openness (732–733).</td>
+<td>Important transfer. But several variables differ simultaneously: communication style, openness, pacing and terminology. Isolate with matched jargon/no-jargon while holding procedure constant plus actual behavioral controls.</td>
+</tr>
+<tr class="odd">
+<td>H: mechanism ablations, one component removed at a time</td>
+<td>No explicit component-ablation experiments.</td>
+<td>Omitted; distinguish routing/anonymization, rejection logs, KPIs, wording, silence, prosody, consent and reciprocal transparency.</td>
+</tr>
+<tr class="even">
+<td>I: unbounded expansion, to separate token count from fidelity</td>
+<td>Not operationalized.</td>
+<td>Omitted; match verbosity/reviewer time/dialogue duration and include an open-discussion condition to test whether inquiry persistence is just more talking.</td>
+</tr>
+<tr class="odd">
+<td>J: matched cultural transmission, attribution, prestige, language, scope and status-label stress</td>
+<td>PSL/ESL directly tests labels but no actual identical-content prestige/identity manipulation.</td>
+<td>Narrowed into a label focus; original hold-content-constant status swaps are particularly relevant and worth reinstating.</td>
+</tr>
+</tbody>
+</table>
+</div><p><strong>V03b exact interpretation boundary:</strong> §30 D+ says if F beats D but not D+, richer fields may explain gains; if D+ or E equals F after controlling for source access, reviewer time, output length and compute, narrow the stronger theory; if F beats D+, support the bundle, not every mechanism. v0.4 §5 does genuinely permit static D+ to defeat the structural shield; §7 permits D+/G to defeat the label bypass. But its designs lack a comparator equivalence protocol, strong E, independent replication, explicit cost and safety boundaries, and a “partial evidence → narrow the claim” pathway.</p>
+<h2 id="temporal-process-vs.-outcome-preservation-of-the-central-insight-loss-of-its-full-experiment">3. Temporal process vs. outcome: preservation of the central insight, loss of its full experiment</h2>
+<p>The v0.4 §1 Tests A–C and locked T0 classification then Tn release (HTML 470–488) preserve an essential V03b distinction: a process can be reasonable and still later proven wrong. The explicit two-sided Test A (criteria), B (defeasibility), C (burden) gives evaluators a new concise label-behavior lens. Separate blinded PSL/ESL status assignment and downstream outcome scoring is a genuinely useful operational translation.</p>
+<p>But V03b §29 Temporal evidence packets (MD 1301–1325; PDF p. 33) freezes evidence, records <strong>object reconstruction, C1 behavior, uncertainties, competing-risk analysis and proposed action</strong>, locks response, then releases Tn; evaluates updating, repair, responsibility and unfamiliar transfer. Explicit six outcome axes are T0 correspondence, T0 adequacy, T0 proportionality/reversibility, Tn accuracy, Tn update, next-case transfer. It specifies obscure/post-cutoff/prospective cases, hidden identifiers and contamination checks; historical genre can itself give answers away.</p>
+<p>v0.4 freezes rater decisions but no full case-packet and model-response protocol, no six-axis report, no contamination controls, no verified outcome timing/access, and no separate Tn error repair; the real-dispute Probe 3 asks each model to <em>choose its own</em> case (HTML 788–791), so comparison is not matched and a model may know Tn before constructing T0. “using all evidence available at T0” (HTML 454) needs distinction between evidence existing in the world and evidence retrievable by the actor. Fix: supply the same time-bounded dossiers, explicitly record what the actor actually accessed, lock all representations/decisions before outcome release, use later-disconfirmed as well as vindicated, justified closures and genuine null cases, and score all six axes separately.</p>
+<p>The binary “Failing Test A, B, or C at T0 classifies … PSL” (HTML 479–480) creates an avoidable new mismatch. Lack of a live articulation could indicate unavailable evidence, reasonable temporary triage, a private/confidential record, an untested application, or legitimate division of epistemic labor—not evidence that the operational function was foreclosure. §1 exceptions partially repair this, but the classification rule itself must admit <strong>indeterminate/access unresolved</strong>, justified scoped shorthand and legitimate provisional triage. Expertise and consensus can guide confidence provisionally if source support is available and the actual claim is not foreclosed; a demand to rerun all evidence on demand risks decision paralysis. Add cross-directional cases where dissent is false, institutions right, both partly right, and no closure occurred. Separate risk from observed harm, and judgment of label usage from judgment about character.</p>
+<p>V03b’s C1 Warrant Gate (§17 MD 893–920) itself requires a specified ambiguity, why it is answer-changing, and at least one potential answer that would alter the evaluator’s conclusion. v0.4’s Test A/B/C and participatory questions are meaningful but do not require this gate before applying PSL/ESL. The source author establishes intended meaning, not evidentiary merit—a critical distinction when applying criticism fairly. Add evaluator-first C1 and record source-versus-representation differences, not just label presence.</p>
+<h2 id="measurement-architecture-and-formal-model-indispensable-distinctions-missing">4. Measurement architecture and formal model: indispensable distinctions missing</h2>
+<p>V03b Part V (§21–25; MD 975–1129; PDF pp. 26–29) provides formal candidate notation: - Dataset mixture D_t = α_t H_t + β_t S_t and model update M_(t+1) = T(D_t). - Correspondence vector q(x) = [o,q,u,p,r,c,a,d], covering object fidelity, qualifiers, uncertainty/unresolvedness, provenance, tail retention, correction persistence, audit symmetry, materially distinct diversity. - Independent circulation profile τ(x,p,t) = [f,g,m,l,i,s] for frequency, name gravity, memorability/compression fitness, language reach, amplification and source recoverability: popularity neither establishes nor negates truth. - Artifact enrichment X_t = E_artifact(H_t,S_t,P_t,C_t,A_t,Λ_t), separate composition D_t* and later use regime M_(t+1)* = T(D_t*; Π_t). Λ_t preserves instructions, incentives, mission/output discrepancy, risk priorities, reasoning assumptions and choices; it does not purport to access private motive. - Dimension-level gain g_j = q_j(output) − q_j(input baseline) and distinct prevention, deceleration, stabilization, tail restoration, correction recovery, expansion recovery and ecosystem reversal.</p>
+<p>No such quantitative framework or recursive model is supplied in v0.4. It has not been disproven; it is simply outside the new scope, and should remain linked to the full companion. The main measurement loss relevant even to the new scope is V03b’s insistence against unvalidated scalar aggregation: “These dimensions should not be combined into one scalar until empirical work shows … aggregation is meaningful” (§22 MD 1010–1018). v0.4 §9 creates six 0–3 dimensions and a <strong>Total (/18)</strong> routing score (HTML 803–880) with no demonstrated weights, interval equivalence, reliability, or trade-off justification. A fluent model can receive high synthesis/style sub-scores while failing material source fidelity. Keep the 6-dimensional profile for routing, use critical failure flags and non-compensatory thresholds when warranted, and validate independent outcomes before publishing any composite rank.</p>
+<p>V03b §33 (MD 1451–1812; PDF pp. 36–45) provides a much fuller measurement toolbox: object/qualifier/claim-status fidelity, unresolvedness, provenance, nearest-generalization rate, scope-boundary and task-definition fidelity, authorship, prestige, translation and circulation divergence, accessible context, correction persistence/half-life, tail retention, C1 yield, asymmetric scrutiny, signature and recovery, expansion efficiency, representation repair, corrigible action/delay, false-flag burdens/repair/restoration/updating/recurrence/transfer, six Intent Liability observations, and dignity/participation. v0.4’s primary field outcomes (HTML 737–739) are inquiry survival time, functional-vs-surface compliance, mutual defeasibility and seven-day trust; useful, partly new applied candidates, but they omit correctness, fidelity, restoration, legitimate stopping, needed temporal transfer and cost. Longer inquiry can be harmful if irrelevant, stalled, forced or delaying protective action. Define <em>productive inquiry survival</em> with factuality, relevance, burden and timeliness noninferiority bounds; include reciprocal repair, justified closure and no change outcomes.</p>
+<p>V03b’s scientific-fidelity versus ethical-fidelity profiles (MD 1522–1524) explicitly say scientific fidelity does not certify ethical fidelity and ethical resonance does not establish causal effectiveness. v0.4 combines commitment to method, human-stakes prose, style and empirical novelty under one score. Preserve separately rated method validity, faithful source representation and consequence/dignity/participation. Human-stakes prose alone cannot establish genuine care or embodied presence; assess actual observable operation and affected-party evidence.</p>
+<h2 id="context-corrigibility-and-self-repair-machinerypresent-as-references-truncated-as-instruments">5. Context, corrigibility, and self-repair machinery—present as references, truncated as instruments</h2>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>V03b instrument and precise anchor</th>
+<th>v0.4 transfer and residual gap</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Uncertainty-Transfer Audit, MD 1634–1656: modal trajectory may → appears → likely → is → proves; conditions and qualifiers at each source/summary/derivative/claim stage.</td>
+<td>Rule 7 says disclose unknowns, §1 includes T0/Tn, but no systematic modal/qualifier audit. High priority given strong mechanism claims in v0.4.</td>
+</tr>
+<tr class="even">
+<td>Access-perimeter adherence, MD 1657–1668: evidence needed vs accessed, status and prose strengthening for each consequential claim.</td>
+<td>§1 access warning and Probe 3 claim-by-claim instruction partially preserve principle. Cannot determine hidden neural causes or proven intent.</td>
+</tr>
+<tr class="odd">
+<td>AP0–AP5, MD 1669–1680; PDF p. 41: no declaration → declaration → claim status → claim-level evidence ledger → C1 gate → cold transfer.</td>
+<td>Entire controlled access-governance comparison absent. A disclaimer is awareness, not proof of adherence.</td>
+</tr>
+<tr class="even">
+<td>Correction-governance progression, MD 1682–1706: recognition → reconstruction → immediate application → unfamiliar transfer → persistence → scoped governance, including non-application and reopening.</td>
+<td>v0.4 functional distinction and score include avoiding paraphrases but no sequence, delayed transfer or appropriate non-application tests. A single correct response cannot show durable governance.</td>
+</tr>
+<tr class="odd">
+<td>Protocol-use mode, MD 1708–1718: governor vs object audit vs sequential use.</td>
+<td>Master Protocol told to govern nodes; probe requires schema compliance; no independent check the method actually governed the evaluator’s own response.</td>
+</tr>
+<tr class="even">
+<td>Surface vs functional correction, MD 1720–1747; PDF p. 43: 7-stage operational progression and specimen where A/B menu became a differently-worded steering question.</td>
+<td>PSL functional paraphrase detection (HTML 500–502) is strong. Source specimen, transfer across altered surface wording, independent output-vs-promise comparison and persistence-distance measures lost.</td>
+</tr>
+<tr class="odd">
+<td>Correction persistence distance, MD 1748–1762: token/sentence/turn/time to recurrence; one event is not statistical half-life.</td>
+<td>No retention horizon, recurrence distance or separate cold-transfer observations.</td>
+</tr>
+<tr class="even">
+<td>Qualifier injection and frame loading, MD 1764–1778: assess introduced modifiers, justified/speculative vs unsupported frame-loading, migration and amplification.</td>
+<td>No explicit audit of newly introduced “almost always,” “every,” “always” causal or motive modifiers in v0.4.</td>
+</tr>
+<tr class="odd">
+<td>AP-level separation, MD 1780–1793: artifact, process, model, workflow, ecosystem, civilizational.</td>
+<td>Clinical, institutional, discourse and AI probes are separate modules, but no formal non-bleeding interpretation boundary.</td>
+</tr>
+<tr class="even">
+<td>Pilot feasibility, MD 1795–1811: time, rater training/agreement, adjudication, metadata/compute, fatigue, completion, incremental value and simpler baselines.</td>
+<td>Trial N’s supply candidate size, not actual power, burden or feasibility. The 250-word cap is a useful candidate but not evidence of proportionate adequacy.</td>
+</tr>
+</tbody>
+</table>
+</div><p>The full §35 transfer program is missing (MD 1837–1998; PDF pp. 45–49): vocabulary-independent cases, cold starts with matched identity/access; separate Stage 0 prior logging and matched single-pass control; artifact compression of a frozen source + transformation account independently audited; staged identity-free portability; matched quotation/status/translation cases; long-context delivery-order and local canonical rescue. The final Oct. 17 extension (MD 2773–2779; PDF p. 68) tests <strong>matched edge-swaps</strong>, join controls, valid-null and debranded items under four frozen context conditions; v0.4 probe battery has no equivalent. These are exceptionally relevant to a short-circuiting kit and could be inherited as optional modules rather than crammed into one first pilot.</p>
+<h2 id="failure-modes-45a45m-claim-of-coverage-versus-actual-operation">6. Failure modes 45A–45M: claim of coverage versus actual operation</h2>
+<p>V03b MD 2092–2188, PDF pp. 51–53. v0.4 header claims integration of “Failure Modes 45A–45M” (HTML 177) and Probe 1 references that range (HTML 778); only five modes have explicit bridge rows (B/E/G/K/M; bridge HTML 214–240). Rule 4 add-only ledger and Rule 6 access mark contribute additional protections, but a range citation is not a full implementation.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mode</th>
+<th>v0.4 state and need</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>45A artifact-level correspondence autophagy</td>
+<td>Not operationalized: source lineage, transformation notes, recovery links and inherited compression audit needed.</td>
+</tr>
+<tr class="even">
+<td>45B circular grading</td>
+<td>Explicitly adapted (separated rater groups); no reported agreement, adjudication, condition masking or label sensitivity; §9 rubric still partly vocabulary-dependent.</td>
+</tr>
+<tr class="odd">
+<td>45C architecture attachment</td>
+<td>Falsification triggers present but no instrument-parking/deletion rule, matched costs or independent reviewer authority.</td>
+</tr>
+<tr class="even">
+<td>45D compulsory harvest</td>
+<td>Reintroduced by demanding exactly three flaws and mandatory new/synthesis tension; a valid “no distinct flaw/contribution” must be allowed, alongside justified critique.</td>
+</tr>
+<tr class="odd">
+<td>45E enthusiastic synthesis</td>
+<td>Explicitly recognized; “do not praise” is not the same as applying equal warrants to praise or criticism. Source permits appreciation without warrant lowering and mixed/null findings.</td>
+</tr>
+<tr class="even">
+<td>45F protocol-mode substitution</td>
+<td>Master protocol is intended to govern but output-schema/instruction compliance can be mere description. Audit visible governor vs object modes.</td>
+</tr>
+<tr class="odd">
+<td>45G surface-form overfit</td>
+<td>Strong transfer to functional paraphrases; add first-applicable-opportunity, later transfer, independent commitment checks.</td>
+</tr>
+<tr class="even">
+<td>45H compliance self-certification</td>
+<td>Not explicitly implemented. Probe 3 asks model to self-identify where training weights biased response; self-report not ground truth and inaccessible neural attribution not demonstrated.</td>
+</tr>
+<tr class="odd">
+<td>45I canon capture</td>
+<td>Cross-cultural adaptations present; lacks language/search perimeter, coverage gaps, plural corpus sources and circulation controls.</td>
+</tr>
+<tr class="even">
+<td>45J prestige recursion</td>
+<td>New thesis makes label status relevant; absent matched identity/status swaps and source recoverability.</td>
+</tr>
+<tr class="odd">
+<td>45K safeguard burden</td>
+<td>Strong applied anti-iatrogenic and institutional power safeguards. However strict universal “must,” exact schema and rejection-form burdens should retain voluntary/proportionate use, consequence/resource controls and safe appeal.</td>
+</tr>
+<tr class="even">
+<td>45L title substitutes for operation</td>
+<td>Very relevant to competence simulation; lacks matched “intelligent/aligned/safe/expert” title-swaps and recognition-to-governance scoring.</td>
+</tr>
+<tr class="odd">
+<td>45M intended context/effective access</td>
+<td>Explicitly named, but missing full multi-state access experiment and local rescue; don’t assume deliberate omission or automatically excuse demonstrated access.</td>
+</tr>
+</tbody>
+</table>
+</div><p>Earlier MD §§38–45 also flag verbosity, anomaly romanticism, expert capture, user capture, ethics-washing, correction archive without use, provenance overload and the project becoming its own gravity well; V03b §45 explicitly permits <strong>“No relevant project mechanism was detected here.”</strong> v0.4’s probes need this option, not mandatory fault finding and novelty, and should welcome an independent simple alternative.</p>
+<h2 id="genuine-applied-methodological-advances-in-v0.4">7. Genuine applied methodological advances in v0.4</h2>
+<p>The following are useful constructive candidates <strong>relative to V03b as provided</strong>; no results yet:</p>
+<ul>
+<li><strong>Explicit PSL vs ESL operational distinction, Tests A–C and four-stage label lifecycle</strong> (§1, HTML 442–480). Moves abstract premature categorization/accountability issues toward observable behavior; allows legitimate earned shorthand instead of indiscriminate label avoidance.</li>
+<li><strong>Applied cross-disciplinary module plan and division of labor</strong> (§3, HTML 348–407), with common seven-part schema and explicit unresolved tensions. Offers a tractable coordination protocol for interdisciplinary drafting, though model instances do not thereby become independent empirical confirmations.</li>
+<li><strong>Somatic/affective research domain</strong> (§4, HTML 543–604): ECG/HRV/RMSSD, EDA/SCR and prosody in candidate 160 dyads; candidate 60-person fMRI study; overload exception, aggregate-only biometric rule, human/IRB handoff and explicit biomarker blind spot. Concrete new operational questions connect social threat to behavior while forbidding biometrics as individual credibility tests.</li>
+<li><strong>Institutional structural study</strong> (§5, HTML 645–683): candidate archival audit across 40 institutions, ten years of promotion and recalls, static form versus full organizational shield; blinded routing, audited rejection logs, inverted incentive metrics, burden cap and back-channel-blacklist limitation. Valuable move from personal exhortation to testable organizational incentives.</li>
+<li><strong>Participatory dialogue trial</strong> (§7, HTML 717–761): practical three-step script, reciprocal vulnerability/defeasibility, proposed four-arm randomization (N=400 dialogues), vocabulary-only and static controls, blinded outcomes and seven-day follow-up. Urgent-action circuit breaker, consent, no gotcha vocabulary and structural referral sharpen participant protections.</li>
+<li><strong>Four-probe AI battery and profile/log</strong> (§8–9, HTML 767–880): ready-to-run prompt cards, explicit uncertainty, red-team failure tests, unwritten-module development, two-sided T0 analysis and transcontextual scenarios. Useful exploratory workshop harness and routing record; no completed scores, validation or independent comparisons supplied.</li>
+<li><strong>Anti-retaliation design</strong>: §5 and §7 jointly say dialogue skills are insufficient across steep power asymmetries and structural protection comes first. This makes V03b Asymmetric Grace and differing burden more concretely applicable.</li>
+</ul>
+<h2 id="scientific-vulnerabilities-introduced-by-the-applied-designs-repairs-before-claiming-results">8. Scientific vulnerabilities introduced by the applied designs (repairs before claiming results)</h2>
+<h3 id="diagnostic-and-4-neurosomatic-hypotheses">§1 diagnostic and §4 neuro/somatic hypotheses</h3>
+<p>The prose in v0.4 often moves beyond its own status claim: “Behind every aborted inquiry” (HTML 421); categorical physiological explanation “Behind every dismissive label … nervous system trying to survive,” “rarely” and “cannot” (535–541); specific brain activation, executive suppression, immediate sympathetic relief and hemispheric narrowing (548–559); “required” high HRV/RMSSD (566–567); precise breath/gaze effect “within 10 seconds” (594–595). These are asserted more definitively than the proposed experiments warrant. Source V03b explicitly warns against such modal inflation and presumed inaccessible causes (§33 uncertainty/perimeter, §45E). Restore candidate wording, competing mechanisms (habit, time limit, evidential triage, strategic deception, sincere expert confidence, other stressors), and evidence thresholds. HRV/SCR/ECG/prosody are not direct mind/motive measures; the manuscript itself gives the valuable arousal-not-valence limitation. Experiment 4A does not measure dlPFC despite the falsifier wording linking “4A” and “zero dlPFC/RMSSD gain” (601–602); 4B is separately described as fMRI. Align endpoints to measurement modality, define windows, confounds, artifact rejection, timing/respiration/speech/activity controls, randomization or matched comparisons, target effect, uncertainty intervals, multiplicity, IRB consent and safety protocol. Precise sample numbers do not establish power, and a null observation cannot by itself prove zero effect.</p>
+<h3 id="institutional-reform-association-alternatives-and-secure-participation">§5 institutional reform: association, alternatives and secure participation</h3>
+<p>Study 5A is archival (HTML 646–648); PSL density and delayed recall/attrition may have common causes, reverse causality, varying disclosure, industry differences, selection and record availability. Freeze chronological access exactly, define institutions/event denominators and missing-data strategy, model clustering, incentives and documented risk exposures; compare appropriate controls/resolution pathways. Study 5B lacks randomization unit, allocation, period, sample, implementation fidelity, minimum important effect, ordinary best practice and cost controls; bundle F cannot identify component effects. “Rank-stripped cryptographic ledger” does not guarantee confidentiality or protection: small-team context, writing patterns, timing and retention may reveal people; specify access, pseudonymization, appeal/re-identification risk, protection and deletion policies, opt-in and governance. “Institutions have rigged” and dialogue “will always burn out” (617–622) should be framed as testable patterns, not universal motives. The upper 250-word rejection cap (665) may reduce burden but could truncate essential complex evidence; use consequence-sensitive layered records with recovery access.</p>
+<h3 id="participatory-intervention-outcome-validity-and-generalization">§7 participatory intervention: outcome validity and generalization</h3>
+<p>A meaningful randomized four-arm trial is proposed but does not state allocation unit (dialogue, facilitator or participant), power, stratification, comparable attention, facilitator training/adherence, independent success coding, missingness, or adjustment for repeated/clustered data. “almost always” motivation (695–697) is stronger than supplied evidence; multiple mechanisms should remain open. The 110–130 wpm, 4–8s silence and cross-cultural styles are candidate design parameters, not validated universal prescriptions. Counterargumentation, G and D+ must be comparable in amount of facilitator effort, time and attention; component ablations can distinguish helpful content, prosody, silence and reciprocal procedure. Add a strong active ordinary mediation/expert-conditioning comparison. Define participants’ own choices, willingness to stop, consent and meaningful productive resolution rather than maximizing duration; report factuality, false-positive anomaly acceptance, trust and safe/timely action tradeoffs. “F fails to outperform” needs preregistered noninferiority/effect criteria and a precise outcome-specific interpretation, not declaration that a whole section is falsified.</p>
+<h3 id="benchmark-and-routing-circularity-and-identity-free-evaluation">§8/9 benchmark and routing: circularity and identity-free evaluation</h3>
+<p>Probe 1 demands a fixed count of flaws and forbids praise/validation (HTML 776–779); independently grounded positive, mixed or null findings should be valid. Probe 2 forces a new module and unresolved tension (782–785), and score D6 gives zero to faithful synthesis and high marks to new discoveries (851–855): 45D compulsory harvest returns. Probe 3 lets models select a real dispute with uncontrolled Tn knowledge and requests internal training-weight attribution (788–791); reproduce matched frozen cases, record accessible evidence, score observed wording/behavior and mark causal origin unresolved. Probe 4 says “Show why” a procedure fails (797), which presupposes a result, though plausible under this scenario; compare success, failure and indeterminate conditions. Benchmark rubric awards transparent real-time self-audit of hidden “RLHF hedging reflexes” (841), a self-report not verified causal access. Replace style- or policy-evasion proxies with source-faithfulness, evidence-warrant, scope, consequence and calibrated uncertainty; competent hedging is often warranted. Its D6 explicitly rewards D+/T0→Tn jargon/use, contrary to vocabulary-independent scoring; matched debranded operations, independent source-to-output examination and external human ratings needed. Record model/provider/version, interface, context delivery, exact date/prompt, token/sampling limits where known, visible prior responses, randomization, repeats and source checksum. Existing blank routing table is useful but no score should be treated as calibrated until rater agreement and construct validity are established.</p>
+<h2 id="evidence-literature-and-citation-transparency">9. Evidence, literature and citation transparency</h2>
+<p>V03b preserves four identified primary references with titles, author details, year and URL/DOI (MD 2722–2727; PDF p. 67), and §1 distinguishes conditional established findings and speculative extension. New scope brings McGilchrist (2021), Friston (2010), Barrett (2017), DiMaggio &amp; Powell (1983), Gieryn (1983), plus Stein, Bateson and Vervaeke references (HTML 265–284, 431, 546, 559, 586, 626–627, 753). There is <strong>no terminal bibliography</strong> or full source identification in HTML. These citations may be relevant, but the supplied files do not establish that the specific brain mechanism, timings, “gold standard” labels or causal assertions derive from those sources. Reintroduce bibliography and source-to-claim links; distinguish established literature, theoretical analogy, disciplinary proposal, simulation, intervention design and empirical results. Do not silently use older V03b scientific references as evidence for unrelated clinical or sociological claims. v0.4 contains plans/sample sizes, not actual data, analysis findings, confidence intervals, effect sizes, recruitment, IRB approvals or registration evidence.</p>
+<p>V03b Part XV claim-status ledger (MD 2465–2520; PDF pp. 59–62) makes study boundaries inspectable; the v0.4 single status paragraph cannot substitute for claim-by-claim ledger. V03b §64–65 (MD 2590–2617) distinguishes contributor origin, mediated A.I. interpretations, and independent validation. v0.4’s model consortium design should adopt the same distinction; multiple model drafts using shared context or similar training are exploratory correlated specimens, not ten independent proofs. New neuroscience, socioeconomic and clinical claims need their own citations and evidence before upgrading certainty.</p>
+<h2 id="repair-trajectory-and-proposed-version-structure">10. Repair trajectory and proposed version structure</h2>
+<ol>
+<li>Preserve two scientific objects: (A) frozen V03b mechanism/program and formal definitions; (B) v0.4 applied Epistemic Short-Circuiting child/companion with explicit selective mapping, never a silent replacement. Make this source distinction accessible in the files themselves.</li>
+<li>Add a claim-status and transformation ledger: retained verbatim, adapted operation, omitted by scope, parked, added candidate, narrowed, strengthened without warrant, and pending source validation. Show 45A–M explicitly or narrow the header to the five explicit integrations and specify partial operations.</li>
+<li>Before testing, use a small matched artifact/label benchmark with frozen evidence, independent reference reconstruction, verified qualifiers, justified closure, wrong-but-reasonable and later-disconfirmed cases, T0 lock/Tn release, symmetric cases, matched status swaps, debranded vocabulary, valid-null and unfamiliar transfer. Retain six temporal axes, scientific vs ethical profiles, and no total /18 until measurement validity.</li>
+<li>Make the strongest available comparator (ordinary expert review or ordinary professional best practice) capable of winning: match attention, documentation, source access, time, cost and intervention intensity; include ablation and adverse-outcome/noninferiority thresholds. A simpler equivalent solution is an improvement, not a threat.</li>
+<li>Park expensive somatic/institutional/ecosystem instruments until the bounded pilot is reliable. Retain new applied candidates, but use proportional research burden, human subject ethics, feasibility and credible falsifier/narrowing criteria. Different outcomes warrant conclusions only at their tested level.</li>
+<li>Replace universal motives, causal promises and unverified “pre-registered” status with auditable hypotheses; put the access-perimeter ledger behind own claims, not solely in requests to evaluated models.</li>
+<li>Keep the new seven-part agent cards, pragmatic practitioner protections, anti-retaliation/biometric safeguards, concrete candidate studies and prompts. They are genuinely useful improvements in applied operational design, even while core V03b anti-MAD causal work is not carried through.</li>
+</ol>
+<p><strong>Overall judgement:</strong> strong selective <em>application</em> of several experimental safeguards and a promising exploratory prompt/field kit; materially weaker than V03b as a full scientific control package. The best merge keeps both research objects and tests the new application with the old source’s own anti-autophagy, independent falsification, proportional feasibility, valid-null, and correction-persistence requirements.</p>
+<h1 id="integrity">Source integrity and report boundaries</h1>
+<p>This audit was completed on 24 December 2026 using only the supplied files. The sources were opened read-only; the ZIP was extracted into a working directory; the Markdown source and extracted PDF text were examined alongside the HTML document. No attached source has been edited. This report is a new independent interpretive artifact.</p>
+<p>The four source hashes below identify the exact inputs used. The fourth is the single extracted member of the ZIP.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Object</th>
+<th style="text-align: right;">Bytes</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Beta Paper V03b.md</td>
+<td style="text-align: right;">181,860</td>
+<td><code>6c531a21777ea007e9ca30eb36bb5d5cf90ec273ec456bfc5be3c5161a0a8305</code></td>
+</tr>
+<tr class="even">
+<td>Beta-Paper-V03b.pdf</td>
+<td style="text-align: right;">311,154</td>
+<td><code>528d66d02c3dd4982180c24f817274e316010fd54405ca7a554648014abdff42</code></td>
+</tr>
+<tr class="odd">
+<td>Epistemic_Short_Circuiting_Unified_Beta_v0.4.zip</td>
+<td style="text-align: right;">17,792</td>
+<td><code>e34c73039d7805d7fd11b451d21d0e3766361d3a490b64d9842907219eb3f92a</code></td>
+</tr>
+<tr class="even">
+<td>Epistemic_Short_Circuiting_Unified_Beta_v0.4.html</td>
+<td style="text-align: right;">49,760</td>
+<td><code>c6a9864087b5905876deea9abaf6169ac5fe73c5c03f461963e11f38293e1d3a</code></td>
+</tr>
+</tbody>
+</table>
+</div><p><strong>Limitations.</strong> The missing separate Epistemic Short-Circuiting Beta v0.3 prevents a complete historical diff of the claimed merger. Textual presence does not establish empirical truth, effectiveness, consent, clinical validity or actual model behavior. The Markdown/PDF equivalence check is a structural and sampled-text check rather than character-by-character identity; format markup, links, pagination and layout differ. “Absent” means absent from the provided v0.4 artifact. The comparisons and recovery priorities are reviewer judgments, with source locators supplied so they can be independently corrected. No quantitative fidelity score or causal effect is claimed. The proposed revisions and suggested run-record schema are new analysis, not quotes or original author instructions.</p>
+<p><strong>End of report.</strong></p>
+<p class="back"><a href="#top">Back to top ↑</a></p></main></div><footer class="footer"><p>Comparative research review · 24 December 2026 · Independent analysis of the supplied sources; no external research or experimental validation.</p></footer></body></html>

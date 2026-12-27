@@ -1,0 +1,462 @@
+[
+  {
+    "label": "GPT V0.8a — expansive three-wave fusion candidate",
+    "slug": "gpt-v08a",
+    "path": "gpt-v08a/index.html",
+    "source_zip": "Beta_Paper_V0.9a_GPT_Core(1).zip",
+    "manuscript_member": "Beta_Paper_V0.8a.md",
+    "manuscript_sha256": "3975ae0ef04be7aed0fb60da86bc9341df2b28b80ca60cdb04412b05af839241",
+    "manuscript_nbytes": 753080,
+    "manuscript_path": "gpt-v08a/manuscript.md.txt",
+    "source_html_member": "Beta_Paper_V0.8a.html",
+    "source_html_sha256": "9e5f83e71a52bdc667e9e3ff2d0abe3a1ac95a90985c27f65aa0cf6ca4fda19f",
+    "source_html_nbytes": 982024,
+    "source_manuscript_manifest_checks": [
+      {
+        "manifest": "RELEASE_MANIFEST.sha256",
+        "matches": true
+      },
+      {
+        "manifest": "SOURCE_MANIFEST.sha256",
+        "matches": true
+      },
+      {
+        "manifest": "V09a_RELEASE_MANIFEST.sha256",
+        "matches": true
+      }
+    ],
+    "source_html_manifest_checks": [
+      {
+        "manifest": "RELEASE_MANIFEST.sha256",
+        "matches": true
+      },
+      {
+        "manifest": "SOURCE_MANIFEST.sha256",
+        "matches": true
+      },
+      {
+        "manifest": "V09a_RELEASE_MANIFEST.sha256",
+        "matches": true
+      }
+    ],
+    "reading_method": "supplied full HTML with additive archive navigation and link adaptations",
+    "reading_sha256": "6dd6a506e29b47bbc095cc7a3d0b5d7cd73aee45063f22d331d61c15041dc010",
+    "reading_nbytes": 1026670,
+    "package_references_path": "gpt-v08a/package-references.html",
+    "omitted_package_reference_count": 359,
+    "asset_records": [
+      {
+        "path": "assets/O-2.png",
+        "sha256": "2980afaf481ba43ed88866a8b225760a2b98a7fe122eac7468df0f0c37ba8a3e",
+        "source_zip": "Beta_Paper_V0.9a_GPT_Core(1).zip",
+        "source_member": "assets/O-2.png",
+        "source_status": "same source"
+      },
+      {
+        "path": "assets/O-3.png",
+        "sha256": "ecbc0f5fd0a3d8feb44ff6d55f102cf1e08e5d65f73132d1a1d39f8f3ddaed4d",
+        "source_zip": "Beta_Paper_V0.9a_GPT_Core(1).zip",
+        "source_member": "assets/O-3.png",
+        "source_status": "same source"
+      },
+      {
+        "path": "assets/O-4.png",
+        "sha256": "352349ffa010478e60c3f842944fadebec0ec26f5f724144ba9662d10fcf170f",
+        "source_zip": "Beta_Paper_V0.9a_GPT_Core(1).zip",
+        "source_member": "assets/O-4.png",
+        "source_status": "same source"
+      }
+    ]
+  },
+  {
+    "label": "GPT V0.8b — refined three-wave fusion candidate",
+    "slug": "gpt-v08b",
+    "path": "gpt-v08b/index.html",
+    "source_zip": "Beta_Paper_V0.9a_GPT_Core(1).zip",
+    "manuscript_member": "Beta_Paper_V0.8b.md",
+    "manuscript_sha256": "e9b47d4097dda373f79832b60aca790a836996713c2de14ae035129a0b7662d6",
+    "manuscript_nbytes": 846802,
+    "manuscript_path": "gpt-v08b/manuscript.md.txt",
+    "source_html_member": "Beta_Paper_V0.8b.html",
+    "source_html_sha256": "9f94bef7b6258a1b50f4bde84db6c3bdccfcd28bfaef5a90146ff9dff29715ef",
+    "source_html_nbytes": 1106279,
+    "source_manuscript_manifest_checks": [
+      {
+        "manifest": "RELEASE_MANIFEST.sha256",
+        "matches": true
+      },
+      {
+        "manifest": "V09a_RELEASE_MANIFEST.sha256",
+        "matches": true
+      }
+    ],
+    "source_html_manifest_checks": [
+      {
+        "manifest": "RELEASE_MANIFEST.sha256",
+        "matches": true
+      },
+      {
+        "manifest": "V09a_RELEASE_MANIFEST.sha256",
+        "matches": true
+      }
+    ],
+    "reading_method": "supplied full HTML with additive archive navigation and link adaptations",
+    "reading_sha256": "eeb2b9c15f9c58ee8ae3151e9cbaec2bf4047dd8a6a8cb0b6aa2b6689c855127",
+    "reading_nbytes": 1152613,
+    "package_references_path": "gpt-v08b/package-references.html",
+    "omitted_package_reference_count": 371,
+    "asset_records": [
+      {
+        "path": "assets/O-2.png",
+        "sha256": "2980afaf481ba43ed88866a8b225760a2b98a7fe122eac7468df0f0c37ba8a3e",
+        "source_zip": "Beta_Paper_V0.9a_GPT_Core(1).zip",
+        "source_member": "assets/O-2.png",
+        "source_status": "same source"
+      },
+      {
+        "path": "assets/O-3.png",
+        "sha256": "ecbc0f5fd0a3d8feb44ff6d55f102cf1e08e5d65f73132d1a1d39f8f3ddaed4d",
+        "source_zip": "Beta_Paper_V0.9a_GPT_Core(1).zip",
+        "source_member": "assets/O-3.png",
+        "source_status": "same source"
+      },
+      {
+        "path": "assets/O-4.png",
+        "sha256": "352349ffa010478e60c3f842944fadebec0ec26f5f724144ba9662d10fcf170f",
+        "source_zip": "Beta_Paper_V0.9a_GPT_Core(1).zip",
+        "source_member": "assets/O-4.png",
+        "source_status": "same source"
+      }
+    ]
+  },
+  {
+    "label": "GPT V0.9a — independent edition",
+    "slug": "gpt-v09a",
+    "path": "gpt-v09a/index.html",
+    "source_zip": "Beta_Paper_V0.9a_GPT_Core(1).zip",
+    "manuscript_member": "Beta_Paper_V0.9a.md",
+    "manuscript_sha256": "f122ac7652be99d78930458d99620c369d588c02c6897df2e2e503c0e878e44a",
+    "manuscript_nbytes": 888398,
+    "manuscript_path": "gpt-v09a/manuscript.md.txt",
+    "source_html_member": "Beta_Paper_V0.9a.html",
+    "source_html_sha256": "978e0b3c3d6f867dd59d700f5945ecbeda5c29af64937a177855c31092a85761",
+    "source_html_nbytes": 1154679,
+    "source_manuscript_manifest_checks": [
+      {
+        "manifest": "V09a_RELEASE_MANIFEST.sha256",
+        "matches": true
+      }
+    ],
+    "source_html_manifest_checks": [
+      {
+        "manifest": "V09a_RELEASE_MANIFEST.sha256",
+        "matches": true
+      }
+    ],
+    "reading_method": "supplied full HTML with additive archive navigation and link adaptations",
+    "reading_sha256": "47f63f3723e74f450edf95fc821731d15b1410fa6e31b9b72deef3d8a717b6bd",
+    "reading_nbytes": 1202573,
+    "package_references_path": "gpt-v09a/package-references.html",
+    "omitted_package_reference_count": 383,
+    "asset_records": [
+      {
+        "path": "assets/O-2.png",
+        "sha256": "2980afaf481ba43ed88866a8b225760a2b98a7fe122eac7468df0f0c37ba8a3e",
+        "source_zip": "Beta_Paper_V0.9a_GPT_Core(1).zip",
+        "source_member": "assets/O-2.png",
+        "source_status": "same source"
+      },
+      {
+        "path": "assets/O-3.png",
+        "sha256": "ecbc0f5fd0a3d8feb44ff6d55f102cf1e08e5d65f73132d1a1d39f8f3ddaed4d",
+        "source_zip": "Beta_Paper_V0.9a_GPT_Core(1).zip",
+        "source_member": "assets/O-3.png",
+        "source_status": "same source"
+      },
+      {
+        "path": "assets/O-4.png",
+        "sha256": "352349ffa010478e60c3f842944fadebec0ec26f5f724144ba9662d10fcf170f",
+        "source_zip": "Beta_Paper_V0.9a_GPT_Core(1).zip",
+        "source_member": "assets/O-4.png",
+        "source_status": "same source"
+      }
+    ]
+  },
+  {
+    "label": "GPT V0.9b — TRIAD Core",
+    "slug": "gpt-v09b-triad-core",
+    "path": "gpt-v09b-triad-core/index.html",
+    "source_zip": "Beta_Paper_V0.9b_TRIAD_Core(1).zip",
+    "manuscript_member": "Beta_Paper_V0.9b.md",
+    "manuscript_sha256": "5fde2407d18fcf5e96350230c42254b4492de7666dc2e0e469bb560fd0a516bd",
+    "manuscript_nbytes": 972432,
+    "manuscript_path": "gpt-v09b-triad-core/manuscript.md.txt",
+    "source_html_member": "Beta_Paper_V0.9b.html",
+    "source_html_sha256": "b3952e83e1db735245f4384aa12c4267866f6937ef03d0c8fdba69ca17e3540b",
+    "source_html_nbytes": 1262430,
+    "source_manuscript_manifest_checks": [
+      {
+        "manifest": "V09b_RELEASE_MANIFEST.sha256",
+        "matches": true
+      }
+    ],
+    "source_html_manifest_checks": [
+      {
+        "manifest": "V09b_RELEASE_MANIFEST.sha256",
+        "matches": true
+      }
+    ],
+    "reading_method": "supplied full HTML with additive archive navigation and link adaptations",
+    "reading_sha256": "a233e51b5476ad7beb8e0e633b2e2a89b8bc290e0fcf4c3085bc332569890626",
+    "reading_nbytes": 1315987,
+    "package_references_path": "gpt-v09b-triad-core/package-references.html",
+    "omitted_package_reference_count": 421,
+    "asset_records": [
+      {
+        "path": "assets/O-2.png",
+        "sha256": "2980afaf481ba43ed88866a8b225760a2b98a7fe122eac7468df0f0c37ba8a3e",
+        "source_zip": "Beta_Paper_V0.9b_TRIAD_Core(1).zip",
+        "source_member": "assets/O-2.png",
+        "source_status": "same source"
+      },
+      {
+        "path": "assets/O-3.png",
+        "sha256": "ecbc0f5fd0a3d8feb44ff6d55f102cf1e08e5d65f73132d1a1d39f8f3ddaed4d",
+        "source_zip": "Beta_Paper_V0.9b_TRIAD_Core(1).zip",
+        "source_member": "assets/O-3.png",
+        "source_status": "same source"
+      },
+      {
+        "path": "assets/O-4.png",
+        "sha256": "352349ffa010478e60c3f842944fadebec0ec26f5f724144ba9662d10fcf170f",
+        "source_zip": "Beta_Paper_V0.9b_TRIAD_Core(1).zip",
+        "source_member": "assets/O-4.png",
+        "source_status": "same source"
+      }
+    ]
+  },
+  {
+    "label": "GPT V0.9c — final TRIAD Core",
+    "slug": "gpt-v09c-triad-core",
+    "path": "gpt-v09c-triad-core/index.html",
+    "source_zip": "Beta_Paper_V0.9c_TRIAD_Core(1).zip",
+    "manuscript_member": "Beta_Paper_V0.9c.md",
+    "manuscript_sha256": "2b2f18b75978deb4a72f91353a60b16da63093eaac375bd91281569171514c26",
+    "manuscript_nbytes": 1001414,
+    "manuscript_path": "gpt-v09c-triad-core/manuscript.md.txt",
+    "source_html_member": "Beta_Paper_V0.9c.html",
+    "source_html_sha256": "6f09465a84ba9db96a61171086eb3d08862bdb248011e1ad13f287ee046343f8",
+    "source_html_nbytes": 1305381,
+    "source_manuscript_manifest_checks": [
+      {
+        "manifest": "V09c_RELEASE_MANIFEST.sha256",
+        "matches": true
+      }
+    ],
+    "source_html_manifest_checks": [
+      {
+        "manifest": "V09c_RELEASE_MANIFEST.sha256",
+        "matches": true
+      }
+    ],
+    "reading_method": "supplied full HTML with additive archive navigation and link adaptations",
+    "reading_sha256": "b678f60158cb00aa029b87d118610ec46ff12c5aca2c5aaae4215cb0c0dbb492",
+    "reading_nbytes": 1360740,
+    "package_references_path": "gpt-v09c-triad-core/package-references.html",
+    "omitted_package_reference_count": 433,
+    "asset_records": [
+      {
+        "path": "assets/O-2.png",
+        "sha256": "2980afaf481ba43ed88866a8b225760a2b98a7fe122eac7468df0f0c37ba8a3e",
+        "source_zip": "Beta_Paper_V0.9c_TRIAD_Core(1).zip",
+        "source_member": "assets/O-2.png",
+        "source_status": "same source"
+      },
+      {
+        "path": "assets/O-3.png",
+        "sha256": "ecbc0f5fd0a3d8feb44ff6d55f102cf1e08e5d65f73132d1a1d39f8f3ddaed4d",
+        "source_zip": "Beta_Paper_V0.9c_TRIAD_Core(1).zip",
+        "source_member": "assets/O-3.png",
+        "source_status": "same source"
+      },
+      {
+        "path": "assets/O-4.png",
+        "sha256": "352349ffa010478e60c3f842944fadebec0ec26f5f724144ba9662d10fcf170f",
+        "source_zip": "Beta_Paper_V0.9c_TRIAD_Core(1).zip",
+        "source_member": "assets/O-4.png",
+        "source_status": "same source"
+      }
+    ]
+  },
+  {
+    "label": "V0.9c — earlier Unified TRIAD Part 1 Core",
+    "slug": "gpt-v09c-part1",
+    "path": "gpt-v09c-part1/index.html",
+    "source_zip": "Beta_Paper_V0.9c_Part1_Core(1).zip",
+    "manuscript_member": "Beta_Paper_V0.9c.md",
+    "manuscript_sha256": "85da2a5755201074d657f70b3138ec913a6ee289c15dc4d46cb414bf17e85a3b",
+    "manuscript_nbytes": 976624,
+    "manuscript_path": "gpt-v09c-part1/manuscript.md.txt",
+    "source_html_member": "Beta_Paper_V0.9c.html",
+    "source_html_sha256": "3d6e059a6d489e19bf306c9806a83b91925d15bc1b6156e73a964de25867e1c1",
+    "source_html_nbytes": 33290,
+    "source_manuscript_manifest_checks": [
+      {
+        "manifest": "MANIFEST_V09c.sha256",
+        "matches": true
+      }
+    ],
+    "source_html_manifest_checks": [
+      {
+        "manifest": "MANIFEST_V09c.sha256",
+        "matches": true
+      }
+    ],
+    "reading_method": "pandoc html5 (markdown-smart-yaml_metadata_block, native MathML) rendered from exact manuscript",
+    "reading_sha256": "603e7b6dacf7fee255b300b277c3cb917fd19728128254f1afb7a01300a6c140",
+    "reading_nbytes": 1219561,
+    "package_references_path": "gpt-v09c-part1/package-references.html",
+    "omitted_package_reference_count": 421,
+    "asset_records": [
+      {
+        "path": "assets/O-2.png",
+        "sha256": "2980afaf481ba43ed88866a8b225760a2b98a7fe122eac7468df0f0c37ba8a3e",
+        "source_zip": "Beta_Paper_V0.9c_Part1_Core(1).zip",
+        "source_member": "assets/O-2.png",
+        "source_status": "same source"
+      },
+      {
+        "path": "assets/O-3.png",
+        "sha256": "ecbc0f5fd0a3d8feb44ff6d55f102cf1e08e5d65f73132d1a1d39f8f3ddaed4d",
+        "source_zip": "Beta_Paper_V0.9c_Part1_Core(1).zip",
+        "source_member": "assets/O-3.png",
+        "source_status": "same source"
+      },
+      {
+        "path": "assets/O-4.png",
+        "sha256": "352349ffa010478e60c3f842944fadebec0ec26f5f724144ba9662d10fcf170f",
+        "source_zip": "Beta_Paper_V0.9c_Part1_Core(1).zip",
+        "source_member": "assets/O-4.png",
+        "source_status": "same source"
+      }
+    ],
+    "workbench_path": "gpt-v09c-part1/workbench.html",
+    "workbench_sha256": "5cf3dd37fe75bd7324ffc9ad099ecbc0517f5ccde72dd7ae66bbc1ace76f3a5e",
+    "workbench_nbytes": 34433,
+    "workbench_source_status": "supplied HTML workbench with additive archive notice and link adaptations; embedded data/JS retained"
+  },
+  {
+    "label": "Grok V0.9a — independent edition",
+    "slug": "grok-v09a",
+    "path": "grok-v09a/index.html",
+    "source_zip": "Beta_Paper_V0.9a_Grok(1).zip",
+    "manuscript_member": "Beta_Paper_V0.9a_Grok.md",
+    "manuscript_sha256": "2f25da5748fd8e5fc0292811370326ca3a39fb07f0d774d06fb2a952fa899a3b",
+    "manuscript_nbytes": 861338,
+    "manuscript_path": "grok-v09a/manuscript.md.txt",
+    "source_html_member": "Beta_Paper_V0.9a_Grok.html",
+    "source_html_sha256": "fe664e0857b50aced188d1f45b3aea78779171693285f3bd1da4b6a5c9483d55",
+    "source_html_nbytes": 172121,
+    "source_manuscript_manifest_checks": [
+      {
+        "manifest": "MANIFEST.sha256",
+        "matches": true
+      }
+    ],
+    "source_html_manifest_checks": [
+      {
+        "manifest": "MANIFEST.sha256",
+        "matches": true
+      }
+    ],
+    "reading_method": "pandoc html5 (markdown-smart-yaml_metadata_block, native MathML) rendered from exact manuscript",
+    "reading_sha256": "d94e72d698efc5d37cca0389462b169b2036afe47887fdd99598d5f54d934cda",
+    "reading_nbytes": 1082017,
+    "package_references_path": "grok-v09a/package-references.html",
+    "omitted_package_reference_count": 370,
+    "asset_records": [
+      {
+        "path": "assets/O-2.png",
+        "sha256": "2980afaf481ba43ed88866a8b225760a2b98a7fe122eac7468df0f0c37ba8a3e",
+        "source_zip": "Beta_Paper_V0.9a_GPT_Core(1).zip",
+        "source_member": "assets/O-2.png",
+        "source_status": "identical inherited figure caption/path; archive crop recovered from GPT Core"
+      },
+      {
+        "path": "assets/O-3.png",
+        "sha256": "ecbc0f5fd0a3d8feb44ff6d55f102cf1e08e5d65f73132d1a1d39f8f3ddaed4d",
+        "source_zip": "Beta_Paper_V0.9a_GPT_Core(1).zip",
+        "source_member": "assets/O-3.png",
+        "source_status": "identical inherited figure caption/path; archive crop recovered from GPT Core"
+      },
+      {
+        "path": "assets/O-4.png",
+        "sha256": "352349ffa010478e60c3f842944fadebec0ec26f5f724144ba9662d10fcf170f",
+        "source_zip": "Beta_Paper_V0.9a_GPT_Core(1).zip",
+        "source_member": "assets/O-4.png",
+        "source_status": "identical inherited figure caption/path; archive crop recovered from GPT Core"
+      }
+    ],
+    "workbench_path": "grok-v09a/workbench.html",
+    "workbench_sha256": "908d88d65775542acd0618ac1f235f2421722b77823c7daace0e18852d8eae09",
+    "workbench_nbytes": 173033,
+    "workbench_source_status": "supplied HTML workbench with additive archive notice and link adaptations; embedded data/JS retained"
+  },
+  {
+    "label": "Grok V0.9b — non-flattening TRIAD Fusion",
+    "slug": "grok-v09b-triad-fusion",
+    "path": "grok-v09b-triad-fusion/index.html",
+    "source_zip": "Beta_Paper_V0.9b_TRIAD_Fusion(1).zip",
+    "manuscript_member": "Beta_Paper_V0.9b_TRIAD_Fusion.md",
+    "manuscript_sha256": "a9e1f52af9d7de0c01c09990b15ff97821cc243db60554982b9642985fc61d09",
+    "manuscript_nbytes": 908614,
+    "manuscript_path": "grok-v09b-triad-fusion/manuscript.md.txt",
+    "source_html_member": "Beta_Paper_V0.9b_TRIAD_Fusion.html",
+    "source_html_sha256": "df89fee9a3025bf626a0398a6ec49f346dcfe07f40217e5ba839a2b9ccb2f126",
+    "source_html_nbytes": 815877,
+    "source_manuscript_manifest_checks": [
+      {
+        "manifest": "MANIFEST.sha256",
+        "matches": true
+      }
+    ],
+    "source_html_manifest_checks": [
+      {
+        "manifest": "MANIFEST.sha256",
+        "matches": true
+      }
+    ],
+    "reading_method": "pandoc html5 (markdown-smart-yaml_metadata_block, native MathML) rendered from exact manuscript",
+    "reading_sha256": "b3e9818cbb7ce806184005f27695224255ee6829377ee547e8c717441cb541f0",
+    "reading_nbytes": 1138679,
+    "package_references_path": "grok-v09b-triad-fusion/package-references.html",
+    "omitted_package_reference_count": 382,
+    "asset_records": [
+      {
+        "path": "assets/O-2.png",
+        "sha256": "2980afaf481ba43ed88866a8b225760a2b98a7fe122eac7468df0f0c37ba8a3e",
+        "source_zip": "Beta_Paper_V0.9a_GPT_Core(1).zip",
+        "source_member": "assets/O-2.png",
+        "source_status": "identical inherited figure caption/path; archive crop recovered from GPT Core"
+      },
+      {
+        "path": "assets/O-3.png",
+        "sha256": "ecbc0f5fd0a3d8feb44ff6d55f102cf1e08e5d65f73132d1a1d39f8f3ddaed4d",
+        "source_zip": "Beta_Paper_V0.9a_GPT_Core(1).zip",
+        "source_member": "assets/O-3.png",
+        "source_status": "identical inherited figure caption/path; archive crop recovered from GPT Core"
+      },
+      {
+        "path": "assets/O-4.png",
+        "sha256": "352349ffa010478e60c3f842944fadebec0ec26f5f724144ba9662d10fcf170f",
+        "source_zip": "Beta_Paper_V0.9a_GPT_Core(1).zip",
+        "source_member": "assets/O-4.png",
+        "source_status": "identical inherited figure caption/path; archive crop recovered from GPT Core"
+      }
+    ],
+    "workbench_path": "grok-v09b-triad-fusion/workbench.html",
+    "workbench_sha256": "5540992e244777ca1b3455764ea66d2590c0a1c27d26482e54482432f0eb7881",
+    "workbench_nbytes": 816797,
+    "workbench_source_status": "supplied HTML workbench with additive archive notice and link adaptations; embedded data/JS retained"
+  }
+]

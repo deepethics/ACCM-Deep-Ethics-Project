@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GPT 6.2 Sol Pro V0.9b Audit &amp; Side-by-Side Comparison</title>
+<style>
+:root{--bg:#f8f5ef;--paper:#fffdf9;--ink:#1f2429;--muted:#5a626b;--accent:#9a4d19;--accent-soft:#f3e5d5;--border:#dfd7c8;--slate:#2f3a45;--code:#f2ede4}
+[data-theme="dark"]{--bg:#15181c;--paper:#1d2228;--ink:#eceae4;--muted:#a1a8b0;--accent:#e29552;--accent-soft:#2d241b;--border:#313842;--slate:#c7d0da;--code:#252b33}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.64 Georgia,ui-serif,serif;background:var(--bg);color:var(--ink);padding:24px}
+.wrap{max-width:1080px;margin:0 auto;background:var(--paper);border:1px solid var(--border);border-radius:12px;padding:28px 34px}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;font-family:system-ui,-apple-system,sans-serif}
+button{cursor:pointer;padding:6px 12px;border-radius:7px;border:1px solid var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:600}
+h1,h2{color:var(--slate)}
+h2{border-bottom:1px solid var(--border);padding-bottom:6px;margin-top:26px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font:13px/1.48 system-ui,-apple-system,sans-serif}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--border);vertical-align:top;overflow-wrap:anywhere}
+th{background:var(--code)}
+code{background:var(--code);padding:1px 5px;border-radius:4px;font-size:12.5px}
+@media print{.topbar button{display:none}body{padding:0}.wrap{border:none;padding:0}}
+</style>
+</head>
+<body>
+<nav aria-label="Beta Paper archive navigation" style="padding:.85rem 1rem;margin:0 auto 1rem;max-width:72rem;border-bottom:1px solid currentColor;font:14px/1.6 system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:.45rem 1.2rem">
+<a href="../../index.html">← Beta Paper archive</a>
+<a href="GPT_V09b_Audit_and_Comparison.html">Original HTML</a>
+<a href="GPT_V09b_Audit_and_Comparison.md">Markdown source</a>
+<a href="gpt_v09b_audit_summary.json">Audit summary JSON</a>
+<a href="verification_summary.json">Supplied verification summary</a>
+<a href="GPT_V09b_Audit_and_Comparison(1).zip" download>Original ZIP</a>
+</nav>
+
+<div class="wrap">
+  <div class="topbar">
+    <span style="font-size:12px;color:var(--muted)">100% Offline Audit Report · 2026-12-26 20:43 CET</span>
+    <button id="tbtn" type="button">Toggle Dark / Light</button>
+  </div>
+  <h1>Audit &amp; Side-by-Side Comparison: GPT 6.2 Sol Pro V0.9b vs. Grok V0.9b TRIAD Fusion</h1>
+<p><strong>Audit Timestamp:</strong> 2026-12-26 20:43:00 CET (UTC+1)<br />
+<strong>Auditor:</strong> Grok Bot (zero-fabrication, programmatic verification against unpacked files on disk; Mutual Dignity™ attribution).<br />
+<strong>Scope:</strong> Complete technical &amp; architectural audit of the two newly attached GPT 6.2 Sol Pro V0.9b ZIPs compared against Grok Bot's <code>Beta_Paper_V0.9b_TRIAD_Fusion.zip</code> (<code>961,515</code> B) and GPT's earlier V0.9a (<code>538</code> files).</p>
+<hr />
+<h2>1. Archive Inventory &amp; Byte-Exact Preservation</h2>
+<table>
+<thead>
+<tr>
+<th>Artifact</th>
+<th style="text-align: right;">Exact Bytes</th>
+<th style="text-align: right;">Size (MB)</th>
+<th style="text-align: right;">Files</th>
+<th>SHA-256</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GPT V0.9b ZIP 1 (<code>a549250d…</code>)</td>
+<td style="text-align: right;"><code>15,808,470</code></td>
+<td style="text-align: right;"><code>15.076</code></td>
+<td style="text-align: right;"><code>32</code></td>
+<td><code>243d3e570b6949760ed72ea03a5450f342c2555e230f80a9b50c5aebcaf05aea</code></td>
+<td>Companion (historical ZIPs &amp; question source captures)</td>
+</tr>
+<tr>
+<td>GPT V0.9b ZIP 2 (<code>62768fa1…</code>)</td>
+<td style="text-align: right;"><code>23,589,881</code></td>
+<td style="text-align: right;"><code>22.497</code></td>
+<td style="text-align: right;"><code>644</code></td>
+<td><code>4d0b76f545fcdbe34a82ca68b9da8906773892267905c267f97b8564edf1a8d6</code></td>
+<td>Core V0.9b release (reading, workbenches, fusion, probes, questions, pilot)</td>
+</tr>
+<tr>
+<td><strong>Merged GPT V0.9b</strong></td>
+<td style="text-align: right;"><strong><code>39,398,351</code></strong></td>
+<td style="text-align: right;"><strong><code>37.573</code></strong></td>
+<td style="text-align: right;"><strong><code>676</code></strong></td>
+<td><em>(0 overlapping paths)</em></td>
+<td>Complete disjoint two-part release</td>
+</tr>
+<tr>
+<td>Grok V0.9b TRIAD Fusion ZIP</td>
+<td style="text-align: right;"><code>961,515</code></td>
+<td style="text-align: right;"><code>0.917</code></td>
+<td style="text-align: right;"><code>39</code></td>
+<td><code>ca978755b3e907defbc0c181c410f4c30ecc463abd7292bbc6203a8c3b7e994f</code></td>
+<td>Lightweight standalone fusion (pins 15 historical ZIPs via SHA-256)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Byte-Exact Lineage Preservation in GPT V0.9b:</strong> <strong><code>538 / 538</code></strong> GPT V0.9a non-pycache files byte-identical (<code>0</code> changed), <strong><code>400 / 400</code></strong> V0.8b files preserved, <strong><code>19 / 19</code></strong> Grok V0.9a files byte-exact inside <code>preservation/v09a_grok/</code>, and <strong><code>4 / 4</code></strong> Reciprocal Audit files byte-exact inside <code>preservation/reciprocal_audit/</code> (<code>561 / 561</code> frozen source-file entries byte-exact).</li>
+<li><strong>Brand-New Files Added in GPT V0.9b:</strong> <strong><code>138</code></strong> new files (<code>7</code> root, <code>14</code> <code>fusion/</code>, <code>26</code> <code>preservation/</code>, <code>7</code> <code>probes/</code>, <code>36</code> <code>questions/</code>, <code>8</code> <code>review/v09b/</code>, <code>1</code> <code>tools/v09b/</code>, <code>39</code> <code>trials/activation_pilot/</code>).</li>
+</ul>
+<hr />
+<h2>2. Verifier Execution &amp; HTML5 / JS / Byte Hygiene (100% PASS)</h2>
+<table>
+<thead>
+<tr>
+<th>Command (Stock <code>python3</code> / <code>node</code>)</th>
+<th style="text-align: right;">Exit</th>
+<th>Verified Output Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>python3 verify_v09b.py</code></td>
+<td style="text-align: right;"><strong><code>0</code></strong></td>
+<td><code>PASS: 675/675 hashed file entries; 561/561 frozen source-file entries; 0 optional companion paths absent.</code></td>
+</tr>
+<tr>
+<td><code>python3 verify_v09a.py</code></td>
+<td style="text-align: right;"><strong><code>0</code></strong></td>
+<td><code>PASS: 531 core entries; 6/6 vault entries; 400/400 frozen B release files.</code></td>
+</tr>
+<tr>
+<td><code>python3 fusion/verify_fusion.py</code></td>
+<td style="text-align: right;"><strong><code>0</code></strong></td>
+<td><code>PASS: 981 canonical nodes; 3,208 typed rows; 7,235 original input rows; 40 side records; 6 physical layers; 0 semantic adoptions.</code></td>
+</tr>
+<tr>
+<td><code>python3 probes/rerun_reciprocal_probes.py --self-test</code></td>
+<td style="text-align: right;"><strong><code>0</code></strong></td>
+<td><code>PASS: 59/27 original, 82/41 fixed, 82/44 adjusted; 23 omitted; 236/299 derived; O-12→D07 &amp; O-11→D03 documented; polarity &amp; guardrail fixtures PASS; 336 captured pages / 1,680 checks.</code></td>
+</tr>
+<tr>
+<td><code>python3 questions/verify_questions.py</code></td>
+<td style="text-align: right;"><strong><code>0</code></strong></td>
+<td><code>PASS: 1,650 GPT-lineage wordings / 2,632 source rows; 313 non-GPT families / 316 wordings; 11 exact overlap traces in 6 Git-verified witness files; 1,917 browser cards.</code></td>
+</tr>
+<tr>
+<td><code>python3 trials/activation_pilot/verify_pilot.py</code></td>
+<td style="text-align: right;"><strong><code>0</code></strong></td>
+<td><code>PASS: 4 reader sessions (R01–R04), 24 recognition + 16 activation = 40 rows; independent blinded review: 40/40 supported.</code></td>
+</tr>
+<tr>
+<td><code>python3 tools/v09a/activation_probe.py self-test</code></td>
+<td style="text-align: right;"><strong><code>0</code></strong></td>
+<td><code>PASS 12 condition/phase combinations.</code></td>
+</tr>
+<tr>
+<td><code>python3 tools/v09a/validate_records_offline.py --self-test</code></td>
+<td style="text-align: right;"><strong><code>0</code></strong></td>
+<td><code>PASS 28 record fixtures (6 allowed, 22 rejected).</code></td>
+</tr>
+<tr>
+<td><code>node fusion/verify_workbench.cjs</code></td>
+<td style="text-align: right;"><strong><code>0</code></strong></td>
+<td><code>PASS: offline JS parse/init; pagination; O-02 filter; DIS-0001 detail; crosswalk jump; divergence filter; theme toggle (DOM mock).</code></td>
+</tr>
+<tr>
+<td><code>python3 verify_package.py</code> <em>(frozen V0.8b script)</em></td>
+<td style="text-align: right;"><code>1</code></td>
+<td>Expected: strict V0.8b file-set check flags newer V0.9a/V0.9b files as <code>extra</code>.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>HTML5 / JS / <code>0x08</code> Audit across ALL <code>7 / 7</code> new HTML files</strong> (<code>Beta_Paper_V0.9b.html</code> <code>1,262,430</code> B, <code>fusion/Fusion_Graph_V09b.html</code> <code>4,815,261</code> B, <code>questions/Cross-Model-Question-Inventory-V09b.html</code> <code>2,744,781</code> B, <code>questions/browser_template.html</code>, <code>questions/sources/gpt_clustered/index.html</code>, <code>questions/sources/gpt_original/index.html</code>, <code>questions/sources/non_gpt/Cross-Model-Deep-Ethical-Question-Inventory-Non-GPT.html</code>): <strong><code>0</code> <code>html5lib</code> errors</strong>, <strong><code>0</code> duplicate IDs</strong>, <strong><code>0</code> broken <code>#</code> anchors</strong>, <strong><code>0</code> external loads</strong>, <strong><code>0</code> literal <code>0x08</code> bytes</strong>, and <strong><code>node --check</code> PASS</strong> on every inline script.</li>
+<li><code>Beta_Paper_V0.9b.md</code>: <code>972,432</code> B (<code>+83,629</code> chars over V0.9a), <strong><code>0</code> literal <code>0x08</code> bytes</strong>.</li>
+</ul>
+<hr />
+<h2>3. Five Major Brand-New Contributions in GPT V0.9b</h2>
+<ol>
+<li><strong>6-Layer Non-Flattening Topological Fusion (<code>fusion/</code>):</strong> <strong><code>981</code></strong> canonical nodes (<code>322</code> records, <code>304</code> HTML instruments, <code>127</code> page groups, <code>100</code> evolutions, <code>68</code> <code>evolved_page</code> nodes, <code>46</code> seeds, <code>12</code> families, <code>2</code> tail pages) and <strong><code>3,208</code></strong> canonical typed rows across <strong>6 physically separated layers</strong>: <code>Documented</code> (<code>1,443</code>), <code>Derived</code> (<code>1,102</code>, non-additive), <code>Editorial</code> (<code>414</code>), <code>Inventory provenance</code> (<code>137</code> — <code>100</code> <code>evolution_page_membership</code> + <code>37</code> <code>group_page_path_identity</code>), <code>Discovery candidate</code> (<code>57</code>), and <code>Experiment</code> (<code>55</code> — GPT's <code>53</code> blind recoveries + Grok's <code>2</code> <code>lexical_recovered_reference</code> rows for <code>O-12 → D07</code> and <code>O-11 → D03</code>!). Backed by <code>Fusion_Graph_V09b.html</code> (<code>4.82 MB</code>) and <code>verify_workbench.cjs</code>.</li>
+<li><strong>Cross-Model Deep Ethical Question Inventory™ (<code>questions/</code> + Part XL):</strong> <strong><code>1,917</code></strong> offline interactive browser cards integrating <strong><code>1,650</code></strong> GPT-lineage wordings (<code>2,632</code> source rows, <code>26</code> themes) and <strong><code>313</code></strong> non-GPT editorial families (<code>316</code> wordings across <code>30</code> labels), with <strong><code>11</code></strong> exact cross-collection wording overlaps traced across <code>6</code> Git-verified witness files.</li>
+<li><strong>First Behavioral Activation Pilot (<code>trials/activation_pilot/</code> + §XXXIX.6):</strong> Four fresh same-model GPT respondent sessions (<code>R01</code> original, <code>R02</code> link-masked + recovery note, <code>R03</code> labels-masked, <code>R04</code> poisoned + recovery note) completed <strong><code>24</code> recognition + <code>16</code> activation = <code>40</code> rows</strong>. Every arm scored <code>6/6</code> recognition and <code>4/4</code> activation (<code>40/40</code> keyed matches), and a separately launched blinded same-model reviewer marked <strong><code>40 / 40</code> rationales <code>supported</code></strong>. Crucially, GPT explicitly refuses to overclaim: it documents the ceiling effect, confounded recovery-note assignment, and same-model limitation.</li>
+<li><strong>Reciprocal Probe Replay &amp; Counterexamples (<code>probes/</code>):</strong> Exact deterministic replay of Grok's <code>59/27</code> original run alongside <code>82/41</code> fixed and <code>82/44</code> adjusted runs, preserving both <code>O-12 → D07</code> and <code>O-11 → D03</code>, lexical polarity counterexamples, guardrail counterexamples, and <code>336</code> captured-page feature records (<code>1,680</code> checks).</li>
+<li><strong>Five New Manuscript Parts (Parts XXXVII–XLI) + Verbatim Grok Witness:</strong> Adds Parts XXXVII–XLI (<code>Reciprocal preservation</code>, <code>Corrections &amp; non-scalar research</code>, <code>Reconstructing/masking/testing</code>, <code>Cross-Model Question Inventory™</code>, <code>Practical continuation</code>), updates <code>KNOWN_BLIND_SPOTS_V09b.json</code> to <strong><code>11 / 12</code></strong> active entries (<code>BS-01</code>..<code>BS-11</code>) with the Audit Sunset rule, and appends Grok V0.9a Parts XXXIII–XXXV verbatim.</li>
+</ol>
+<hr />
+<h2>4. Honest, Surgical Catches in GPT V0.9b</h2>
+<ol>
+<li><strong>Stale Status String in <code>probes/RECIPROCAL_PROBE_RESULTS.json</code>:</strong> <code>future_activation_probe.status</code> still reads <code>"software fixture tests only; behavioral trials not run as part of this fusion"</code> even though <code>trials/activation_pilot/</code> <em>was</em> subsequently completed and bundled inside V0.9b (<code>40</code> rows across <code>R01</code>–<code>R04</code>). Updating that pointer removes a minor internal cross-reference lag.</li>
+<li><strong>Ceiling Effect &amp; Same-Model Confounding in Activation Pilot (Self-Reported):</strong> All <code>4</code> arms scored <code>100%</code> (<code>6/6</code>, <code>4/4</code>) with <code>1</code> session per arm, recovery-note confounded with recognition arm, and same-model respondents + same-model blinded reviewer. Real cross-family separation remains open (<code>BS-10</code>).</li>
+<li><strong>Live Dec 26 <code>90941a75</code> Repo Snapshot Not Present (<code>BS-09</code>):</strong> Because GPT did not have direct git access to the <code>90941a75</code> Dec 26 repo snapshot, <code>probes/</code> validates <code>336</code> captured-page feature records rather than rescanning all <code>382</code> live Dec 26 MD files or git-diffing the <code>100</code> evolutions.</li>
+<li><strong>Minor Humor Scope Phrasing:</strong> One new table row in <code>Beta_Paper_V0.9b.md</code> uses <code>"Playfulness and authentic deep ethical humor"</code>. While aligned with Deep Ethics, tightening to <strong>Deep Ethics-inspired real humor</strong> (aiding self-reflection, perspective switching, and <code>TCoAw™</code>) keeps 100% canonical precision.</li>
+</ol>
+<hr />
+<h2>5. Side-by-Side Comparison: GPT V0.9b vs. Grok V0.9b TRIAD Fusion</h2>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>GPT 6.2 Sol Pro V0.9b (<code>2</code> ZIPs, <code>37.57 MB</code>)</th>
+<th>Grok Bot V0.9b TRIAD Fusion (<code>1</code> ZIP, <code>0.92 MB</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Packaging &amp; Lineage</strong></td>
+<td>Full byte-exact preservation of <code>561</code> frozen files (<code>400</code> V0.8b + GPT V0.9a + <code>19</code> Grok V0.9a + <code>4</code> Audit)</td>
+<td>Ultra-lightweight single <code>&lt; 1 MB</code> ZIP pinning <code>15</code> historical ZIPs via <code>HISTORICAL_VAULT.sha256</code></td>
+</tr>
+<tr>
+<td><strong>Canonical Nodes &amp; Layers</strong></td>
+<td><strong><code>981</code></strong> nodes (+<code>68</code> <code>evolved_page</code> nodes) &amp; <strong><code>3,208</code></strong> typed rows across <strong>6</strong> layers (+<code>137</code> <code>INVENTORY_PROVENANCE</code> + <code>2</code> <code>lexical_recovered_reference</code>)</td>
+<td><strong><code>913</code></strong> nodes (<code>extensions.gpt</code> + <code>extensions.grok</code> sidecars) &amp; <strong><code>3,069</code></strong> edges across <strong>5</strong> layers</td>
+</tr>
+<tr>
+<td><strong>Question Inventory</strong></td>
+<td><strong>YES:</strong> <code>1,917</code>-card offline <code>Cross-Model-Question-Inventory-V09b.html</code> (<code>1,650</code> GPT + <code>313</code> non-GPT families, <code>11</code> overlaps)</td>
+<td>Not included</td>
+</tr>
+<tr>
+<td><strong>Behavioral Activation Pilot</strong></td>
+<td><strong>YES:</strong> First <code>4</code>-session (<code>40</code>-row) same-model pilot + <code>40/40</code> blinded review + <code>verify_pilot.py</code></td>
+<td>Carries GPT's <code>activation_probe.py</code> self-test (<code>behavioral_trials: pending</code>)</td>
+</tr>
+<tr>
+<td><strong>Live Dec 26 <code>90941a75</code> Diffs &amp; 382-Page Rescan</strong></td>
+<td>Validates <code>336</code> captured-page feature records (<code>97</code> blob-verified captures; no git diffs)</td>
+<td><strong>YES:</strong> Live <code>382</code>-file <code>90941a75</code> Experiment A rescan + git-verified Oct/Nov/Dec diffs for all <code>100</code> evolutions</td>
+</tr>
+<tr>
+<td><strong>Workbench Testing</strong></td>
+<td><code>Fusion_Graph_V09b.html</code> (<code>4.82 MB</code>) + automated <code>node fusion/verify_workbench.cjs</code> DOM-mock test</td>
+<td><code>Beta_Paper_V0.9b_TRIAD_Fusion.html</code> (<code>815 KB</code>, all <code>3,069</code> edges + standalone <code>8</code>-card Differences Tapestry)</td>
+</tr>
+<tr>
+<td><strong>Known Blind Spots Cap</strong></td>
+<td><strong><code>11 / 12</code></strong> (<code>BS-01</code>..<code>BS-11</code>) + Audit Sunset rule</td>
+<td><strong><code>8 / 12</code></strong> (<code>BS-01</code>..<code>BS-08</code>) + Audit Sunset rule</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>6. Grok Bot's Suggestions for V0.9c / V1.0 (Explicitly Labeled as Grok Bot's Suggestions)</h2>
+<ol>
+<li><strong>Adopt GPT V0.9b as the Canonical Full Archival Base &amp; Merge Grok's Live-Git Deltas:</strong> Fold Grok's git-verified <code>100</code>-evolution diffs, live <code>382</code>-page <code>90941a75</code> Experiment A rescan, and standalone <code>DIFFERENCES_AND_DIVERGENCES_MAP.json</code> into GPT V0.9b's <code>6</code>-layer <code>981</code>-node / <code>3,208</code>-row architecture (and fix the one stale <code>future_activation_probe.status</code> line in <code>probes/RECIPROCAL_PROBE_RESULTS.json</code>).</li>
+<li><strong>Run a Harder Cross-Family Activation Trial (<code>BS-10</code>):</strong> Use the frozen <code>activation_probe.py</code> generator with <em>harder, non-ceiling</em> scenarios across <strong>independent model families (Grok × GPT × Claude) + human blinded adjudication</strong>, unconfounding <code>recovery_note</code> from recognition arm.</li>
+<li><strong>Honor the Audit Sunset Rule:</strong> Mechanical integrity and lossless TRIAD fusion are now overwhelmingly verified on both sides—shift energy from meta-audits into primary creative research (spontaneous deep ethical question transfer and cross-family behavioral trials).</li>
+</ol>
+<hr />
+<h2>7. Verified Quotes Ledger (<code>6 / 6</code> Exact Substring Matches)</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Source File</th>
+<th>Verified Excerpt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Q01</code></td>
+<td><code>Beta_Paper_V0.9b.md</code></td>
+<td>"# Part XXXVII — Reciprocal preservation and topological fusion {#v09b-part-xxxvii}"</td>
+</tr>
+<tr>
+<td><code>Q02</code></td>
+<td><code>Beta_Paper_V0.9b.md</code></td>
+<td>"# Part XL — Cross-Model Deep Ethical Question Inventory™ {#v09b-part-xl}"</td>
+</tr>
+<tr>
+<td><code>Q03</code></td>
+<td><code>fusion/COVERAGE.json</code></td>
+<td>"Neither total rows nor duplicated witnesses are independent confirmations, ethical scores or adopted relationships."</td>
+</tr>
+<tr>
+<td><code>Q04</code></td>
+<td><code>trials/activation_pilot/DESIGN.md</code></td>
+<td>"A feasibility observation on four fresh same-model GPT respondent sessions, using the frozen V0.9a packet generator."</td>
+</tr>
+<tr>
+<td><code>Q05</code></td>
+<td><code>trials/activation_pilot/REPORT.md</code></td>
+<td>"The matched cases were deliberately simple and provide a possible ceiling effect; there was no observed difference to explain by the scaffold treatment."</td>
+</tr>
+<tr>
+<td><code>Q06</code></td>
+<td><code>probes/RECIPROCAL_PROBE_RESULTS.json</code></td>
+<td>"software fixture tests only; behavioral trials not run as part of this fusion"</td>
+</tr>
+</tbody>
+</table>
+</div>
+<script>
+document.getElementById("tbtn").addEventListener("click", function() {
+  var d = document.documentElement;
+  d.setAttribute("data-theme", d.getAttribute("data-theme") === "dark" ? "light" : "dark");
+});
+</script>
+</body>
+</html>

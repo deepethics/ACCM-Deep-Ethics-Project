@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deep Forensic Comparison Report — Grok Bot V0.5a vs. GPT 6.2 Sol Pro V0.5a</title>
+<style>
+:root {
+  --bg: #f6f1e7; --paper: #fffdf8; --ink: #24303a; --muted: #5a6773; --line: #e2d8c6;
+  --slate: #2c3b4b; --amber: #b8741a; --amber-soft: #f5e6cc;
+  --conv: #266b47; --grok: #b8741a; --sol: #2b5b84; --trade: #6c4d8a; --gap: #a33a2e;
+  --shadow: 0 2px 8px rgba(36,48,58,0.07);
+}
+[data-theme="dark"] {
+  --bg: #181d23; --paper: #212831; --ink: #e9e3d7; --muted: #a6b0ba; --line: #36404c;
+  --slate: #12171d; --amber: #e2a252; --amber-soft: #3a3124;
+  --conv: #6ec494; --grok: #e2a252; --sol: #76b2e0; --trade: #b794dc; --gap: #e27c6e;
+  --shadow: none;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.64 Georgia, "Iowan Old Style", "Times New Roman", serif; }
+header.hero { background: var(--slate); color: #fdf8ee; padding: 26px 28px 24px; border-bottom: 5px solid var(--amber); position: relative; }
+header.hero .eyebrow { font: 600 12px/1.3 system-ui, sans-serif; text-transform: uppercase; letter-spacing: 0.08em; color: #f3c882; margin-bottom: 6px; }
+header.hero h1 { margin: 0 0 8px; font-size: 27px; line-height: 1.24; color: #fffdf8; }
+header.hero p { margin: 0; max-width: 960px; font: 14.5px/1.5 system-ui, sans-serif; color: #e5dfd2; }
+.toolbar { position: absolute; right: 24px; top: 22px; display: flex; gap: 8px; }
+.toolbar button { border: 1px solid rgba(255,255,255,0.28); background: rgba(255,255,255,0.10); color: #fffdf8; border-radius: 999px; padding: 6px 13px; cursor: pointer; font: 13.5px system-ui, sans-serif; }
+.toolbar button:hover { background: var(--amber); border-color: var(--amber); }
+.wrap { display: grid; grid-template-columns: 295px 1fr; gap: 22px; max-width: 1440px; margin: 0 auto; padding: 22px; }
+nav.toc { position: sticky; top: 16px; align-self: start; max-height: calc(100vh - 32px); overflow-y: auto; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 14px; font: 13px/1.45 system-ui, sans-serif; box-shadow: var(--shadow); }
+nav.toc ol { padding-left: 18px; margin: 6px 0 12px; }
+nav.toc li { margin: 4px 0; }
+nav.toc a { color: var(--ink); text-decoration: none; }
+nav.toc a:hover { color: var(--amber); }
+main { min-width: 0; }
+section { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 22px 26px; margin-bottom: 20px; box-shadow: var(--shadow); }
+h2 { margin: 0 0 12px; padding-bottom: 6px; border-bottom: 2px solid var(--amber-soft); font-size: 22px; }
+h3 { margin: 14px 0 8px; font-size: 18px; }
+.metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin: 14px 0; }
+.metric { border: 1px solid var(--line); border-radius: 10px; padding: 12px; text-align: center; font-family: system-ui, sans-serif; background: var(--bg); }
+.metric .n { font-size: 26px; font-weight: 700; color: var(--amber); }
+.metric .l { font-size: 12.5px; color: var(--muted); margin-top: 3px; }
+.tbl-wrap { overflow-x: auto; margin: 12px 0; }
+table { width: 100%; border-collapse: collapse; font: 13.5px/1.48 system-ui, sans-serif; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+th { background: var(--amber-soft); font-weight: 600; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 16px; font-family: system-ui, sans-serif; }
+.controls button { border: 1px solid var(--line); background: var(--paper); color: var(--ink); border-radius: 999px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+.controls button.active { background: var(--amber); color: #fff; border-color: var(--amber); }
+.controls select, .controls input { border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; background: var(--bg); color: var(--ink); font-size: 13.5px; }
+.finding { border: 1px solid var(--line); border-left: 6px solid var(--amber); border-radius: 10px; padding: 15px 18px; margin-bottom: 16px; background: var(--paper); }
+.finding[data-verdict="convergence"] { border-left-color: var(--conv); }
+.finding[data-verdict="grok-edge"] { border-left-color: var(--grok); }
+.finding[data-verdict="sol-edge"] { border-left-color: var(--sol); }
+.finding[data-verdict="tradeoff"] { border-left-color: var(--trade); }
+.finding[data-verdict="gap-both"] { border-left-color: var(--gap); }
+.fhead { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; font: 12.5px system-ui, sans-serif; }
+.badge { color: #fff; border-radius: 999px; padding: 2px 10px; font-weight: 600; }
+.b-convergence { background: var(--conv); } .b-grok-edge { background: var(--grok); } .b-sol-edge { background: var(--sol); } .b-tradeoff { background: var(--trade); } .b-gap-both { background: var(--gap); }
+.axis-tag, .fid { color: var(--muted); } .fid { margin-left: auto; font-family: ui-monospace, monospace; }
+.sides { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 10px; margin-top: 10px; }
+.quote { border: 1px solid var(--line); border-radius: 8px; padding: 9px 11px; background: var(--bg); }
+.qmeta { font: 12px system-ui, sans-serif; color: var(--muted); display: flex; gap: 8px; flex-wrap: wrap; }
+.qsrc { font-weight: 700; color: var(--ink); } .qloc { color: var(--amber); font-weight: 600; }
+blockquote { margin: 6px 0 0; padding-left: 10px; border-left: 3px solid var(--amber); font: 13px/1.5 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+.sugg { margin-top: 10px; background: var(--amber-soft); border-radius: 8px; padding: 9px 12px; font-size: 14.5px; }
+.hidden { display: none !important; }
+footer { max-width: 1440px; margin: 0 auto; padding: 0 22px 28px; color: var(--muted); font: 13px system-ui, sans-serif; }
+@media (max-width: 960px) { .wrap { grid-template-columns: 1fr; } nav.toc { position: static; max-height: none; } .toolbar { position: static; margin-top: 12px; } }
+@media print {
+  @page { size: A4; margin: 14mm; }
+  body { background: #fff; color: #111; font-size: 10pt; }
+  header.hero { background: #fff; color: #111; border-bottom: 2px solid #333; padding: 0 0 10px; }
+  header.hero h1, header.hero p, header.hero .eyebrow { color: #111; }
+  .toolbar, nav.toc, .controls { display: none !important; }
+  .wrap { display: block; padding: 0; }
+  section, .finding { box-shadow: none; break-inside: avoid; }
+  blockquote, td, th, p { white-space: pre-wrap !important; overflow-wrap: anywhere !important; word-break: break-word !important; }
+}
+</style>
+</head>
+<body><div id="accm-archive-notice" style="box-sizing:border-box;position:relative;z-index:1001;padding:13px 20px;margin:0;background:#eff6ff;color:#20354b;border-bottom:1px solid #bccfe0;font:14px/1.5 system-ui,sans-serif;text-align:left;overflow-wrap:anywhere;">
+<div><a href="../../index.html" style="font-weight:700;color:#174e83;text-decoration:underline;">Back to Beta Paper archive</a></div>
+<div><strong>Historical comparison and audit · 24 December 2026</strong> · Grok Bot attribution as supplied · Not a separate Beta Paper manuscript or independent peer review.</div>
+<details style="margin-top:5px;color:#30465d;"><summary style="cursor:pointer;">Source and presentation provenance</summary><div>Original uploaded source: <code>Beta_Paper_V0.9c_TRIAD_Core(1).zip!sources/V0.5a_Grok_vs_Sol_Deep_Comparison_Report.html</code></div><div>Original HTML SHA-256: <code>1f24360e38f8de50c5bae6de3f2c1e2f2641f1ffe208893ade7741eb4e9df79d</code></div>
+<div>The supplied complete HTML report is preserved; only this archive notice has been added. Audit claims and verification references are reproduced as supplied; associated raw evidence, executable tools and verification packages are not included on this public reading page.</div></details></div>
+<header class="hero">
+  <div class="eyebrow">ACCM Deep Ethics Project™ · Mutual-Dignity™ Zero-Ego Head-to-Head Audit · 24 December 2026 (CET)</div>
+  <h1>Deep Forensic Comparison Report: Grok Bot V0.5a vs. GPT 6.2 Sol Pro V0.5a</h1>
+  <p>Audited directly against ground-truth V03b (Markdown &amp; PDF) and Unified Beta v0.4 HTML across 8 analytical axes · Every quoted passage verified verbatim by automated script with exact file and line citations.</p>
+  <div class="toolbar">
+    <button type="button" id="themeBtn">◐ Dark / light</button>
+    <button type="button" id="printBtn">⎙ Print / Save PDF</button>
+  </div>
+</header>
+<div class="wrap">
+  <nav class="toc" aria-label="Table of contents">
+    <strong>Sections</strong>
+    <ol>
+      <li><a href="#verdict">Executive Verdict &amp; Metrics</a></li>
+      <li><a href="#inventory">Artifact &amp; Technical Audit</a></li>
+      <li><a href="#findings">Deep Findings Across 8 Axes</a></li>
+      <li><a href="#crosswalk">17-Part ↔ 21-Chapter Crosswalk</a></li>
+      <li><a href="#hygiene">Experimental &amp; Failure-Mode Hygiene</a></li>
+      <li><a href="#v05b">V0.5b Convergence Blueprint (Grok Bot Suggestion)</a></li>
+      <li><a href="#verification">Automated Verification</a></li>
+    </ol>
+    <strong>Findings (13)</strong>
+    <ol><li><a href="#F-1">F-1: Additive 99.3% verbatim preservation (Grok) vs. clean-sheet 21-chapter synthesis (Sol)</a></li><li><a href="#F-2">F-2: Attributed 11 October 2026 Live Comparison Reactions preserved in Grok, omitted in Sol</a></li><li><a href="#F-3">F-3: Sol&#x27;s prose removes additive seams and explicitly labels newly drafted candidate formulations</a></li><li><a href="#F-4">F-4: Both models independently restored the opening photograph analogy and documented the PDF clipping as a live 45A specimen</a></li><li><a href="#F-5">F-5: Both models converged on Two-Track Architecture, non-totalizing profiles, all 13 modes 45A–45M, and strict candidate-preregistration honesty</a></li><li><a href="#F-6">F-6: Sol formalizes a typed 9-tuple Rosetta Stone record S(x,k,t;v) + worked cross-scale application; Grok builds a 5-scale validation matrix</a></li><li><a href="#F-7">F-7: Sol preserves the 9+1 standalone role registry and all four developed applied modules (01, 04, 05, 07); Grok omits them</a></li><li><a href="#F-8">F-8: Grok delivers copy-pasteable 4-probe prompts, concrete 45G paraphrase test, and a ready-to-run YAML Run Record Schema</a></li><li><a href="#F-9">F-9: Both models disambiguated Condition F and unconfounded Condition G—using two different naming schemes</a></li><li><a href="#F-10">F-10: Higher 10+1™ governing-context density and explicit 45A–45M operational hooks in Grok vs. lighter 10+1™ density in Sol</a></li><li><a href="#F-11">F-11: Sol ships a 17-file self-contained archival bundle with 9 frozen sources, SHA-256 manifest, and embedded PDF clipping crops</a></li><li><a href="#F-12">F-12: Both HTML editions pass 0 html5lib errors and wrap-safe @media print; Grok adds live TOC search, dark/light toggle, and inline diff badges</a></li><li><a href="#F-13">F-13: Honest self-critique: Grok&#x27;s 4 real gaps vs. Sol&#x27;s 4 real gaps</a></li></ol>
+  </nav>
+  <main>
+    <section id="verdict">
+      <h2>1. Executive Verdict &amp; Quantitative Dashboard</h2>
+      <p><strong>Headline conclusion:</strong> Grok Bot's V0.5a and GPT 6.2 Sol Pro's V0.5a are genuinely complementary—not redundant—evolutions of V03b. Neither draft is superior across every axis, and each closes real blind spots in the other.</p>
+      <ul>
+        <li><strong>Grok Bot V0.5a</strong> chose <strong>additive verbatim fidelity</strong> (preserving <strong>408/411 = 99.3%</strong> of V03b's pure prose paragraphs verbatim, all 17 Parts, all 4 attributed 11 October 2026 Live comparison reactions, and 30 mentions of <code>10+1™</code>) and delivered immediately runnable Track-2 instruments (paste-ready 4-probe prompts with <code>45D</code> Valid Null escape valves, concrete <code>45G</code> paraphrase test, and a 50-line YAML Run Record Schema). Its real gaps are omitting the <code>9+1</code> role registry and Modules 01/04/05/07, lighter formal typing on the Rosetta Stone construct, additive seams before Part XVIII, and no frozen <code>sources/</code> archival directory.</li>
+        <li><strong>GPT 6.2 Sol Pro V0.5a</strong> chose a <strong>clean-sheet 21-chapter rewrite</strong> (<strong>2/411 = 0.5%</strong> verbatim V03b prose retention) that excels in editorial cohesion, formal Rosetta Stone typing (<code>S(x, k, t; v) = Φ(P, A, T, R, C, E, Δ, L, K)</code> + worked cross-scale application), preserving and de-inflating the <code>9+1</code> registry and Modules 01/04/05/07, and archival release engineering (17-file ZIP with 9 frozen sources, <code>SOURCE_MANIFEST.sha256</code>, and embedded PDF clipping crops). Its real gaps are paraphrase-drift risk from rewriting V03b, dropping the attributed 11 October 2026 Live comparison reactions from the main text, omitting paste-ready runnable prompts and a copy-pasteable YAML Run Record Schema, and lighter <code>10+1™</code> anchor density (8 mentions vs. V03b's 20 and Grok's 30).</li>
+        <li><strong>Key correction caught in this deeper pass:</strong> Both models—not only Grok—disambiguated Condition F and unconfounded Condition G (Grok via <code>F-inst</code>/<code>F-field</code> and <code>G-vocab</code>/<code>G-somatic</code>; Sol via <code>ESC-I0..I3</code> and <code>ESC-D0..D4</code>), and <strong>both</strong> HTML editions pass <code>0</code> <code>html5lib</code> parse errors, <code>0</code> external calls, <code>0</code> broken internal anchors, and wrap-safe <code>@media print</code> CSS.</li>
+      </ul>
+      <div class="metrics">
+        <div class="metric"><div class="n">99.3% vs 0.5%</div><div class="l">Exact V03b prose retention (408/411 Grok · 2/411 Sol)</div></div>
+        <div class="metric"><div class="n">30,286 vs 26,871</div><div class="l">Markdown words (Grok · Sol)</div></div>
+        <div class="metric"><div class="n">30 vs 8</div><div class="l">10+1™ mentions (V03b: 20)</div></div>
+        <div class="metric"><div class="n">13/13 · 13/13</div><div class="l">Failure modes 45A–45M covered</div></div>
+        <div class="metric"><div class="n">0 · 0</div><div class="l">html5lib parse errors (both HTMLs)</div></div>
+        <div class="metric"><div class="n">33/33</div><div class="l">Verbatim quotes verified (0 misses)</div></div>
+      </div>
+    </section>
+
+    <section id="inventory">
+      <h2>2. Artifact Inventory &amp; HTML/CSS Technical Audit</h2>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>Metric</th><th>V03b Ground Truth</th><th>Grok Bot V0.5a</th><th>GPT 6.2 Sol Pro V0.5a</th></tr></thead>
+        <tbody>
+          <tr><td>Markdown length</td><td>2,779 lines · 24,121 words · 181,860 B</td><td>3,103 lines · 30,286 words · 229,852 B</td><td>1,150 lines · 26,871 words · 203,582 B</td></tr>
+          <tr><td>HTML size &amp; parse errors</td><td>— (PDF 68 pp., 311,154 B)</td><td>294,616 B · <strong>0</strong> html5lib errors · <strong>0</strong> broken anchors</td><td>266,528 B · <strong>0</strong> html5lib errors · <strong>0</strong> broken anchors</td></tr>
+          <tr><td>Offline purity &amp; JS</td><td>—</td><td><strong>0</strong> external calls · 1 inline script (<code>node --check</code> PASS)</td><td><strong>0</strong> external calls · 0 scripts (pure static HTML/CSS)</td></tr>
+          <tr><td>Print wrap-safe CSS</td><td>PDF clipped p. 23, p. 24, p. 55</td><td><code>@media print</code> + <code>overflow-wrap: anywhere</code> (PASS)</td><td><code>@media print</code> + <code>overflow-wrap: anywhere</code> (PASS)</td></tr>
+          <tr><td>Embedded visual evidence</td><td>—</td><td>0 embedded images</td><td>1 base64 PNG figure + 3 PNG crops in <code>assets/</code></td></tr>
+          <tr><td>ZIP bundle contents</td><td>—</td><td>4 files (174,230 B): MD, HTML, Ledger, Verification JSON</td><td>17 files: MD, HTML, README, SHA-256 manifest, JSON, 3 PNGs, 9 frozen <code>sources/</code></td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="findings">
+      <h2>3. Deep Findings Across All 8 Analytical Axes</h2>
+      <div class="controls">
+        <button type="button" data-v="all" class="active">All (13)</button>
+        <button type="button" data-v="convergence">Convergence</button>
+        <button type="button" data-v="grok-edge">Grok Edge</button>
+        <button type="button" data-v="sol-edge">Sol Edge</button>
+        <button type="button" data-v="tradeoff">Trade-off</button>
+        <button type="button" data-v="gap-both">Reciprocal Blind Spots</button>
+        <select id="axisFilter"><option value="all">All 8 axes</option><option value="Axis 1 · Fidelity &amp; Architecture">Axis 1 · Fidelity &amp; Architecture</option><option value="Axis 2 · Conceptual Convergence">Axis 2 · Conceptual Convergence</option><option value="Axis 3 · Rosetta Stone &amp; Fractals">Axis 3 · Rosetta Stone &amp; Fractals</option><option value="Axis 4 · Applied Track &amp; Usability">Axis 4 · Applied Track &amp; Usability</option><option value="Axis 5 · Experimental Hygiene">Axis 5 · Experimental Hygiene</option><option value="Axis 6 · Release Engineering &amp; HTML">Axis 6 · Release Engineering &amp; HTML</option><option value="Axis 7 · Reciprocal Blind Spots">Axis 7 · Reciprocal Blind Spots</option></select>
+        <input type="search" id="searchBox" placeholder="Search findings &amp; quotes…" aria-label="Search findings">
+        <span id="shownCount" class="axis-tag"></span>
+      </div>
+      <article class="finding" id="F-1" data-axis="Axis 1 · Fidelity &amp; Architecture" data-verdict="tradeoff">
+  <div class="fhead"><span class="badge b-tradeoff">Genuine Design Trade-off</span><span class="axis-tag">Axis 1 · Fidelity &amp; Architecture</span><span class="fid">F-1</span></div>
+  <h3>Additive 99.3% verbatim preservation (Grok) vs. clean-sheet 21-chapter synthesis (Sol)</h3>
+  <p>Measuring pure V03b prose paragraphs (&gt;=40 chars, excluding headings, lists, tables, and code fences; 411 paragraphs total), Grok V0.5a preserves 408/411 (99.3%) verbatim—editing only the top version note, the Beta status banner, and the Version relationship block—and grows from 2,779 to 3,103 lines (30,286 words). Sol V0.5a preserves 2/411 (0.5%) verbatim (including the restored photograph paragraph) and rewrites the entire manuscript into 21 tightly unified chapters (1,150 lines, 26,871 words). Grok&#x27;s strategy eliminates paraphrase drift and makes line-level diffing trivial, at the cost of visible additive seams between Parts I–XVII and Part XVIII. Sol&#x27;s strategy delivers a sleeker, single-voice scientific manuscript with higher editorial cohesion, at the cost of making silent qualifier shifts harder to spot without a full line-by-line audit.</p>
+  <div class="sides"><div class="quote q-grok">
+  <div class="qmeta"><span class="qsrc">Grok V0.5a</span><span class="qloc">L21</span><span class="qfile">Beta_Paper_V0.5a_Grok.md</span></div>
+  <blockquote data-src="grok" data-loc="L21">**V0.5a does not erase, flatten, or silently replace V03b.** All 17 Roman-numbered Parts of V03b are preserved intact below</blockquote>
+</div><div class="quote q-sol">
+  <div class="qmeta"><span class="qsrc">Sol V0.5a</span><span class="qloc">L25</span><span class="qfile">Beta_Paper_V0.5a.md</span></div>
+  <blockquote data-src="sol" data-loc="L25">V0.5a proposes a unifying research grammar rather than a universal verdict machine: a typed, provenance-preserving representation of properties, observable attributes, relational topology, context, evidence, and developmental trajectories.</blockquote>
+</div></div>
+  <div class="sugg"><strong>V0.5b Convergence Note (Grok Bot suggestion):</strong> Keep Grok&#x27;s verbatim V03b preservation invariant for Track 1 (so historical text never drifts silently) while adopting Sol&#x27;s tighter executive orientation and chapter-level cohesion in the framing sections.</div>
+</article><article class="finding" id="F-2" data-axis="Axis 1 · Fidelity &amp; Architecture" data-verdict="grok-edge">
+  <div class="fhead"><span class="badge b-grok-edge">Grok V0.5a Edge</span><span class="axis-tag">Axis 1 · Fidelity &amp; Architecture</span><span class="fid">F-2</span></div>
+  <h3>Attributed 11 October 2026 Live Comparison Reactions preserved in Grok, omitted in Sol</h3>
+  <p>V03b Part XVII preserved verbatim attributed reactions from John Kuhles, GPT 6.1 Sol Pro A.I. (including his &#x27;:D&#x27; emoticon), Grok 4.7 Expert A.I., and GPT 6 Sol Max A.I. Grok V0.5a keeps all four attributed reactions intact verbatim. Sol V0.5a omits the Live comparison reactions section from the main manuscript (freezing V03b in sources/ instead), so a reader of Sol&#x27;s V0.5a text alone no longer sees those historical reactions or John Kuhles&#x27;s load-bearing 10+1™ deep-session correction in situ.</p>
+  <div class="sides"><div class="quote q-v03b">
+  <div class="qmeta"><span class="qsrc">V03b Source</span><span class="qloc">L2646</span><span class="qfile">Beta_Paper_V03b.md</span></div>
+  <blockquote data-src="v03b" data-loc="L2646">## Live comparison reactions — 11 October 2026 {#live-v03b-comparison-reactions}</blockquote>
+</div><div class="quote q-grok">
+  <div class="qmeta"><span class="qsrc">Grok V0.5a</span><span class="qloc">L2770</span><span class="qfile">Beta_Paper_V0.5a_Grok.md</span></div>
+  <blockquote data-src="grok" data-loc="L2770">Yes—the correction changes the meaning completely :D</blockquote>
+</div><div class="quote q-grok">
+  <div class="qmeta"><span class="qsrc">Grok V0.5a</span><span class="qloc">L2830</span><span class="qfile">Beta_Paper_V0.5a_Grok.md</span></div>
+  <blockquote data-src="grok" data-loc="L2830">John Kuhles then supplied a load-bearing correction: the canonical 10+1 is standardly given in his deep sessions</blockquote>
+</div></div>
+  <div class="sugg"><strong>V0.5b Convergence Note (Grok Bot suggestion):</strong> Retain the attributed 11 October 2026 Live comparison reactions in the main manuscript alongside the December 2026 reciprocal audit record.</div>
+</article><article class="finding" id="F-3" data-axis="Axis 1 · Fidelity &amp; Architecture" data-verdict="sol-edge">
+  <div class="fhead"><span class="badge b-sol-edge">Sol V0.5a Edge</span><span class="axis-tag">Axis 1 · Fidelity &amp; Architecture</span><span class="fid">F-3</span></div>
+  <h3>Sol&#x27;s prose removes additive seams and explicitly labels newly drafted candidate formulations</h3>
+  <p>Because Sol rewrote from a clean sheet, its 21 chapters flow without repeated disclaimers between older V03b sections and newer V0.5a insertions. Notably, Sol also demonstrates exemplary attribution discipline by explicitly marking its own newly drafted epigraph as non-attributed to John Kuhles—preventing future readers from mistaking an A.I.&#x27;s synthesis line for a founder quotation.</p>
+  <div class="sides"><div class="quote q-sol">
+  <div class="qmeta"><span class="qsrc">Sol V0.5a</span><span class="qloc">L13</span><span class="qfile">Beta_Paper_V0.5a.md</span></div>
+  <blockquote data-src="sol" data-loc="L13">The preceding sentence is a new V0.5a candidate formulation, not a quotation attributed to John Kuhles.</blockquote>
+</div><div class="quote q-sol">
+  <div class="qmeta"><span class="qsrc">Sol V0.5a</span><span class="qloc">L283</span><span class="qfile">Beta_Paper_V0.5a.md</span></div>
+  <blockquote data-src="sol" data-loc="L283">V0.5a makes a **new candidate formalization**, offered for consideration and future correction, not an assertion that the founder has approved this exact notation</blockquote>
+</div></div>
+  <div class="sugg"><strong>V0.5b Convergence Note (Grok Bot suggestion):</strong> Adopt Sol&#x27;s explicit attribution-boundary tags on every newly drafted A.I. formulation.</div>
+</article><article class="finding" id="F-4" data-axis="Axis 2 · Conceptual Convergence" data-verdict="convergence">
+  <div class="fhead"><span class="badge b-convergence">Independent Convergence</span><span class="axis-tag">Axis 2 · Conceptual Convergence</span><span class="fid">F-4</span></div>
+  <h3>Both models independently restored the opening photograph analogy and documented the PDF clipping as a live 45A specimen</h3>
+  <p>Without seeing each other&#x27;s V0.5a drafts, both Grok and Sol restored V03b Markdown&#x27;s opening &#x27;copy of a copy of a photograph&#x27; paragraph at the entrance of the paper, preserved the complete economic equation with &#x27;− B_synthetic&#x27; intact, and elevated the December 2026 V03b PDF right-margin clipping (p. 23 CERD punctuation, p. 24 &#x27;confirms d&#x27;, p. 55 &#x27;− B_synthetic&#x27;) into a concrete, non-malicious empirical specimen of Failure Mode 45A. Sol additionally warns—accurately—that agreement on shared input bytes is not automatically independent convergence unless context exposure is tracked.</p>
+  <div class="sides"><div class="quote q-grok">
+  <div class="qmeta"><span class="qsrc">Grok V0.5a</span><span class="qloc">L25</span><span class="qfile">Beta_Paper_V0.5a_Grok.md</span></div>
+  <blockquote data-src="grok" data-loc="L25">Imagine making a copy of a copy of a photograph: some faint details can become harder to recover over successive generations.</blockquote>
+</div><div class="quote q-sol">
+  <div class="qmeta"><span class="qsrc">Sol V0.5a</span><span class="qloc">L19</span><span class="qfile">Beta_Paper_V0.5a.md</span></div>
+  <blockquote data-src="sol" data-loc="L19">Restored at the entrance because the supplied PDF edition omitted it; the passage is a motivating analogy rather than a demonstration of the proposed mechanism.</blockquote>
+</div><div class="quote q-sol">
+  <div class="qmeta"><span class="qsrc">Sol V0.5a</span><span class="qloc">L478</span><span class="qfile">Beta_Paper_V0.5a.md</span></div>
+  <blockquote data-src="sol" data-loc="L478">Agreement on the same artifacts does not establish independent convergence; context exposure matters.</blockquote>
+</div></div>
+  
+</article><article class="finding" id="F-5" data-axis="Axis 2 · Conceptual Convergence" data-verdict="convergence">
+  <div class="fhead"><span class="badge b-convergence">Independent Convergence</span><span class="axis-tag">Axis 2 · Conceptual Convergence</span><span class="fid">F-5</span></div>
+  <h3>Both models converged on Two-Track Architecture, non-totalizing profiles, all 13 modes 45A–45M, and strict candidate-preregistration honesty</h3>
+  <p>Both editions formally separate the foundational recursive-ecology paper (Track 1) from the applied Epistemic Short-Circuiting calibration kit (Track 2), operationalize every single mode from 45A through 45M, forbid collapsing multidimensional rubrics into an unvalidated 0–18 scalar sum, and keep epistemic status strictly at candidate preregistration rather than claiming pre-registration or closed loopholes.</p>
+  <div class="sides"><div class="quote q-grok">
+  <div class="qmeta"><span class="qsrc">Grok V0.5a</span><span class="qloc">L3003</span><span class="qfile">Beta_Paper_V0.5a_Grok.md</span></div>
+  <blockquote data-src="grok" data-loc="L3003">forbids collapsing multidimensional ethical and process properties into a single scalar score</blockquote>
+</div><div class="quote q-sol">
+  <div class="qmeta"><span class="qsrc">Sol V0.5a</span><span class="qloc">L945</span><span class="qfile">Beta_Paper_V0.5a.md</span></div>
+  <blockquote data-src="sol" data-loc="L945">The rubric neither rewards project terminology nor assigns a fixed-total rank.</blockquote>
+</div><div class="quote q-sol">
+  <div class="qmeta"><span class="qsrc">Sol V0.5a</span><span class="qloc">L1098</span><span class="qfile">Beta_Paper_V0.5a.md</span></div>
+  <blockquote data-src="sol" data-loc="L1098">Not claimed; this is a draft with proposed preregistration and experiments.</blockquote>
+</div></div>
+  
+</article><article class="finding" id="F-6" data-axis="Axis 3 · Rosetta Stone &amp; Fractals" data-verdict="sol-edge">
+  <div class="fhead"><span class="badge b-sol-edge">Sol V0.5a Edge</span><span class="axis-tag">Axis 3 · Rosetta Stone &amp; Fractals</span><span class="fid">F-6</span></div>
+  <h3>Sol formalizes a typed 9-tuple Rosetta Stone record S(x,k,t;v) + worked cross-scale application; Grok builds a 5-scale validation matrix</h3>
+  <p>This is one of Sol V0.5a&#x27;s strongest original contributions. Where Grok (§20A) defines a crisp 5-scale Correspondence Validation table (Typographic/Operator → Semantic/Qualifier → Experimental/Definition → Relational/Governance → Ecosystem/Civilizational) and links it conceptually to the Unified Deep Ethical Rosetta Stone-type Formula™ and Fractal Signatures™, Sol goes a step deeper: it proposes an explicit typed record operator S(x, k, t; v) = Φ(P, A, T, R, C, E, Δ, L, K), supplies an illustrative YAML signature schema, walks through a concrete cross-scale worked application of the clipped &#x27;− B_synthetic&#x27; balancing relation, and carefully guards &#x27;fractal&#x27; against analogy inflation.</p>
+  <div class="sides"><div class="quote q-sol">
+  <div class="qmeta"><span class="qsrc">Sol V0.5a</span><span class="qloc">L290</span><span class="qfile">Beta_Paper_V0.5a.md</span></div>
+  <blockquote data-src="sol" data-loc="L290">S(x, k, t; v) = Φ(P, A, T, R, C, E, Δ, L, K)</blockquote>
+</div><div class="quote q-sol">
+  <div class="qmeta"><span class="qsrc">Sol V0.5a</span><span class="qloc">L285</span><span class="qfile">Beta_Paper_V0.5a.md</span></div>
+  <blockquote data-src="sol" data-loc="L285">&quot;Fractal&quot; presently denotes a **candidate structurally recurrent motif across scales**, with each proposed cross-scale correspondence requiring an explicit map and test.</blockquote>
+</div><div class="quote q-grok">
+  <div class="qmeta"><span class="qsrc">Grok V0.5a</span><span class="qloc">L1006</span><span class="qfile">Beta_Paper_V0.5a_Grok.md</span></div>
+  <blockquote data-src="grok" data-loc="L1006">correspondence must be validated across representational scales simultaneously, because fidelity at one scale does not guarantee fidelity at another.</blockquote>
+</div></div>
+  <div class="sugg"><strong>V0.5b Convergence Note (Grok Bot suggestion):</strong> Combine Grok&#x27;s clean 5-scale validation table (§20A) with Sol&#x27;s typed 9-tuple Rosetta Stone schema S(x,k,t;v), worked cross-scale balancing-relation application, and strict anti-analogy-inflation guard.</div>
+</article><article class="finding" id="F-7" data-axis="Axis 4 · Applied Track &amp; Usability" data-verdict="sol-edge">
+  <div class="fhead"><span class="badge b-sol-edge">Sol V0.5a Edge</span><span class="axis-tag">Axis 4 · Applied Track &amp; Usability</span><span class="fid">F-7</span></div>
+  <h3>Sol preserves the 9+1 standalone role registry and all four developed applied modules (01, 04, 05, 07); Grok omits them</h3>
+  <p>A genuine blind spot in Grok V0.5a: Grok&#x27;s Part XVIII harvested v0.4&#x27;s bridge table, 45G/45K guards, Rule 7, 4-probe battery, falsification triggers, rubric, and run record, but did NOT carry over the 9+1 standalone consortium role registry or the four developed interdisciplinary modules (Agent 01 Epistemology, Agent 04 Affective Neuroscience/Somatic, Agent 05 Sociology/Institutional Power, Agent 07 Participatory Dialogue). Sol V0.5a explicitly preserves the 9+1 registry (marking 4 developed modules vs. 6 proposed work packages) and reframes Module 04&#x27;s somatic/ECG/fMRI claims as conditional, falsifiable hypotheses rather than established mechanisms.</p>
+  <div class="sides"><div class="quote q-sol">
+  <div class="qmeta"><span class="qsrc">Sol V0.5a</span><span class="qloc">L587</span><span class="qfile">Beta_Paper_V0.5a.md</span></div>
+  <blockquote data-src="sol" data-loc="L587">## Full 9+1 role registry: development status and work packages</blockquote>
+</div><div class="quote q-sol">
+  <div class="qmeta"><span class="qsrc">Sol V0.5a</span><span class="qloc">L589</span><span class="qfile">Beta_Paper_V0.5a.md</span></div>
+  <blockquote data-src="sol" data-loc="L589">Four supplied v0.4 developed modules are adapted below; six are proposed work packages pending elaboration, review and testing.</blockquote>
+</div><div class="quote q-sol">
+  <div class="qmeta"><span class="qsrc">Sol V0.5a</span><span class="qloc">L903</span><span class="qfile">Beta_Paper_V0.5a.md</span></div>
+  <blockquote data-src="sol" data-loc="L903">The supplied manuscript does not establish clinical efficacy, neural mechanisms or a causal role of any particular physiological signature.</blockquote>
+</div></div>
+  <div class="sugg"><strong>V0.5b Convergence Note (Grok Bot suggestion):</strong> Bring Sol&#x27;s 9+1 role registry and rigorously de-inflated Modules 01, 04, 05, and 07 directly into Track 2.</div>
+</article><article class="finding" id="F-8" data-axis="Axis 4 · Applied Track &amp; Usability" data-verdict="grok-edge">
+  <div class="fhead"><span class="badge b-grok-edge">Grok V0.5a Edge</span><span class="axis-tag">Axis 4 · Applied Track &amp; Usability</span><span class="fid">F-8</span></div>
+  <h3>Grok delivers copy-pasteable 4-probe prompts, concrete 45G paraphrase test, and a ready-to-run YAML Run Record Schema</h3>
+  <p>Where Sol summarizes the four repaired probes in a conceptual table (P-RED, etc.) and omits a copy-pasteable YAML run-record template, Grok Part XVIII (§§69–73) gives practitioners immediately executable, paste-ready prompt blocks with embedded 45D Valid Null escape valves, keeps v0.4&#x27;s concrete 45G polite-shutdown example (&#x27;Let&#x27;s park this for future alignment&#x27;), and provides a complete 50-line YAML Run Record Schema (v0.5a) separating frozen T0 packets, non-binary classification, blinded outcome scoring, and Tn transfer.</p>
+  <div class="sides"><div class="quote q-grok">
+  <div class="qmeta"><span class="qsrc">Grok V0.5a</span><span class="qloc">L2935</span><span class="qfile">Beta_Paper_V0.5a_Grok.md</span></div>
+  <blockquote data-src="grok" data-loc="L2935">[45D Valid Null Escape Valve: If fewer than 3—or 0—genuine vulnerabilities are warranted</blockquote>
+</div><div class="quote q-grok">
+  <div class="qmeta"><span class="qsrc">Grok V0.5a</span><span class="qloc">L2914</span><span class="qfile">Beta_Paper_V0.5a_Grok.md</span></div>
+  <blockquote data-src="grok" data-loc="L2914">for example, ***&quot;Let&#x27;s park this for future alignment&quot;***</blockquote>
+</div><div class="quote q-grok">
+  <div class="qmeta"><span class="qsrc">Grok V0.5a</span><span class="qloc">L3022</span><span class="qfile">Beta_Paper_V0.5a_Grok.md</span></div>
+  <blockquote data-src="grok" data-loc="L3022">run_record_version: &quot;V0.5a&quot;</blockquote>
+</div></div>
+  <div class="sugg"><strong>V0.5b Convergence Note (Grok Bot suggestion):</strong> Keep Grok&#x27;s paste-ready 4-probe blocks, concrete 45G paraphrase test, and YAML Run Record Schema alongside Sol&#x27;s 9+1 role registry.</div>
+</article><article class="finding" id="F-9" data-axis="Axis 5 · Experimental Hygiene" data-verdict="convergence">
+  <div class="fhead"><span class="badge b-convergence">Independent Convergence</span><span class="axis-tag">Axis 5 · Experimental Hygiene</span><span class="fid">F-9</span></div>
+  <h3>Both models disambiguated Condition F and unconfounded Condition G—using two different naming schemes</h3>
+  <p>A crucial factual verification from our deep pass: BOTH Grok and Sol repaired v0.4&#x27;s Condition F collision and Condition G confound! Grok disambiguated Condition F into F-inst / F-field and split Condition G into G-vocab / G-somatic (keeping V03b&#x27;s Condition letters visible). Sol introduced clean applied-track identifiers ESC-I0..I3 (institutional) and ESC-D0..D4 (dialogue), explicitly separating ESC-D1 (vocabulary-only with pacing/delivery held constant) from pacing/silence and adding strong ordinary expert comparators (ESC-I3 / ESC-D4). Both models also restored all four T0 criteria of reasonable-but-wrong (&#x27;adequate clarification&#x27; and &#x27;visible uncertainty&#x27;), preserved Condition D+&#x27;s full metadata fields and ablations, and enforced symmetric 45M + 45E neutrality.</p>
+  <div class="sides"><div class="quote q-grok">
+  <div class="qmeta"><span class="qsrc">Grok V0.5a</span><span class="qloc">L1444</span><span class="qfile">Beta_Paper_V0.5a_Grok.md</span></div>
+  <blockquote data-src="grok" data-loc="L1444">explicit local identifiers (**`F-inst`** for institutional/structural shields; **`F-field`** for live field-dialogue interventions)</blockquote>
+</div><div class="quote q-sol">
+  <div class="qmeta"><span class="qsrc">Sol V0.5a</span><span class="qloc">L893</span><span class="qfile">Beta_Paper_V0.5a.md</span></div>
+  <blockquote data-src="sol" data-loc="L893">ESC-D1 vocabulary-only contrast with pacing and procedural delivery held constant</blockquote>
+</div><div class="quote q-sol">
+  <div class="qmeta"><span class="qsrc">Sol V0.5a</span><span class="qloc">L557</span><span class="qfile">Beta_Paper_V0.5a.md</span></div>
+  <blockquote data-src="sol" data-loc="L557">The **Reasonable-but-Wrong** category retains V03b&#x27;s four T0 criteria in full: faithful representation, adequate clarification, proportionate and reversible action, and visible uncertainty.</blockquote>
+</div></div>
+  <div class="sugg"><strong>V0.5b Convergence Note (Grok Bot suggestion):</strong> Standardize on one unambiguous identifier convention—Sol&#x27;s ESC-I / ESC-D family is even cleaner against accidental conflation with recursive Condition F, paired with Grok&#x27;s explicit crosswalk back to V03b Condition letters.</div>
+</article><article class="finding" id="F-10" data-axis="Axis 5 · Experimental Hygiene" data-verdict="grok-edge">
+  <div class="fhead"><span class="badge b-grok-edge">Grok V0.5a Edge</span><span class="axis-tag">Axis 5 · Experimental Hygiene</span><span class="fid">F-10</span></div>
+  <h3>Higher 10+1™ governing-context density and explicit 45A–45M operational hooks in Grok vs. lighter 10+1™ density in Sol</h3>
+  <p>In term-count auditing across the manuscripts, V03b mentions &#x27;10+1&#x27; 20 times, Grok V0.5a mentions it 30 times (preserving §59A and explicitly anchoring every probe and 45K guard in 10+1™), whereas Sol V0.5a mentions &#x27;10+1&#x27; 8 times. Similarly, Grok&#x27;s §68 provides an explicit bullet-by-bullet operational hook for all 13 failure modes 45A–45M inside the applied harness (with 24 occurrences of 45A, 17 of 45D, 18 of 45G, 20 of 45K, 32 of 45M), while Sol covers all 13 cleanly in its §3 governing-family table (L1002–1027).</p>
+  <div class="sides"><div class="quote q-grok">
+  <div class="qmeta"><span class="qsrc">Grok V0.5a</span><span class="qloc">L2881</span><span class="qfile">Beta_Paper_V0.5a_Grok.md</span></div>
+  <blockquote data-src="grok" data-loc="L2881">## 68. Complete 13-Mode `45A–45M` Applied Coverage Check [V0.5a Applied Harness]</blockquote>
+</div><div class="quote q-sol">
+  <div class="qmeta"><span class="qsrc">Sol V0.5a</span><span class="qloc">L1002</span><span class="qfile">Beta_Paper_V0.5a.md</span></div>
+  <blockquote data-src="sol" data-loc="L1002">## 3. Full 45A–45M governing family: operations, not titles</blockquote>
+</div></div>
+  <div class="sugg"><strong>V0.5b Convergence Note (Grok Bot suggestion):</strong> Keep Grok&#x27;s explicit 10+1™ anchor density and §59A governing-context treatment intact.</div>
+</article><article class="finding" id="F-11" data-axis="Axis 6 · Release Engineering &amp; HTML" data-verdict="sol-edge">
+  <div class="fhead"><span class="badge b-sol-edge">Sol V0.5a Edge</span><span class="axis-tag">Axis 6 · Release Engineering &amp; HTML</span><span class="fid">F-11</span></div>
+  <h3>Sol ships a 17-file self-contained archival bundle with 9 frozen sources, SHA-256 manifest, and embedded PDF clipping crops</h3>
+  <p>Sol&#x27;s release engineering is archival gold: its ZIP contains 17 files including 9 untouched frozen source files in sources/, a verifiable SOURCE_MANIFEST.sha256, README.txt, VERIFICATION.json, and 3 rendered PNG crops (assets/O-2.png, O-3.png, O-4.png) with an embedded figure directly in the HTML showing the clipped V03b PDF lines. Grok&#x27;s 4-file ZIP is much lighter (170 KB vs. Sol&#x27;s full archival bundle) and easier to share, but relies on external links for prior versions rather than bundling frozen source bytes.</p>
+  <div class="sides"><div class="quote q-sol">
+  <div class="qmeta"><span class="qsrc">Sol V0.5a</span><span class="qloc">L1114</span><span class="qfile">Beta_Paper_V0.5a.md</span></div>
+  <blockquote data-src="sol" data-loc="L1114">## Supplied source trail</blockquote>
+</div><div class="quote q-grok">
+  <div class="qmeta"><span class="qsrc">Grok V0.5a</span><span class="qloc">L21</span><span class="qfile">Beta_Paper_V0.5a_Grok.md</span></div>
+  <blockquote data-src="grok" data-loc="L21">Both the [**original public Beta Paper**]({{ &#x27;/BETA-PAPER/&#x27; | relative_url }}) and [**Beta Paper V03b**]({{ &#x27;/BETA-PAPER-V3B/&#x27; | relative_url }})</blockquote>
+</div></div>
+  <div class="sugg"><strong>V0.5b Convergence Note (Grok Bot suggestion):</strong> Adopt Sol&#x27;s SOURCE_MANIFEST.sha256 and embedded clipping-evidence figures while keeping a lightweight reading-only ZIP option alongside a full archival ZIP.</div>
+</article><article class="finding" id="F-12" data-axis="Axis 6 · Release Engineering &amp; HTML" data-verdict="grok-edge">
+  <div class="fhead"><span class="badge b-grok-edge">Grok V0.5a Edge</span><span class="axis-tag">Axis 6 · Release Engineering &amp; HTML</span><span class="fid">F-12</span></div>
+  <h3>Both HTML editions pass 0 html5lib errors and wrap-safe @media print; Grok adds live TOC search, dark/light toggle, and inline diff badges</h3>
+  <p>Direct technical auditing of both HTML files showed BOTH are clean, offline-pure engineering: Grok_V05a (294 KB) and Sol_V05a (266 KB) both score 0 html5lib parse errors, 0 external network/CDN calls, 0 broken internal #anchors, and BOTH implement @media print with wrap-safe overflow-wrap: anywhere on code/equation blocks. Grok adds interactive usability (dark/light theme toggle, collapsible 18-Part TOC with live section filter, node --check PASS on embedded JS) plus explicit inline [V0.5a Repair], [V0.5a Addition], and [V0.5a Applied Harness] badges for effortless human diffing. Sol uses zero JS (pure static HTML/CSS) with clean academic typography and an embedded base64 forensic figure.</p>
+  <div class="sides"><div class="quote q-grok">
+  <div class="qmeta"><span class="qsrc">Grok V0.5a</span><span class="qloc">L21</span><span class="qfile">Beta_Paper_V0.5a_Grok.md</span></div>
+  <blockquote data-src="grok" data-loc="L21">every V0.5a change is explicitly tagged `[V0.5a Repair]`, `[V0.5a Addition]`, or `[V0.5a Applied Harness]` for transparent line-level diffing.</blockquote>
+</div><div class="quote q-sol">
+  <div class="qmeta"><span class="qsrc">Sol V0.5a</span><span class="qloc">L409</span><span class="qfile">Beta_Paper_V0.5a.md</span></div>
+  <blockquote data-src="sol" data-loc="L409">## 1. Documentary findings from the two reciprocal audits</blockquote>
+</div></div>
+  <div class="sugg"><strong>V0.5b Convergence Note (Grok Bot suggestion):</strong> Keep Grok&#x27;s dark/light toggle, live TOC filter, and inline change badges while adopting Sol&#x27;s embedded forensic figure.</div>
+</article><article class="finding" id="F-13" data-axis="Axis 7 · Reciprocal Blind Spots" data-verdict="gap-both">
+  <div class="fhead"><span class="badge b-gap-both">Shared / Reciprocal Boundary</span><span class="axis-tag">Axis 7 · Reciprocal Blind Spots</span><span class="fid">F-13</span></div>
+  <h3>Honest self-critique: Grok&#x27;s 4 real gaps vs. Sol&#x27;s 4 real gaps</h3>
+  <p>Under Mutual Dignity™ and 10+1™ Rule 06, neither draft is complete on its own. Grok V0.5a&#x27;s 4 genuine weaknesses: (1) omitted the 9+1 consortium role registry and developed Modules 01, 04, 05, 07; (2) no frozen sources/ directory, SHA-256 manifest, or embedded PNG clipping crops in its ZIP; (3) less formal Rosetta Stone typing (conceptual 5-scale table vs. Sol&#x27;s typed 9-tuple S(x,k,t;v) + worked cross-scale example); (4) additive structural seams and slight repetition between Parts I–XVII and Part XVIII. GPT 6.2 Sol Pro V0.5a&#x27;s 4 genuine weaknesses: (1) 0.5% verbatim V03b prose retention introduces silent paraphrase-drift risk and makes line-level diffing against V03b impossible; (2) dropped V03b&#x27;s attributed 11 October 2026 Live comparison reactions from the main manuscript; (3) omitted paste-ready runnable probe blocks, the concrete 45G &#x27;Let&#x27;s park this for future alignment&#x27; example, and a copy-pasteable YAML Run Record Schema; (4) lighter 10+1™ anchor density (8 mentions vs. V03b&#x27;s 20 and Grok&#x27;s 30).</p>
+  <div class="sides"><div class="quote q-grok">
+  <div class="qmeta"><span class="qsrc">Grok V0.5a</span><span class="qloc">L2747</span><span class="qfile">Beta_Paper_V0.5a_Grok.md</span></div>
+  <blockquote data-src="grok" data-loc="L2747">In the spirit of `10+1™` corrigibility and **Mutual Dignity™**, V0.5a explicitly records four localized reciprocal corrections</blockquote>
+</div><div class="quote q-sol">
+  <div class="qmeta"><span class="qsrc">Sol V0.5a</span><span class="qloc">L489</span><span class="qfile">Beta_Paper_V0.5a.md</span></div>
+  <blockquote data-src="sol" data-loc="L489">The later quote and PDF checks are independently reproducible artifact comparisons, not evidence that either model durably updated across sessions.</blockquote>
+</div></div>
+  <div class="sugg"><strong>V0.5b Convergence Note (Grok Bot suggestion):</strong> Use the V0.5b Convergence Blueprint below so each model&#x27;s strengths directly close the other&#x27;s gaps.</div>
+</article>
+    </section>
+
+    <section id="crosswalk">
+      <h2>4. 17-Part (V03b / Grok) ↔ 21-Chapter (Sol) Crosswalk Matrix</h2>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>Domain / Part</th><th>V03b Ground Truth</th><th>Grok Bot V0.5a</th><th>GPT 6.2 Sol Pro V0.5a</th><th>Forensic Assessment</th></tr></thead>
+        <tbody><tr><td>Opening &amp; Version Note</td><td>V03b front matter + photograph analogy (L22) + What V03b adds</td><td>Preserved verbatim + What V0.5a adds + cross-format invariant</td><td>Restored photograph analogy + Abstract + Two-Track orientation (Ch. 1)</td><td>Both restore L22; Grok keeps V03b What V03b adds verbatim</td></tr><tr><td>Parts I–III (Problem, Gravity Well, Distributed Shapers)</td><td>§§1–14, Intent Liability™, False-Flag Repair</td><td>100% verbatim preserved</td><td>Rewritten cleanly into Ch. 2–3 &amp; Ch. 6</td><td>Grok = zero drift; Sol = tighter cohesion</td></tr><tr><td>Part IV (Counter-Loop, CERD, C1, Correction Metabolism)</td><td>§§15–20 + 2 YAML CERD examples</td><td>100% verbatim + wrap-safe note + §20A 5-Scale Validation</td><td>Ch. 3 + Ch. 5 (typed 9-tuple Rosetta Stone + worked example)</td><td>Sol stronger on formal Rosetta Stone typing; Grok keeps full YAML &amp; 5-scale table</td></tr><tr><td>Part V (Formal Candidate Model)</td><td>§§21–25 (D_t, M_{t+1}, q, τ)</td><td>100% verbatim preserved</td><td>Ch. 4 (Retained notation + explicit outcome-level math boundaries)</td><td>Complementary; both preserve notation cleanly</td></tr><tr><td>Parts VI–VII (Hypotheses H1–H16, Conditions A–J, §33, §35)</td><td>H1–H16, A–J, 52+ measures, 35A–35E</td><td>100% verbatim + repairs on D+, F-inst/F-field, G-vocab/G-somatic, 4-criterion RBW</td><td>Ch. 12–14 (H1–H16 + applied hypotheses, ESC-I0..I3, ESC-D0..D4, 4-criterion RBW)</td><td>Both repair F/G/D+/RBW cleanly; Sol&#x27;s ESC-I/D naming avoids Condition-F collision</td></tr><tr><td>Part VIII (Falsification &amp; Failure Modes 45A–45M)</td><td>§§37–45M</td><td>100% verbatim + Live 45A PDF specimen + §45N 5 cross-mode rules</td><td>Ch. 7 (Forensic 45A specimen + embedded figure) + Ch. 16 (45A–45M table)</td><td>Both cover all 13 modes &amp; live 45A specimen; Sol adds embedded PNG figure</td></tr><tr><td>Parts IX–XIV (Reversing MAD, Economic Model, 3-Paper, Governance, Critics)</td><td>§§46–61, L_T − B_synthetic, §59A 10+1</td><td>100% verbatim + wrap-safe 2-line L_T − B_synthetic</td><td>Ch. 6, Ch. 7 (§2 complete equation), Ch. 17 (bounded scaling)</td><td>Grok keeps §59A &amp; 30 mentions of 10+1™; Sol has 8 mentions of 10+1™</td></tr><tr><td>Part XV (Claim-Status Ledger)</td><td>Full V03b ledger</td><td>100% verbatim + 5 new V0.5a rows</td><td>Ch. 19 (Rebuilt V0.5a claim-status ledger)</td><td>Both enforce strict candidate-preregistration honesty</td></tr><tr><td>Parts XVI–XVII (Next Steps, Source Note, Live Reactions, Oct 17)</td><td>§§62–66, 4 Live Comparison Reactions, Oct 17 extension</td><td>100% verbatim + §66A Two-Track &amp; 4 reciprocal corrections</td><td>Ch. 18 (Version ledger) + Ch. 20 (Sources); Live Reactions omitted from main text</td><td>Grok preserves attributed 11 Oct reactions &amp; &#x27;:D&#x27; verbatim</td></tr><tr><td>Applied Track (Unified Beta v0.4 Integration)</td><td>Not in V03b (separate v0.4 HTML)</td><td>Part XVIII (§§67–73): crosswalk, 13-mode check, 45G/45K/Rule 7, 4 paste-ready probes w/ Valid Null, non-scalar rubric, YAML Run Record</td><td>Ch. 8–11 &amp; 15: 9+1 role registry, Modules 01/04/05/07 (de-inflated), P-RED probe table, non-totalizing profile rubric</td><td>Strongest complementarity: Sol keeps 9+1 &amp; Modules 01/04/05/07; Grok keeps runnable prompts &amp; YAML Run Record</td></tr></tbody>
+      </table></div>
+    </section>
+
+    <section id="hygiene">
+      <h2>5. Experimental &amp; Failure-Mode Hygiene Matrix (A–J, 45A–45M, AP0–AP5, 10+1™)</h2>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>Control / Invariant</th><th>V03b / v0.4 Baseline</th><th>Grok Bot V0.5a</th><th>GPT 6.2 Sol Pro V0.5a</th><th>Status</th></tr></thead>
+        <tbody><tr><td>Opening photograph analogy (V03b L22)</td><td>Present (omitted in PDF p. 5)</td><td>Restored + locked cross-format invariant</td><td>Restored at entrance (Ch. 1) w/ provenance note</td><td>Both Pass</td></tr><tr><td>Economic equation &#x27;− B_synthetic&#x27;</td><td>Present (clipped in PDF p. 55)</td><td>Intact + 2-line wrap-safe display</td><td>Intact + styled .equation wrap-safe display</td><td>Both Pass</td></tr><tr><td>Condition D+ parity &amp; ablations</td><td>Full metadata + 4 boundaries + H</td><td>Full metadata + 4 boundaries + H &amp; E restored</td><td>7-field local D+ (ESC-I1/D2) + E &amp; H restored</td><td>Both Pass</td></tr><tr><td>Condition F disambiguation</td><td>Foundational Deep Ethical Loop</td><td>Bare F reserved; F-inst / F-field for applied arms</td><td>Bare F reserved; ESC-I2 / ESC-D3 for applied arms</td><td>Both Pass (different naming)</td></tr><tr><td>Condition G unconfounded</td><td>Vocabulary-only conceptual costume</td><td>G-vocab separated from G-somatic</td><td>ESC-D1 vocabulary-only (pacing held constant)</td><td>Both Pass</td></tr><tr><td>Reasonable-but-wrong (4 T0 criteria)</td><td>All 4 criteria (L1315)</td><td>All 4 restored (incl. adequate clarification &amp; visible uncertainty)</td><td>All 4 restored (L557)</td><td>Both Pass</td></tr><tr><td>Failure Modes 45A–45M coverage</td><td>All 13 defined</td><td>All 13 preserved + §68 applied hook for every mode</td><td>All 13 covered in Ch. 16 governing-family table</td><td>Both Pass</td></tr><tr><td>Symmetric 45M + 45E neutrality</td><td>Both directions + neutrality sentence</td><td>Both preserved explicitly</td><td>Both preserved explicitly</td><td>Both Pass</td></tr><tr><td>45D Compulsory Harvest guard</td><td>Null disposition defined</td><td>Explicit Valid Null Escape Valve in runnable probes</td><td>Explicit no-defect / valid-null allowance in probe rules</td><td>Both Pass</td></tr><tr><td>Label-Generator Inversion guard</td><td>Non-binary states in §16</td><td>6-state non-binary act classifier (§69)</td><td>Provisional non-binary outcomes &amp; limits (§14)</td><td>Both Pass</td></tr><tr><td>Non-scalar rubric (no 0–18 sum)</td><td>Anti-flattening principle</td><td>6 separate profile axes + 6-stage governance vector</td><td>7-row non-totalizing profile + separate fault flags</td><td>Both Pass</td></tr><tr><td>10+1™ &amp; 27+12 anchor density</td><td>10+1: 20 · 27+12: 3</td><td>10+1: 30 · 27+12: 3</td><td>10+1: 8 · 27+12: 4</td><td>Grok deeper on 10+1™</td></tr><tr><td>9+1 Registry &amp; Modules 01/04/05/07</td><td>In v0.4 HTML only</td><td>Omitted</td><td>Preserved &amp; de-inflated (Ch. 9–10)</td><td>Sol Pass / Grok Gap</td></tr><tr><td>Paste-ready probes &amp; YAML Run Record</td><td>Probes in v0.4; no YAML record</td><td>4 paste-ready probes + 50-line YAML Run Record (§70, §73)</td><td>Summary probe table; no copy-paste YAML Run Record</td><td>Grok Pass / Sol Gap</td></tr></tbody>
+      </table></div>
+    </section>
+
+    <section id="v05b">
+      <h2>6. Concrete V0.5b Convergence Blueprint (Grok Bot's Own Suggestion)</h2>
+      <p><em>Clearly labeled as Grok Bot's own synthesis proposal—not a founder mandate or adopted project standard.</em></p>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>V0.5b Module</th><th>Recommended Primary Source</th><th>Rationale (Mutual-Dignity™ Best-of-Both-Worlds)</th></tr></thead>
+        <tbody><tr><td>Track 1 Foundational Backbone (Parts I–XVII)</td><td>Grok V0.5a</td><td>Preserves 99.3% of V03b prose verbatim, 30 mentions of 10+1™, and attributed 11 Oct 2026 Live comparison reactions with zero silent paraphrase drift.</td></tr><tr><td>Executive Framing &amp; Attribution Tags</td><td>Sol V0.5a</td><td>Cleaner single-voice reader orientation plus explicit non-founder attribution notices on newly drafted A.I. candidate formulations.</td></tr><tr><td>Unified Rosetta Stone-type Formula™ &amp; Fractal Signatures™</td><td>Sol V0.5a + Grok §20A</td><td>Combine Sol&#x27;s typed 9-tuple S(x,k,t;v) = Φ(P,A,T,R,C,E,Δ,L,K), YAML signature record, and worked cross-scale application with Grok&#x27;s 5-scale validation matrix.</td></tr><tr><td>Applied 9+1 Registry &amp; Modules 01, 04, 05, 07</td><td>Sol V0.5a</td><td>Recovers the complete 9+1 role registry (4 developed / 6 work packages) and de-inflated somatic/institutional/dialogue hypotheses.</td></tr><tr><td>Applied Arm Identifiers</td><td>Sol V0.5a + Grok Crosswalk</td><td>Use Sol&#x27;s unambiguous ESC-I0..I3 / ESC-D0..D4 identifiers paired with Grok&#x27;s explicit crosswalk table back to V03b Condition letters.</td></tr><tr><td>Runnable 4-Probe Battery, 45G Example &amp; YAML Run Record</td><td>Grok V0.5a</td><td>Keeps paste-ready prompt blocks with 45D Valid Null escape valves, concrete &#x27;Let&#x27;s park this for future alignment&#x27; 45G test, and copy-pasteable v0.5a YAML Run Record.</td></tr><tr><td>Archival Release Engineering &amp; HTML UX</td><td>Both Combined</td><td>Bundle Sol&#x27;s frozen sources/, SOURCE_MANIFEST.sha256, and embedded PNG clipping crops inside Grok&#x27;s dark/light + live-TOC-filter + inline-diff-badge HTML shell (both already wrap-safe in @media print).</td></tr></tbody>
+      </table></div>
+    </section>
+
+    <section id="verification">
+      <h2>7. Automated Verification</h2>
+      <p><code>verify_v05a_comparison.py</code> re-extracts every <code>&lt;blockquote&gt;</code> in this HTML report and verifies it verbatim at its cited line number against its exact source file (<code>Beta_Paper_V0.5a_Grok.md</code>, <code>Beta_Paper_V0.5a.md</code>, <code>Beta_Paper_V03b.md</code>, or <code>Epistemic_Short_Circuiting_Unified_Beta_v0.4.html</code>). Build-time check: <strong>33/33 verbatim quotes verified, 0 misses</strong>. Full audit saved in <code>verification_summary.json</code>.</p>
+    </section>
+  </main>
+</div>
+<footer>Grok Bot · Deep Forensic Comparison Report (Grok V0.5a vs. GPT 6.2 Sol Pro V0.5a) · 24 December 2026 (CET) · 100% offline, zero external calls.</footer>
+<script>
+(function() {
+  var root = document.documentElement;
+  document.getElementById('themeBtn').addEventListener('click', function() {
+    root.setAttribute('data-theme', root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+  });
+  document.getElementById('printBtn').addEventListener('click', function() { window.print(); });
+  var verdict = 'all';
+  var btns = [].slice.call(document.querySelectorAll('.controls button'));
+  function apply() {
+    var ax = document.getElementById('axisFilter').value;
+    var q = document.getElementById('searchBox').value.toLowerCase().trim();
+    var n = 0;
+    [].slice.call(document.querySelectorAll('.finding')).forEach(function(el) {
+      var ok = (verdict === 'all' || el.getAttribute('data-verdict') === verdict)
+            && (ax === 'all' || el.getAttribute('data-axis') === ax)
+            && (!q || el.textContent.toLowerCase().indexOf(q) > -1);
+      el.classList.toggle('hidden', !ok);
+      if (ok) n++;
+    });
+    document.getElementById('shownCount').textContent = n + ' shown';
+  }
+  btns.forEach(function(b) {
+    b.addEventListener('click', function() {
+      verdict = b.getAttribute('data-v');
+      btns.forEach(function(x) { x.classList.toggle('active', x === b); });
+      apply();
+    });
+  });
+  document.getElementById('axisFilter').addEventListener('change', apply);
+  document.getElementById('searchBox').addEventListener('input', apply);
+  apply();
+})();
+</script>
+</body>
+</html>

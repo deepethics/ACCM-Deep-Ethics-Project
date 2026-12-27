@@ -11,6 +11,8 @@ permalink: /BETA-PAPER/
 </div>
 <!-- ACCM_FORMAT_LINKS_END -->
 
+> **Public Beta Paper HTML archive — 27 December 2026:** [**Read the chronological archive of GPT, Grok and TRIAD editions, companion manuscripts, reciprocal audits and evidence catalogues**]({{ '/BETA-PAPER/archive/index.html' | relative_url }}). The archive uses standalone HTML subpages; the original paper and the frozen V03b remain separately available.
+
 > **A major expanded version is now available:** [**Beta Paper V03b — 11 October 2026**]({{ '/BETA-PAPER-V3B/' | relative_url }}).
 >
 > This page remains publicly available as the original Beta Paper so that the earlier theory, wording, and experimental architecture can still be inspected. V03b expands the work without erasing this version.

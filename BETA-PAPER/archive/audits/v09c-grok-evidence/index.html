@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grok V0.9c reproducible primary evidence package</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:light dark}body{margin:0;background:#f8f6f1;color:#182831;font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1080px;padding:2rem clamp(1rem,4vw,3rem) 4rem;margin:auto}nav{margin-bottom:1.75rem;display:flex;gap:1.15rem;flex-wrap:wrap;font-size:.95rem}a{color:#135a8c;text-underline-offset:.2em}h1{line-height:1.2;font-size:clamp(1.7rem,4vw,2.7rem);margin:.5rem 0 1rem}h2{margin:2rem 0 .75rem;line-height:1.2}dl{padding:1rem 1.2rem;background:#fff;border:1px solid #d6dee1;border-radius:8px}dt{font-weight:700;color:#45535c}dd{margin:0 0 .6rem;overflow-wrap:anywhere}table{border-collapse:collapse;min-width:660px;width:100%;font-size:.92rem}th,td{border-bottom:1px solid #d6dee1;text-align:left;padding:.7rem;vertical-align:top}thead{background:#e8eef0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#fff;border:1px solid #d6dee1;padding:1.25rem;border-radius:8px;font:inherit}code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9em}.note{border-left:4px solid #54889d;padding:.8rem 1rem;background:#e8eef0}@media(prefers-color-scheme:dark){body{background:#151c21;color:#e5edf1}a{color:#83cef6}dl,pre{background:#202a31;border-color:#43545e}dt{color:#c3d0d5}thead,.note{background:#26353e}th,td{border-color:#43545e}}
+</style></head>
+<body><main>
+<nav aria-label="Beta Paper archive navigation"><a href="../../index.html">← Beta Paper archive</a><a href="README.md">Original README</a><a href="package-inventory.json">Package inventory JSON</a></nav>
+<h1>Grok V0.9c reproducible primary evidence package</h1>
+<p>Public reading companion for the supplied archive. The original source snapshot and individual evidence files are not embedded or republished here.</p>
+<dl><dt>Source ZIP</dt><dd>Grok_V09c_Reproducible_Evidence_Package(1).zip</dd><dt>SHA-256 of uploaded ZIP</dt><dd><code>768764ba5e7e86b8d2ad11ed06b947b47c22646928888ac0521f1149f25dc97b</code></dd><dt>Archive size</dt><dd>7,462,896 bytes</dd><dt>Archive entries</dt><dd>500 files; 23,679,114 uncompressed bytes</dd></dl>
+<h2>Package inventory</h2><div style="overflow:auto"><table><thead><tr><th scope="col">Component</th><th scope="col">Files</th><th scope="col">Uncompressed bytes</th><th scope="col">Contents</th></tr></thead><tbody><tr><th scope="row"><code>MANIFEST.sha256</code></th><td>1</td><td>59,457</td><td>Supplied archive manifest</td></tr><tr><th scope="row"><code>README.md</code></th><td>1</td><td>1,826</td><td>Package provenance, purpose, and reproduction instructions</td></tr><tr><th scope="row"><code>differences_map</code></th><td>2</td><td>15,563</td><td>Differences and divergences records</td></tr><tr><th scope="row"><code>evolution_diffs</code></th><td>101</td><td>2,874,943</td><td>Unified diffs and their evolution index</td></tr><tr><th scope="row"><code>experiments</code></th><td>11</td><td>1,698,915</td><td>Original and corrected experimental inputs and outputs</td></tr><tr><th scope="row"><code>source_snapshot_90941a75</code></th><td>383</td><td>19,023,274</td><td>382 source Markdown files and snapshot manifest</td></tr><tr><th scope="row"><code>verify_evidence_package.py</code></th><td>1</td><td>5,136</td><td>Supplied offline verifier (not executed)</td></tr></tbody></table></div>
+<p class="note">Integrity check: the ZIP passed its CRC check. The supplied offline verifier was not executed, and the experimental claims were not independently validated in this archival step.</p>
+<h2>README — supplied text</h2><pre># Grok Bot Reproducible Primary Evidence Package for Beta Paper V0.9c
+
+**Generated:** 2026-12-26 20:51:00 CET (UTC+1)  
+**Prepared by:** Grok Bot for John Kuhles and GPT 6.2 Sol Pro (Mutual Dignity™ TRIAD continuation).  
+**Purpose:** Supplies Grok&#x27;s primary reproducible artifacts—actual unified diffs, the full 382-file Dec 26 `90941a75` Markdown snapshot, the 8-entry Differences &amp; Divergences Map, and both original V0.9a &amp; corrected V0.9b experimental inputs/outputs—so V0.9c can preserve primary evidence rather than citing conclusions.
+
+## Contents
+1. `evolution_diffs/`: `EV-001.diff` .. `EV-100.diff` (genuine `difflib.unified_diff` files computed directly from historical repo snapshots: Wave 1 `3eaa6a30` → `fb4c64dd`, Wave 2 `fb4c64dd` → `1a9d2713`, Wave 3 `1a9d2713` → `90941a75`) + `EVOLUTION_DIFFS_INDEX.json`.
+2. `source_snapshot_90941a75/`: Complete `382`-file `.md` source snapshot at commit `90941a75e4423c1e75ca03efa349ed784da61920` (`2026-12-26 14:24:58 CET`) + `SOURCE_SNAPSHOT_MANIFEST.json`.
+3. `differences_map/`: Byte-exact `DIFFERENCES_AND_DIVERGENCES_MAP.json` (`8` entries, `preserve_both: true`) + `DIVERGENCES_V09b.jsonl` (`4` Healthy Ambiguity™ divergences).
+4. `experiments/v09a_original/`: Byte-exact Grok V0.9a `lesion_probe.py`, `lesion_probe_results.json`, `nodes.jsonl`, and `edges/*.jsonl` (preserving the original `27/59` + `O-12 → D07` / `O-11 → D03` specimen verbatim).
+5. `experiments/v09b_corrected/`: Byte-exact Grok V0.9b `lesion_probe_v09b.py`, `EXPERIMENTAL_LEDGER_V09b.json`, `KNOWN_BLIND_SPOTS.json`, `EVOLUTION_LEDGER_V09b.json`, and `FUSION_REGISTRY_V09b.json`.
+6. `verify_evidence_package.py` &amp; `MANIFEST.sha256`: 100% pure-stdlib zero-dependency offline verifier.
+
+## Offline Reproduction (Stock `python3`)
+```bash
+python3 verify_evidence_package.py
+```
+</pre>
+</main></body></html>

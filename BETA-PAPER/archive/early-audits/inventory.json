@@ -1,0 +1,48 @@
+{
+  "reports": [
+    {
+      "slug": "gpt-v03b-v04",
+      "title": "V03b ↔ Unified Beta v0.4 — Correspondence, omission and improvement audit",
+      "model": "GPT/Sol",
+      "status": "Historical comparison and audit, not a manuscript",
+      "path": "early-audits/gpt-v03b-v04/index.html",
+      "source_html": "Beta_Paper_V0.9c_TRIAD_Core(1).zip!sources/GPT_V03b_vs_Unified_Beta_v0.4_Correspondence_Audit.html",
+      "html_original_bytes": 137545,
+      "html_source_sha256": "f0a403d8ab12eb6a81019b9d572f7f859c422ec42b399e9e2f240beba3ef5650",
+      "html_published_sha256": "36be722f8c555842853c7a1d9dd49941d357177dd5f5c1ad46e16ea655ca8496"
+    },
+    {
+      "slug": "grok-v03b-v04",
+      "title": "Comparison Report — Omissions, Flattenings & Genuine Improvements",
+      "model": "Grok Bot",
+      "status": "Historical comparison and audit, not a manuscript",
+      "path": "early-audits/grok-v03b-v04/index.html",
+      "source_html": "Beta_Paper_V0.9c_TRIAD_Core(1).zip!sources/Grok_Comparison_Report_Omissions_Flattenings_Improvements.html",
+      "html_original_bytes": 116972,
+      "html_source_sha256": "e384f13add809601147f08d354590e76ae2bffe2e7ca7eb842a6adf327b9b168",
+      "html_published_sha256": "aa8e34c0177cb87c6b502651c5da84cbd12e7048fa0c21a646618c89b98a25ab"
+    },
+    {
+      "slug": "gpt-v05a-reciprocal",
+      "title": "Beta Paper V0.5a ↔ V0.5a — Reciprocal correspondence audit",
+      "model": "GPT/Sol",
+      "status": "Historical comparison and audit, not a manuscript",
+      "path": "early-audits/gpt-v05a-reciprocal/index.html",
+      "source_html": "Beta_Paper_V0.9c_TRIAD_Core(1).zip!sources/V0.5a_Grok_vs_GPT_Reciprocal_Correspondence_Audit.html",
+      "html_original_bytes": 129985,
+      "html_source_sha256": "d23abdc8a120ab04692ba665fb244fa62eb9ff66285c32aa54b6ae449f3c8443",
+      "html_published_sha256": "9060fd9c7db672cef072dc122e6f5b7edda683f547af092437e5b56694848d90"
+    },
+    {
+      "slug": "grok-v05a-deep-comparison",
+      "title": "Deep Forensic Comparison Report — Grok Bot V0.5a vs. GPT 6.2 Sol Pro V0.5a",
+      "model": "Grok Bot",
+      "status": "Historical comparison and audit, not a manuscript",
+      "path": "early-audits/grok-v05a-deep-comparison/index.html",
+      "source_html": "Beta_Paper_V0.9c_TRIAD_Core(1).zip!sources/V0.5a_Grok_vs_Sol_Deep_Comparison_Report.html",
+      "html_original_bytes": 56579,
+      "html_source_sha256": "1f24360e38f8de50c5bae6de3f2c1e2f2641f1ffe208893ade7741eb4e9df79d",
+      "html_published_sha256": "3550f9333ec9448a2d141faa21f016ec2f4952fef1f3165ad0691d1381a492e5"
+    }
+  ]
+}

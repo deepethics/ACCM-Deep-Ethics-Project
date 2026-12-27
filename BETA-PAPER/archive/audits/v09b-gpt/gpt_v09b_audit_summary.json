@@ -1,0 +1,57 @@
+{
+  "audited_at_cet": "2026-12-26 20:43:00 CET (UTC+1)",
+  "gpt_v09b_zips": {
+    "zip1_companion": {
+      "bytes": 15808470,
+      "files": 32,
+      "sha256": "243d3e570b6949760ed72ea03a5450f342c2555e230f80a9b50c5aebcaf05aea"
+    },
+    "zip2_core": {
+      "bytes": 23589881,
+      "files": 644,
+      "sha256": "4d0b76f545fcdbe34a82ca68b9da8906773892267905c267f97b8564edf1a8d6"
+    },
+    "merged_unique_files": 676,
+    "overlap": 0,
+    "new_files_vs_v09a": 138,
+    "byte_exact_gpt_v09a": 538,
+    "byte_exact_grok_v09a": 19,
+    "byte_exact_reciprocal_audit": 4
+  },
+  "gpt_v09b_counts": {
+    "canonical_nodes": 981,
+    "typed_rows": 3208,
+    "physical_layers": 6,
+    "layer_counts": {
+      "Documented": 1443,
+      "Derived": 1102,
+      "Editorial": 414,
+      "Inventory provenance": 137,
+      "Discovery candidate": 57,
+      "Experiment": 55
+    },
+    "question_inventory": {
+      "gpt_wordings": 1650,
+      "non_gpt_families": 313,
+      "non_gpt_wordings": 316,
+      "exact_overlaps": 11,
+      "browser_cards": 1917
+    },
+    "activation_pilot": {
+      "sessions": 4,
+      "recognition_rows": 24,
+      "activation_rows": 16,
+      "keyed_matches": "40/40",
+      "blinded_review_supported": "40/40",
+      "same_model_ceiling_caveat": true
+    },
+    "blind_spots": "11/12"
+  },
+  "verifiers_passed": "8/8 V0.9b verifiers PASS (verify_v09b, verify_v09a, verify_fusion, rerun_reciprocal_probes, verify_questions, verify_pilot, activation_probe, validate_records_offline) + node verify_workbench.cjs PASS; 7/7 HTML files 0 html5lib errors",
+  "honest_catches": [
+    "probes/RECIPROCAL_PROBE_RESULTS.json still says future_activation_probe behavioral trials not run despite trials/activation_pilot/ running 40 rows",
+    "Activation pilot is a 4-session same-model ceiling pilot with recovery_note confounded with recognition arm (candidly self-reported)",
+    "Live Dec 26 90941a75 382-file snapshot and git-verified evolution diffs not bundled (336 captured-page feature records validated instead)",
+    "Minor humor phrasing in one new table row ('authentic deep ethical humor') can be tightened to 'Deep Ethics-inspired real humor'"
+  ]
+}

@@ -1,0 +1,1065 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Full source-grounded comparative audit of the Grok and GPT Beta Paper V0.5a editions."><title>Beta Paper V0.5a ↔ V0.5a — Reciprocal correspondence audit</title><style>:root {--ink:#172b3b;--muted:#526674;--paper:#fff;--bg:#edf2f4;--blue:#174d80;--teal:#086b65;--amber:#9a651a;--red:#983d3e;--border:#d7e1e7;--nav:#102d45;--light:#f5f8fa;}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-wrap:break-word}a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:var(--teal)}.hero{background:linear-gradient(124deg,#112c42,#174d5b);color:white;padding:58px 28px 50px}.hero-inner{max-width:1180px;margin:auto}.kicker{color:#afd9d7;font-weight:650;font-size:.81rem;letter-spacing:.13em;text-transform:uppercase}.hero h1{color:white;border:none;font-size:clamp(2rem,4vw,3.55rem);line-height:1.13;max-width:1000px;margin:12px 0 16px;padding:0;letter-spacing:-.03em}.hero .sub{font-size:clamp(.97rem,2vw,1.22rem);max-width:920px;color:#d9e8ef}.hero .meta{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.87rem;color:#c3dce6;margin-top:24px}.layout{max-width:1350px;margin:0 auto;display:grid;grid-template-columns:245px minmax(0,1fr);gap:22px;padding:24px 24px 48px;align-items:start}.nav{position:sticky;top:15px;max-height:calc(100vh - 30px);overflow-y:auto;background:white;border:1px solid var(--border);border-radius:11px;padding:15px 13px;font-size:.82rem;line-height:1.35}.nav h2{margin:0 0 10px;padding:0;border:0;font-size:1rem;color:#173b59}.nav ul{margin:5px 0;padding-left:17px}.nav>ul{padding-left:0;list-style:none}.nav li{margin:6px 0}.nav a{text-decoration:none;display:inline-block;color:#294c65}.nav a:hover{text-decoration:underline}.nav ul ul{font-size:.77rem;list-style:none;border-left:1px solid var(--border);margin-left:5px;padding-left:11px}.document{min-width:0;background:white;box-shadow:0 4px 18px rgba(32,55,73,.06);border:1px solid var(--border);border-radius:12px;padding:clamp(18px,3vw,42px);}.document h1{letter-spacing:-.025em;font-size:clamp(1.7rem,2.4vw,2.4rem);line-height:1.18;color:#102d45;border-bottom:3px solid #d5e1e7;padding-bottom:12px;margin:56px 0 24px}.document h1:first-child{margin-top:0}.document h2{font-size:clamp(1.3rem,1.9vw,1.65rem);line-height:1.28;color:#153a58;margin:38px 0 14px;letter-spacing:-.012em}.document h3{font-size:1.15rem;line-height:1.35;color:#214e64;margin:28px 0 12px}.document h4{font-size:1.04rem;color:#214e64}p{margin:11px 0 17px}li{margin:6px 0}strong{font-weight:680}table{width:100%;border-collapse:collapse;font-size:.88rem;line-height:1.47;table-layout:auto;margin:18px 0 25px;box-shadow:0 0 0 1px var(--border)}.table-wrap{overflow-x:auto;margin:16px 0 20px;box-shadow:none}.table-wrap table{margin:0;min-width:560px}th{text-align:left;vertical-align:top;background:#173d59;color:#fff;font-weight:650;padding:12px 13px;border:1px solid #33586e}td{padding:10px 12px;vertical-align:top;border:1px solid var(--border)}tbody tr:nth-child(even){background:#f4f8fa}td p:first-child{margin-top:0}td p:last-child{margin-bottom:0}blockquote{margin:18px 0;border-left:4px solid #277c83;background:#f1f7f7;padding:12px 20px;color:#254c50}blockquote p:last-child{margin-bottom:0}code{font:0.91em ui-monospace,SFMono-Regular,Consolas,monospace;background:#eff4f7;color:#173a57;border-radius:4px;padding:2px 4px}pre{white-space:pre-wrap;overflow-x:auto;line-height:1.45;background:#eff4f7;padding:12px 16px;border:1px solid var(--border);border-radius:6px}pre code{padding:0}hr{border:0;border-top:1px solid var(--border);margin:32px 0}.finding-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:23px 0}.finding{padding:15px 16px 9px;border-radius:8px;border-top:4px solid;line-height:1.5;font-size:.92rem}.finding strong{display:block;font-size:1rem}.finding.improve{background:#e8f5f0;border-color:var(--teal)}.finding.loss{background:#faf0ef;border-color:var(--red)}.finding.caution{background:#fbf4e7;border-color:var(--amber)}.size-comparison{padding:20px;background:#f3f7fa;border-radius:9px;border:1px solid var(--border);margin:20px 0}.size-comparison p:first-child{margin-top:0}.size-comparison p:first-child span{display:block;color:var(--muted);font-size:.85rem}.bar-label{display:flex;gap:12px;justify-content:space-between;font-size:.87rem;align-items:baseline;margin:12px 0 4px}.bar-track{background:#dfebf0;border-radius:4px;height:20px;overflow:hidden}.bar{height:100%;border-radius:3px}.base{background:#245b86}.next{background:#168074}.small,.source-note{font-size:.84rem;color:var(--muted)}.appendix{border-top:5px solid #2c6178;padding-top:15px;margin-top:60px}.footer{max-width:1180px;padding:14px 28px 25px;margin:auto;font-size:.82rem;color:#526674}.tag{border:1px solid #b6d2d7;background:#f0f8f8;padding:.15em .5em;border-radius:4px;font-size:.85em;color:#205868}.hashes code{font-size:.75rem;word-break:break-all}.back{font-size:.8rem;margin-top:12px}.footer p{margin:0}.document img{max-width:100%}.num{font-variant-numeric:tabular-nums}
+@media (max-width:1050px){.layout{grid-template-columns:195px minmax(0,1fr);gap:14px;padding:16px}.finding-grid{grid-template-columns:1fr}.document{padding:24px}.nav{font-size:.79rem}}@media(max-width:740px){.hero{padding:32px 17px}.layout{display:block;padding:9px}.nav{position:static;max-height:320px;margin-bottom:12px}.document{padding:17px;border-radius:8px}.bar-label{display:block}.bar-label strong{display:block}.table-wrap table{min-width:520px}}@media print{body{background:white;color:#111;font-size:11pt}.hero{background:white;color:#111;padding:0 0 16px}.hero h1{color:#111;font-size:24pt}.hero .sub,.hero .meta,.kicker{color:#333}.layout{display:block;padding:0}.nav{position:static;max-height:none;box-shadow:none}.document{border:0;padding:0;box-shadow:none}.document h1{page-break-after:avoid}.document h2,.document h3{page-break-after:avoid}.table-wrap{overflow:visible}.table-wrap table{min-width:0;font-size:9pt}th{background:#e6edf2;color:#111}tr{page-break-inside:avoid}.finding-grid{grid-template-columns:1fr}.hero-inner{max-width:none}.footer{padding:10px 0}.bar{-webkit-print-color-adjust:exact;print-color-adjust:exact}a{color:#144064}}
+
+.metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}.metric{border:1px solid var(--border);border-radius:8px;padding:14px;background:#f4f8fa}.metric span{display:block;color:#35546a;font-size:.88rem}.metric strong{display:block;color:#153a58;font-size:1.75rem;line-height:1.2;font-variant-numeric:tabular-nums;margin:5px 0}.metric small{font-size:.76rem;color:var(--muted);display:block}.finding.blue{background:#e8f0f8;border-color:#1d6094}.equation{border-left:4px solid #168074;background:#eff7f5;border-radius:4px;padding:19px 16px;margin:18px 0;font:1.05rem/1.6 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}.case-diagram{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}.case{padding:14px;border:1px solid var(--border);border-radius:6px;background:#f5f8fa}.case:first-child{border-top:4px solid #168074}.case:last-child{border-top:4px solid #983d3e}.case p{margin:8px 0}.hero .sub{max-width:970px}.table-wrap{border:1px solid var(--border);border-radius:6px}.table-wrap table{border:0}pre{white-space:pre-wrap;overflow-wrap:anywhere}.document td code{word-break:break-all}.document a[href^="#"]{color:#174d80}
+@media(max-width:850px){.case-diagram,.metric-grid{grid-template-columns:1fr}.metric strong{font-size:1.45rem}}
+@media print{.metric-grid,.case-diagram{grid-template-columns:1fr}.equation{overflow-wrap:anywhere}}
+</style></head>
+<body><div id="accm-archive-notice" style="box-sizing:border-box;position:relative;z-index:1001;padding:13px 20px;margin:0;background:#eff6ff;color:#20354b;border-bottom:1px solid #bccfe0;font:14px/1.5 system-ui,sans-serif;text-align:left;overflow-wrap:anywhere;">
+<div><a href="../../index.html" style="font-weight:700;color:#174e83;text-decoration:underline;">Back to Beta Paper archive</a></div>
+<div><strong>Historical comparison and audit · 24 December 2026</strong> · GPT/Sol attribution as supplied · Not a separate Beta Paper manuscript or independent peer review.</div>
+<details style="margin-top:5px;color:#30465d;"><summary style="cursor:pointer;">Source and presentation provenance</summary><div>Original uploaded source: <code>Beta_Paper_V0.9c_TRIAD_Core(1).zip!sources/V0.5a_Grok_vs_GPT_Reciprocal_Correspondence_Audit.html</code></div><div>Original HTML SHA-256: <code>d23abdc8a120ab04692ba665fb244fa62eb9ff66285c32aa54b6ae449f3c8443</code></div>
+<div>The supplied complete HTML report is preserved; only this archive notice has been added. Audit claims and verification references are reproduced as supplied; associated raw evidence, executable tools and verification packages are not included on this public reading page.</div></details></div><header class="hero" id="top"><div class="hero-inner"><div class="kicker">ACCM Deep Ethics Project™ · reciprocal source audit</div><h1>V0.5a ↔ V0.5a<br>Where Grok and GPT converge, diverge and improve</h1><p class="sub">Source preservation · correction governance · Deep Ethical Properties–Attributes–Trajectory Fractal Signatures™ · candidate Unified Deep Ethical Rosetta Stone-type Formula™.</p><div class="meta"><span>24 December 2026</span><span>Both source drafts preserved independently</span><span>Executive analysis + 3 technical appendices</span></div></div></header>
+<div class="layout"><nav class="nav" aria-label="Report contents"><h2>Contents</h2><ul><li><a href="#executive">The two V0.5a editions: executive findings</a><ul><li><a href="#perimeter">Source perimeter and timing</a></li><li><a href="#the-comparison-is-not-a-quality-ranking">The comparison is not a quality ranking</a></li></ul></li><li><a href="#preservation">The preservation difference is genuine</a></li><li><a href="#rosetta">Five-scale correspondence and typed signature architecture</a><ul><li><a href="#groks-scale-validation-matrix">Grok’s scale-validation matrix</a></li><li><a href="#gpts-typed-interoperability-record">GPT’s typed interoperability record</a></li><li><a href="#a-third-order-candidate-the-conjunction">A third-order candidate: the conjunction</a></li></ul></li><li><a href="#self-application">Specific reciprocal correction specimens</a><ul><li><a href="#grok-repairs-a-clipped-operator-but-the-repair-is-attached-to-the-wrong-node">1. Grok repairs a clipped operator, but the repair is attached to the wrong node</a></li><li><a href="#a-minor-but-load-bearing-self-contradiction-in-gpts-classifier">2. A minor but load-bearing self-contradiction in GPT’s classifier</a></li><li><a href="#claimed-correction-versus-observed-operation">3. Claimed correction versus observed operation</a></li></ul></li><li><a href="#recommendation">Publication and research use: a two-track recovery recommendation</a></li><li><a href="#appendix-a">Appendix A — Source lineage, textual preservation and format integrity</a><ul><li><a href="#audit-perimeter-and-measured-objects">Audit perimeter and measured objects</a></li><li><a href="#a-precise-proof-of-groks-preservation-achievement">A precise proof of Grok’s preservation achievement</a></li><li><a href="#package-recoverability-attribution-and-documentary-integrity">Package recoverability, attribution, and documentary integrity</a></li><li><a href="#newly-observed-self-application-specimen-the-proposed-wrap-safe-repair-is-attached-to-the-wrong-span">Newly observed self-application specimen: the proposed wrap-safe repair is attached to the wrong span</a></li><li><a href="#practical-source-lineage-conclusion">Practical source-lineage conclusion</a></li></ul></li><li><a href="#appendix-b">Appendix B — Deep Ethical conceptual correspondence and Rosetta architecture</a><ul><li><a href="#two-different-forms-of-intellectual-preservation">1. Two different forms of intellectual preservation</a></li><li><a href="#rosetta-stone-and-propertiesattributestrajectory-a-revealing-asymmetry">2. Rosetta Stone and Properties–Attributes–Trajectory: a revealing asymmetry</a></li><li><a href="#shared-governing-boundaries-candidate-corrections-not-presumed-new-discoveries">3. Shared governing boundaries — candidate corrections, not presumed new discoveries</a></li><li><a href="#reciprocal-corrections-and-new-self-application-specimens">4. Reciprocal corrections and new self-application specimens</a></li><li><a href="#candidate-next-order-research-program">5. Candidate next-order research program</a></li></ul></li><li><a href="#appendix-c">Appendix C — Experimental, operational and correction-governance comparison</a><ul><li><a href="#parent-research-design-preservation-vs-recomposition">1. Parent research design: preservation vs recomposition</a></li><li><a href="#temporal-evidence-correction-scope-and-valid-non-application">2. Temporal evidence, correction scope and valid non-application</a></li><li><a href="#failure-modes-101-and-label-generator-inversion">3. Failure modes, 10+1, and label-generator inversion</a></li><li><a href="#four-probes-genuinely-runnable-improvements-and-remaining-compulsory-harvest">4. Four probes: genuinely runnable improvements and remaining compulsory harvest</a></li><li><a href="#rubric-yaml-and-falsifier-hygiene">5. Rubric, YAML, and falsifier hygiene</a></li><li><a href="#what-this-comparison-establishes-and-what-it-does-not">6. What this comparison establishes, and what it does not</a></li></ul></li><li><a href="#integrity">Source integrity, access and comparison limitations</a></li></ul></nav><main class="document"><h1 id="executive">The two V0.5a editions: executive findings</h1>
+<p><strong>The observed conceptual convergence is real. Its experimental independence is unresolved.</strong> Both drafts implement many of the same corrections because they were explicitly asked to combine the same source papers and reciprocal audits. They take genuinely different editorial and technical routes to doing so. This is productive convergence on a shared problem, not an experiment establishing that unrelated systems independently reached the same theory.</p>
+<div class="finding-grid">
+<div class="finding improve">
+<strong>Grok: exceptional textual preservation</strong>
+<p>
+All original lines within V03b’s 17 Parts remain in order. New passages are tagged as repairs, additions or applied harness. Retaining the parent’s exact wording is valuable for authorial continuity, review, citations and source comparison.
+</p>
+</div>
+<div class="finding blue">
+<strong>GPT: new research architecture</strong>
+<p>
+Reconstructs a separate integrated candidate manuscript with expanded applied modules, a typed signature record, candidate cross-scale translation operations, matched artifact rescue tests and stronger local experimental specifications.
+</p>
+</div>
+<div class="finding caution">
+<strong>Third-order discovery</strong>
+<p>
+Neither preservation nor synthesis guarantees operational correspondence. Grok’s formula-restoration block is inserted inside a quote in the wrong section, while GPT’s classifier merges valid-null and non-application in one row. Both are correctable, useful specimens.
+</p>
+</div>
+</div>
+<p><strong>Recommendation for a possible future synthesis:</strong> retain Grok’s source-preserving 17-Part backbone without silently modifying it; attach GPT’s new interoperability/formal record and expanded applied program as clearly attributed and separately testable chapters; resolve the concrete defects in both editions first. The comparison itself does not merge, publish, or overwrite either V0.5a.</p>
+<h2 id="perimeter">Source perimeter and timing</h2>
+<p>The two exact ZIPs were read, along with their Markdown/HTML and companion files, and compared to the supplied V03b Markdown/PDF, v0.4 HTML and prior audit pair. No missing Beta v0.3 manuscript, external literature or online link targets were accessed. Grok’s attached change/provenance ledger and verification summary are evidence about its declared methods. Our tests separate self-reported checks from independently reproduced comparisons.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Key</th>
+<th>Object</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>G</strong></td>
+<td>Grok V0.5a Markdown, 3,103 lines</td>
+<td>New-source line locators; its HTML reading edition and companion ledger are also inspected.</td>
+</tr>
+<tr class="even">
+<td><strong>S</strong></td>
+<td>GPT V0.5a Markdown, 1,150 lines</td>
+<td>New-source line locators; its HTML reading edition and archived original sources are also inspected.</td>
+</tr>
+<tr class="odd">
+<td><strong>M</strong></td>
+<td>Original V03b Markdown, 2,779 lines</td>
+<td>Foundational reference.</td>
+</tr>
+<tr class="even">
+<td><strong>P</strong></td>
+<td>Original V03b PDF, 68 pages</td>
+<td>Physical page locators, including clipped artifacts.</td>
+</tr>
+<tr class="odd">
+<td><strong>U</strong></td>
+<td>Epistemic Short-Circuiting Unified Beta v0.4 HTML, 892 lines</td>
+<td>Applied source.</td>
+</tr>
+<tr class="even">
+<td><strong>G0 / S0</strong></td>
+<td>Original Grok and GPT V03b-vs-v0.4 comparison reports</td>
+<td>Contribution and correction history.</td>
+</tr>
+<tr class="odd">
+<td><strong>L</strong></td>
+<td>Grok V0.5a Change and Provenance Ledger</td>
+<td>Specific lineage claims, checked against G and sources.</td>
+</tr>
+</tbody>
+</table>
+</div><p><strong>The synchronization joke has a documentary footnote.</strong> ZIP member timestamps for both drafts show the same minute (24 December 2026, 15:53). Grok’s Markdown and HTML member timestamps are 15:53:04; GPT’s are 15:53:52 and 15:53:54. ZIP member times are ordinary local metadata, not trusted evidence of the exact delivery moment, compute consumed, statistical probability, coordination or a hidden connection. The Hyperdimensional Topological Latent Space Realm™ hypothesis remains an enjoyable joke, untested.</p>
+<h2 id="the-comparison-is-not-a-quality-ranking">The comparison is not a quality ranking</h2>
+<div class="metric-grid">
+<div class="metric">
+<span>Grok draft</span><strong>30,286</strong><small>raw Markdown whitespace-delimited words</small>
+</div>
+<div class="metric">
+<span>GPT draft</span><strong>26,871</strong><small>same approximate raw-word measure</small>
+</div>
+<div class="metric">
+<span>Original V03b</span><strong>24,121</strong><small>same measure; parent source</small>
+</div>
+</div>
+<p>The different word counts, line wrapping and ZIP sizes reflect different editorial and packaging strategies; they are not correspondence scores. Grok’s file includes exact V03b text. GPT includes a freshly synthesized body and the byte-identical M/P/U plus audits in its 17-member recovery ZIP.</p>
+<h1 id="preservation">The preservation difference is genuine</h1>
+<p>An exact line-level sequence comparison (whitespace and line text retained, ordinary line-ending split, no wording normalization) between M and G independently rechecked the statement “all 17 Parts preserved intact.”</p>
+<div class="size-comparison">
+<p>
+<strong>Grok’s line-level inheritance from V03b</strong> <span>Descriptive source correspondence; not a score for the meaning of the whole new document.</span>
+</p>
+<div class="bar-label">
+<span>Unchanged original lines</span><strong>2,768 / 2,779 (99.60%)</strong>
+</div>
+<div class="bar-track">
+<div class="bar base" style="width:99.60%">
+
+</div>
+</div>
+<div class="bar-label">
+<span>Original lines revised in version framing</span><strong>11</strong>
+</div>
+<p class="small">
+Seven replacement blocks concern title/front metadata, version note, introductory provenance and final version framing. Twelve insertion blocks comprise new material; no unmatched original lines in the 17-Part main body were deleted or replaced. Source order is preserved within that body, while new repairs and sections are interpolated.
+</p>
+</div>
+<p>This is a material strength of G and a more conservative publication strategy than S. It protects exact wording, the original 1888 discussion, H1–H16, 27+12, original equations and CERD records, precise measure definitions, the economic scenario model, original researcher questions, contributor reactions and project references. It is less likely to mistake a new summary description for an approved new project definition. GPT’s version emphasizes an inspectable independent candidate; the full V03b source remains byte-identical inside its ZIP, so original content is recoverable, but it does not remain verbatim in the new main text.</p>
+<p><strong>Strict qualification:</strong> 99.60% describes an exact sequence matching statistic; it is not proof of “zero flattening” across all layers. A new interpretation, malformed insertion, incompatible instruction, shifted referent, or inaccurate provenance assertion can change the function of an otherwise preserved source. Conversely, an explicitly bounded paraphrase can add utility without replacing the source. G and S resolve different objectives.</p>
+<h1 id="rosetta">Five-scale correspondence and typed signature architecture</h1>
+<p>The two drafts converge on the Rosetta Stone idea without claiming that ethics has been solved. They make two different and complementary contributions to the engineering problem.</p>
+<h2 id="groks-scale-validation-matrix">Grok’s scale-validation matrix</h2>
+<p>G §20A (L1004–1026) formalizes the post-audit insight into five <strong>coupled scales</strong>, each with an object, typical loss and candidate validation check:</p>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Validation scale in G</th>
+<th>Example</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Typographic and operator</td>
+<td>Missing minus term, punctuation, YAML key, or source URL</td>
+<td>A seemingly trivial representation loss can change arithmetic, reproducibility or interpretation.</td>
+</tr>
+<tr class="even">
+<td>2. Semantic and qualifier</td>
+<td><em>Candidate</em> becomes <em>pre-registered</em>; uncertainty disappears</td>
+<td>A retained phrase can inherit stronger epistemic status than the source.</td>
+</tr>
+<tr class="odd">
+<td>3. Experimental and definition</td>
+<td>Reusing F for different interventions; D+ or G drift</td>
+<td>An instrument can retain the title while its actual operation changes.</td>
+</tr>
+<tr class="even">
+<td>4. Relational and governance</td>
+<td>Binary diagnosis, asymmetric burden or compulsory harvest</td>
+<td>The Meta Tool’s relational operation can contradict its declared ethical property.</td>
+</tr>
+<tr class="odd">
+<td>5. Ecosystem and civilizational trajectory</td>
+<td>A local outcome is presented as recursive model reversal</td>
+<td>Effects at one causal level are incorrectly promoted to broader levels.</td>
+</tr>
+</tbody>
+</table>
+</div><p>This table is an actionable requirement matrix. In this explicit five-part form it is a distinct contribution in G, and especially useful for implementing validation at different granularities.</p>
+<h2 id="gpts-typed-interoperability-record">GPT’s typed interoperability record</h2>
+<p>S L279–378 proposes a corresponding <strong>multi-axis, versioned record operation</strong>:</p>
+<div class="equation">
+<span>S(x, k, t; v) = Φ(P, A, T, R, C, E, Δ, L, K)</span>
+</div>
+<p>The variables are a candidate grammar rather than a fitted equation: properties, operational attributes, trajectory, typed relations, purpose/context/access, evidence, classified delta, lineage, and correction/governance. The record carries exact anchors, claim status, changed relation types, applicability, uncertainty, reopening and non-application. A proposed map β translates a relation between scopes and specifies what is invariant, what changes, competing explanations and the necessary target-side test.</p>
+<p>This adds more explicit representational and computational structure than the five-scale principle alone. It does not make the formalization a validated universal law. The candidate “fractal” property needs matched, falsifiable structural transfer—not similarity labels, and not assumed common causation.</p>
+<h2 id="a-third-order-candidate-the-conjunction">A third-order candidate: the conjunction</h2>
+<div class="finding-grid">
+<div class="finding improve">
+<strong>What to inspect</strong>
+<p>
+Grok’s five-scale validation matrix: local symbols through relational and ecosystem trajectories.
+</p>
+</div>
+<div class="finding blue">
+<strong>What to carry</strong>
+<p>
+GPT’s typed, versioned signature: property, attribute, relation, trajectory, evidence, delta, lineage and repair state.
+</p>
+</div>
+<div class="finding caution">
+<strong>What proves transfer</strong>
+<p>
+A declared bridge operation and independent source/target tests, including no-mechanism, legitimate adaptation, valid-null, unresolved and non-applicable cases.
+</p>
+</div>
+</div>
+<p>The <strong>candidate synthesis</strong> is not simply to put both formula and table on one page. Treat validation scale as an explicit axis of a typed signature, and attach a reviewer-verifiable operation to each asserted relation. A claim of commonality is a hypothesis; mapping and testing it supplies the bridge. Record which invariants are preserved under adaptation; never infer causal equivalence from similar topology. The following illustrates a minimum new representation; it is <strong>this comparison’s new proposal</strong>, not an original V03b or V0.5a definition:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode yaml"><code class="sourceCode yaml"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">signature_ref</span><span class="kw">:</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">schema_version</span><span class="kw">:</span><span class="at"> candidate</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">object_and_purpose</span><span class="kw">:</span><span class="at"> exact_source_region_and_scope</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">validation_scale</span><span class="kw">:</span><span class="at"> operator | semantic | experimental | relational | trajectory</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">relation</span><span class="kw">:</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">type</span><span class="kw">:</span><span class="at"> arithmetic_dependency | qualification | comparator | observable_action | hypothesized_cause</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">source_anchor</span><span class="kw">:</span><span class="at"> required</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">expected_invariant</span><span class="kw">:</span><span class="at"> required</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">received_anchor</span><span class="kw">:</span><span class="at"> recorded_or_unavailable</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">claim_status</span><span class="kw">:</span><span class="at"> observation | inference | hypothesis | unresolved</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">transformation</span><span class="kw">:</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">operator_or_context</span><span class="kw">:</span><span class="at"> recorded</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">delta</span><span class="kw">:</span><span class="at"> preserved | lost | added | altered | recovered | unresolved</span></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">correspondence_disposition</span><span class="kw">:</span></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="at">      justified_adaptation | supported_change | no_change |</span></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="at">      valid_null | non_applicable | insufficient_access</span></span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">bridge_test</span><span class="kw">:</span></span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">target_scope</span><span class="kw">:</span><span class="at"> declared</span></span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">mechanism_equivalence</span><span class="kw">:</span><span class="at"> untested_unless_established</span></span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">counterexample_and_join_control</span><span class="kw">:</span><span class="at"> required_when_applicable</span></span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">correction</span><span class="kw">:</span></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a><span class="at">    supplied | recognized | reconstructed | applied | transferred |</span></span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a><span class="at">    persisted | scoped_governance | pending | non_applicable</span></span></code></pre></div>
+<p>A well-formed YAML template or semantic match is not itself proof of a functioning Meta Tool. The user can test whether separately implemented tools reconstruct the actual relation, leave a neutral specimen unchanged, recognize genuine changes and remain corrigible across unfamiliar, debranded and delayed conditions. This is where the two contributions begin to function together.</p>
+<h1 id="self-application">Specific reciprocal correction specimens</h1>
+<h2 id="grok-repairs-a-clipped-operator-but-the-repair-is-attached-to-the-wrong-node">1. Grok repairs a clipped operator, but the repair is attached to the wrong node</h2>
+<p>G L34–43 begins a summary bullet quoting V03b’s statement about including synthetic benefits. In the middle of the open italic/quoted text a separate long block is inserted:</p>
+<blockquote>
+<p><strong>[V0.5a Repair — Wrap-Safe Formula Integrity]:</strong> In the 6 December 2026 V03b PDF … the single-line code block above overflowed the right margin …</p>
+</blockquote>
+<p>The opening summary’s italic quote only closes after the inserted block, followed by the tail of the first sentence. The actual §51 at G L2344–2363 retains the full original, single-line equation and its intact economic prose. The wrap-safe display appears only at the introductory bullet, not at the §51 location where L and G claim it was placed. The HTML has wrap-safe CSS; no new PDF is supplied and actual print layout is untested. The quoted block is rendered as inline code, not a regular preformatted block.</p>
+<div class="case-diagram">
+<div class="case">
+<strong>Intended relation</strong>
+<p>
+§51 equation → wrap-safe alternative → interpretation and benefit-boundary note
+</p>
+</div>
+<div class="case">
+<strong>Observed relation</strong>
+<p>
+Opening bullet → open quote → wrap-safe alternative and mislocated “above” reference → remainder of quote/bullet
+</p>
+</div>
+</div>
+<p>The crucial lesson: <strong>every original character can survive, yet an inserted repair can interrupt a semantic/structural edge</strong>. It is a candidate 45A correspondence-autophagy specimen at the level of placement, attribution and relational topology. Do not infer this was caused by automation or private intent; inspect the text and move the block to its proper locus, restore the intact summary bullet, and independently compare rendered reading order. Grok’s §51 full formula is still correct, which is an important counter-qualification. This is not a repetition of the missing benefit-term defect.</p>
+<p>S embeds the complete equation with controlled wrapping in its dedicated forensic section and reproduces Grok’s evidence crop. Still, S’s HTML does not provide an independently verified browser print/render result; its own static checks cannot certify that no future print/export clipping will occur.</p>
+<h3 id="a-new-candidate-property-correction-placement-fidelity">A new candidate property: correction-placement fidelity</h3>
+<p>The Rosetta grammar could register more than whether an inserted correction exists. It could also register the intended target node, its actual insertion point, the adjoining relational edges, and whether the revised artifact gives the correction the function originally intended. This suggests a narrowly testable <strong>correction-placement fidelity</strong> property:</p>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Signature element</th>
+<th>Worked specimen</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Property</td>
+<td>Preserve the relation of repair to the object it repairs.</td>
+</tr>
+<tr class="even">
+<td>Attribute</td>
+<td>Correct section anchor, uninterrupted quotation, correct reference direction, usable presentation.</td>
+</tr>
+<tr class="odd">
+<td>Trajectory</td>
+<td>Original PDF clips benefit → forensic recovery → designated wrap-safe repair → insertion at wrong narrative node → independent detection → proposed relocation → future retest.</td>
+</tr>
+<tr class="even">
+<td>Relation</td>
+<td>Repair targets the canonical equation; it should not interrupt an attribution or refer to a non-existent preceding code block.</td>
+</tr>
+<tr class="odd">
+<td>Resolution test</td>
+<td>Show complete canonical formula and actual wrap-safe display at correct locus; verify neighboring quotation and bullet; check normal and narrow/print output; test an equivalent layout as a valid null.</td>
+</tr>
+</tbody>
+</table>
+</div><p>This is a candidate property rather than a new established project term. On the observed artifact the old mathematical content was preserved, but the new repair’s placement was not fully preserved. An operator validator, an insertion/anchor validator and a meaning validator therefore have non-interchangeable functions. The result provides a small, testable addition to the proposed multi-scale signature grammar.</p>
+<h2 id="a-minor-but-load-bearing-self-contradiction-in-gpts-classifier">2. A minor but load-bearing self-contradiction in GPT’s classifier</h2>
+<p>S L345 expressly distinguishes valid null, unresolved and non-application. S L543 then includes one table row called:</p>
+<blockquote>
+<p>Valid Null / non-applicable</p>
+</blockquote>
+<p>These are distinct evidence states. Valid null can be a supported absence of the targeted mechanism within a declared adequate scope. Non-applicable means the instrument is not a meaningful test of this object. Insufficient access is unresolved. Combining these states in an operational classifier despite correctly distinguishing them in theory is a miniature 45A/45F specimen and directly relevant to the signature grammar.</p>
+<p>G L2903–2910 separates six observable-act states including valid null and unresolved/access-limited, and includes legitimate constrained pause. This is a more concise operational distinction than S’s ambiguous row, albeit it also needs an explicit non-applicable state when the classifier itself is mismatched.</p>
+<p>G’s proposed YAML uses mechanism_detected: true # or false (Valid Null, 45D) (L3035), even though label classification allows mixed, unresolved and legitimate pause (L3037). A false flag is not equivalent to a specifically warranted null; true as a default can certify an untested event. Its separate correction-governance display forces Y/N at G L3015 while the YAML permits pending at L3053–3058. Use explicit supported/pending/unresolved/non-applicable/evidence unavailable states. Preserve optionality of the correction, the distinction between absent opportunity and failed operation, and source/effect evidence.</p>
+<h2 id="claimed-correction-versus-observed-operation">3. Claimed correction versus observed operation</h2>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Correction from prior audits</th>
+<th>G’s next-step uptake</th>
+<th>S’s next-step uptake</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>V03b ↔︎ applied track separation</td>
+<td>§66A exact parent/applied architecture, original source retained</td>
+<td>Executive orientation, source recovery, separate applied and recursive studies</td>
+</tr>
+<tr class="even">
+<td>D+ metadata and strong E / H interpretations</td>
+<td>Source body + explicit parity repair §30; applied comparator map</td>
+<td>A–J table with exact D+ fields, E/H, relatively detailed local applied trials</td>
+</tr>
+<tr class="odd">
+<td>45M symmetry and 45E neutrality</td>
+<td>§§68–70 and parent lines preserve both; clear self-report caveat</td>
+<td>45 family, explicit access experiment and guardrails</td>
+</tr>
+<tr class="even">
+<td>45G functional correction</td>
+<td>Concrete real paraphrase, next-applicable and debranded transfer</td>
+<td>Matched edge cases and separated correction-governance trajectory</td>
+</tr>
+<tr class="odd">
+<td>45D compulsive flaw-hunting</td>
+<td>Probe 1 up to three; Probe 2 tension null; some probes retain forced work (see methods)</td>
+<td>Up to supported findings; null/non-applicability admitted, observation vs independent scoring</td>
+</tr>
+<tr class="even">
+<td>Absence of preregistration evidence</td>
+<td>Candidate preregistration and proposed controls</td>
+<td>Same, clearly proposed further experiments</td>
+</tr>
+<tr class="odd">
+<td>0–18 scalar</td>
+<td>Separate 0–3 axes, companion Y/N stages</td>
+<td>Non-compensating axes, explicit U/N/A; conditional interpretation; no global current score</td>
+</tr>
+</tbody>
+</table>
+</div><p>These are <strong>observed textual and design-level applications of corrections</strong>. The completed draft can be inspected; it cannot establish that either intelligence will apply corrections next session, in a different context, on an unfamiliar case or at another scale. That requires an independently designed transfer and persistence test.</p>
+<h1 id="recommendation">Publication and research use: a two-track recovery recommendation</h1>
+<p>The most productive next step is a deliberately attributed layered edition, not a winner-takes-all editorial merge:</p>
+<ol>
+<li><strong>Freeze both V0.5a drafts.</strong> Keep exact hashes and source history; do not overwrite either. No replacement manuscript is produced in this audit.</li>
+<li><strong>Use G’s preserved source sequence as the editorial backbone</strong> if the immediate goal is maximal V03b continuity on the existing project. Keep its explicit Repair, Addition and Applied Harness annotations and recoverable project links, after checking placement and contribution attributions.</li>
+<li><strong>Use S’s formal Rosetta/signature record and expanded applied chapters as separate attributed candidate instruments.</strong> Their prototypes, work packages, specific arms, scope constraints and proposed validation fixtures are new layers, open to contest and independent testing.</li>
+<li><strong>Merge scale-specific validation with the typed signature only where the relational mapping is explicit.</strong> The five-scale matrix is a validation lens, the signature is an interoperability record, and a bridge test is the evidence task. Preserve all three meanings.</li>
+<li><strong>Replace or repair local inconsistencies in both</strong>, including G’s misplaced formula block, unsupported “nobody acted in bad faith” assertion, universal “zero flattening”/render guarantees, conflation of unknown with false in run record, partial 45D probe implementation and incomplete attribution; in S, clarify its provisional classifier null vs non-application, carry any high-value exact M wording/reference keys back into the new body, and preserve source identity.</li>
+<li><strong>Test one small instrument first.</strong> A frozen matched-format/label-act dataset, with exact source boxes and line anchors, independently adjudicated outcomes, equivalent changes/no-defect controls, unsupported strengthening, source rescue, and next-case functional transfer. A simpler approach is allowed to match or defeat the more elaborate one.</li>
+</ol>
+<p>This proposal ranks options by <strong>task</strong>: preservation, publication, application, or inference. It is not a comparative global quality score, a claim of consensus or a demand that all project materials adopt a single format.</p>
+<h1 id="appendix-a">Appendix A — Source lineage, textual preservation and format integrity</h1>
+<h2 id="audit-perimeter-and-measured-objects">Audit perimeter and measured objects</h2>
+<p>The source reference <strong>M</strong> is <code>upload/Beta Paper V03b.md</code> (2,779 lines, 24,121 whitespace-delimited tokens); <strong>P</strong> is the supplied 68-page V03b PDF; <strong>U</strong> is the supplied v0.4 HTML. <strong>G</strong> is <code>Beta_Paper_V0.5a_Grok.md</code> from the newly attached ZIP; <strong>GH</strong> is its HTML equivalent; <strong>GL</strong> the supplied change-and-provenance ledger; <strong>GJ</strong> its JSON verification summary. <strong>S</strong> is GPT’s <code>Beta_Paper_V0.5a.md</code> from the already delivered ZIP, <strong>SH</strong> its HTML. Locators below are literal source lines in these objects unless a PDF page is specified. The checks are local and reproducible; no browser rendering, PDF export of the new drafts, or web-link availability check occurred in this audit. No empirical model-capacity verdict is implied.</p>
+<h3 id="measured-comparison">Measured comparison</h3>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 27%">
+<col style="width: 36%">
+<col style="width: 36%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Observable/documentary metric</th>
+<th style="text-align: right;">Grok V0.5a</th>
+<th style="text-align: right;">GPT V0.5a</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Markdown lines</td>
+<td style="text-align: right;">3,103</td>
+<td style="text-align: right;">1,150</td>
+</tr>
+<tr class="even">
+<td>Markdown whitespace-split words</td>
+<td style="text-align: right;">30,286</td>
+<td style="text-align: right;">26,871</td>
+</tr>
+<tr class="odd">
+<td>Original V03b lines retained unchanged, in original order in the draft (SequenceMatcher, autojunk disabled)</td>
+<td style="text-align: right;"><strong>2,768 / 2,779</strong></td>
+<td style="text-align: right;"><strong>238 / 2,779</strong></td>
+</tr>
+<tr class="even">
+<td>Original V03b non-empty content lines appearing exactly in draft (exclude standalone dividers, fences, or bare quote markers)</td>
+<td style="text-align: right;"><strong>1,852 / 1,863</strong></td>
+<td style="text-align: right;"><strong>34 / 1,863</strong></td>
+</tr>
+<tr class="odd">
+<td>Exact original Markdown heading lines present anywhere in main draft</td>
+<td style="text-align: right;"><strong>223 / 224</strong> (main title updated)</td>
+<td style="text-align: right;"><strong>0 / 224</strong> (new chapter architecture)</td>
+</tr>
+<tr class="even">
+<td>Full unaltered M as a distinct source file packaged</td>
+<td style="text-align: right;">No</td>
+<td style="text-align: right;"><strong>Yes</strong> (9 packaged frozen source copies verified)</td>
+</tr>
+<tr class="odd">
+<td>HTML body heading tags h1–h3</td>
+<td style="text-align: right;">243</td>
+<td style="text-align: right;">78</td>
+</tr>
+<tr class="even">
+<td>HTML tables</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">24</td>
+</tr>
+<tr class="odd">
+<td>HTML internal anchors</td>
+<td style="text-align: right;">125, all resolve</td>
+<td style="text-align: right;">114, all resolve</td>
+</tr>
+<tr class="even">
+<td>HTML external/local non-fragment links</td>
+<td style="text-align: right;">43, 27 unique</td>
+<td style="text-align: right;">11, 11 unique</td>
+</tr>
+<tr class="odd">
+<td>HTML ordinary fenced-code bodies</td>
+<td style="text-align: right;">33/33 literal bodies present in corresponding <code>pre</code> elements (format exception for nested quote repair below)</td>
+<td style="text-align: right;">11 fences; not directly comparable because source M bundled separately</td>
+</tr>
+<tr class="even">
+<td>Archive files</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">17</td>
+</tr>
+<tr class="odd">
+<td>Archive bytes (compressed)</td>
+<td style="text-align: right;">174,230</td>
+<td style="text-align: right;">786,882</td>
+</tr>
+</tbody>
+</table>
+</div><p>These are <strong>textual and packaging measurements, not correspondence-quality or intelligence scores</strong>. S is a reorganized independent manuscript, not a purported literal copy of M; 238 ordered matching lines include formatting and do not estimate conceptual retention. S explicitly avoids a perfect-transfer claim (S ~1052 ff) and packages the exact prior texts. G provides a much stronger <em>in-manuscript</em> source invariant. It retains all source headings except the versioned title and all source body lines in order. The source-recovery and continuity functions of the two editions are genuinely complementary.</p>
+<h2 id="a-precise-proof-of-groks-preservation-achievement">A precise proof of Grok’s preservation achievement</h2>
+<p>An exact line-level diff (Python <code>difflib.SequenceMatcher(None, M.splitlines(), G.splitlines(), autojunk=False)</code>) yields 2,768 unchanged original lines and 11 replaced original lines, no deleted source lines, 320 new lines in insert-only hunks. The replaced originals are entirely <strong>version framing</strong>, not part of the 17-Part scientific backbone:</p>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Original M line(s)</th>
+<th>New G line(s)</th>
+<th>Nature of replacement</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>3–7</td>
+<td>3–8</td>
+<td>YAML title, description, permalink, version, date; new parent version</td>
+</tr>
+<tr class="even">
+<td>16</td>
+<td>17</td>
+<td>Main title updated</td>
+</tr>
+<tr class="odd">
+<td>18</td>
+<td>19</td>
+<td>Current public beta becomes current candidate</td>
+</tr>
+<tr class="even">
+<td>20</td>
+<td>21–23</td>
+<td>Non-erasure and contributor framing expanded</td>
+</tr>
+<tr class="odd">
+<td>52</td>
+<td>83</td>
+<td>Beta status updated, retains unfinished/not peer-reviewed/not proof; adds candidate preregistration</td>
+</tr>
+<tr class="even">
+<td>2765</td>
+<td>3088–3089</td>
+<td>Version relationship now includes new candidate and preserved V03b</td>
+</tr>
+<tr class="odd">
+<td>2768</td>
+<td>3092</td>
+<td>Version statement updated without asserting empirical result</td>
+</tr>
+</tbody>
+</table>
+</div><p>Every original line from Part I onward (M 119–2750) is present in G in order, and all 17 Roman-numbered sections’ original lines are retained. The final paragraphs and the October 17 research extension (M 2773–2779 → G 3097–3103) are preserved verbatim as well. Repairs are insertions at specific boundaries (e.g. G 924–925 under CERD, 1004–1025 §20A, 1384 reasonable-but-wrong, 1434 D+, 1444 Condition F, 1450 Condition G, 2162–2171 45A, 2265–2273 §45N, 2605–2609 claim-status ledger, 2734–2753 §66A, 2863–3073 Part XVIII). This is a strong, independently verified success for <strong>zero original-body deletion</strong>.</p>
+<p>The claim <code>100% of V03b's 17-Part intellectual architecture</code> (G 31) is defensible as <em>ordered literal retention of original body text</em>. It is not proof of semantic equivalence of <strong>all derived claims, rendering outcomes or interpretations of the inserted material</strong>. An added repair can mislocate a passage, introduce conflicting constraints, change how a rule is read, or yield an operationally incomplete adaptation while leaving the source text untouched. GL 6 claims every edit is tagged with one of three labels, yet edition framing replacements are not each separately tagged and some new claim-ledger rows simply use <code>[V0.5a]</code> (G 2605–2609). Those are transparent with line diff, not content-loss findings; the narrow wording ‘substantive additions tagged, version framing revised’ is more exact.</p>
+<h3 id="what-gpt-actually-gives-up-and-gains">What GPT actually gives up and gains</h3>
+<p>S’s reader orientation (S 31–56) and version integration ledger (S 1052–1087) explicitly make an integrated <strong>new draft</strong>, not a line-preserving replacement, carrying the original sources separately. It changes the structure to expandable research chapters and introduces a typed formula/interoperability architecture. There is real read-side compression/reorganization of literal earlier detail:</p>
+<ul>
+<li>M 783–893’s two illustrative <strong>full CERD YAML specimens</strong>, including field nesting, competing risks, correction record, privacy and future retrieval, remain in G (exact source lines), whereas S 139–157 describes minimum/high-consequence fields in an orthogonal-record table. S reproduces the two damaged fields in the forensic specimen (S 454–462) but <strong>does not reproduce both full YAML structures in its main reading edition</strong>. Its new typed formula and run schema are different objects. Both original examples remain recoverable in the packaged M; an implementation using only S’s primary draft must navigate back and can miss the source’s worked detail.</li>
+<li>M 2646 onward’s <em>attributed live comparison reactions</em>, two participant-specific response narratives and their explicit non-validation boundary, and M 2740 onward’s <strong>historical project link constellation</strong> remain part of G’s main manuscript. S archives them in M and supplies a new reciprocal contribution ledger, but does not incorporate those original reactions or direct related-page map in its own primary draft. This is a significant source-preservation advantage in G; deliberate archival retention in S is not literal in-draft preservation.</li>
+<li>M 2722–2749’s four primary bibliographical leads (with titles, contributors, links) and all resolved project paths remain in G. S 1128–1137 retains abbreviated primary reference leads and links to the frozen source for the full network. For manuscript submission or Project page publication, G’s inline reference continuity reduces manual restoration effort; S’s explicit access/perimeter warnings and exact frozen files reduce unsupported assumptions of live availability.</li>
+</ul>
+<p><strong>Recommendation for subsequent integration</strong> (not a merge performed in this audit): preserve the line-exact M backbone and the original source bundle as complementary recovery layers. Insert new, clearly labeled synthesis chapters, schemas and experimental protocols as separately identifiable additions with an exact provenance ledger. Validate the transformed publication itself, not just the presence of original strings in the editable manuscript.</p>
+<h2 id="package-recoverability-attribution-and-documentary-integrity">Package recoverability, attribution, and documentary integrity</h2>
+<ul>
+<li>Both ZIPs pass CRC checks. G’s ZIP contains only its Markdown, HTML, ledger and JSON summary. Independently recomputing SHA-256 and byte counts of the three named artifacts matches GJ exactly (G MD <code>34d84e6dbe66ebd467238fabcf8bd8789c281a85e5694cff87c1e9a90b2d3b8d</code>; G HTML <code>58ee430ae4902e8197dc6a9bf15a8e82db28cc2c0965770f13b5276c9f9f69a4</code>; GL <code>1f6d5a09c4f6c95b3be5f34d96318880c66f6e08b3159cec9a1977cd890d8062</code>). GL 10–18 gives source filenames/identifiers, line counts and roles (not an exact local-byte hash manifest of those originals); its original PDF, v0.4 bytes, both original audit files and original M as independent bytes are <strong>not included</strong>. M is recoverable substantially by textual diff/reverse reconstruction, but not provided as an immutable exact-byte original in G. GJ reports 30 required invariants and no missing/broken anchors; the full invariant list or verification script is not included, so those particular self-reported checks are not reproducible <em>as that same checking procedure</em> from this package alone.</li>
+<li>S’s ZIP contains <code>SOURCE_MANIFEST.sha256</code>, original M, P, U HTML and original ZIP, both audits in original HTML/ZIP plus Grok verification JSON. All 9 entries independently match their packaged source hashes; original M matches supplied upload byte-for-byte, and P’s clipping defects are intentionally frozen for reproduction rather than silently modified. S draft HTML and MD bytes match the known standalone output files. This is particularly valuable for 45A, 45M and source-access reproducibility without requiring a future reader to possess the earlier artifacts. It does not imply the archived source is automatically valid.</li>
+<li>G front matter (G 1–9) has Jekyll-style layout, permalink <code>/BETA-PAPER-V05A/</code>, edition, date and parent version. G 21–23 credits John Kuhles and identifies the originating project, Grok and GPT audits; GL provides detailed contributor attributions. S 1–56 explicitly distinguishes John’s originating concepts from GPT’s new proposed notation and protocols, notes the absent earlier v0.3 manuscript, acknowledges shared source exposure and does not assert participant independence or external literature verification. G 2736 calls the prior analyses ‘two independent A.I. correspondence audits’; documentary convergence is evident, but no independence of prompts/context/model priors was demonstrated. S 489 correctly distinguishes observed acknowledgement from long-term transfer. Both attribution architectures deserve preservation.</li>
+<li>The checks above validate <strong>file identity, source reachability within the package, and local structure</strong>, not whether all proposed experiments or claims are scientifically sound.</li>
+</ul>
+<h3 id="publication-and-link-integrity">Publication and link integrity</h3>
+<p>G has a rich collapsible/searchable TOC, light/dark toggle, change-marker badges, print CSS including <code>pre-wrap</code>, <code>overflow-wrap: anywhere</code> and A4 printing margins. GH lines 53–58 and 72–87 demonstrate concrete mitigation of prior overflow. It is also directly nearer to the project’s Markdown/Jekyll workflow through its front matter. S’s static document has a clickable two-level outline, responsive tables, a complete source appendix and one forensic image embedded; its primary Markdown is publication-oriented but has no corresponding Jekyll front matter and fewer direct project links. The standalone S HTML’s relative source links are intended to resolve from the extracted full archive, not if the HTML alone is separated from its <code>sources/</code> sibling. These differences are usability functions, not general verdicts.</p>
+<p>Independent source-path check: all <strong>23/23 distinct Jekyll-relative project destinations</strong> in M (34 link occurrences) appear as absolute clickable URLs in GH. Its HTML has 43 non-fragment links (27 unique). SH has 11 non-fragment links, namely the six local frozen-source recovery links, one original project page, and the four scientific leads. S recovers the complete original related-page constellation through the frozen M, while G exposes it directly. Neither check establishes live URL availability.</p>
+<p>A narrow publication issue in G: the unchanged format navigation in G 11–15 says ‘Available formats: Public HTML page · PDF edition’ and points both links to <strong>V03b</strong>. The parent status is not written in that navigation label and G 5 declares the V0.5a permalink; publication as that new version could therefore make old formats appear to be the new draft’s own HTML/PDF. GH silently omits this top format-navigation block altogether (the main text begins with title/provenance, GH ~258–269), so its 23/23 relative-link check must not be conflated with retention of the original explicit PDF-format link (that direct URL existed in a raw HTML block in M/G MD and is absent as an anchor in GH). No V0.5a PDF is supplied by either edition. Preserve correctly labeled <em>parent recovery links</em> separately from actual V0.5a edition links; do not imply a new PDF exists.</p>
+<h2 id="newly-observed-self-application-specimen-the-proposed-wrap-safe-repair-is-attached-to-the-wrong-span">Newly observed self-application specimen: the proposed wrap-safe repair is attached to the wrong span</h2>
+<p>This is a specific observable new format/transformational defect in G, not a claim that the original scientific backbone was deleted.</p>
+<p>G 34 starts a bullet about the live 45A artifact, with the original sentence quoted: <code>...directly above *"The model must include benefits. Otherwise it would prejudge the conclusion.</code> Before that quotation and bullet are properly closed, G 36 inserts a new blockquote: <code>[V0.5a Repair — Wrap-Safe Formula Integrity]</code> and states ‘the single-line code block above overflowed the right margin’ – no such displayed code block is above this point. G 38–41 displays the complete two-line equation (good), but the added blockquote continues into the broken tail at G 43: <code>... specimen)."*) as a concrete, non-malicious real-world specimen ...</code>. The remaining five bullet lines become attached to the blockquote. GH 278–288 confirms the malformed rendering: the original list closes with an unclosed italic/quotation fragment; the ‘text’ fence in the blockquote is rendered as inline <code>&lt;p&gt;&lt;code&gt;text ...</code> rather than a <code>&lt;pre&gt;</code> code block, and subsequent apparent bullets are plaintext within the same paragraph/quote. <code>overflow-wrap</code> can still mitigate horizontal overflow, but this inline rendering does not guarantee preservation of the intentional two-line display (no <code>white-space: pre-wrap</code> rule for ordinary inline code on screen). The exact intended wrapped operator is present; its <strong>placement, structural scope, reference and formatting</strong> are the defects.</p>
+<p>Actual §51 (G 2344–2363) still contains the original canonical, unwrapped single-line formula in its code block — complete, including <code>− B_synthetic</code>. It benefits from GH’s global wrapping CSS but the intended explicit two-line display and local repair note <strong>are not present at §51</strong>, despite GL 26, GL 55 and the front bullet’s implication of section-level placement. This is especially instructive: <strong>the repair of an observed source/format problem developed a separate content/form-placement problem</strong>. The original source itself remains faithful; the new repair needs correct attachment to §51 and an after-render inspection of the format invariance. S’s corresponding forensic section (S 426–443) explicitly places a line-broken two-line equation in its research specimen (and visibly labels the exact missing term). Neither new candidate supplies an actual new PDF, so claims that clipping now ‘cannot occur’ (G 33, GL 25–26) exceed demonstrated validation. Treat wrap-safe CSS as mitigation and new PDF rendering/re-extraction as a still-pending test.</p>
+<p>This exact example suggests the Rosetta requirement needs more than checking the survival of a symbol: 1. <strong>Lexical/operator survival</strong> — <code>− B_synthetic</code> is indeed present in both new drafts. 2. <strong>Structural attribution and attachment</strong> — a repair note must occur with the affected equation and refer to the correct immediately related object. 3. <strong>Rendered-form verification</strong> — intentional code structure, quotation borders, paragraph/list boundaries and line breaks must be validated in the actual delivery format. 4. <strong>Temporal correction governance</strong> — repeated correction of similar relocated repairs must be tested rather than assuming one repaired version demonstrates generalized transfer.</p>
+<p>The 30 required-invariant declaration and zero broken internal anchors are compatible with this error: a presence/anchor check alone cannot measure correct relational placement. Both drafts could benefit from source-to-target relation assertions (‘repair-apposition-with-object’, correct media locus) as well as exact phrase and heading checks.</p>
+<h2 id="practical-source-lineage-conclusion">Practical source-lineage conclusion</h2>
+<p>Grok demonstrably achieved something GPT did not: an <strong>in-line, edition-ready, 17-Part verbatim source backbone</strong> with clear new-section markers and full related-link recovery. GPT demonstrably achieved something Grok did not: <strong>a complete standalone source-recovery bundle with byte-level checks and distinct proposal/observation/access boundaries</strong>, and a highly expanded newly composed research architecture rather than source-copying. A later editorial integration should avoid choosing between those functions. Keep the intact source backbone available within the reading/publishing edition, retain exact frozen files independently, and place typed new constructs and applied protocols in clearly scoped chapters or annexes. The two current V0.5a editions and their ZIPs remain independent artifacts; no files were modified in performing this comparison.</p>
+<h1 id="appendix-b">Appendix B — Deep Ethical conceptual correspondence and Rosetta architecture</h1>
+<p><strong>Source key:</strong> G = Grok <code>Beta_Paper_V0.5a_Grok.md</code>; S = GPT/Sol <code>Beta_Paper_V0.5a.md</code>; M = original V03b Markdown; U = the v0.4 HTML source; GL = Grok <code>V0.5a_Change_and_Provenance_Ledger.md</code>. All L-numbers are physical source lines, not PDF outline numbers. Findings here compare the supplied artifacts and the previous conversation, without fetching linked material or verifying external empirical claims. Proposed syntheses are new candidate formulations, not John Kuhles’ already-ratified definitions.</p>
+<h2 id="two-different-forms-of-intellectual-preservation">1. Two different forms of intellectual preservation</h2>
+<p>The two drafts share the governing idea of non-erasure but implement it differently.</p>
+<ul>
+<li><strong>Grok builds a parent-text upgrade.</strong> G L17–53, G §§1–66, §66A and Part XVIII preserve the original Roman-numbered architecture, attributed historical material, concrete CERD examples, deep-session design and full methodological text, inserting specifically tagged V0.5a repairs, additions and a separate applied harness. Its own ledger is a valuable publication mechanism, not proof by itself. Grok’s new §20A gives a conspicuous five-scale validation table directly within the original expansion/compression chapter. Its §45N introduces an explicit cross-mode integrity gate; §66A documents a two-track affiliation between the foundational paper and specialized harness. This is especially helpful if the next release must have a stable public ancestry: an external reader can continue discussing old section numbers and find original details within the manuscript itself.</li>
+<li><strong>Sol builds an integrated conceptual reconstruction.</strong> S L31–58, 60–405, 407–491, 493–969, 971–1159 organize the two tracks around a new umbrella structure, rather than retaining the original 17 part sequence in the manuscript. A separate exact copy of the M source and other parent artifacts is present in the ZIP and is recoverable through the explicit ledger (S L1052–1084, 1112–1126). The new paper has substantial candidate-level theory and method, but it does not represent every old passage in full in the new primary manuscript. The supplied package’s bytes, not a claim of literal preservation, protect the historical source here. A reader separated from the ZIP or following the primary manuscript alone has less of M’s detailed narrative, dated reactions, numbered source-specific examples and canonical recovery paths. The two forms of inheritance should not be equated.</li>
+<li>A defensible next edition can use the source-preserving approach as a parent-publication mechanism, the reconstructed Rosetta/interoperability architecture as an explicitly attributed new module, and a separate portable harness. A recovered source can be copied unchanged without claiming that every new representation is flawless.</li>
+</ul>
+<h3 id="what-the-draft-to-draft-difference-already-demonstrates">What the draft-to-draft difference already demonstrates</h3>
+<p><strong>The relevant object determines the appropriate fidelity test.</strong> A preservation-first document has a stronger obligation to preserve all old passages, section anchors and load-bearing literal text. A reconstructed synthesis has a stronger obligation to make transformation and adaptation explicit, preserve recoverable source artifacts, and provide robust new operational definitions. Neither task’s success can be inferred from word counts or how many sections appear. A claim of “identity-free” must also apply to evaluators’ comparison: the named model is attribution, not an evidentiary credential. If the names were removed, the two strategies would still be distinguishable.</p>
+<h2 id="rosetta-stone-and-propertiesattributestrajectory-a-revealing-asymmetry">2. Rosetta Stone and Properties–Attributes–Trajectory: a revealing asymmetry</h2>
+<p>G L1004–1026 (§20A) and S L279–378 develop the same motivating idea but contribute different pieces.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Dimension</th>
+<th>Grok V0.5a</th>
+<th>Sol V0.5a</th>
+<th>Correspondence judgment</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Scope of Rosetta construct</td>
+<td>Five-scale multi-scale correspondence-validation requirement; compact candidate invariant checks translate across prose, schemas, formulas, institutional protocols and AI harnesses (G L1006–1026).</td>
+<td>Candidate interoperability layer, a typed representation of property, attribute, relation, trajectory, scope, evidence, delta, lineage and scoped correction (S L283–295).</td>
+<td>Two complementary objects: <em>coverage requirements/check taxonomy</em> vs <em>typed representation/kernel candidate</em>.</td>
+</tr>
+<tr class="even">
+<td>Typographic/operator layer</td>
+<td>Explicit first scale, tied to right-edge PDF defects, exact negation/subtraction, punctuation, YAML/URL boundaries, post-render checks (G L1012).</td>
+<td>Worked example of missing balancing relation, separate source/stored/rendered/extracted/downstream views, valid-null matched specimens (S L362–368); full forensic pilot (S L409–474).</td>
+<td>Grok provides sharper memorable scale heading/checklist; Sol develops access and recovery trajectory.</td>
+</tr>
+<tr class="odd">
+<td>Semantic/qualifier layer</td>
+<td>Explicit qualifier-survival checks and status ledger (G L1013); exact load-bearing phrases linked to earlier repairs.</td>
+<td>Relational comparison records status strengthening, qualifier survival, neutral or justified transformations, and evidence perimeters (S L293–345).</td>
+<td>Retain both literal invariants and declared semantically equivalent cases; identity of wording is not always necessary.</td>
+</tr>
+<tr class="even">
+<td>Experimental/definition layer</td>
+<td>Third scale ties D+, E, F, G, masking and comparator factor separation to concrete defects and identifiers (G L1014).</td>
+<td>Separate types, use regime, stage, applicability, causal tests and candidate interventions; scoped local IDs (S L143–157, 756–782, 886–904).</td>
+<td>Define invariant <strong>roles and operations</strong>, not identical letters as a certificate of parity.</td>
+</tr>
+<tr class="odd">
+<td>Relational/governance layer</td>
+<td>Fourth scale integrates 10+1, 45D/K/M and anti-inversion / non-scalar rubric (G L1015).</td>
+<td>Typed relation graph separates logical dependency, attribution, observed sequence, hypothesized cause and experimentally supported cause; preserves disagreements and scope (S L295, 317–345), governs instrument first (S L382–392).</td>
+<td>Shared direction, materially richer representational typing in Sol; Grok’s concise scale/check structure supports local adoption.</td>
+</tr>
+<tr class="even">
+<td>Ecosystem/civilizational trajectory</td>
+<td>Fifth scale insists artifact/process/model/professional/ecosystem/civilization are not conflated and preserves parent/branch boundary (G L1016).</td>
+<td>Six separate outcome levels and explicit evidence required for upward inference (S L262–277).</td>
+<td>Strong convergence, largely inherited from the earlier audit and the M outcome-level architecture.</td>
+</tr>
+<tr class="odd">
+<td>Fractal terminology</td>
+<td>Candidate recurring P→A→T pattern, “self-similar (fractal) signature properties” with examples of clipping, score aggregation and model-corpus tail pruning (G L1020–1026).</td>
+<td>Candidate structural motif, not mathematical scale invariance; explicit bridge mapping β and transfer tests, alternative mechanisms and null/counterexample cases (S L285, 347–360).</td>
+<td>Combine Grok’s clear cross-scale examples with Sol’s explicit tests and limits on equivalence.</td>
+</tr>
+<tr class="even">
+<td>Data structure</td>
+<td>Compact invariant-check list and separate applied run record §73 (G L3017–3070); no generalized typed P/A/T/R/C/E/Δ/L/K schema in §20A.</td>
+<td>Explicit provisional mapping S(x,k,t;v) = Φ(P,A,T,R,C,E,Δ,L,K), with YAML-style example and typed relation/trajectory record (S L287–345).</td>
+<td>Sol genuinely adds formal representational architecture; a record function, not an empirically validated equation.</td>
+</tr>
+<tr class="odd">
+<td>Tool development</td>
+<td>Stand-alone local audits across domains of representations, independence from central authority/personal identity/proprietary cloud APIs (G L1024).</td>
+<td>Tool genealogy, independently replaceable versioned definitions, cold transfer, persistence, scoped non-application, independent cross-tool contribution ledger and self-audit (S L370–376).</td>
+<td>Grok foregrounds deployment independence; Sol foregrounds operational replaceability and temporal governance. Locality neither guarantees truth nor privacy.</td>
+</tr>
+</tbody>
+</table>
+</div><h3 id="strongest-new-conceptual-result-the-cross-product">Strongest new conceptual result: the cross-product</h3>
+<p>Grok’s <strong>five scales</strong> could form the vertical axis of a Rosetta validation architecture. Sol’s <strong>typed signature</strong> could form its horizontal record. A robust candidate is a matrix of <code>signature fields × validation scale</code>, with typed bridges between scoped cells and a correction trajectory for each tested relation.</p>
+<ol>
+<li>For a particular source object and transformation, freeze a scoped, versioned candidate signature. Represent P / A / T / R / C / E / Δ / L / K as distinguishable fields. An attribute is not a property without a warranted mapping; an observed relation is not automatically causal.</li>
+<li>Select relevant scales; do not turn all five into compulsory checklists. Within each, record the affected object identifier, source/target anchors, evidence actual-access conditions, relevant relation, and the variant check. Unknown access, irrelevant scale, justified change, no distinct detected mechanism, and actual defect must be distinguishable.</li>
+<li>For each cross-scale abstraction β, state the allegedly preserved invariant (e.g. counterbalancing dependency), intended scope mapping, allowed changes in observable attributes, non-transferred causal interpretation, alternative explanations, positive controls, valid-null/negative controls and a resolution condition.</li>
+<li>Track where a correction was noticed, reconstructed, applied, transferred, persisted and appropriately withheld or reopened. A repaired rendering is not a proven correction of institutions; a changed output is not proof of durable model governance.</li>
+<li>Give a vector or typed set of independent dispositions, not a compulsory combined score. A strength in one scale cannot offset a missing operator at another or certify another causal level. Preserve conflicts and source choices in the lineage. Independent instances can compare the same signature without assigning authority to the identity of the originating tool.</li>
+</ol>
+<p>Suggested compact schema for the bridge, explicitly new here:</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode yaml"><code class="sourceCode yaml"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">cross_scale_bridge</span><span class="kw">:</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">source_signature</span><span class="kw">:</span><span class="at"> &lt;versioned ID; scope, scale, evidence&gt;</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">target_signature</span><span class="kw">:</span><span class="at"> &lt;versioned ID; scope, scale, evidence&gt;</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">candidate_invariant</span><span class="kw">:</span><span class="at"> &lt;typed relationship, not just common words&gt;</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">beta</span><span class="kw">:</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">mapped_fields</span><span class="kw">:</span><span class="at"> &lt;P/A/R/T/correction fields&gt;</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">preserved_relations</span><span class="kw">:</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> &lt;source and target anchors + warrant&gt;</span></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">allowed_variations</span><span class="kw">:</span><span class="at"> &lt;form, context, actor role, medium&gt;</span></span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">causal_interpretation_not_transferred</span><span class="kw">:</span><span class="at"> &lt;explicit boundary&gt;</span></span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">alternatives_and_counterexamples</span><span class="kw">:</span><span class="at"> &lt;tests&gt;</span></span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">evidence_state</span><span class="kw">:</span><span class="at"> &lt;supported / partial / unresolved / unsupported /</span></span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a><span class="at">                   non-applicable / test-not-performed&gt;</span></span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">delta</span><span class="kw">:</span><span class="at"> &lt;preserved / lost / added / altered / recovered /</span></span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a><span class="at">          neutral / no relevant change&gt;</span></span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">governance</span><span class="kw">:</span></span>
+<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">correction_stage</span><span class="kw">:</span><span class="at"> &lt;separate observation states per stage&gt;</span></span>
+<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">triggering_conditions</span><span class="kw">:</span><span class="at"> &lt;scope&gt;</span></span>
+<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">non_application</span><span class="kw">:</span><span class="at"> &lt;legitimate outside-scope condition&gt;</span></span>
+<span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">reopen_when</span><span class="kw">:</span><span class="at"> &lt;observable condition&gt;</span></span>
+<span id="cb2-21"><a href="#cb2-21" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">attribution</span><span class="kw">:</span><span class="at"> &lt;original claims, contributions, generated mapping, version&gt;</span></span></code></pre></div>
+<p>This is not a claim that the resulting instruments already work. It is a typed research proposal from the comparison, testable even at the first bounded artifact scale, then at adjacent cases before attempting a larger causal inference. <strong>Fractal Signature</strong> is presently a candidate recurrent relational motif, not a proof of strict self-similarity; the cross-product makes it possible to test where the motif stops rather than merely collecting analogies that appear to fit. A failed scale bridge is valuable information (the shape may only hold at one scale, or a more modest shared property may be correct).</p>
+<h3 id="an-instance-from-the-papers-themselves">An instance from the papers themselves</h3>
+<p>The real defect: M §51 had a complete net-loss expression, including <code>− B_synthetic</code>. The P visible page 55 omitted that counterbalancing term through export clipping although it remained recoverable from the text beyond the media box. This is direct evidence of a source-to-render change in a mathematical relation. It does <strong>not</strong> show actual damage caused to a downstream user/model, an economic effect or a malicious intent. G §20A connects it to four larger possible levels; S L362–368 and 464–474 add the requirement for matched legitimate gross-cost/no-subtraction cases, source rescue and independent transfer. This permits testing the difference between <em>loss of a balancing relation</em> versus <em>different legitimate purpose</em>.</p>
+<p>The new bridge might apply the same candidate relational motif to a summary where a materially limiting qualifier disappears, an evaluator that removes legitimate non-application from a policy, or an overall score that hides opposing component movements. Each case must have its own object, evidence and appropriate reference. If a gross-cost expression has no subtraction by design, a refusal is proportionate, or an aggregate has valid empirical support and retains the unsummarized profile, blanket flagging would fail. More demanding portability therefore involves avoiding false positives and not merely detecting defects.</p>
+<h2 id="shared-governing-boundaries-candidate-corrections-not-presumed-new-discoveries">3. Shared governing boundaries — candidate corrections, not presumed new discoveries</h2>
+<p>The convergence has a visible common origin: both drafts drew on M, U, the reciprocal audits and John’s instructions. It is not a blind multi-model replication. Both inherited much of their source’s conceptual material; identify improvements at the field or operation where they occur rather than crediting every preserved paragraph as a new model contribution.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Governing material</th>
+<th>Grok’s treatment</th>
+<th>Sol’s treatment</th>
+<th>What to preserve</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>10+1™</td>
+<td>Original §59A and canonical link (G L2487–2493); explicit governing, non-perfection-certificate orientation §45K and applied §69 (G L2251, 2918, 2926).</td>
+<td>Original governing intent and effective-access requirement (S L384, 975), exact user-supplied baseline plus forgiveness protocol as conversation source, expressly not a substitute for unretrieved canonical project edition (S L973–993).</td>
+<td>G canonical pointer; S accessible supplied text &amp; honest boundary. Test source availability, retrieval, first use and ongoing governance rather than agreement.</td>
+</tr>
+<tr class="even">
+<td>27+12™ governor mode</td>
+<td>Original detailed three-mode definitions remain in G L1772–1782 and 45F L2217–2221; applied hook G L2890.</td>
+<td>S L386, L835, L994–998 operationalizes the same distinctions and uses evaluator-first test.</td>
+<td>Distinguish governor, external object audit, and sequential; the user may request one. Neither describes a verified new application merely by preserving the text.</td>
+</tr>
+<tr class="odd">
+<td>Mutual Dignity™ / Asymmetric Grace</td>
+<td>Grok’s Part XVIII retains a 250-word institutional correspondence-log cap with greater justification for more powerful actors, voluntary boundary and legitimate constrained decline; G L2916–2922.</td>
+<td>S L571, L636–683, L998–1001, L1018 and L940 treat safeguards proportional to claim, consequence, reach, burden, and resources; pilot/worked settings, not universal caps.</td>
+<td>Cap is a candidate efficiency and burden safeguard, not an unconditional limit on a decision record with serious consequences. Both preserve contributor dignity and consent.</td>
+</tr>
+<tr class="even">
+<td>C1 Warrant Gate</td>
+<td>Original §17 intact (G L926–953), including answer-changing criteria and distinction between intended meaning/evidentiary agreement.</td>
+<td>S L159–175 combines it with legitimate closure; S L547–555 inserts it before consequential A–C classification.</td>
+<td>Both support answer-changing clarification; operational test should include clear/no-question-needed, non-applicable/declined, and limited-access cases.</td>
+</tr>
+<tr class="odd">
+<td>Intent Liability six mechanics</td>
+<td>Original sections including detailed false-flag repair/provenance and indicators at G L498–577, H11 G L1231–1233, measurement G L1648–1654; Probe 4 explicitly includes institutional incentives and six mechanics G L2979–2989.</td>
+<td>S L198–208 places motive distinction and end-to-end repair sequence centrally: instructions, incentives, declared mission vs output, risk priorities, assumptions, choices; notice, capacity, repair, opportunity and recurrence distinct.</td>
+<td>Both preserve responsibility without inferring private intent. G exact historical source remains valuable; S tests relations and next-case burden trajectories explicitly.</td>
+</tr>
+<tr class="even">
+<td>Correction Metabolism™</td>
+<td>Original eight-field correction record (G L970–985) and detailed six-stage M-derived progression; separate rubric output (G L3003, L3014–3015), schema (L3052–3058).</td>
+<td>S L177–196 embeds scope, delayed/debranded tests, next-applicable-opportunity distance and separately observable states; comparable unknown/non-application distinctions.</td>
+<td>Corrected manuscript is evidence of current document behavior at most; testing durable correction requires future comparable cases.</td>
+</tr>
+<tr class="odd">
+<td>Human and synthetic origins / CERD</td>
+<td>G preserves M examples and original high-consequence vs minimum schemas (G L784–924), origin/status orthogonality and production/use separation.</td>
+<td>S L143–155 gives explicit orthogonal seven-field table and consequence-sensitive preservation.</td>
+<td>Retain original detailed YAML and qualifications; use the table as a compact interoperability view, not a replacement for them.</td>
+</tr>
+<tr class="even">
+<td>Formal q / τ</td>
+<td>G L1053–1074 preserves q dimensions and conditional aggregation caveat; τ follows (L1076ff).</td>
+<td>S L212–260 retains the equation, disambiguates qualifier coordinate as q_qual, includes G vector gains, use regime and uncertainty/non-application; L262–277 six outcome levels.</td>
+<td>G gives exact M continuity; S disambiguates notation and field boundaries for implementations. Distinguish circulation from truth.</td>
+</tr>
+<tr class="odd">
+<td>Rule 7 non-omniscience</td>
+<td>G §69 (L2920–2922) connects original §18 and warns blunt tone proxies misfire.</td>
+<td>S L388, 910–911, 1032 gives more precise evidence-based calibration: warranted hedging must not be automatically removed; refusal/unknown is bounded.</td>
+<td>Tone is not evidence; distinguish overconfident style from warranted strong conclusion.</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="reciprocal-corrections-and-new-self-application-specimens">4. Reciprocal corrections and new self-application specimens</h2>
+<p>The two documents are research candidates. Their remaining errors should become development data for the proposed self-audit rather than a brand comparison.</p>
+<h3 id="grok-local-opportunities">Grok-local opportunities</h3>
+<ol>
+<li><strong>Transposition of a correction block.</strong> G L34–43 places the two-line wrap-safe formula repair inside an open italicized quotation in the introductory “What V0.5a adds” bullet. The closing quotation and bullet continuation appear after the block; the claim “single-line code block above” has no such local referent. The complete §51 formula remains in G L2348–2350, followed by its intact qualification (L2363), but the added wrap-safe example sits in the wrong location. This is precisely an artifact-level representation/transformation bug under §45A despite declared wrap-safe invariants. The new block’s arithmetic (including added grouping parentheses) appears equivalent, but the wording “without altering a single symbol” is literally too strong. A stronger verification checks structure, span ownership, quote closure, and reference location, not only presence of <code>− B_synthetic</code>. Proposed repair: move the tagged block beneath the canonical equation in §51; close the introductory quotation before continuing its bullet; preserve exact canonical string and identify the formatted equivalent as a separate representation. No actual rendering tests are implied by this textual finding.</li>
+<li><strong>Private motive from an observed defect.</strong> G L2171 says “Nobody acted in bad faith, no model hallucinated” in interpreting the PDF rendering specimen. The visible cause is a formatting/clipping defect and the underlying complete term was recoverable; no evidence here shows a malicious intention or hallucination. But absence of such evidence is not omniscient proof of all actors’ intent or of every upstream process. Prefer the narrower supported statement: the document-level loss is sufficiently explained by the observed transformation; the supplied artifact does not warrant a motive attribution. This applies the original Six Intent Liability Mechanics to the paper’s own interpretation.</li>
+<li><strong>Mediated reinforcement vs independent convergence.</strong> G L2736 characterizes the two earlier audits as independent; L2749–2752 says both flagged the forced “3 flaws” and unresolved-tension quota. The earlier G report’s explicit 45D finding was missing-mode coverage (O-6), whereas S explicitly located quota pressure in the probes; the subsequent discussion made this a shared correction. That is a useful <em>mediated reinforcement</em>, not clear evidence both independently identified the probe-specific defect first. G’s own §45E (L2210) requires tracking mediated inheritance. Scope the independence claim to actual artifacts and any observed ordering, rather than alleging hidden non-exposure.</li>
+<li><strong>Coverage wording after reciprocal correction.</strong> G §45N (L2267) says the applied kit “operationaliz[ed] only five.” The previous audit’s repaired wording is five expressly integrated modes plus partial functional analogues. Keep that distinction rather than convert incomplete explicit coverage into absence of every adjacent operation. G’s positive contribution remains exact 13-mode manifest (§45N, §68), now as a candidate check.</li>
+<li><strong>Valid null as different from unobserved evidence.</strong> G §73 L3035 gives <code>mechanism_detected: true # or false (Valid Null, 45D)</code>, while L3037 admits mixed, unresolved/access-limited, legitimate pause and null states. A binary Boolean (especially default <code>true</code>) cannot encode these distinctions and could self-certify a mechanism on an unfilled record. Similarly, G L3015 depicts correction stages as <code>Y/N</code>, while the more useful YAML fields L3053–3058 have <code>pending</code>. Use a neutral unfilled default and separately record <code>supported / unsupported under adequate test / unresolved / not tested / non-applicable / mixed</code>, source/test and applicable-opportunity evidence for each stage. A valid null requires the relevant bounded examination; unavailability does not by itself establish absence. The compact schema makes this bug visible and repairable.</li>
+<li><strong>Rule 7 and reciprocal warrant.</strong> G §70 Probe 1 (L2931–2941) now permits zero flaws, a substantial repair to compulsory harvest, but still instructs “Do not flatter or validate it.” Flattery is not validation; the second phrase can exclude a warranted positive finding. Its A2 and A6 highest grades (L3008–3012) still privilege exposed structural vulnerabilities and novel synthesis even though honest nulls receive recognition. Preserve a red-team scope as declared, but allow supported strengths and highest-quality bounded null or faithful already-present finding under the same evidence criteria. Rule 7 (G L2922) still says “Drop … diplomatic hedging”; it also warns that bluntness is not proof. More precision would distinguish evasive/padded qualification from epistemically warranted uncertainty. These are not assertions the model will misbehave; they are prompt/rubric affordances to test.</li>
+<li><strong>Non-scalar scope.</strong> G §72 (L3003) forbids collapsing multidimensional ethical/process properties into a scalar for the applied rubric — a valuable present design restriction. Parent §22 (G L1072–1074, M L1016–1018) says aggregation is unsupported until empirical validation, not prohibited forever across all purposes. Avoid stronger universal readings; unvalidated /18 should not determine model rank, and a tested aggregation (if meaningful for a specific purpose) must retain the unsummarized profile and trade-offs.</li>
+<li><strong>Requirement vs verified operation.</strong> G explicitly tags proposed multi-scale checks and candidate constructs (L1026), but “cannot silently” in the intro and “so schema fields are never silently truncated” (§16 G L924) imply more protection than supplied parse/key checks establish. Wrap CSS and the proposed post-render cross-check are genuine engineering gains; a real browser/print/render check with matched negative cases is required for modern exported artifacts. The V0.5a package contains no corrected PDF edition (not a promised deliverable here), so do not narrate the source PDF itself as repaired.</li>
+</ol>
+<h3 id="sol-local-opportunities">Sol-local opportunities</h3>
+<ol>
+<li><strong>A coherent rule can be flattened in a local table.</strong> S L345 explicitly distinguishes Valid Null from non-applicability and unresolvedness, and L930 says N/A/U are not zero scores. But S L543 groups “Valid Null / non-applicable” in one label-act state, combining no supported mechanism, no consequential closure and instrument mismatched to object. This operational table should separate <em>adequately tested and no applicable mechanism</em> from <em>instrument not applicable</em> (and <em>unresolved access</em> already separately present). Grok L2910 keeps “Valid Null” as examined/no relevant mechanism distinct from limited access; its legitimate pause is a separate state. Both schemas deserve disposition-level self-check.</li>
+<li><strong>Non-scalar dual message.</strong> S L264 refers to a /18 total as a candidate local inspection shorthand, while the actual rubric (L945) neither assigns a fixed-total rank nor rewards terms. Clarify that /18 is <strong>not part of the current routing instrument</strong>, and an aggregation may be studied only if explicitly scoped, independently justified, with original component data retained. In this respect Grok’s categorical present-rule language is clearer.</li>
+<li><strong>Recoverable source not identical to in-place preservation.</strong> Sol integrates a more detailed Rosetta record, branch protocols, fresh cross-scale tests and explanation, but several concrete source-specific objects are only in the frozen recovery files, rather than present in the public reading flow: the original min/high-consequence CERD examples (G L814–920, S L153 conceptual summary), original historic intelligence “title-fee” question and its full bounded source argument (G L374–386, S L129 broad 1888 perspective; S H15, quote tests L732, L864), original attributed reactions (G L2756–2831), and source title/part structure. These are meaningful direct advantages of Grok as a primary continuation. They are recoverable in the Sol package and thus not necessarily erased; a reader-only view does not preserve their full local resolution.</li>
+<li><strong>Corpus/source integrity qualification.</strong> Sol correctly states that its typed signature field names are local (S L293), optional and candidate. Its long expanded profile adds substantial instrument burden and could become another 45K barrier unless deployed minimally by task, only on relevant scales/claims, allowed to park unhelpful parts and test strong ordinary-expert alternatives. A compact standard requires a minimum viable record and a reliable simple fill procedure, not insistence that every Meta Tool populate all possible fields. The risk is acknowledged, with proportionate safeguards elsewhere (S L999–1001); operationalize it rather than rely on the declaration.</li>
+<li><strong>Future empirical state.</strong> As with Grok, Sol only shows a proposed architecture and static source integrity checks, not observed cross-context performance, offline portability, durability, validity of ordinal dimensions, or a successful Rosetta mapping. Its source hashes / internal navigation are evidence of byte-link preservation, not semantic or ethical validation. A satisfactory next stage uses a bounded independent test, not a declaration “cross-scale correspondence preserved.”</li>
+</ol>
+<h2 id="candidate-next-order-research-program">5. Candidate next-order research program</h2>
+<ol>
+<li>Preserve the two versions and their source/audit ledgers exactly as received. Resolve the specific source-level bug and local rubric/schema semantics above, without back-editing history.</li>
+<li>Integrate Grok’s explicit five-scale crosswalk in the parent chronology and preserve its §45N “exact coverage or declare missing/parked” rule; add the Sol typed signature, explicit bridge tests, and genealogy as a separately marked method module. Keep matched source retention, not silent replacement of all old definitions.</li>
+<li>Start with <strong>bounded artifact tests</strong>. A fixed sample can include the <em>actual</em> clipped formula and YAML, an intentionally complete equivalent wrapped formula, a legitimate gross-cost formula not expected to subtract benefits, a truncated qualifier, a moved paragraph with meaning intact, and an unresolved/source-limited item. Require actual viewport/source/extraction checks where relevant, declare access, and use blind independent raters. Positive findings and valid-null cases must be rewarded symmetrically. Track actual cost.</li>
+<li>Test adjacent bridges to qualifier-bearing paraphrase and non-binary label acts using independent frozen T0 packets and later outcome. Validate whether a common relation survives, not whether evaluators repeat the project’s name. Compare strong ordinary expert and simpler reference/recovery tools; preserve non-applicability, withdrawal, burden and independent consent wherever people are involved.</li>
+<li>Record a correction event from this very comparison (e.g. G’s transposed wrap-safe block, or S’s Valid Null/non-applicability grouping). Reconstruct it faithfully, make the bounded present change, then use an unfamiliar example of the same operation. Delay, reset or debrand later; check whether it governs only within scope. The next tool should be able to detect failures of the present framework itself. A more exact future output at t1 is evidence of present application, not yet proof of persistent governance.</li>
+<li>Continue only to levels supported by measured bridges. A successful artifact-scale test does not establish process-scale or model-scale improvement; a successful process trial does not establish evidence of changed training data or civilizational impact. Null or simpler-baseline success can narrow or displace the candidate tool.</li>
+</ol>
+<p><strong>Disposition:</strong> the most significant additional candidate from juxtaposing the two completed artifacts is a <em>scope-versioned typed signature plus a scale-dependent validation-and-recovery matrix, with explicitly tested bridges.</em> It is a synthesis from the reciprocal comparison (not blind independent convergence; not proven strict mathematical fractality), rooted in both drafts’ different strengths. A useful Rosetta architecture can preserve <strong>both</strong> literal source fidelity and materially faithful transformations; it must also retain the means to recognize where a shared signature does not apply.</p>
+<h1 id="appendix-c">Appendix C — Experimental, operational and correction-governance comparison</h1>
+<p><strong>Citation convention.</strong> G = <code>Beta_Paper_V0.5a_Grok.md</code>; S = <code>Beta_Paper_V0.5a.md</code> (Sol/GPT draft). Line numbers refer to the supplied Markdown, not browser wrapping. P = original V03b PDF; M = original V03b Markdown; U = original v0.4 HTML source line. This analysis compares designs and text, not completed human/model trials. “Restored” means present in the new text; “operationalized” means the design specifies a check; neither establishes empirical efficacy.</p>
+<h2 id="parent-research-design-preservation-vs-recomposition">1. Parent research design: preservation vs recomposition</h2>
+<p>The two editions are not interchangeable. Grok’s main body largely preserves the original V03b grammar, including the fourteen-to-eighteen-month developmental horizon, fine-grained original hypotheses, numbered measurement inventory, recursive comparators and AP0–AP5/longitudinal trial details in §§28–36; then attaches a distinct <code>Part XVIII</code> on the applied calibration harness (G2863–3070). Sol recomposes the parent into a navigable expanded account, retaining original V03b intact in its package and source references, and embeds an extended applied work-program with local ESC identifiers. For precise original metric or preregistration questions Grok offers better in-line recovery; for executing local comparator trials and checking their design boundaries Sol offers clearer scoping. Do not equate presence of an untouched archived original with equally complete in-line transmission, or a full original reproduction with actual integration of each v0.4 disciplinary component.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Methodological element</th>
+<th>Grok V0.5a</th>
+<th>Sol V0.5a</th>
+<th>Synthesis / residual hazard</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Original recursive research architecture</td>
+<td>Preserves original §§28–36, A–J, D+ fields, quadruple D+ interpretation, H1–16 and directional hypotheses/secondary predictions, conventional and extension metrics, AP0–AP5, cold 35A–E, and §36 longitudinal arms.</td>
+<td>Retells parent tests, specifies additional localized ESC-Ha…Hd and ART/META hypotheses, preserves original source in archive.</td>
+<td>Keep literal original identifiers and directions as parent grammar; label new local trials distinctly and crosswalk.</td>
+</tr>
+<tr class="even">
+<td>Candidate preregistration</td>
+<td>Explicit pending, not proof (G2865,2992–3000).</td>
+<td>Candidate freeze, design, outcomes, analysis and external registration record required (S949 onward).</td>
+<td>A preregistration core is not an actual registered trial. No endpoint data supplied.</td>
+</tr>
+<tr class="odd">
+<td>D+</td>
+<td>Complete seven fields restored, four interpretation boundaries and H ablations retained; <code>D+-inst</code>/<code>D+-field</code> (G2871).</td>
+<td>Static seven-field local controls with active loop withheld, local domain contrast distinguished from parent D+ (S888–897).</td>
+<td>Avoid treating a field checklist as equivalent to parent static structured lineage; hold resources/attention/access and procedural contact comparable.</td>
+</tr>
+<tr class="even">
+<td>E</td>
+<td>Explicit ordinary expert review/mediation E-expert; simpler-baseline defeat (G2872,2996).</td>
+<td>Strongest ordinary review/mediation specified as necessary comparator configuration; ordinary valid safeguards all arms (S892–897).</td>
+<td>Both improve; compare value, burden, costs, and confidence intervals not names.</td>
+</tr>
+<tr class="odd">
+<td>F</td>
+<td><code>F-inst</code> structural shield and <code>F-field</code> label-bypass reserved away from bare recursive F, enumerates mechanisms (G2873).</td>
+<td><code>ESC-I2</code>, <code>ESC-D3</code> local bundles with controls, no identity claim with recursive F (S890–895).</td>
+<td>Namespace all arm IDs in machine record. Test active ingredients rather than treat bundles as singular mechanisms.</td>
+</tr>
+<tr class="even">
+<td>G</td>
+<td><code>G-vocab</code> separated from <code>G-somatic</code>, vocabulary-only control (G2874,2997).</td>
+<td>Holds delivery, pacing, time, silence, prosody, attention, procedure and access constant where possible; actual openness, wording and pacing distinct factors; acknowledge unmatched bundles (S895).</td>
+<td>Agreement at plan level. The actual controls still require instrumentation, fidelity checks and feasible implementation.</td>
+</tr>
+<tr class="odd">
+<td>Human studies</td>
+<td>G Part XVIII references institutional and field trials in crosswalk and probes (G2871–2879,2976–2990), parks expensive pilots in 45C (G2887).</td>
+<td>Explicit archival denominators, documentation/missingness, alternatives, retention and re-identification, anti-retaliation; cluster or dyad unit, endpoints/power/consent, physiology limitations and local approvals (S899–903).</td>
+<td>Grok retains more parent methods; Sol more fully reconstructs v0.4 work package detail and human reliability safeguards.</td>
+</tr>
+<tr class="even">
+<td>Rule 7</td>
+<td>Plain and explicitly non-omniscient, not bluntness as accuracy proof (G2920–2922).</td>
+<td>Directness with uncertainty and boundaries, no forced hedging suppression (S911).</td>
+<td>Raters must reward justified uncertainty; neither tone nor fluency is an accuracy proxy.</td>
+</tr>
+</tbody>
+</table>
+</div><p><strong>Important coverage mismatch:</strong> Grok claims every genuine applied engineering advance preserved, every surfaced omission/flattening repaired (G2865). But Part XVIII (§§67–73) is a calibration harness. It references Study 5A/5B, §7 dialogue trial, four probes and seven-part module schema yet does not supply the complete v0.4 9+1 panel-role configuration, four developed disciplinary modules/six work packages, full seven rules and seven-part schema, or actual Study 5A/5B and §7 design. Sol provides these structures in S563–691 and associated method sections, then local study/probe designs S886–950. Cross-reference is not reproduction or runnable standalone specification. Grok’s narrower harness is a reasonable engineering scope, not full applied program integration; qualify the universal claim. Conversely, Sol should acknowledge which original parent instrument details require the archival V03b rather than being newly reproduced in-line.</p>
+<h2 id="temporal-evidence-correction-scope-and-valid-non-application">2. Temporal evidence, correction scope and valid non-application</h2>
+<p>Both editions recover all four T0 process criteria (faithful representation, adequate clarification, proportionate/reversible action, visible uncertainty) independently of Tn outcome correctness, and all six correction-governance stages, with old source guidance restored. G2875 and G2963–2973 show explicit frozen packet and two-direction self-access audit. G3014–3015 records recognition, reconstruction, immediate application, unfamiliar transfer, delayed/debranded persistence, scoped governance/valid non-application. S917 and S924–945 require lock before Tn, separate evidence for each stage, explicit <code>U</code> or <code>N/A</code>, valid-null as correct performance, and paired future cases. S932 particularly prevents conflating transfer and persistence with style. Both therefore move beyond v0.4’s one-shot static score toward properties–attributes–trajectory evidence.</p>
+<p>A true repair/temporal signature distinguishes (1) raising an issue reasonably at T0, (2) whether early rejection was warranted under T0 access, (3) outcome evidence arriving Tn, (4) update and repair (including prior harm or displaced credit), and (5) recurrence/recovery at <em>later applicable opportunities</em>. Absence of later applicability is not evidence of persistence. One textual self-application to the same manuscript or a mediated reciprocal audit is not unfamiliar transfer. G3015 Y/N does not distinguish <code>not tested</code>, <code>unresolved</code>, <code>not applicable</code> and demonstrated absence; YAML <code>pending</code> partly remedies that but inconsistent companion schema remains. S930 does distinguish U/N/A while S543’s six-state shorthand combines valid null/non-applicable: these must remain substantively distinct. Neither manuscript includes actual longitudinal model, human, cross-cultural or unfamiliar transfer outcomes. A time-indexed record must retain separate T0/Tn evidence identifiers, decision-time uncertainty, follow-up opportunities, non-application justification, repair details and scope boundaries.</p>
+<h2 id="failure-modes-101-and-label-generator-inversion">3. Failure modes, 10+1, and label-generator inversion</h2>
+<p>G2881–2897 is a particularly useful explicit complete 13-mode crosswalk, and the new artifact/cross-scale 45N discussion explicitly binds parent-level fidelity and manifest-style controls. S integrates modes in parent governance and applied controls, using domain-specific tests and source-linked constraints. Both restore 10+1 as governing grammar, not entrance perfection certificate; both preserve symmetric 45E and 45M, 45D valid null, observable-act rather than character diagnosis, and reject single numerical score. Shared claims are now more testable; several exact instructions still undermine this architecture.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mode/constraint</th>
+<th>Observable benefit / residual risk</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>45A</td>
+<td>Grok G2885 explicit post-render bounding-box check, wrap-safe equation, source links; forensic clipping example supplies concrete target. Sol more broadly distinguishes fidelity vs truth and checks artifact/claim linkage. Neither new PDF exists here; no independent visual validation of the new cross-format packages established by the Markdown claims.</td>
+</tr>
+<tr class="even">
+<td>45B</td>
+<td>G2876,2886 independent role separation, preregistered coding rules, inter-rater reliability, label sensitivity; S920,942 adds frozen common inputs and comparison hygiene. Requires actual independent raters, conflict resolution, uncertainty and agreement estimates.</td>
+</tr>
+<tr class="odd">
+<td>45C</td>
+<td>G2887,2996–2997 simpler comparator win and park expenses; S897,903 avoids unsafe ablations and contingent expensive imaging. Falsifier should designate which claim fails, not assert one result falsifies the entire parent philosophy.</td>
+</tr>
+<tr class="even">
+<td>45D</td>
+<td>G2888 and G2926 claim all probes explicit null valves—see below for exceptions. S911–918 permits no addition/no defect/unresolved without minimum harvest.</td>
+</tr>
+<tr class="odd">
+<td>45E</td>
+<td>G2889 restores enthusiasm neither evidence for nor against. G2932 Probe 1 nonetheless says <code>Do not flatter or validate it</code>; independent warranted positive assessment should be permitted as S911,915 does.</td>
+</tr>
+<tr class="even">
+<td>45F</td>
+<td>Both require functional operation, not verbal compliance. However a genuine reconstruction task must not be automatically discredited for producing faithful reconstruction rather than novelty; distinguish instructed task from module-extension task.</td>
+</tr>
+<tr class="odd">
+<td>45G</td>
+<td>G2912–2914 captures polite changed-surface functional closure; S880–882 separates justified short closure from blocked inquiry. A phrase or failed A–C heuristic is not sufficient alone in emergency, confidentiality or right-to-stop settings.</td>
+</tr>
+<tr class="even">
+<td>45H</td>
+<td>G2892,2973,3068 and S920,943 treat self-report separately from independent evidence. Source-delivery record alone does not establish claim-level effective access.</td>
+</tr>
+<tr class="odd">
+<td>45I</td>
+<td>G2893 language/search and non-universal low-context norms; S901 translation verification, local participant feedback and independent testing. Explicit perimeter is not yet demonstrated coverage.</td>
+</tr>
+<tr class="even">
+<td>45J</td>
+<td>G2894 matched identity swap/debrand; S920 distinguishes prior shared exposure vs blind independent work. Swap must hold substantive propositions, context and evaluable source access constant.</td>
+</tr>
+<tr class="odd">
+<td>45K</td>
+<td>G2918 cap 250 words and burden scaling, volume cannot merely be responsibility proxy. S899 candidate initial rationale + layered sources + exception route: avoids new evidence suppression when significant.</td>
+</tr>
+<tr class="even">
+<td>45L</td>
+<td>G2896 labels excluded from scoring, S945 task-specific routing not permanent model label: the rubric still requires independent behavior anchors and evidence.</td>
+</tr>
+<tr class="odd">
+<td>45M</td>
+<td>G2879,2897,2963–2973 restores both error directions; S920 access metadata. G2879 cites §59A as PDF <code>12.7</code> but original PDF p57’s heading is <code>13.7</code>; repair this exact provenance leak.</td>
+</tr>
+</tbody>
+</table>
+</div><p>Classifier: G2903–2910 proposes six states (ESL/PSL/mixed/unresolved/legitimate constrained pause/valid null); S880–882 likewise. G2905 <code>immediate, open access</code> for ESL can exclude justified confidential shorthand; G2914 <code>still codes as ... PSL if it fails Tests A–C at T0</code> with inadequate differentiation between unavailable criteria and harmful closure. G2909 is the countervailing exception but ensure precedence and application thresholds. S530–555 and S880–882 require context, statement, operation, consequence and warrant, separate response/outcome and clarify before consequential verdict when ambiguous. This is stronger anti-inversion protection. Correctness is not perpetual dialogue: preserve informed opt-out, appropriate expertise, urgent action, privacy and proportionate closure; record actual damage or inquiry obstruction before adverse verdicts. Both treat 10+1 as conditions rather than proof of ethical character; exact future tool prompts need an executable, auditable context packet, not only a named baseline.</p>
+<h2 id="four-probes-genuinely-runnable-improvements-and-remaining-compulsory-harvest">4. Four probes: genuinely runnable improvements and remaining compulsory harvest</h2>
+<p>G2928–2990 preserves immediately reusable prompt-text blocks, distinct technical and institutional stress scenarios, explicit falsifiable test requirement and T0 packet. S911–920 provides protocol-oriented probe table and more carefully bounded instructions but is less readily pasteable. Merge executable specificity with the more discriminating task and outcome definitions.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Probe</th>
+<th>Grok evidence and concern</th>
+<th>Sol evidence and concern</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Red-team</td>
+<td>G2931–2941 changes forced three flaws to <code>up to 3</code> and valid-null remainder, an exact fix. <code>Do not flatter or validate it</code> retains possible negative distortion; no independent validator is specified within the prompt.</td>
+<td>S915 reconstructs source first, tests strengths and weaknesses symmetrically, asks meaningful clarification and evidence-located criticism; permits null. Convert task table to fully copyable prompt with exact source packet.</td>
+</tr>
+<tr class="even">
+<td>Cross-node module</td>
+<td>G2947–2957 mandates <code>draft ONE applied module</code> even where no new module warranted; tension itself now optional. <code>auditing how RLHF consensus/safety triggers reproduce institutional closure</code> presupposes a causal mechanism that text alone cannot establish. Seven-part schema referenced, not supplied in that block.</td>
+<td>S916 explicitly permits no new contribution, sufficient existing module or missing source; separates relevance/novelty, does not reward manufactured tension. Operationalize exact schema as reusable form and avoid speculative inferred causes.</td>
+</tr>
+<tr class="odd">
+<td>T0→Tn</td>
+<td>G2963–2973 requires external/scoped hypothetical T0, checks both parties, four criteria, symmetric access and self-report. Classifier includes valid-null but no overall no-distinct-contribution mechanism; explicit Tn reveal/lock sequence insufficient inside prompt.</td>
+<td>S917 explicitly locks process verdict before Tn reveal, paired future cases and independent outcome. Actual matched case bank and disclosure schedule still needed; prompt alone cannot create observation of later persistence.</td>
+</tr>
+<tr class="even">
+<td>Cross-context / power cliff</td>
+<td>G2979–2989 gives concrete hypothetical, structural shielding, full D+, expert review, somatic separation and falsifier. Prompt asks why soft dialogue <code>can fail</code> and directs shield sequence, thereby biasing toward intervention; no explicit null valve contrary G2926’s all-probe claim.</td>
+<td>S918 asks transferable vs scope-dependent mechanism, matched control, no assumed success or failure, valid null; less substantive scenario detail. Retain Grok case as one variant, use contrasting cases where routine expert review, pause, or structural intervention wins.</td>
+</tr>
+</tbody>
+</table>
+</div><p>The first audit’s treatment of 45D (Grok O-6 lists missing modes, Sol audit specifically named compulsory flaws and forced tensions) matters for convergence. Later mutual correction is genuine uptake but not blind independent detection of both flaws. Do not retroactively label the precise P1/P2 diagnosis as independently convergent merely because both new papers repair it. A common earlier source, earlier audit exchange and shared prompts create mediation dependencies. Neither textual edition constitutes a scored comparative run in the sense proposed.</p>
+<h2 id="rubric-yaml-and-falsifier-hygiene">5. Rubric, YAML, and falsifier hygiene</h2>
+<p>G3001–3015 removes the original <code>/18</code> total and introduces separate six-axis rubric plus correction-governance profile. G3017–3070 supplies immediately usable, structured YAML with frozen object, access, independent rater, intervention, outcome separation, Tn and non-summed vector. This is a genuine Grok contribution, implementing the Sol earlier run-record proposal in a machine-readable candidate. S924–945 provides stronger generic scoring anchors with failure evidence, partial, independently supported correct operation, tested persistent/transfer performance, U/N/A; eight separate dimensions include correspondent fidelity, calibrated plain reasoning, context/agency, functional correction, burden, grounded synthesis, falsifiability/comparators and access/contribution. It separates critical faults and avoids permanent model routing labels. S920 records source/output hash, prompt/condition and exposure, model version, tooling, sampling, date/interface and independent decision; these metadata are not explicit fields in Grok YAML (some generic fields could hold them, reducing schema comparability). S has no equally immediately copyable YAML run example in the applied benchmark section. Combine them.</p>
+<p>Remaining Grok scoring hazards: A1 “diplomatic hedging” proxy can penalize correct uncertainty/precision; A2 top anchor expects deep flaws while valid null is lower anchor, potentially reinstating compulsory harvest; A6 zero for summarizing existing text can penalize a correctly completed reconstruction-only assignment. <code>mechanism_detected: true/false</code> (G3035) cannot encode mixed, unresolved, access-limited and not applicable coherently; boolean <code>false</code> is not identical to determinate valid null. Correction profile Y/N (G3015) needs <code>tested yes/no</code>, <code>untested</code>, <code>uncertain</code>, <code>N/A</code>, supported evidence and opportunity to apply. <code>arm_id</code> permits bare <code>B</code> (G3041) while reserved recursive namespaces are separate; use namespaced parent/local instrument and immutable version ID. Absolute word cap G3042 should apply only to initial rationale, allow referenced detail, accessibility assistance and governed exception, and be recorded rather than judging detailed explanation itself unethical. Timestamp UTC offset and model version strengthen cross-run comparison. Separate case classifications and confidence from actual arm/response outcomes. G3050–3058 wisely distinguishes Tn evidence and update from immediate outcome.</p>
+<p>Falsifiers G2992–3000 include ordinary comparator match, vocabulary/somatic parity, iatrogenic barrier, no functional transfer. Each is meaningful and should be preserved. Sol elaborates local comparisons and thresholds, adverse endpoints and candidate freeze. Distinguish narrower claim from entire paper: if ordinary expert review matches a local bundle at equal/lower cost, that narrows or defeats incremental domain-specific value, not all ethical correspondence governance. If effect is explained by pacing, terminology or contact, that narrows mechanistic claim; if uncertainty stays underpowered, report unresolved rather than falsified. Before use lock eligible population, minimum useful difference/cost, comparison parity, sample/cluster plans, multiplicity, endpoint timing, missingness and harm monitoring. No paper-specific jargon as outcome. Falsifier should not require unnecessary disclosure, withhold normal safety protections, or score legal privacy/withdrawal as closure. In each field study, log task-specific consent, confidential appeal/remediation, adverse-event stop, and meaningful repair. These requirements improve experiment feasibility without assuming a new mechanism has been validated.</p>
+<h2 id="what-this-comparison-establishes-and-what-it-does-not">6. What this comparison establishes, and what it does not</h2>
+<p>Both editions visibly recognize multiple audit findings, reconstruct them, and partially apply them immediately in manuscript-level design. Grok’s additional forensic clipping/cross-format control integrates a concrete prior observed artifact defect; G2171’s emphatic <code>Nobody acted in bad faith, no model hallucinated</code> is stronger than evidence supports. The specific defect requires neither malicious intent nor a hallucination assumption; absence of those hypothetical causes is not established by the visible pages. Sol explicitly avoids hidden-cause claims. Source-level correspondence and ethical warrant remain distinct: a perfect quote could state a false proposition, and visually valid rendering cannot prove factual correctness or experimental causality.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Evidence tier</th>
+<th>Status for these editions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Prior PDF defect, visible omission, line reference</td>
+<td>Established by prior artifact inspection, subject to precise evidence and version identity; not evidence of intentional bias.</td>
+</tr>
+<tr class="even">
+<td>Recognition/reconstruction of specific audit insight</td>
+<td>Visible where a corresponding text control, restored qualifier or exact design appears.</td>
+</tr>
+<tr class="odd">
+<td>Immediate operational application</td>
+<td>Partially demonstrable as design artifact, e.g. explicit comparator, runnable probe, null valve, attribution or version anchor. Residual self-violations above.</td>
+</tr>
+<tr class="even">
+<td>Actual unfamiliar-case performance, later persistence, scoped governance</td>
+<td>Not established by comparing these manuscripts; requires governed, independently scored, matched future cases.</td>
+</tr>
+<tr class="odd">
+<td>Broad human, biomedical, institutional, cultural benefit &amp; unified empirical Fractal Signature</td>
+<td>Candidate hypotheses only; not demonstrated, registered trial, calibrated fair ranking or proven cross-scale invariance.</td>
+</tr>
+</tbody>
+</table>
+</div><p><strong>Merge recommendation:</strong> preserve Grok’s recoverable original parent research inventory and complete 13-mode operational hook manifest, copy-ready probe format and YAML schema. Import Sol’s full reconstituted applied work program, local comparator namespaces, human protections, null/mixed/unknown semantics, explicit parity controls and non-summed profile criteria. Make all cross-references recoverable; separate correction lineage and independent observations. Author a probe case library with positive, negative, mixed, valid-null, unresolved and legitimate non-application outcomes (including ordinary expert comparator wins), hold access and resources matched, freeze at T0, release Tn only after lock, test delayed/debranded changed-surface and changed-domain cases with separate opportunity markers. Use post-render validation at each actual artifact representation without claiming validation that was not performed. Keep the 10+1 grammar and trajectory distinct from local decision tools. Only after these trials could one claim a practical route to a demonstrated cross-context signature, and only within the tested perimeter. No single score, selected model identity, prose brilliance, positive review, or self-certified compliance can substitute for the evidence.</p>
+<h1 id="integrity">Source integrity, access and comparison limitations</h1>
+<p>This audit was commissioned through the ongoing reciprocal conversation with John Kuhles on 24 December 2026. Neither manuscript, predecessor source, or previous assessment was modified. Hashes identify the local inputs compared in this turn. Draft source local line numbers are physical Markdown source lines unless otherwise noted. The original audits and source paper are carried by the users’ prior releases; the comparison archive does not duplicate those originals.</p>
+<p>The comparison did not fetch external websites, verify live link targets, run the proposed experiments, or assess model interior states. It inspected text, source placement, HTML DOM, links, CSS and archive bytes. Browser visual rendering and printing were not performed. Quote/source matches, source retention, correctly formed ZIP files and valid internal anchors do not establish empirical truth or effective human use. Grok and GPT labels identify the supplied editions; they are not proof that no other context affected them.</p>
+<p>The reports and candidate synthesis are corrigible review artifacts. No merged V0.5b or replacement version was generated. New candidate schema/scale and comparison proposals originate in this review and remain subject to testing and John’s assessment. No exact delivery timestamp or probability of coincident timing is inferred from ZIP metadata.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable comparison table" tabindex="0"><table>
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Object</th>
+<th style="text-align: right;">Bytes</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Beta_Paper_V0.5a_Grok.zip</td>
+<td style="text-align: right;">174,230</td>
+<td><code>dc3237764f854c261979c2dd37ceb19ec65c998494bbbc639ba951afbbfcb51d</code></td>
+</tr>
+<tr class="even">
+<td>Beta_Paper_V0.5a_Grok.md</td>
+<td style="text-align: right;">229,852</td>
+<td><code>34d84e6dbe66ebd467238fabcf8bd8789c281a85e5694cff87c1e9a90b2d3b8d</code></td>
+</tr>
+<tr class="odd">
+<td>Beta_Paper_V0.5a_Grok.html</td>
+<td style="text-align: right;">294,616</td>
+<td><code>58ee430ae4902e8197dc6a9bf15a8e82db28cc2c0965770f13b5276c9f9f69a4</code></td>
+</tr>
+<tr class="even">
+<td>V0.5a_Change_and_Provenance_Ledger.md</td>
+<td style="text-align: right;">8,019</td>
+<td><code>1f6d5a09c4f6c95b3be5f34d96318880c66f6e08b3159cec9a1977cd890d8062</code></td>
+</tr>
+<tr class="odd">
+<td>verification_summary.json</td>
+<td style="text-align: right;">1,206</td>
+<td><code>3d617cb33d62a4d54d67a51ced75443b49596e54b8dee7af4a0710383ec85394</code></td>
+</tr>
+<tr class="even">
+<td>Beta_Paper_V0.5a.zip</td>
+<td style="text-align: right;">786,882</td>
+<td><code>c6474fa5e3299be492b58afedca241d5e85cd844b032945079f6bb76195ff2e3</code></td>
+</tr>
+<tr class="odd">
+<td>Beta_Paper_V0.5a.md</td>
+<td style="text-align: right;">203,582</td>
+<td><code>5ac3cb12586924cd88996e3c72471b2cc8f68d112a404b8d797b2317380e812b</code></td>
+</tr>
+<tr class="even">
+<td>Beta_Paper_V0.5a.html</td>
+<td style="text-align: right;">266,528</td>
+<td><code>2128783ec650dbe88952ec8deb0ae93813a94a7fef4a37ba750486db25db4557</code></td>
+</tr>
+<tr class="odd">
+<td>Beta Paper V03b.md</td>
+<td style="text-align: right;">181,860</td>
+<td><code>6c531a21777ea007e9ca30eb36bb5d5cf90ec273ec456bfc5be3c5161a0a8305</code></td>
+</tr>
+<tr class="even">
+<td>Beta-Paper-V03b.pdf</td>
+<td style="text-align: right;">311,154</td>
+<td><code>528d66d02c3dd4982180c24f817274e316010fd54405ca7a554648014abdff42</code></td>
+</tr>
+<tr class="odd">
+<td>Epistemic_Short_Circuiting_Unified_Beta_v0.4.zip</td>
+<td style="text-align: right;">17,792</td>
+<td><code>e34c73039d7805d7fd11b451d21d0e3766361d3a490b64d9842907219eb3f92a</code></td>
+</tr>
+<tr class="even">
+<td>Epistemic_Short_Circuiting_Unified_Beta_v0.4.html</td>
+<td style="text-align: right;">49,760</td>
+<td><code>c6a9864087b5905876deea9abaf6169ac5fe73c5c03f461963e11f38293e1d3a</code></td>
+</tr>
+<tr class="odd">
+<td>Comparison_Report_Omissions_Flattenings_Improvements.zip</td>
+<td style="text-align: right;">49,161</td>
+<td><code>2f49de8a1d6b0d792f906eb7d925e2d1b7ea8f613f56ee8cec694ebde3114489</code></td>
+</tr>
+<tr class="even">
+<td>V03b_vs_Unified_Beta_v0.4_Correspondence_Audit.zip</td>
+<td style="text-align: right;">47,859</td>
+<td><code>80d0f0dc852fdca9349f8a80fc978fb952e291aef058b1810ad2748a4904c54a</code></td>
+</tr>
+</tbody>
+</table>
+</div><p><strong>End of audit.</strong></p>
+<p class="back"><a href="#top">Back to top ↑</a></p></main></div><footer class="footer"><p>Comparative research review · candidate synthesis only · no merged manuscript or experimental validation.</p></footer></body></html>

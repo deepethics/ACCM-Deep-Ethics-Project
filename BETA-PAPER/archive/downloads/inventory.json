@@ -1,0 +1,42 @@
+[
+  {
+    "label": "Grok V0.9a",
+    "source_zip": "Beta_Paper_V0.9a_Grok(1).zip",
+    "member": null,
+    "path": "downloads/Beta_Paper_V0.9a_Grok(1).zip",
+    "bytes": 576154,
+    "sha256": "f8b9a0bec7cbc322ddd2cd0a3840b41348cce2c877aba48e8eb1cd3df4f2a6c7"
+  },
+  {
+    "label": "Grok-led TRIAD V0.9b",
+    "source_zip": "Beta_Paper_V0.9b_TRIAD_Fusion(1).zip",
+    "member": null,
+    "path": "downloads/Beta_Paper_V0.9b_TRIAD_Fusion(1).zip",
+    "bytes": 961515,
+    "sha256": "ca978755b3e907defbc0c181c410f4c30ecc463abd7292bbc6203a8c3b7e994f"
+  },
+  {
+    "label": "Grok V0.5a",
+    "source_zip": "Beta_Paper_V0.9a_GPT_Historical_Vault(1).zip",
+    "member": "sources/Beta_Paper_V0.5a_Grok.zip",
+    "path": "downloads/Beta_Paper_V0.5a_Grok.zip",
+    "bytes": 174230,
+    "sha256": "dc3237764f854c261979c2dd37ceb19ec65c998494bbbc639ba951afbbfcb51d"
+  },
+  {
+    "label": "Grok V0.5b",
+    "source_zip": "Beta_Paper_V0.9a_GPT_Historical_Vault(1).zip",
+    "member": "sources/Beta_Paper_V0.5b_Grok.zip",
+    "path": "downloads/Beta_Paper_V0.5b_Grok.zip",
+    "bytes": 202249,
+    "sha256": "45c175e64b3caa4d18d8691a2481665c202e50c093908afc7e5fe62f578e0f83"
+  },
+  {
+    "label": "GPT/Sol V0.5a",
+    "source_zip": "Beta_Paper_V0.9c_TRIAD_Core(1).zip",
+    "member": "sources/Beta_Paper_V0.5a_Sol.zip",
+    "path": "downloads/Beta_Paper_V0.5a_Sol.zip",
+    "bytes": 786882,
+    "sha256": "c6474fa5e3299be492b58afedca241d5e85cd844b032945079f6bb76195ff2e3"
+  }
+]

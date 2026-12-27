@@ -1,0 +1,9 @@
+{
+  "quotecheck": "6/6 PASS (0 misses)",
+  "html5lib_errors": 0,
+  "duplicate_ids": 0,
+  "broken_anchors": 0,
+  "external_loads": 0,
+  "node_check": "PASS",
+  "literal_0x08_bytes": 0
+}

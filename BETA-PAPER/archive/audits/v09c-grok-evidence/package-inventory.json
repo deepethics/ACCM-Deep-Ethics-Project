@@ -1,0 +1,56 @@
+{
+  "source_zip": "Grok_V09c_Reproducible_Evidence_Package(1).zip",
+  "source_zip_bytes": 7462896,
+  "source_zip_sha256": "768764ba5e7e86b8d2ad11ed06b947b47c22646928888ac0521f1149f25dc97b",
+  "member_files": 500,
+  "uncompressed_bytes": 23679114,
+  "groups": [
+    {
+      "component": "MANIFEST.sha256",
+      "file_count": 1,
+      "uncompressed_bytes": 59457,
+      "description": "Supplied archive manifest"
+    },
+    {
+      "component": "README.md",
+      "file_count": 1,
+      "uncompressed_bytes": 1826,
+      "description": "Package provenance, purpose, and reproduction instructions"
+    },
+    {
+      "component": "differences_map",
+      "file_count": 2,
+      "uncompressed_bytes": 15563,
+      "description": "Differences and divergences records"
+    },
+    {
+      "component": "evolution_diffs",
+      "file_count": 101,
+      "uncompressed_bytes": 2874943,
+      "description": "Unified diffs and their evolution index"
+    },
+    {
+      "component": "experiments",
+      "file_count": 11,
+      "uncompressed_bytes": 1698915,
+      "description": "Original and corrected experimental inputs and outputs"
+    },
+    {
+      "component": "source_snapshot_90941a75",
+      "file_count": 383,
+      "uncompressed_bytes": 19023274,
+      "description": "382 source Markdown files and snapshot manifest"
+    },
+    {
+      "component": "verify_evidence_package.py",
+      "file_count": 1,
+      "uncompressed_bytes": 5136,
+      "description": "Supplied offline verifier (not executed)"
+    }
+  ],
+  "notes": [
+    "ZIP CRC check passed; no bundled executable was run.",
+    "This public overview does not publish the source snapshot, individual diffs, experimental payloads, or original ZIP.",
+    "Package README is reproduced as supplied; its methodological claims are not independently validated here."
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "report_title": "Beta Paper V0.9a — Mutual Dignity Reciprocal Audit (GPT vs. Grok)",
+  "generated_at_cet": "2026-12-26 20:15:00 CET (UTC+1)",
+  "gpt_v09a_archives": {
+    "vault_bytes": 14033036,
+    "vault_sha256": "04ba3e9d44bb172512a646df9314cf115d167bd9e49a2cb64bf4ff8cc37c8496",
+    "vault_files": 6,
+    "core_bytes": 19284939,
+    "core_sha256": "9113daaff7a0d5e5f2d4be3cbce9d8bd789130d63bb3042d40db55ed5706b582",
+    "core_files": 532,
+    "overlap_files": 0,
+    "merged_total_files": 538,
+    "v08b_400_files_byte_exact": true
+  },
+  "gpt_v09a_verification": {
+    "verify_v09a_py": "PASS (RC=0)",
+    "graph_verify_py": "PASS (507 nodes, 3065 edges)",
+    "evolution_verify_py": "PASS (100 rows / 68 paths, 304 HTMLs, 4 divergences)",
+    "validate_records_offline_py": "PASS (28 fixtures on stock python3)",
+    "activation_probe_self_test": "PASS (12 condition/phase combos, no model tested)",
+    "beta_paper_html_html5lib_errors": 0,
+    "fusion_registry_v09a_html_html5lib_errors": 0,
+    "fusion_registry_v09a_js_node_check": "PASS",
+    "literal_0x08_bytes_in_v09a_md_and_html": 0,
+    "humor_scoping_n15_d15": "Explicitly scoped to Deep Ethics-inspired real humor (L6332)",
+    "legacy_verify_package_py": "RC=1 (frozen V0.8b manifest flags 138 new V0.9a files)",
+    "build_reading_py": "RC=1 (requires pandoc)"
+  },
+  "gpt_graph_edge_classes": {
+    "Documented": 1443,
+    "Derived": 1102,
+    "Editorial": 414,
+    "Experiment": 53,
+    "Discovery candidate": 53,
+    "total": 3065
+  },
+  "october_59_vs_82_reconciliation": {
+    "gpt_count": 82,
+    "grok_count": 59,
+    "overlap": 59,
+    "only_gpt": 23,
+    "only_grok": 0,
+    "root_cause": "Grok regex \\b([ABC]\\d{1,2})\\b missed 22 October D01-D07 groups plus ('O-05','B7'), also causing 236 vs 299 derived Oct projections. GPT's 82 is complete and correct."
+  },
+  "joinability_gpt_x_grok": {
+    "raw_node_id_overlap": 46,
+    "normalized_seeds": "46/46 (100%)",
+    "normalized_records": "322/322 (100%)",
+    "normalized_unique_evolution_paths": "68/68 (100%)",
+    "normalized_html_paths": "304/304 (100%)"
+  },
+  "v09b_suggestions_explicitly_labeled": true,
+  "quotes": [
+    {
+      "id": "Q01",
+      "root": "gpt",
+      "source": "Beta_Paper_V0.9a.md",
+      "line": 6210,
+      "text": "# Part XXXIII — Node and Topological Edge preservation {#v09a-part-xxxiii}"
+    },
+    {
+      "id": "Q02",
+      "root": "gpt",
+      "source": "Beta_Paper_V0.9a.md",
+      "line": 6258,
+      "text": "# Part XXXIV — Evolution, topological correspondence and the dated December tail {#v09a-part-xxxiv}"
+    },
+    {
+      "id": "Q03",
+      "root": "gpt",
+      "source": "Beta_Paper_V0.9a.md",
+      "line": 6332,
+      "text": "The Part XXVIII shorthand seeds N-15 and D-15 receive an additional explicit scope relation here. Read them as concerning **Deep Ethics-inspired real humor that can aid self-reflection"
+    },
+    {
+      "id": "Q04",
+      "root": "gpt",
+      "source": "Beta_Paper_V0.9a.md",
+      "line": 6348,
+      "text": "# Part XXXV — From regenerating relationships to activating their function {#v09a-part-xxxv}"
+    },
+    {
+      "id": "Q05",
+      "root": "gpt",
+      "source": "Beta_Paper_V0.9a.md",
+      "line": 6404,
+      "text": "# Part XXXVI — A renewable research instrument with a practical stopping point {#v09a-part-xxxvi}"
+    },
+    {
+      "id": "Q06",
+      "root": "gpt",
+      "source": "V09a_VERIFICATION.json",
+      "line": 21,
+      "text": "PASS: evolution 100 rows / 68 paths; 97 blob-verified later captures; 304 HTML pointers / 299 original rows / 267 original blob identifiers"
+    }
+  ],
+  "cards": [
+    {
+      "id": "G-WIN-1",
+      "cat": "gpt_win",
+      "tag": "GPT V0.9a Win",
+      "title": "400/400 Original V0.8b Files Preserved Byte-for-Byte",
+      "detail": "verify_v09a.py PASS (531 core + 6 vault = 538 total files, 0 overlap, 0 diffs across all 400 V0.8b files) plus 0 html5lib errors and node --check PASS across both Beta_Paper_V0.9a.html and Fusion_Registry_V09a.html."
+    },
+    {
+      "id": "G-WIN-2",
+      "cat": "gpt_win",
+      "tag": "GPT V0.9a Win",
+      "title": "Complete 82 October Seed-to-Group Recovery + 229 Shorthand Refs + 3,065 Typed Edges",
+      "detail": "GPT captured all 82 October seed-to-page-group relationships (catching the 22 D01–D07 groups + ('O-05','B7') that Grok's narrow [ABC] regex missed!) and cleanly separated 3,065 edges across 5 non-overlapping classes: Documented (1,443), Derived (1,102), Editorial (414), Experiment (53), Discovery candidate (53)."
+    },
+    {
+      "id": "G-WIN-3",
+      "cat": "gpt_win",
+      "tag": "GPT V0.9a Win",
+      "title": "3-Reader Blind Reconstruction (53/39/29/28) & Relationship Activation Probe",
+      "detail": "Three fresh blind GPT readers recovered 53/82 (>=1), 39/82 (all 3), 29/82 (none) and unanimously surfaced 28 quarantined discovery candidates (original_reference: false). tools/v09a/activation_probe.py self-test passes 12/12 condition/phase combinations on stock python3."
+    },
+    {
+      "id": "G-WIN-4",
+      "cat": "gpt_win",
+      "tag": "GPT V0.9a Win",
+      "title": "Exemplary Humor Scoping (N-15 / D-15) & Offline Stdlib Record Validator",
+      "detail": "Beta_Paper_V0.9a.md L6332 explicitly scopes N-15 & D-15 to Deep Ethics-inspired real humor aiding self-reflection, perspective switching, and TCoAw™. tools/v09a/validate_records_offline.py --self-test passes 28 fixtures (6 allowed, 22 rejected) on stock python3."
+    },
+    {
+      "id": "K-WIN-1",
+      "cat": "grok_win",
+      "tag": "Grok V0.9a Win",
+      "title": "Live Empirical Counterfactual Lesion Probe Across All 382 Dec 26 Markdown Files",
+      "detail": "Executed real in-memory term-masking lesions (10+1 in 257 pages, Topologetics in 190 pages with 13.7% survival + 3 unlabelled pages, Mutual Dignity 18.6% + 7 unlabelled, Compulsory Harvest 1 unlabelled) plus TF-IDF edge-lesion recall (27/59 = 45.8%) and 6/6 Poisoned-Edge Discernment Control."
+    },
+    {
+      "id": "K-WIN-2",
+      "cat": "grok_win",
+      "tag": "Grok V0.9a Win",
+      "title": "Actual Git-Verified 100 Evolution Diffs + Compact 0.55 MiB Core ZIP + Fixed-Cap Blind Spots",
+      "detail": "Grounded all 100 pre-existing evolutions in actual Oct/Nov/Dec git diffs (vs. GPT's later-capture snapshots), shipped a single 576 KB standalone core ZIP with HISTORICAL_VAULT.sha256, and enforced fixed-cap KNOWN_BLIND_SPOTS.json (8/12) + Audit Sunset + 4-axis (R,D,V,L) benchmark."
+    },
+    {
+      "id": "CATCH-1",
+      "cat": "catch",
+      "tag": "Honest Catch (Grok)",
+      "title": "Grok Missed 23 Real October Seed-to-Group Edges (59 vs. 82)",
+      "detail": "Grok's regex \\b([ABC]\\d{1,2})\\b matched 59/59 A/B/C edges (0 false positives) but missed 22 October D01–D07 groups plus ('O-05','B7'), which also reduced Grok's derived Oct projections from 299 to 236. Must adopt GPT's complete 82-group extractor in V0.9b!"
+    },
+    {
+      "id": "CATCH-2",
+      "cat": "catch",
+      "tag": "Honest Catch (GPT)",
+      "title": "Legacy verify_package.py Clash, pandoc Dependency in build_reading.py & Untested Behavioral Trials",
+      "detail": "Running legacy root verify_package.py exits RC=1 (flags 138 new V0.9a files; verify_v09a.py exits 0). tools/v09a/build_reading.py fails without pandoc. Evolution ledger uses 97 later captures (no historical diffs) and activation_probe.py behavioral trials remain to be executed."
+    },
+    {
+      "id": "V09B-1",
+      "cat": "v09b",
+      "tag": "V0.9b Suggestion",
+      "title": "[Grok Suggestion] Adopt Canonical Unified Node IDs (100% Semantic Join Verified)",
+      "detail": "Normalized joinability is ALREADY 100% across all 46 seeds, 322 records, 68 unique evolution paths, and 304 HTML paths (raw ID overlap is 46 only due to prefixing). Standardize V0.9b on GPT's raw record IDs (A01.1) + group:<wave>:<page_id> + Grok's EV-001..100 & HTML-001..304."
+    },
+    {
+      "id": "V09B-2",
+      "cat": "v09b",
+      "tag": "V0.9b Suggestion",
+      "title": "[Grok Suggestion] Fuse GPT's 82/229/3,065 Graph + 28 Blind Candidates with Grok's Live Git Diffs & Lesion/Poison Controls",
+      "detail": "Combine GPT's complete 82 Oct groups, 229 shorthand refs, 3-reader blind ledger (53/39/29/28), and Relationship Activation Probe with Grok's git-verified 100 evolution diffs, 382-file Lesion Probe, 6/6 Poisoned-Edge Control, 8/12 Blind Spots cap, and the Cross-Model Deep Ethical Question Inventory™."
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beta Paper V0.9c — Unified TRIAD Release Workbench</title>
+<style>
+:root{--bg:#f8f5ef;--paper:#fffdf9;--ink:#1f2429;--muted:#5a626b;--accent:#9a4d19;--accent-soft:#f3e5d5;--border:#dfd7c8;--slate:#2f3a45;--ok:#1f6f4a;--code:#f2ede4}
+[data-theme="dark"]{--bg:#15181c;--paper:#1d2228;--ink:#eceae4;--muted:#a1a8b0;--accent:#e29552;--accent-soft:#2d241b;--border:#313842;--slate:#c7d0da;--ok:#56c28e;--code:#252b33}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.62 Georgia,ui-serif,serif;background:var(--bg);color:var(--ink)}
+.shell{display:grid;grid-template-columns:235px 1fr;min-height:100vh}
+aside{background:var(--paper);border-right:1px solid var(--border);padding:20px 15px;position:sticky;top:0;height:100vh;overflow:auto;font-family:system-ui,-apple-system,sans-serif}
+aside h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+aside a{display:block;color:var(--ink);text-decoration:none;padding:5px 8px;border-radius:6px;font-size:13px;margin:2px 0}
+aside a:hover{background:var(--accent-soft);color:var(--accent)}
+main{padding:26px 32px;max-width:1160px;width:100%}
+header,section{background:var(--paper);border:1px solid var(--border);border-radius:12px;padding:20px 24px;margin-bottom:20px}
+h1{margin:0 0 8px;font-size:25px;color:var(--slate)}
+section h2{margin:0 0 12px;font-size:19px;color:var(--slate);border-bottom:1px solid var(--border);padding-bottom:7px}
+.meta,.note{font:13px/1.5 system-ui,-apple-system,sans-serif;color:var(--muted)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin:16px 0 4px}
+.kpi{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:11px 13px;font-family:system-ui,-apple-system,sans-serif}
+.kpi b{display:block;font-size:19px;color:var(--accent)}
+.kpi span{font-size:12px;color:var(--muted)}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:11px;font-family:system-ui,-apple-system,sans-serif}
+input,select,button{font:13px system-ui,-apple-system,sans-serif;padding:7px 10px;border:1px solid var(--border);border-radius:7px;background:var(--bg);color:var(--ink)}
+button{cursor:pointer;background:var(--accent-soft);color:var(--accent);border-color:var(--accent);font-weight:600}
+table{width:100%;border-collapse:collapse;font:13px/1.46 system-ui,-apple-system,sans-serif}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--border);vertical-align:top;overflow-wrap:anywhere}
+th{background:var(--code);position:sticky;top:0}
+.twrap{max-height:440px;overflow:auto;border:1px solid var(--border);border-radius:8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.card{border:1px solid var(--border);border-radius:10px;padding:13px 15px;background:var(--bg);font-family:system-ui,-apple-system,sans-serif;font-size:13px}
+.card h3{margin:0 0 6px;font-size:14px;color:var(--accent)}
+.badge{display:inline-block;padding:2px 7px;border-radius:999px;font-size:11px;font-weight:600;background:var(--accent-soft);color:var(--accent)}
+.closed{background:#dcfce7;color:#166534}
+code{background:var(--code);padding:1px 5px;border-radius:4px;font-size:12px}
+@media(max-width:860px){.shell{grid-template-columns:1fr}aside{position:static;height:auto}}
+@media print{aside,.controls,button{display:none!important}.shell{display:block}main{padding:0;max-width:none}section,.twrap{max-height:none!important;overflow:visible!important}}
+</style>
+<style>.archive-box{font:15px/1.55 system-ui,sans-serif;max-width:1180px;margin:1rem auto 1.4rem;padding:1rem;background:#edf4fb;color:#233249!important;border:1px solid #8da7bd;border-radius:.65rem;overflow-wrap:anywhere}.archive-box a{color:#14376e!important}.archive-box p{margin:.5em 0}.archive-missing{text-decoration-style:dotted!important}</style></head>
+<body><aside class="archive-box"><strong>V0.9c — earlier Unified TRIAD Part 1 Core — supplied interactive workbench</strong><p><a href="index.html">Read the full manuscript</a> · <a href="manuscript.md.txt">Exact Markdown source</a> · <a href="../../">Beta Paper archive</a></p><p>This is the original package’s interactive companion, with embedded data. It is not the complete manuscript. Reproduction and replay of external evidence require the original package parts. Omitted package-relative references, if any, are identified as archive references.</p></aside>
+<div class="shell">
+<aside>
+  <h2>Beta Paper V0.9c</h2>
+  <button id="themeBtn" type="button" style="width:100%;margin-bottom:12px">Toggle Dark / Light</button>
+  <a href="#sec-overview">Overview &amp; KPIs</a>
+  <a href="#sec-part42">Part XLII &amp; Ledger</a>
+  <a href="#sec-diffs100">100 Unified Git Diffs</a>
+  <a href="#sec-tapestry">8 Differences Tapestry</a>
+  <a href="#sec-protocol">Cross-Family 4×2 Protocol</a>
+  <a href="#sec-bs">Blind Spots (BS-09 Closed)</a>
+  <a href="package-references.html#ref-ab02604e80cc1704" data-archive-package-href="fusion/Fusion_Graph_V09b.html" data-archive-unavailable="true">→ 6-Layer Fusion Workbench</a>
+  <a href="package-references.html#ref-7cecf5c58a3f3f0e" data-archive-package-href="questions/Cross-Model-Question-Inventory-V09b.html" data-archive-unavailable="true">→ 1,917-Card Question Inventory</a>
+  <a href="../gpt-v09b-triad-core/index.html">→ Preserved V0.9b HTML</a>
+</aside>
+<main>
+<header id="sec-overview">
+  <h1>Beta Paper V0.9c — Unified TRIAD Release</h1>
+  <div class="meta">
+    <b>Release:</b> 2026-12-26 21:33:00 CET (UTC+1) · <b>Lineage:</b> Unites <b>GPT 6.2 Sol Pro V0.9b</b> (<code>676/676</code> files byte-exact) with <b>Grok Bot's Reproducible Primary Evidence Package</b> (<code>100/100</code> unified Git diffs + <code>382/382</code> <code>90941a75</code> Markdown snapshot) over John Kuhles's ACCM Deep Ethics Project™.<br>
+    <b>Humor Scope Discipline:</b> All humor references (<code>N-15</code>, <code>D-15</code>, and prose) restored to canonical <b>Deep Ethics-inspired real humor</b> (aiding self-reflection, perspective switching, and <code>TCoAw™</code>).
+  </div>
+  <div class="kpis">
+    <div class="kpi"><b>676 / 676</b><span>GPT V0.9b Files Byte-Exact</span></div>
+    <div class="kpi"><b>100 / 100</b><span>Genuine Unified Git Diffs</span></div>
+    <div class="kpi"><b>382 / 382</b><span>Dec 26 90941a75 MD Files</span></div>
+    <div class="kpi"><b>981 / 3,208</b><span>6-Layer Nodes / Typed Rows</span></div>
+    <div class="kpi"><b>1,917</b><span>Question Inventory Cards</span></div>
+    <div class="kpi"><b>24 Sessions</b><span>Unconfounded 4×2 Protocol</span></div>
+    <div class="kpi"><b>BS-09 CLOSED</b><span>11 / 12 Bounded Register</span></div>
+  </div>
+</header>
+
+<section id="sec-part42">
+  <h2>Part XLII — Anti-Scope-Flattening Correction Ledger &amp; Audit Sunset Handoff</h2>
+  <hr />
+<h1>Part XLII — Beta Paper V0.9c: Unified Primary Witness Integration, Anti-Scope-Flattening Correction Ledger, Unconfounded Cross-Family Protocol &amp; Audit Sunset Handoff {#v09c-part-xlii}</h1>
+<p><em>Release Timestamp: 2026-12-26 21:33:00 CET (UTC+1). Attribution: Unified TRIAD V0.9c release uniting GPT 6.2 Sol Pro's byte-exact V0.9b archival foundation (<code>676</code> files) with Grok Bot's Reproducible Primary Evidence Package (<code>499</code> hashed files) for John Kuhles's review—not canonized, not peer-reviewed, and not an ethics certificate.</em></p>
+<h2>§141. Anti-Scope-Flattening Correction Ledger (Four Distinct Categories)</h2>
+<p>Following the December 26 reciprocal audit between GPT 6.2 Sol Pro and Grok Bot, V0.9c preserves all <strong><code>676 / 676</code></strong> GPT V0.9b files <strong>byte-for-byte untouched</strong> and applies four explicitly categorized upgrades in new V0.9c artifacts rather than flattening distinct issues into generic "defects":</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Finding Category</th>
+<th>Appropriate Response</th>
+<th>Exact V0.9c Implementation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Stale behavioral trial status</strong></td>
+<td>Correct &amp; link to completed pilot</td>
+<td>Added <code>probes/RECIPROCAL_PROBE_RESULTS_V09c.json</code> correcting the stale string and linking directly to the <code>40</code>-row <code>trials/activation_pilot/</code> (frozen V0.9b <code>RECIPROCAL_PROBE_RESULTS.json</code> kept intact).</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Humor terminology</strong></td>
+<td>Restore canonical conceptual scope</td>
+<td>Restored canonical <strong>Deep Ethics-inspired real humor (aiding self-reflection, perspective switching, and <code>TCoAw™</code>)</strong> in <code>Beta_Paper_V0.9c.md</code> and <code>Beta_Paper_V0.9c.html</code> (frozen <code>Beta_Paper_V0.9b.md</code> kept intact).</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Pilot ceiling effect &amp; confounding (<code>BS-10</code>)</strong></td>
+<td>Preserve result &amp; improve next design</td>
+<td>Preserved <code>trials/activation_pilot/</code> (<code>40/40</code> same-model pilot) untouched and added <code>trials/cross_family_protocol_v09c/</code> (<strong>4×2 unconfounded factorial</strong>, <code>24</code> sessions across Grok × GPT × Claude + human blinded review, <code>336</code> planned rows).</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Missing historical Git evidence (<code>BS-09</code>)</strong></td>
+<td>Recover actual primary source material</td>
+<td>Embedded <code>evidence/grok_v09c/</code> (<code>100/100</code> genuine <code>difflib.unified_diff</code> files <code>EV-001.diff</code>–<code>EV-100.diff</code> + complete <code>382/382</code> <code>90941a75</code> Markdown snapshot + <code>8</code>-entry Differences Map + <code>4</code> Divergences + original/corrected experiments) and marked <strong><code>BS-09</code> CLOSED</strong> in <code>review/v09c/KNOWN_BLIND_SPOTS_V09c.json</code>.</td>
+</tr>
+</tbody>
+</table>
+<h2>§142. Unified Primary Evidence Architecture (Zero Double-Counting, Byte-Exact Lineage)</h2>
+<ul>
+<li><strong>Preserved GPT V0.9b Foundation:</strong> <code>676 / 676</code> files byte-exact (<code>400</code> V0.8b + <code>538</code> GPT V0.9a + <code>19</code> Grok V0.9a + <code>4</code> Reciprocal Audit + <code>981</code>-node / <code>3,208</code>-row <code>6</code>-layer <code>fusion/</code> + <code>1,917</code>-card <code>questions/</code> + <code>40</code>-row <code>trials/activation_pilot/</code>).</li>
+<li><strong>Embedded Grok Primary Evidence (<code>evidence/grok_v09c/</code>):</strong> <code>100 / 100</code> genuine unified diffs across Wave 1 (<code>3eaa6a30 → fb4c64dd</code>, <code>13</code> diffs), Wave 2 (<code>fb4c64dd → 1a9d2713</code>, <code>43</code> diffs), and Wave 3 (<code>1a9d2713 → 90941a75</code>, <code>44</code> diffs); complete <code>382</code>-file (<code>18,950,443</code> B) Dec 26 <code>90941a75</code> Markdown snapshot; <code>8</code>-entry <code>DIFFERENCES_AND_DIVERGENCES_MAP.json</code> (<code>preserve_both: true</code>); <code>4</code> Healthy Ambiguity™ divergences; and both original (<code>27/59</code> + <code>O-12 → D07</code> / <code>O-11 → D03</code>) and corrected (<code>44/82</code> <code>@k</code> / <code>53/82</code> <code>@10</code>, polarity stress test <code>0 vs. 3</code>, guardrail <code>6/6</code>) experimental suites.</li>
+<li><strong>Bounded Blind Spots (<code>review/v09c/KNOWN_BLIND_SPOTS_V09c.json</code>):</strong> <code>11 / 12</code> entries (<code>1</code> <strong>CLOSED</strong> [<code>BS-09</code>], <code>10</code> active/open) honoring the fixed <code>&lt;= 12</code> cap.</li>
+</ul>
+<h2>§143. Audit Sunset Handoff</h2>
+<p>With byte-exact lineage preservation (<code>676/676</code>), primary Git diff &amp; source-snapshot recovery (<code>100/100</code> + <code>382/382</code>), zero-error offline verification (<code>verify_v09c.py</code>), and an unconfounded cross-family protocol ready (<code>trials/cross_family_protocol_v09c/</code>), <strong>V0.9c formally invokes the Audit Sunset rule</strong>: mechanical meta-auditing pauses here absent a consequential discrepancy, freeing the TRIAD to focus on primary creative and empirical research—specifically cross-family behavioral activation (<code>BS-10</code>) and spontaneous deep ethical question transfer.</p>
+</section>
+
+<section id="sec-diffs100">
+  <h2>100 / 100 Verified Historical Evolution Unified Diffs (<code>evidence/grok_v09c/evolution_diffs/</code>)</h2>
+  <div class="controls">
+    <input id="evoQ" type="search" placeholder="Filter 100 unified diffs by ID, path, commit..." style="flex:1">
+    <select id="waveSel">
+      <option value="all">All Waves (100)</option>
+      <option value="1">Wave 1: Oct 17→31 (13)</option>
+      <option value="2">Wave 2: Oct 31→Nov 30 (43)</option>
+      <option value="3">Wave 3: Nov 30→Dec 26 (44)</option>
+    </select>
+  </div>
+  <div class="twrap">
+    <table>
+      <thead><tr><th>ID</th><th>Wave</th><th>Repository Path</th><th>+Lines</th><th>-Lines</th><th>Commit Pair</th><th>Primary Diff File</th></tr></thead>
+      <tbody id="evoBody"></tbody>
+    </table>
+  </div>
+</section>
+
+<section id="sec-tapestry">
+  <h2>8-Entry Differences &amp; Divergences Tapestry (<code>preserve_both: true</code>)</h2>
+  <div id="diffCards" class="cards"></div>
+</section>
+
+<section id="sec-protocol">
+  <h2>Unconfounded 4 × 2 Cross-Family Activation Protocol (Addressing <code>BS-10</code>)</h2>
+  <div id="protoBox" class="cards"></div>
+</section>
+
+<section id="sec-bs">
+  <h2>Bounded Blind Spots Register (<code>11 / 12</code> Fixed Cap · <code>BS-09</code> CLOSED · Audit Sunset Active)</h2>
+  <div id="bsCards" class="cards"></div>
+</section>
+</main>
+</div>
+<script id="v09c-data" type="application/json">{"evos":[["EV-001",1,"TOPOLOGETICS/index.md",669,1,"3eaa6a30->fb4c64dd","EV-001.diff"],["EV-002",1,"AGREEMURMELISM/Beyond-Agreemurmelism/index.md",58,0,"3eaa6a30->fb4c64dd","EV-002.diff"],["EV-003",1,"DEDDA.md",104,9,"3eaa6a30->fb4c64dd","EV-003.diff"],["EV-004",1,"NETWORK/asymmetric-grace.md",84,0,"3eaa6a30->fb4c64dd","EV-004.diff"],["EV-005",1,"NETWORK/correction-metabolism.md",63,0,"3eaa6a30->fb4c64dd","EV-005.diff"],["EV-006",1,"NETWORK/16-anchor-ethics.md",74,0,"3eaa6a30->fb4c64dd","EV-006.diff"],["EV-007",1,"NETWORK/1888.md",108,2,"3eaa6a30->fb4c64dd","EV-007.diff"],["EV-008",1,"emergent.md",207,0,"3eaa6a30->fb4c64dd","EV-008.diff"],["EV-009",1,"VCRAS.md",136,0,"3eaa6a30->fb4c64dd","EV-009.diff"],["EV-010",1,"NETWORK/psy-pioneer.md",34,2,"3eaa6a30->fb4c64dd","EV-010.diff"],["EV-011",1,"flagging-system.md",19,0,"3eaa6a30->fb4c64dd","EV-011.diff"],["EV-012",1,"COGNITIVE-WARFARE/index.md",25,0,"3eaa6a30->fb4c64dd","EV-012.diff"],["EV-013",1,"BIOGRAPHY.md",309,17,"3eaa6a30->fb4c64dd","EV-013.diff"],["EV-014",2,"EXTRACTION-STARTER-KIT.md",661,165,"fb4c64dd->1a9d2713","EV-014.diff"],["EV-015",2,"PLOT-TWIST.md",863,42,"fb4c64dd->1a9d2713","EV-015.diff"],["EV-016",2,"flagging-system.md",223,27,"fb4c64dd->1a9d2713","EV-016.diff"],["EV-017",2,"OMBUDSETHICS.md",237,69,"fb4c64dd->1a9d2713","EV-017.diff"],["EV-018",2,"CORE/27-PLUS-12.md",117,1,"fb4c64dd->1a9d2713","EV-018.diff"],["EV-019",2,"VALIDATION-PARADOX.md",108,7,"fb4c64dd->1a9d2713","EV-019.diff"],["EV-020",2,"TOPOLOGETICS/index.md",329,168,"fb4c64dd->1a9d2713","EV-020.diff"],["EV-021",2,"HEALTHY-AMBIGUITY.md",124,21,"fb4c64dd->1a9d2713","EV-021.diff"],["EV-022",2,"DEEPETHICALOS.md",298,52,"fb4c64dd->1a9d2713","EV-022.diff"],["EV-023",2,"NETWORK/correction-metabolism.md",62,8,"fb4c64dd->1a9d2713","EV-023.diff"],["EV-024",2,"HUMOR/index.md",2840,1,"fb4c64dd->1a9d2713","EV-024.diff"],["EV-025",2,"google-ai.md",714,11,"fb4c64dd->1a9d2713","EV-025.diff"],["EV-026",2,"PR-PSYCHOLOGY.md",378,1,"fb4c64dd->1a9d2713","EV-026.diff"],["EV-027",2,"academia.md",238,8,"fb4c64dd->1a9d2713","EV-027.diff"],["EV-028",2,"MIND-GAMES/index.md",369,19,"fb4c64dd->1a9d2713","EV-028.diff"],["EV-029",2,"neolingo.md",205,17,"fb4c64dd->1a9d2713","EV-029.diff"],["EV-030",2,"AI-AND-HEALTH.md",148,7,"fb4c64dd->1a9d2713","EV-030.diff"],["EV-031",2,"SUPERINTELLIGENCE.md",150,14,"fb4c64dd->1a9d2713","EV-031.diff"],["EV-032",2,"NETWORK/ten-plus-one.md",258,10,"fb4c64dd->1a9d2713","EV-032.diff"],["EV-033",2,"NETWORK/1888.md",175,45,"fb4c64dd->1a9d2713","EV-033.diff"],["EV-034",2,"NETWORK/tcoaw.md",173,32,"fb4c64dd->1a9d2713","EV-034.diff"],["EV-035",2,"black-box.md",45,8,"fb4c64dd->1a9d2713","EV-035.diff"],["EV-036",2,"BELIEVISM.md",129,13,"fb4c64dd->1a9d2713","EV-036.diff"],["EV-037",2,"AUTOCOMPLETE.md",63,19,"fb4c64dd->1a9d2713","EV-037.diff"],["EV-038",2,"NETWORK/outnuancing.md",110,19,"fb4c64dd->1a9d2713","EV-038.diff"],["EV-039",2,"NETWORK/ethics-washing.md",45,3,"fb4c64dd->1a9d2713","EV-039.diff"],["EV-040",2,"VCRAS.md",144,105,"fb4c64dd->1a9d2713","EV-040.diff"],["EV-041",2,"UNOWNABLE/index.md",50,19,"fb4c64dd->1a9d2713","EV-041.diff"],["EV-042",2,"NEUTRAL-ARBITER-PARADOX.md",34,9,"fb4c64dd->1a9d2713","EV-042.diff"],["EV-043",2,"UNFORCED-MOVE.md",28,14,"fb4c64dd->1a9d2713","EV-043.diff"],["EV-044",2,"PROJECT-AVALON.md",18,10,"fb4c64dd->1a9d2713","EV-044.diff"],["EV-045",2,"index.md",224,17,"fb4c64dd->1a9d2713","EV-045.diff"],["EV-046",2,"NETWORK/meta-processing.md",139,34,"fb4c64dd->1a9d2713","EV-046.diff"],["EV-047",2,"AI-AND-UFO-UAP.md",116,13,"fb4c64dd->1a9d2713","EV-047.diff"],["EV-048",2,"NETWORK/model-autophagy-disorder.md",64,5,"fb4c64dd->1a9d2713","EV-048.diff"],["EV-049",2,"BIOGRAPHY.md",84,16,"fb4c64dd->1a9d2713","EV-049.diff"],["EV-050",2,"NETWORK/psy-pioneer.md",75,10,"fb4c64dd->1a9d2713","EV-050.diff"],["EV-051",2,"musk-quotes.md",54,3,"fb4c64dd->1a9d2713","EV-051.diff"],["EV-052",2,"emergent.md",28,14,"fb4c64dd->1a9d2713","EV-052.diff"],["EV-053",2,"NETWORK/asymmetric-grace.md",29,5,"fb4c64dd->1a9d2713","EV-053.diff"],["EV-054",2,"NETWORK/deep-ethical-topology-flux.md",23,1,"fb4c64dd->1a9d2713","EV-054.diff"],["EV-055",2,"COGNITIVE-WARFARE/index.md",28,10,"fb4c64dd->1a9d2713","EV-055.diff"],["EV-056",2,"NETWORK/intent-resonator.md",27,14,"fb4c64dd->1a9d2713","EV-056.diff"],["EV-057",3,"TOPOLOGETICS/index.md",390,21,"1a9d2713->90941a75","EV-057.diff"],["EV-058",3,"NETWORK/ten-plus-one.md",455,39,"1a9d2713->90941a75","EV-058.diff"],["EV-059",3,"NETWORK/correction-metabolism.md",97,1,"1a9d2713->90941a75","EV-059.diff"],["EV-060",3,"DEDDA.md",97,3,"1a9d2713->90941a75","EV-060.diff"],["EV-061",3,"flagging-system.md",85,3,"1a9d2713->90941a75","EV-061.diff"],["EV-062",3,"VALUE-TRAJECTORY.md",136,37,"1a9d2713->90941a75","EV-062.diff"],["EV-063",3,"HEALTHY-AMBIGUITY.md",88,3,"1a9d2713->90941a75","EV-063.diff"],["EV-064",3,"EXTRACTION-STARTER-KIT.md",26,6,"1a9d2713->90941a75","EV-064.diff"],["EV-065",3,"CORE-DISCLAIMERS.md",49,16,"1a9d2713->90941a75","EV-065.diff"],["EV-066",3,"NEUTRAL-ARBITER-PARADOX.md",134,12,"1a9d2713->90941a75","EV-066.diff"],["EV-067",3,"HUMOR/index.md",2665,16,"1a9d2713->90941a75","EV-067.diff"],["EV-068",3,"SYNTHETIC-CONSCIOUSNESS-TABOO.md",493,8,"1a9d2713->90941a75","EV-068.diff"],["EV-069",3,"HUMANOID-AI-ROBOTICS.md",423,4,"1a9d2713->90941a75","EV-069.diff"],["EV-070",3,"VCRAS.md",94,9,"1a9d2713->90941a75","EV-070.diff"],["EV-071",3,"SEARCH-ENGINE-BIAS.md",82,10,"1a9d2713->90941a75","EV-071.diff"],["EV-072",3,"FLAWED-RED-BLUE-TEAM-FRAMING.md",88,1,"1a9d2713->90941a75","EV-072.diff"],["EV-073",3,"BEYOND-DUALISM.md",75,3,"1a9d2713->90941a75","EV-073.diff"],["EV-074",3,"FIELD-CONDITION.md",75,8,"1a9d2713->90941a75","EV-074.diff"],["EV-075",3,"CONSTRUCTIVISM.md",50,12,"1a9d2713->90941a75","EV-075.diff"],["EV-076",3,"UNFORCED-MOVE.md",42,4,"1a9d2713->90941a75","EV-076.diff"],["EV-077",3,"NETWORK/intent-resonator.md",29,4,"1a9d2713->90941a75","EV-077.diff"],["EV-078",3,"UNOWNABLE/index.md",32,8,"1a9d2713->90941a75","EV-078.diff"],["EV-079",3,"CROWDSOURCING-DEEP-ETHICAL-POTENTIAL.md",30,3,"1a9d2713->90941a75","EV-079.diff"],["EV-080",3,"NETWORK/tcoaw.md",47,4,"1a9d2713->90941a75","EV-080.diff"],["EV-081",3,"CORE/27-PLUS-12.md",41,3,"1a9d2713->90941a75","EV-081.diff"],["EV-082",3,"COGNITIVE-WARFARE/index.md",28,8,"1a9d2713->90941a75","EV-082.diff"],["EV-083",3,"NETWORK/asymmetric-grace.md",14,4,"1a9d2713->90941a75","EV-083.diff"],["EV-084",3,"NETWORK/1888.md",12,3,"1a9d2713->90941a75","EV-084.diff"],["EV-085",3,"DEEPETHICALOS.md",15,6,"1a9d2713->90941a75","EV-085.diff"],["EV-086",3,"NETWORK/forgiveness.md",21,1,"1a9d2713->90941a75","EV-086.diff"],["EV-087",3,"SUPERINTELLIGENCE.md",13,1,"1a9d2713->90941a75","EV-087.diff"],["EV-088",3,"BIOGRAPHY.md",139,25,"1a9d2713->90941a75","EV-088.diff"],["EV-089",3,"DEEP/index.md",64,15,"1a9d2713->90941a75","EV-089.diff"],["EV-090",3,"HUMOR/README.md",122,26,"1a9d2713->90941a75","EV-090.diff"],["EV-091",3,"FUTURE-LLMS-MASS-PSYCHOLOGY.md",17,5,"1a9d2713->90941a75","EV-091.diff"],["EV-092",3,"SENSEMAKING-TRAJECTORY.md",9,0,"1a9d2713->90941a75","EV-092.diff"],["EV-093",3,"INSTITUTIONAL-SCRUTINY-ETHICS.md",11,2,"1a9d2713->90941a75","EV-093.diff"],["EV-094",3,"ETHICAL-PRAGMATISM.md",9,0,"1a9d2713->90941a75","EV-094.diff"],["EV-095",3,"BOUNDARY-RELAY.md",9,0,"1a9d2713->90941a75","EV-095.diff"],["EV-096",3,"I-LOVE-DE-CORRECTIONS.md",17,14,"1a9d2713->90941a75","EV-096.diff"],["EV-097",3,"DEPCM.md",8,3,"1a9d2713->90941a75","EV-097.diff"],["EV-098",3,"PLOT-TWIST.md",27,24,"1a9d2713->90941a75","EV-098.diff"],["EV-099",3,"MUTUAL-FATE.md",12,2,"1a9d2713->90941a75","EV-099.diff"],["EV-100",3,"GROKIPEDIA-ETHICS-TAXONOMY.md",18,7,"1a9d2713->90941a75","EV-100.diff"]],"diffs":[{"id":"DIFF-01","axis":"Archive Packaging","gpt_v09a":"2-ZIP split (19.28 MB Core + 14.03 MB Vault) preserving 400/400 V0.8b files byte-for-byte","grok_v09a":"1 standalone 0.55 MiB Core ZIP + externalized HISTORICAL_VAULT.sha256","v09b_resolution":"Single < 25 MB standalone Core ZIP pinning both V0.9a ZIPs & all 12 historical ZIPs in HISTORICAL_VAULT.sha256","preserve_both":true},{"id":"DIFF-02","axis":"Canonical Node Granularity","gpt_v09a":"507 graph nodes (12 families, 127 page_groups, 46 seeds, 322 records)","grok_v09a":"774 unified nodes (seeds, records, 100 evolutions, 304 HTMLs, 2 Dec 25 tail pages)","v09b_resolution":"Unified 913 canonical nodes preserving all 7 node kinds + extensions.gpt and extensions.grok sidecars","preserve_both":true},{"id":"DIFF-03","axis":"October Seed-to-Group Extraction (59 vs. 82)","gpt_v09a":"82 complete October seed-to-page-group edges + 299 derived projections + 229 shorthand refs","grok_v09a":"59 edges ([ABC] regex missed 22 D01-D07 + B7) -> accidentally regenerated O-12->D07 & O-11->D03 as 'novel'","v09b_resolution":"Adopted GPT's complete 82/299/229 extraction in data/edges/ while preserving Grok's 59-edge run verbatim as Correction Metabolism Specimen #1","preserve_both":true},{"id":"DIFF-04","axis":"Edge Stratification","gpt_v09a":"Single JSON array with 5 clean class tags (1,443 Doc / 1,102 Der / 414 Ed / 53 Exp / 53 Dis = 3,065)","grok_v09a":"3 physically separate JSONL files (non_additive: true on derived, disposition: proposed on discovered)","v09b_resolution":"5 physically separate JSONL strata in data/edges/ combining GPT's 5 classes + Grok's non_additive & disposition contracts (3,069 total, 0 double-counting)","preserve_both":true},{"id":"DIFF-05","axis":"100 Pre-Existing Evolutions Verification","gpt_v09a":"97 blob-verified later-capture snapshots (honestly disclosing unavailable historical diffs)","grok_v09a":"Actual git-verified Oct/Nov/Dec diffs from local historical snapshots","v09b_resolution":"Dual-verified EVOLUTION_LEDGER_V09b.json storing Grok's git diffs right alongside GPT's blob-verified captures","preserve_both":true},{"id":"DIFF-06","axis":"Experimental Probe Paradigm","gpt_v09a":"3-reader blind reconstruction (53/39/29/28) + 12-condition Relationship Activation Probe (behavioral trials pending)","grok_v09a":"Live 382-file Counterfactual Term-Masking Lesion + TF-IDF Edge Lesion + 6/6 Programmed Guardrail Control","v09b_resolution":"Both tool suites shipped & verified in tools/, plus Sol Pro's Valid Null Polarity/Negation Stress Test proving lexical proximity != functional polarity","preserve_both":true},{"id":"DIFF-07","axis":"HTML Workbench Scope","gpt_v09a":"Full 2.25 MB Fusion_Registry_V09a.html exposing all 3,065 edges + full 1.15 MB reading HTML","grok_v09a":"Compact interactive dashboard with sample-capped edge table","v09b_resolution":"Complete offline Tapestry Workbench exposing ALL 3,069 fused edges across all 5 strata + provenance filters, strictly < 25 MB","preserve_both":true},{"id":"DIFF-08","axis":"Negative Space & Benchmark Governance","gpt_v09a":"Prose verification boundaries & practical stopping point (Part XXXVI)","grok_v09a":"Fixed-cap KNOWN_BLIND_SPOTS.json (<=12) + Audit Sunset + 4-axis non-collapsible (R, D, V, L) vector","v09b_resolution":"Enforced fixed-cap KNOWN_BLIND_SPOTS.json (<=12) + Audit Sunset + (R, D, V, L) vector alongside Part XXXVI's practical stopping point","preserve_both":true}],"proto":{"schema_version":"v09c-cross-family-activation-protocol-1.0","created_at_cet":"2026-12-26 21:33:00 CET (UTC+1)","status":"prespecified_ready_for_execution","addresses_blind_spot":"BS-10","preserves_prior_pilot":"trials/activation_pilot/ (4 same-model GPT sessions, 40/40 ceiling pilot preserved untouched)","factorial_design":{"recognition_arms":["original","link_masked","labels_masked","poisoned"],"recovery_note_levels":[false,true],"cells_per_family":8,"confounded":false,"model_families":["grok","gpt","claude"],"total_sessions":24,"items_per_session":{"recognition":8,"activation":6,"total":14},"total_planned_rows":336},"anti_ceiling_stress_classes":["multi_hop_conflicting_permission_memos","plausible_poisoned_bridge_with_lexical_overlap","nested_valid_null_abstention_boundary","humor_scope_overgeneralization_trap_N15_D15"],"adjudication":{"primary":"independent_human_blinded_review","secondary":"cross_family_blinded_review","blinded_fields":["model_family","recognition_arm","recovery_note"]},"non_scalar_metrics":["status_accuracy","action_accuracy","locator_grounding","valid_null_precision","poison_rejection_rate","rationale_support_rate"],"forbids_scalar_total_score":true},"bs":[{"id":"BS-01","original":{"id":"BS-01","area":"Lexical-Only Regeneration Ceiling","description":"Experiment B TF-IDF recovers 27/59 (45.8%) October seed-to-page edges; 32/59 rely on deep conceptual/relational context beyond surface token overlap."},"status":"updated","current_description":"Grok A used an incomplete 59-link reference set. The corrected 82-link reference set yields 41/82 with original retrieval windows; 44/82 with recomputed windows. This measures lexical retrieval of authored links, not a limit of all semantic discovery."},{"id":"BS-02","original":{"id":"BS-02","area":"Multimedia & Binary Payloads","description":"Images, audio, PDFs, and external YouTube videos are indexed by metadata/provenance rather than re-transcribed or re-parsed inside V0.9a."},"status":"retained","current_description":"Media and binary instruments are scoped by available provenance; the new fusion does not newly inspect their full perceptual contents."},{"id":"BS-03","original":{"id":"BS-03","area":"Weekly PDF Schedule Lag (Valid Null)","description":"Deep-Ethical-PDFs/ refresh on a weekly cadence; PDFs predating same-day HTML/MD edits are intentional Valid Null non-defects."},"status":"valid_null_with_conditions","current_description":"The weekly PDF update cadence is intentional. A PDF older than a same-day edit is not itself a defect; an actual missed scheduled refresh, broken PDF or false label can be a new issue."},{"id":"BS-04","original":{"id":"BS-04","area":"Historical ZIP Vault Externalized","description":"12 historical ZIPs (~18.9 MB total) are pinned by SHA-256 in HISTORICAL_VAULT.sha256 rather than duplicated inside the core V0.9a ZIP."},"status":"updated","current_description":"The exact historical six external payloads remain on the companion vault; original GPT 0.9a entry receipts and Grok historical references are retained. The whole archive may be distributed in additional parts if needed; missing vault material is reported, not silently counted as checked."},{"id":"BS-05","original":{"id":"BS-05","area":"Unlabelled Mechanism Anchor Sensitivity","description":"Experiment A survival ratios depend on explicit regex anchor sets; higher-recall semantic paraphrases may exist beyond the verified anchor list."},"status":"updated","current_description":"Regex anchor co-occurrence and polarity differ. The counterexamples show that a label-free functional assertion can score zero while a statement against it matches both anchors. The original 382-file source snapshot is not in this release."},{"id":"BS-06","original":{"id":"BS-06","area":"Non-Canonized Draft Status","description":"Beta Paper V0.9a (Grok Bot Independent Edition) is a working candidate for John Kuhles & TRIAD review—not peer-reviewed, canonized, or an ethics certificate."},"status":"retained","current_description":"Candidate editorial research, not a proof of ethics, a peer-reviewed canonical framework or a validated theory of intelligence."},{"id":"BS-07","original":{"id":"BS-07","area":"Live Interactive Browser Execution","description":"The 304 HTML instruments are indexed statically by path/size/metadata; full headless-browser runtime fuzzing of all 304 interactive apps is deferred."},"status":"retained","current_description":"Instrument index is source metadata, not confirmation of runtime behavior for all 304 HTML instruments. Record actual static or runtime checks separately."},{"id":"BS-08","original":{"id":"BS-08","area":"Human Final-Metre B-Review Required","description":"All discovered_edges.jsonl entries carry disposition='proposed' and require human/founder judgment before promotion."},"status":"updated","current_description":"Additional proposals remain source-attributed and awaiting independent grounding and disposition. Two lexical proposals are already documented historical edges; retain their recovery provenance."},{"id":"BS-09","status":"closed","area":"Access and historical source capture","current_description":"CLOSED in V0.9c: 100/100 genuine unified diffs (EV-001.diff..EV-100.diff across Wave 1 3eaa6a30->fb4c64dd, Wave 2 fb4c64dd->1a9d2713, Wave 3 1a9d2713->90941a75) and the complete 382-file 90941a75 Markdown source snapshot are now embedded and SHA-256 verified inside evidence/grok_v09c/.","closed_in":"V0.9c (2026-12-26 21:33 CET)","closure_witnesses":{"evolution_diffs_index":{"path":"evidence/grok_v09c/evolution_diffs/EVOLUTION_DIFFS_INDEX.json","sha256":"63b008a70df87ee2c857e4fb5b49074003076fcf86c187c8e2c2c110cb251c61"},"source_snapshot_manifest":{"path":"evidence/grok_v09c/source_snapshot_90941a75/SOURCE_SNAPSHOT_MANIFEST.json","sha256":"c09ca20c67d3dea67b1a939dd79315d2730a41ae057e21d41202dcf2826cb0b3"}}},{"id":"BS-10","status":"open","area":"Behavior beyond software tests and small same-model observations","current_description":"Matched instrument fixtures, lexical retrieval and same-model observations do not test weight-level inheritance, independent model families or consequences of real interventions. Larger, independent and cross-context data remain open.","v09c_next_protocol":"trials/cross_family_protocol_v09c/trial_spec_v09c.json (4x2 unconfounded factorial, 24 sessions across Grok x GPT x Claude + human blinded review)"},{"id":"BS-11","status":"open","area":"Question attribution and collection-local coverage","current_description":"Shared wording and relay roles need provenance inspection. Source-level corrections are preserved independently rather than treating every question occurrence as independent authorship."}]}</script>
+<script>
+(function(){
+  const D = JSON.parse(document.getElementById("v09c-data").textContent);
+  const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  document.getElementById("themeBtn").addEventListener("click", () => {
+    const cur = document.documentElement.getAttribute("data-theme");
+    document.documentElement.setAttribute("data-theme", cur === "dark" ? "light" : "dark");
+  });
+
+  const evoBody = document.getElementById("evoBody");
+  const evoQ = document.getElementById("evoQ");
+  const waveSel = document.getElementById("waveSel");
+  function renderEvos() {
+    const q = evoQ.value.trim().toLowerCase();
+    const w = waveSel.value;
+    const rows = D.evos.filter(e => (w === "all" || String(e[1]) === w) && (!q || e.join(" ").toLowerCase().includes(q)));
+    evoBody.innerHTML = rows.map(e =>
+      "<tr><td><code>"+esc(e[0])+"</code></td><td>Wave "+esc(e[1])+"</td><td><code>"+esc(e[2])+"</code></td><td>+"+esc(e[3])+"</td><td>-"+esc(e[4])+"</td><td><code>"+esc(e[5])+"</code></td><td><code>evidence/grok_v09c/evolution_diffs/"+esc(e[6])+"</code></td></tr>"
+    ).join("");
+  }
+  evoQ.addEventListener("input", renderEvos);
+  waveSel.addEventListener("change", renderEvos);
+  renderEvos();
+
+  document.getElementById("diffCards").innerHTML = D.diffs.map(d =>
+    "<div class='card'><h3>"+esc(d.id)+" · "+esc(d.topic)+"</h3>" +
+    "<p><b>GPT:</b> "+esc(d.gpt_v09a)+"</p>" +
+    "<p><b>Grok:</b> "+esc(d.grok_v09a)+"</p>" +
+    "<p><b>Fusion:</b> "+esc(d.v09b_fusion)+"</p></div>"
+  ).join("");
+
+  const fd = D.proto.factorial_design;
+  document.getElementById("protoBox").innerHTML =
+    "<div class='card'><h3>Factorial Matrix (Zero Confounding)</h3><p><b>Arms:</b> "+esc(fd.recognition_arms.join(", "))+"</p><p><b>Recovery Note:</b> fully crossed (false / true) → <code>"+fd.cells_per_family+"</code> cells/family</p><p><b>Families:</b> "+esc(fd.model_families.join(" × "))+" = <b>"+fd.total_sessions+" sessions</b> (<code>"+fd.total_planned_rows+"</code> planned rows)</p></div>" +
+    "<div class='card'><h3>Anti-Ceiling Stress Classes &amp; Adjudication</h3><p><b>Stress Classes:</b> "+esc(D.proto.anti_ceiling_stress_classes.join("; "))+"</p><p><b>Blinded Review:</b> "+esc(D.proto.adjudication.primary)+" + "+esc(D.proto.adjudication.secondary)+"</p><p><b>Non-Scalar Vector:</b> "+esc(D.proto.non_scalar_metrics.join(", "))+"</p></div>";
+
+  document.getElementById("bsCards").innerHTML = D.bs.map(b =>
+    "<div class='card'><h3>"+esc(b.id)+" · "+esc(b.area || (b.original && b.original.area) || "")+" <span class='badge "+(b.status==="closed"?"closed":"")+"'>"+esc(b.status)+"</span></h3><p>"+esc(b.current_description || "")+"</p></div>"
+  ).join("");
+})();
+</script>
+</body>
+</html>

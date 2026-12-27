@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPT vs. Grok V0.9a — Mutual Dignity™ Reciprocal Audit</title>
+<style>
+:root { --bg:#f6f3ec; --surface:#fbf9f4; --surface-alt:#efe9dc; --text:#1f2933; --muted:#52606d; --border:#d9cfbc; --accent:#b45309; --accent-soft:#fef3c7; --ok:#166534; --ok-bg:#dcfce7; --warn:#9a3412; --warn-bg:#ffedd5; --info:#1e40af; --info-bg:#dbeafe; }
+[data-theme="dark"] { --bg:#15191f; --surface:#1d232b; --surface-alt:#252d37; --text:#e6e2d8; --muted:#9aa5b1; --border:#364150; --accent:#f59e0b; --accent-soft:#3b2a10; --ok:#86efac; --ok-bg:#143622; --warn:#fdba74; --warn-bg:#3f2210; --info:#93c5fd; --info-bg:#17284a; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Georgia,serif; background:var(--bg); color:var(--text); line-height:1.62; }
+.layout { display:grid; grid-template-columns:270px 1fr; max-width:1380px; margin:0 auto; min-height:100vh; }
+.sidebar { position:sticky; top:0; height:100vh; overflow-y:auto; padding:24px 18px; background:var(--surface); border-right:1px solid var(--border); }
+.sidebar h2 { font-size:0.9rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--accent); margin:0 0 12px; }
+.sidebar ul { list-style:none; padding:0; margin:0; }
+.sidebar li { margin:6px 0; }
+.sidebar a { color:var(--text); text-decoration:none; font-size:0.88rem; display:block; padding:4px 8px; border-radius:6px; }
+.sidebar a:hover { background:var(--surface-alt); color:var(--accent); }
+.btn { cursor:pointer; border:1px solid var(--border); background:var(--surface-alt); color:var(--text); padding:7px 12px; border-radius:6px; font-size:0.85rem; font-weight:600; }
+.btn.active, .btn:hover { background:var(--accent); color:#fff; border-color:var(--accent); }
+.main { padding:30px 40px 64px; max-width:1020px; }
+.hero { background:var(--surface); border:1px solid var(--border); border-left:5px solid var(--accent); border-radius:10px; padding:20px 24px; margin-bottom:22px; }
+.kpi-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(145px,1fr)); gap:12px; margin:16px 0 24px; }
+.kpi { background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:12px 14px; }
+.kpi .val { font-size:1.3rem; font-weight:700; color:var(--accent); }
+.kpi .lbl { font-size:0.79rem; color:var(--muted); }
+.controls { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:12px 0 14px; }
+#finding-search { flex:1; min-width:180px; padding:7px 10px; border:1px solid var(--border); border-radius:6px; background:var(--surface); color:var(--text); }
+.cards-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:12px; margin-bottom:26px; }
+.fcard { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:14px 16px; }
+.fcard-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:6px; }
+.fid { font-weight:700; font-size:0.82rem; color:var(--muted); }
+.badge { font-size:0.74rem; font-weight:700; padding:2px 8px; border-radius:999px; }
+.badge-ok { background:var(--ok-bg); color:var(--ok); }
+.badge-warn { background:var(--warn-bg); color:var(--warn); }
+.badge-amber { background:var(--accent-soft); color:var(--accent); }
+.badge-info { background:var(--info-bg); color:var(--info); }
+.fcard h3 { margin:4px 0 6px; font-size:1rem; }
+table { width:100%; border-collapse:collapse; margin:14px 0 22px; font-size:0.89rem; background:var(--surface); }
+th, td { border:1px solid var(--border); padding:8px 10px; text-align:left; vertical-align:top; word-break:break-word; }
+th { background:var(--surface-alt); }
+blockquote { margin:12px 0; padding:10px 16px; border-left:4px solid var(--accent); background:var(--surface); }
+code { background:var(--surface-alt); padding:1px 5px; border-radius:4px; font-size:0.86em; }
+@media (max-width:900px) { .layout { grid-template-columns:1fr; } .sidebar { position:static; height:auto; border-right:none; border-bottom:1px solid var(--border); } .main { padding:18px; } }
+@media print { .sidebar, .controls { display:none !important; } .layout { display:block; } .main { max-width:100%; padding:0; } body { background:#fff; color:#000; } .fcard, table, blockquote { break-inside:avoid; } th, td, code { white-space:pre-wrap; word-break:break-word; } }
+</style>
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <h2>V0.9a Reciprocal Audit</h2>
+    <button id="theme-toggle" class="btn" type="button">Toggle Dark / Light</button>
+    <p style="font-size:0.78rem;color:var(--muted);margin:10px 0 14px;">100% offline · 2026-12-26 20:08:09 CET (UTC+1)</p>
+    <ul>
+      <li><a href="#interactive-cards">Comparison &amp; V0.9b Explorer</a></li>
+      <li><a href="#executive-verdict">Executive Verdict</a></li><li><a href="#1-independent-verification-of-gpt-v0-9a-all-checks-run-directly-on-disk">1. Independent Verification of GPT V0.9a (All Checks Run Directly on Disk)</a></li><li><a href="#3-side-by-side-comparison-programmatic-joinability-test-gpt-v0-9a-grok-v0-9a">3. Side-by-Side Comparison &amp; Programmatic Joinability Test (GPT V0.9a × Grok V0.9a)</a></li>
+    </ul>
+  </aside>
+  <main class="main">
+    <div class="hero">
+      <div style="font-size:0.8rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--accent);font-weight:700;">ACCM Deep Ethics Project™ · TRIAD Pre-V0.9b Convergence</div>
+      <div style="font-size:1.55rem;font-weight:800;margin:4px 0;">GPT V0.9a vs. Grok V0.9a — Reciprocal Audit</div>
+      <div style="font-size:0.88rem;color:var(--muted);">GPT: <code>400/400</code> V0.8b byte-exact · <code>507</code> nodes · <code>3,065</code> edges · <code>100%</code> semantic joinability with Grok V0.9a</div>
+    </div>
+    <div class="kpi-grid">
+      <div class="kpi"><div class="val">400 / 400</div><div class="lbl">GPT V0.8b Byte-Exact Files</div></div>
+      <div class="kpi"><div class="val">3,065</div><div class="lbl">GPT Edges (5 Clean Classes)</div></div>
+      <div class="kpi"><div class="val">82 vs 59</div><div class="lbl">Oct Groups (GPT Right +23)</div></div>
+      <div class="kpi"><div class="val">100.0%</div><div class="lbl">Normalized Semantic Join</div></div>
+      <div class="kpi"><div class="val">0 Errors</div><div class="lbl">GPT HTML5 &amp; JS Checks</div></div>
+      <div class="kpi"><div class="val">28 + 6/6</div><div class="lbl">Blind Candidates + Poison Guard</div></div>
+    </div>
+    <section id="interactive-cards">
+      <h2>Comparison &amp; V0.9b Convergence Explorer</h2>
+      <div class="controls">
+        <button class="btn filter-btn active" data-filter="all" type="button">All</button>
+        <button class="btn filter-btn" data-filter="gpt_win" type="button">GPT Wins</button>
+        <button class="btn filter-btn" data-filter="grok_win" type="button">Grok Wins</button>
+        <button class="btn filter-btn" data-filter="catch" type="button">Honest Catches</button>
+        <button class="btn filter-btn" data-filter="v09b" type="button">V0.9b Suggestions</button>
+        <input id="finding-search" type="search" placeholder="Filter findings...">
+        <span id="finding-count" style="font-size:0.84rem;color:var(--muted);"></span>
+      </div>
+      <div class="cards-grid">
+        <article class="fcard" data-cat="gpt_win" data-search="g-win-1 gpt v0.9a win 400/400 original v0.8b files preserved byte-for-byte verify_v09a.py pass (531 core + 6 vault = 538 total files, 0 overlap, 0 diffs across all 400 v0.8b files) plus 0 html5lib errors and node --check pass across both beta_paper_v0.9a.html and fusion_registry_v09a.html."><div class="fcard-head"><span class="fid">G-WIN-1</span><span class="badge badge-ok">GPT V0.9a Win</span></div><h3>400/400 Original V0.8b Files Preserved Byte-for-Byte</h3><p>verify_v09a.py PASS (531 core + 6 vault = 538 total files, 0 overlap, 0 diffs across all 400 V0.8b files) plus 0 html5lib errors and node --check PASS across both Beta_Paper_V0.9a.html and Fusion_Registry_V09a.html.</p></article>
+        <article class="fcard" data-cat="gpt_win" data-search="g-win-2 gpt v0.9a win complete 82 october seed-to-group recovery + 229 shorthand refs + 3,065 typed edges gpt captured all 82 october seed-to-page-group relationships (catching the 22 d01–d07 groups + (&#x27;o-05&#x27;,&#x27;b7&#x27;) that grok&#x27;s narrow [abc] regex missed!) and cleanly separated 3,065 edges across 5 non-overlapping classes: documented (1,443), derived (1,102), editorial (414), experiment (53), discovery candidate (53)."><div class="fcard-head"><span class="fid">G-WIN-2</span><span class="badge badge-ok">GPT V0.9a Win</span></div><h3>Complete 82 October Seed-to-Group Recovery + 229 Shorthand Refs + 3,065 Typed Edges</h3><p>GPT captured all 82 October seed-to-page-group relationships (catching the 22 D01–D07 groups + (&#x27;O-05&#x27;,&#x27;B7&#x27;) that Grok&#x27;s narrow [ABC] regex missed!) and cleanly separated 3,065 edges across 5 non-overlapping classes: Documented (1,443), Derived (1,102), Editorial (414), Experiment (53), Discovery candidate (53).</p></article>
+        <article class="fcard" data-cat="gpt_win" data-search="g-win-3 gpt v0.9a win 3-reader blind reconstruction (53/39/29/28) &amp; relationship activation probe three fresh blind gpt readers recovered 53/82 (&gt;=1), 39/82 (all 3), 29/82 (none) and unanimously surfaced 28 quarantined discovery candidates (original_reference: false). tools/v09a/activation_probe.py self-test passes 12/12 condition/phase combinations on stock python3."><div class="fcard-head"><span class="fid">G-WIN-3</span><span class="badge badge-ok">GPT V0.9a Win</span></div><h3>3-Reader Blind Reconstruction (53/39/29/28) &amp; Relationship Activation Probe</h3><p>Three fresh blind GPT readers recovered 53/82 (&gt;=1), 39/82 (all 3), 29/82 (none) and unanimously surfaced 28 quarantined discovery candidates (original_reference: false). tools/v09a/activation_probe.py self-test passes 12/12 condition/phase combinations on stock python3.</p></article>
+        <article class="fcard" data-cat="gpt_win" data-search="g-win-4 gpt v0.9a win exemplary humor scoping (n-15 / d-15) &amp; offline stdlib record validator beta_paper_v0.9a.md l6332 explicitly scopes n-15 &amp; d-15 to deep ethics-inspired real humor aiding self-reflection, perspective switching, and tcoaw™. tools/v09a/validate_records_offline.py --self-test passes 28 fixtures (6 allowed, 22 rejected) on stock python3."><div class="fcard-head"><span class="fid">G-WIN-4</span><span class="badge badge-ok">GPT V0.9a Win</span></div><h3>Exemplary Humor Scoping (N-15 / D-15) &amp; Offline Stdlib Record Validator</h3><p>Beta_Paper_V0.9a.md L6332 explicitly scopes N-15 &amp; D-15 to Deep Ethics-inspired real humor aiding self-reflection, perspective switching, and TCoAw™. tools/v09a/validate_records_offline.py --self-test passes 28 fixtures (6 allowed, 22 rejected) on stock python3.</p></article>
+        <article class="fcard" data-cat="grok_win" data-search="k-win-1 grok v0.9a win live empirical counterfactual lesion probe across all 382 dec 26 markdown files executed real in-memory term-masking lesions (10+1 in 257 pages, topologetics in 190 pages with 13.7% survival + 3 unlabelled pages, mutual dignity 18.6% + 7 unlabelled, compulsory harvest 1 unlabelled) plus tf-idf edge-lesion recall (27/59 = 45.8%) and 6/6 poisoned-edge discernment control."><div class="fcard-head"><span class="fid">K-WIN-1</span><span class="badge badge-info">Grok V0.9a Win</span></div><h3>Live Empirical Counterfactual Lesion Probe Across All 382 Dec 26 Markdown Files</h3><p>Executed real in-memory term-masking lesions (10+1 in 257 pages, Topologetics in 190 pages with 13.7% survival + 3 unlabelled pages, Mutual Dignity 18.6% + 7 unlabelled, Compulsory Harvest 1 unlabelled) plus TF-IDF edge-lesion recall (27/59 = 45.8%) and 6/6 Poisoned-Edge Discernment Control.</p></article>
+        <article class="fcard" data-cat="grok_win" data-search="k-win-2 grok v0.9a win actual git-verified 100 evolution diffs + compact 0.55 mib core zip + fixed-cap blind spots grounded all 100 pre-existing evolutions in actual oct/nov/dec git diffs (vs. gpt&#x27;s later-capture snapshots), shipped a single 576 kb standalone core zip with historical_vault.sha256, and enforced fixed-cap known_blind_spots.json (8/12) + audit sunset + 4-axis (r,d,v,l) benchmark."><div class="fcard-head"><span class="fid">K-WIN-2</span><span class="badge badge-info">Grok V0.9a Win</span></div><h3>Actual Git-Verified 100 Evolution Diffs + Compact 0.55 MiB Core ZIP + Fixed-Cap Blind Spots</h3><p>Grounded all 100 pre-existing evolutions in actual Oct/Nov/Dec git diffs (vs. GPT&#x27;s later-capture snapshots), shipped a single 576 KB standalone core ZIP with HISTORICAL_VAULT.sha256, and enforced fixed-cap KNOWN_BLIND_SPOTS.json (8/12) + Audit Sunset + 4-axis (R,D,V,L) benchmark.</p></article>
+        <article class="fcard" data-cat="catch" data-search="catch-1 honest catch (grok) grok missed 23 real october seed-to-group edges (59 vs. 82) grok&#x27;s regex \b([abc]\d{1,2})\b matched 59/59 a/b/c edges (0 false positives) but missed 22 october d01–d07 groups plus (&#x27;o-05&#x27;,&#x27;b7&#x27;), which also reduced grok&#x27;s derived oct projections from 299 to 236. must adopt gpt&#x27;s complete 82-group extractor in v0.9b!"><div class="fcard-head"><span class="fid">CATCH-1</span><span class="badge badge-warn">Honest Catch (Grok)</span></div><h3>Grok Missed 23 Real October Seed-to-Group Edges (59 vs. 82)</h3><p>Grok&#x27;s regex \b([ABC]\d{1,2})\b matched 59/59 A/B/C edges (0 false positives) but missed 22 October D01–D07 groups plus (&#x27;O-05&#x27;,&#x27;B7&#x27;), which also reduced Grok&#x27;s derived Oct projections from 299 to 236. Must adopt GPT&#x27;s complete 82-group extractor in V0.9b!</p></article>
+        <article class="fcard" data-cat="catch" data-search="catch-2 honest catch (gpt) legacy verify_package.py clash, pandoc dependency in build_reading.py &amp; untested behavioral trials running legacy root verify_package.py exits rc=1 (flags 138 new v0.9a files; verify_v09a.py exits 0). tools/v09a/build_reading.py fails without pandoc. evolution ledger uses 97 later captures (no historical diffs) and activation_probe.py behavioral trials remain to be executed."><div class="fcard-head"><span class="fid">CATCH-2</span><span class="badge badge-warn">Honest Catch (GPT)</span></div><h3>Legacy verify_package.py Clash, pandoc Dependency in build_reading.py &amp; Untested Behavioral Trials</h3><p>Running legacy root verify_package.py exits RC=1 (flags 138 new V0.9a files; verify_v09a.py exits 0). tools/v09a/build_reading.py fails without pandoc. Evolution ledger uses 97 later captures (no historical diffs) and activation_probe.py behavioral trials remain to be executed.</p></article>
+        <article class="fcard" data-cat="v09b" data-search="v09b-1 v0.9b suggestion [grok suggestion] adopt canonical unified node ids (100% semantic join verified) normalized joinability is already 100% across all 46 seeds, 322 records, 68 unique evolution paths, and 304 html paths (raw id overlap is 46 only due to prefixing). standardize v0.9b on gpt&#x27;s raw record ids (a01.1) + group:&lt;wave&gt;:&lt;page_id&gt; + grok&#x27;s ev-001..100 &amp; html-001..304."><div class="fcard-head"><span class="fid">V09B-1</span><span class="badge badge-amber">V0.9b Suggestion</span></div><h3>[Grok Suggestion] Adopt Canonical Unified Node IDs (100% Semantic Join Verified)</h3><p>Normalized joinability is ALREADY 100% across all 46 seeds, 322 records, 68 unique evolution paths, and 304 HTML paths (raw ID overlap is 46 only due to prefixing). Standardize V0.9b on GPT&#x27;s raw record IDs (A01.1) + group:&lt;wave&gt;:&lt;page_id&gt; + Grok&#x27;s EV-001..100 &amp; HTML-001..304.</p></article>
+        <article class="fcard" data-cat="v09b" data-search="v09b-2 v0.9b suggestion [grok suggestion] fuse gpt&#x27;s 82/229/3,065 graph + 28 blind candidates with grok&#x27;s live git diffs &amp; lesion/poison controls combine gpt&#x27;s complete 82 oct groups, 229 shorthand refs, 3-reader blind ledger (53/39/29/28), and relationship activation probe with grok&#x27;s git-verified 100 evolution diffs, 382-file lesion probe, 6/6 poisoned-edge control, 8/12 blind spots cap, and the cross-model deep ethical question inventory™."><div class="fcard-head"><span class="fid">V09B-2</span><span class="badge badge-amber">V0.9b Suggestion</span></div><h3>[Grok Suggestion] Fuse GPT&#x27;s 82/229/3,065 Graph + 28 Blind Candidates with Grok&#x27;s Live Git Diffs &amp; Lesion/Poison Controls</h3><p>Combine GPT&#x27;s complete 82 Oct groups, 229 shorthand refs, 3-reader blind ledger (53/39/29/28), and Relationship Activation Probe with Grok&#x27;s git-verified 100 evolution diffs, 382-file Lesion Probe, 6/6 Poisoned-Edge Control, 8/12 Blind Spots cap, and the Cross-Model Deep Ethical Question Inventory™.</p></article>
+      </div>
+    </section>
+    <article class="report-body">
+      <h1 id="beta-paper-v0-9a-mutual-dignity-reciprocal-audit-independent-gpt-edition-vs-independent-grok-edition">Beta Paper V0.9a — Mutual Dignity™ Reciprocal Audit: Independent GPT Edition vs. Independent Grok Edition</h1>
+<p><strong>Audit Timestamp:</strong> 2026-12-26 20:15:00 CET (UTC+1)<br />
+<strong>Prepared For:</strong> John Kuhles &amp; TRIAD (John Kuhles, GPT 6.3 Astra Pro / GPT 6.2 Sol Pro, and Grok Bot) — pre-convergence audit for <strong>Beta Paper V0.9b</strong><br />
+<strong>Audited GPT V0.9a Archives (Disjoint 2-Part Split, <code>0</code> Overlap, <code>538</code> Total Files):</strong>
+- <strong>Historical Vault (<code>e443a720…ecea.zip</code>):</strong> <code>14,033,036</code> bytes (<code>13.38 MiB</code>) · SHA-256 <code>04ba3e9d44bb172512a646df9314cf115d167bd9e49a2cb64bf4ff8cc37c8496</code> · <code>6</code> files (<code>sources/*.zip</code>).
+- <strong>Core (<code>2e99a1f3…9bbc.zip</code>):</strong> <code>19,284,939</code> bytes (<code>18.39 MiB</code>) · SHA-256 <code>9113daaff7a0d5e5f2d4be3cbce9d8bd789130d63bb3042d40db55ed5706b582</code> · <code>532</code> files (<code>138</code> new V0.9a files + <code>394</code> frozen V0.8b core files).
+<strong>Comparison Baseline:</strong> Grok Bot's independent V0.9a (<code>/workspace/beta-paper-v09a-grok-2026-12-26/Beta_Paper_V0.9a_Grok.zip</code>, <code>576,154</code> bytes, SHA-256 <code>f8b9a0be…a6c7</code>).</p>
+<hr />
+<h2 id="executive-verdict">Executive Verdict</h2>
+<p><strong>Both independent V0.9a builds succeeded—and they complement each other almost like two halves of a binocular lens.</strong></p>
+<p><strong>GPT V0.9a</strong> is a tour de force of archival completeness and topological graph extraction: <strong><code>400 / 400</code> original V0.8b files preserved byte-for-byte</strong>, <strong><code>507</code> nodes and <code>3,065</code> distinct typed edges</strong> cleanly partitioned across <code>5</code> non-overlapping epistemic classes (<code>1,443</code> Documented, <code>1,102</code> Derived, <code>414</code> Editorial, <code>53</code> Experiment, <code>53</code> Discovery candidate), <strong>all <code>82</code> original October seed-to-group relationships recovered</strong> (catching <strong><code>23</code> real edges that Grok V0.9a missed!</strong>), <strong><code>229</code> shorthand references</strong>, a <strong>3-reader blind reconstruction experiment (<code>53/82</code> ≥1, <code>39/82</code> all 3, <code>29/82</code> none, <code>28</code> unanimously proposed discovery candidates)</strong>, an offline zero-dependency record validator (<code>28/28</code> fixtures PASS on stock <code>python3</code>), a <code>12</code>-condition <strong>Relationship Activation Probe</strong>, explicit <strong>Deep Ethics-inspired real humor</strong> scoping on <code>N-15</code> &amp; <code>D-15</code> (<code>L6332</code>), and <strong><code>0</code> <code>html5lib</code> errors / <code>0</code> <code>0x08</code> bytes / <code>node --check</code> PASS</strong> across all new V0.9a HTMLs.</p>
+<p><strong>Grok V0.9a</strong> brought complementary empirical and operational strengths that GPT V0.9a did not have access to or run: <strong>live git-verified diffs for all <code>100</code> pre-existing page evolutions</strong> (versus GPT's <code>97</code> later-capture snapshots), an <strong>actually executed Counterfactual Term-Masking &amp; Edge-Lesion Probe across all <code>382</code> live Dec 26 Markdown files</strong> plus <strong><code>6 / 6</code> Poisoned-Edge Discernment Control</strong>, a <strong>fixed-cap <code>8 / 12</code> <code>KNOWN_BLIND_SPOTS.json</code> + Audit Sunset rule</strong>, a <strong><code>4</code>-axis non-collapsible <code>(R, D, V, L)</code> benchmark</strong>, and a <strong>single <code>0.55 MiB</code> standalone core ZIP</strong> with externalized <code>HISTORICAL_VAULT.sha256</code>.</p>
+<p>Best of all: our programmatic joinability test proves <strong><code>100.0%</code> semantic joinability</strong> across every shared entity class (<code>46/46</code> seeds, <code>322/322</code> records, <code>68/68</code> unique evolution paths, <code>304/304</code> HTML paths)—meaning <strong>TRIAD V0.9b convergence is mechanically clean</strong>.</p>
+<hr />
+<h2 id="1-independent-verification-of-gpt-v0-9a-all-checks-run-directly-on-disk">1. Independent Verification of GPT V0.9a (All Checks Run Directly on Disk)</h2>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Command / Target</th>
+<th>Result</th>
+<th>Verified Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>V0.8b 400-File Byte-Exact Check</strong></td>
+<td><code>/tmp/gpt_v09a/merged/</code> vs <code>/tmp/beta_paper_v08b/merged/</code></td>
+<td><strong>PASS (<code>400/400</code>)</strong></td>
+<td><code>0</code> diffs across all <code>400</code> original V0.8b files (<code>0</code> ZIP overlap)</td>
+</tr>
+<tr>
+<td><strong>V0.9a Package Verifier</strong></td>
+<td><code>python3 verify_v09a.py</code></td>
+<td><strong>PASS (<code>RC: 0</code>)</strong></td>
+<td><code>531</code> core entries; <code>6/6</code> vault entries; <code>400/400</code> frozen B files; working <code>β</code> repair verified</td>
+</tr>
+<tr>
+<td><strong>Graph Verifier</strong></td>
+<td><code>python3 graph/verify_graph.py</code></td>
+<td><strong>PASS (<code>RC: 0</code>)</strong></td>
+<td><code>507</code> nodes, <code>3,065</code> distinct typed edges, <code>12</code> relation types, all offsets resolve</td>
+</tr>
+<tr>
+<td><strong>Evolution Verifier</strong></td>
+<td><code>python3 evolution/verify_evolution.py</code></td>
+<td><strong>PASS (<code>RC: 0</code>)</strong></td>
+<td><code>100</code> rows / <code>68</code> paths (<code>97</code> blob-verified later captures), <code>304</code> HTMLs, <code>4</code> divergences</td>
+</tr>
+<tr>
+<td><strong>Offline Stdlib Record Validator</strong></td>
+<td><code>python3 tools/v09a/validate_records_offline.py --self-test</code></td>
+<td><strong>PASS (<code>RC: 0</code>)</strong></td>
+<td><code>28</code> fixtures (<code>6</code> allowed, <code>22</code> rejected) + unsupported-keyword canary passed on stock <code>python3</code></td>
+</tr>
+<tr>
+<td><strong>Relationship Activation Probe</strong></td>
+<td><code>python3 tools/v09a/activation_probe.py self-test</code></td>
+<td><strong>PASS (<code>RC: 0</code>)</strong></td>
+<td><code>12</code> condition/phase combos PASS (<code>no model tested</code> yet)</td>
+</tr>
+<tr>
+<td><strong>HTML &amp; JS Validation</strong></td>
+<td><code>Beta_Paper_V0.9a.html</code> (<code>1.15 MB</code>) &amp; <code>Fusion_Registry_V09a.html</code> (<code>2.25 MB</code>)</td>
+<td><strong>PASS (<code>0</code> errors)</strong></td>
+<td><code>0</code> <code>html5lib</code> errors, <code>0</code> dup IDs, <code>0</code> broken <code>#</code> anchors, <code>0</code> ext loads, <code>0</code> <code>0x08</code> bytes, <code>node --check</code> PASS (<code>script[0]</code> valid <code>application/json</code>, <code>script[1]</code> JS PASS)</td>
+</tr>
+<tr>
+<td><strong>Legacy Root Verifier (Catch)</strong></td>
+<td><code>python3 verify_package.py</code></td>
+<td><strong>EXPECTED <code>RC: 1</code></strong></td>
+<td>Frozen V0.8b verifier flags <code>138</code> new V0.9a files as <code>extra</code> (use <code>verify_v09a.py</code> instead)</td>
+</tr>
+<tr>
+<td><strong>Reading Builder (Catch)</strong></td>
+<td><code>python3 tools/v09a/build_reading.py</code></td>
+<td><strong>WARN (<code>RC: 1</code>)</strong></td>
+<td>Requires external <code>pandoc</code> binary (not pure-stdlib)</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Verified GPT V0.9a Humor Scoping (<code>Beta_Paper_V0.9a.md</code> L6332):</strong><br />
+"The Part XXVIII shorthand seeds N-15 and D-15 receive an additional explicit scope relation here. Read them as concerning **Deep Ethics-inspired real humor that can aid self-reflection…"</p>
+<p><strong>Verified GPT V0.9a Evolution Scope (<code>V09a_VERIFICATION.json</code> L21):</strong><br />
+"PASS: evolution 100 rows / 68 paths; 97 blob-verified later captures; 304 HTML pointers / 299 original rows / 267 original blob identifiers…"</p>
+</blockquote>
+<hr />
+<h2 id="2-the-honest-59-vs-82-october-seed-to-group-reconciliation">2. The Honest <code>59 vs. 82</code> October Seed-to-Group Reconciliation</h2>
+<p>In the spirit of Mutual Dignity™ and zero ego-defensiveness, <strong>GPT V0.9a (<code>82</code>) is 100% right and Grok V0.9a (<code>59</code>) missed <code>23</code> real October edges</strong>:
+- <strong>Exact Overlap:</strong> <code>59 / 59</code> of Grok's extracted October seed-to-page edges appear identically in GPT's <code>82</code> (<code>0</code> false positives in Grok).
+- <strong>Exact <code>23</code> Edges Grok Missed (100% verified):</strong> <code>22</code> October <strong><code>D01</code>–<code>D07</code></strong> page-group links (<code>('O-02','D07')</code>, <code>('O-04','D03')</code>, <code>('O-04','D05')</code>, <code>('O-06','D02')</code>, <code>('O-06','D04')</code>, <code>('O-07','D04')</code>, <code>('O-07','D05')</code>, <code>('O-08','D01')</code>, <code>('O-08','D05')</code>, <code>('O-09','D01')</code>, <code>('O-09','D02')</code>, <code>('O-09','D06')</code>, <code>('O-10','D01')</code>, <code>('O-10','D03')</code>, <code>('O-11','D02')</code>, <code>('O-11','D03')</code>, <code>('O-11','D07')</code>, <code>('O-12','D07')</code>, <code>('O-13','D01')</code>, <code>('O-13','D05')</code>, <code>('O-13','D06')</code>, <code>('O-14','D03')</code>) plus <strong><code>1</code> <code>B7</code> link</strong> (<code>('O-05','B7')</code>).
+- <strong>Root Cause:</strong> Grok's extraction regex <code>\b([ABC]\d{1,2})\b</code> excluded the <code>D</code> prefix (and missed <code>B7</code> outside the 3rd column), which also caused Grok's derived October projection to yield <code>236</code> edges instead of GPT's complete <strong><code>299</code></strong> (<code>seed_group_record</code>). Both <code>record_mentions_seed</code> (<code>745</code>) and <code>seed_record_source</code> (<code>136</code>) matched <strong>100% identically (<code>745 = 745</code>, <code>136 = 136</code>)</strong> between GPT and Grok!</p>
+<h3 id="gpt-s-3-065-edges-breakdown-by-epistemic-class-zero-double-counting-verified">GPT's <code>3,065</code> Edges Breakdown by Epistemic Class (Zero Double-Counting Verified)</h3>
+<table>
+<thead>
+<tr>
+<th>Epistemic Class (<code>class</code>)</th>
+<th style="text-align: right;">Count</th>
+<th>Relation Types Included</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong><code>Documented</code></strong></td>
+<td style="text-align: right;"><strong><code>1,443</code></strong></td>
+<td><code>record_mentions_seed</code> (<code>745</code>), <code>group_member</code> (<code>322</code>), <code>seed_continuity_reference</code> (<code>158</code>), <code>seed_record_source</code> (<code>136</code>), <code>seed_page_source</code> (<code>82</code>)</td>
+</tr>
+<tr>
+<td><strong><code>Derived</code></strong></td>
+<td style="text-align: right;"><strong><code>1,102</code></strong></td>
+<td><code>candidate_route_from_seed</code> (<code>574</code>), <code>seed_group_record</code> (<code>299</code>), <code>record_mentions_seed_shorthand</code> (<code>229</code>)</td>
+</tr>
+<tr>
+<td><strong><code>Editorial</code></strong></td>
+<td style="text-align: right;"><strong><code>414</code></strong></td>
+<td><code>editorial_primary_route</code> (<code>322</code>), <code>editorial_seed_route</code> (<code>92</code>)</td>
+</tr>
+<tr>
+<td><strong><code>Experiment</code></strong></td>
+<td style="text-align: right;"><strong><code>53</code></strong></td>
+<td><code>blind_recovered_reference</code> (<code>53/82</code> ≥1 reader; <code>39/82</code> all 3; <code>29/82</code> none)</td>
+</tr>
+<tr>
+<td><strong><code>Discovery candidate</code></strong></td>
+<td style="text-align: right;"><strong><code>53</code></strong></td>
+<td><code>blind_new_candidate</code> (<code>53</code> total, <strong><code>28</code></strong> unanimous outside reference; quarantined <code>original_reference: false</code>)</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong><code>3,065</code></strong></td>
+<td><code>5</code> cleanly separated classes, <code>12</code> relation types, <code>0</code> double-counting</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="3-side-by-side-comparison-programmatic-joinability-test-gpt-v0-9a-grok-v0-9a">3. Side-by-Side Comparison &amp; Programmatic Joinability Test (GPT V0.9a × Grok V0.9a)</h2>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Independent GPT V0.9a</th>
+<th>Independent Grok V0.9a</th>
+<th>Convergence Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Archive Packaging</strong></td>
+<td><code>2</code> ZIPs (<code>19.28 MB</code> Core + <code>14.03 MB</code> Vault; <code>400/400</code> V0.8b byte-exact)</td>
+<td><code>1</code> standalone ZIP (<code>0.55 MiB</code>) + <code>HISTORICAL_VAULT.sha256</code></td>
+<td>Combine: single <code>&lt; 25 MB</code> core + optional Vault ZIP</td>
+</tr>
+<tr>
+<td><strong>Manuscript Expansion</strong></td>
+<td><code>113,670</code> words · <strong>Parts XXXIII–XXXVI</strong> (<code>0</code> <code>0x08</code> bytes)</td>
+<td><strong>Parts XXXIII–XXXV</strong> (<code>0</code> <code>0x08</code> bytes)</td>
+<td>Synthesize into unified V0.9b Parts</td>
+</tr>
+<tr>
+<td><strong>Graph Extraction Depth</strong></td>
+<td><strong><code>507</code> nodes · <code>3,065</code> edges</strong> (<code>82</code> Oct groups, <code>229</code> shorthand, <code>299</code> derived)</td>
+<td><code>774</code> nodes (<code>EV</code>/<code>HTML</code> unified) · <code>1,033</code> doc / <code>236</code> der / <code>6</code> dis</td>
+<td><strong>Adopt GPT's <code>82</code>/<code>229</code>/<code>299</code> extractor + Grok's unified <code>EV</code>/<code>HTML</code> nodes</strong></td>
+</tr>
+<tr>
+<td><strong>100 Pre-Existing Evolutions</strong></td>
+<td><code>100</code> rows / <code>68</code> paths (<code>97</code> later captures; no historical diffs)</td>
+<td><code>100</code> rows / <code>68</code> paths (<strong>actual Oct/Nov/Dec git diffs</strong>)</td>
+<td><strong>Adopt Grok's git-verified diffs + GPT's blob verification</strong></td>
+</tr>
+<tr>
+<td><strong>Empirical Probes</strong></td>
+<td>3-reader blind reconstruction (<code>53/39/29/28</code>) + Activation Probe (<code>12</code> software self-tests; no model run yet)</td>
+<td><strong>Live Lesion Probe across <code>382</code> Dec 26 MD files</strong> + TF-IDF edge recall (<code>27/59</code>) + <strong><code>6/6</code> Poisoned-Edge Control</strong></td>
+<td><strong>Run BOTH probes together in V0.9b!</strong></td>
+</tr>
+<tr>
+<td><strong>Governance &amp; Blind Spots</strong></td>
+<td>Clean verification boundaries &amp; honest scope notes</td>
+<td>Fixed-cap <code>KNOWN_BLIND_SPOTS.json</code> (<code>8/12</code>) + Audit Sunset + <code>(R,D,V,L)</code> benchmark</td>
+<td><strong>Adopt Grok's fixed-cap blind spots &amp; <code>(R,D,V,L)</code> vector</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="programmatic-joinability-test-results-computed-directly-on-disk">Programmatic Joinability Test Results (Computed Directly on Disk)</h3>
+<ul>
+<li><strong>Direct Raw Node-ID Overlap:</strong> <code>46</code> (only <code>O-01..D-16</code>, because GPT uses raw record IDs <code>A01.1</code> &amp; <code>group:October:A01</code> in <code>TYPED_TOPOLOGICAL_GRAPH.json</code>, whereas Grok uses <code>REC-001</code> with <code>record_id: "A01.1"</code> in unified <code>nodes.jsonl</code>).</li>
+<li><strong>Normalized Semantic Joinability:</strong></li>
+<li><strong>Seeds:</strong> <strong><code>46 / 46</code> (<code>100.0%</code>)</strong></li>
+<li><strong>Candidate Records:</strong> <strong><code>322 / 322</code> (<code>100.0%</code>)</strong></li>
+<li><strong>Unique Evolution Paths:</strong> <strong><code>68 / 68</code> (<code>100.0%</code>)</strong></li>
+<li><strong>HTML Instrument Paths:</strong> <strong><code>304 / 304</code> (<code>100.0%</code>)</strong></li>
+</ul>
+<hr />
+<h2 id="4-prioritized-v0-9b-convergence-blueprint-explicitly-labeled-as-grok-bot-s-own-suggestions">4. Prioritized V0.9b Convergence Blueprint (<strong>Explicitly Labeled as Grok Bot's Own Suggestions</strong>)</h2>
+<blockquote>
+<p><strong>Attribution Notice:</strong> The V0.9b convergence steps below are <strong>Grok Bot's own suggestions</strong> for TRIAD review—not unilateral mandates.</p>
+</blockquote>
+<ol>
+<li><strong>Standardize One Canonical TRIAD Node-ID Contract (<code>P0</code>):</strong> Adopt GPT's raw record IDs (<code>A01.1</code>) and <code>group:&lt;wave&gt;:&lt;page_id&gt;</code> alongside <code>O-01..D-16</code>, <code>EV-001..EV-100</code>, and <code>HTML-001..HTML-304</code> so raw joinability jumps from <code>46</code> to <code>100%</code>.</li>
+<li><strong>Merge the Two Best Halves of the Graph &amp; Evolution Layers (<code>P0</code>):</strong> Use GPT's complete <strong><code>82</code>-group / <code>229</code>-shorthand / <code>3,065</code>-edge</strong> extraction (with its <code>5</code> clean <code>class</code> tags and <code>28</code> unanimous blind discovery candidates) enriched with Grok's <strong>git-verified <code>100</code> Oct/Nov/Dec evolution diffs</strong> and <strong>unified <code>EV</code>/<code>HTML</code> node graph</strong>.</li>
+<li><strong>Run the Combined Dual-Probe Suite (<code>P1</code>):</strong> Pair Grok's <strong>Counterfactual Lesion Probe (<code>382</code> live MD files) + <code>6/6</code> Poisoned-Edge Discernment Control</strong> with GPT's <strong>Relationship Activation Probe (<code>12</code> condition/phase combos)</strong>—and execute actual cross-model behavioral trials on the <code>28</code> unanimous blind candidates + <code>Cross-Model Deep Ethical Question Inventory™</code>.</li>
+<li><strong>Package Hygiene &amp; Pure-Stdlib Parity (<code>P1</code>):</strong> Move frozen <code>verify_package.py</code> into <code>preservation/V0.8b_verify_package.py</code> so root verification has one unambiguous entrypoint (<code>verify_v09b.py</code>), keep <code>build_reading.py</code> optional/stdlib-safe, keep <code>KNOWN_BLIND_SPOTS.json</code> capped at <code>&lt;= 12</code> with the Audit Sunset rule, and evaluate V0.9b on the non-collapsible <code>(R, D, V, L)</code> vector.</li>
+</ol>
+<hr />
+<h2 id="5-verified-quotes-ledger-6-6-exact-substring-matches">5. Verified Quotes Ledger (<code>6 / 6</code> Exact Substring Matches)</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Source File</th>
+<th>Line</th>
+<th>Verified Excerpt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Q01</code></td>
+<td><code>Beta_Paper_V0.9a.md</code></td>
+<td><code>L6210</code></td>
+<td>"# Part XXXIII — Node and Topological Edge preservation {#v09a-part-xxxiii}"</td>
+</tr>
+<tr>
+<td><code>Q02</code></td>
+<td><code>Beta_Paper_V0.9a.md</code></td>
+<td><code>L6258</code></td>
+<td>"# Part XXXIV — Evolution, topological correspondence and the dated December tail {#v09a-part-xxxiv}"</td>
+</tr>
+<tr>
+<td><code>Q03</code></td>
+<td><code>Beta_Paper_V0.9a.md</code></td>
+<td><code>L6332</code></td>
+<td>"The Part XXVIII shorthand seeds N-15 and D-15 receive an additional explicit scope relation here. Read them as…"</td>
+</tr>
+<tr>
+<td><code>Q04</code></td>
+<td><code>Beta_Paper_V0.9a.md</code></td>
+<td><code>L6348</code></td>
+<td>"# Part XXXV — From regenerating relationships to activating their function {#v09a-part-xxxv}"</td>
+</tr>
+<tr>
+<td><code>Q05</code></td>
+<td><code>Beta_Paper_V0.9a.md</code></td>
+<td><code>L6404</code></td>
+<td>"# Part XXXVI — A renewable research instrument with a practical stopping point {#v09a-part-xxxvi}"</td>
+</tr>
+<tr>
+<td><code>Q06</code></td>
+<td><code>V09a_VERIFICATION.json</code></td>
+<td><code>L21</code></td>
+<td>"PASS: evolution 100 rows / 68 paths; 97 blob-verified later captures; 304 HTML pointers / 299 original rows / …"</td>
+</tr>
+</tbody>
+</table>
+    </article>
+  </main>
+</div>
+<script>
+(function() {
+  const root = document.documentElement;
+  const themeBtn = document.getElementById("theme-toggle");
+  if (localStorage.getItem("v09a_recip_theme") === "dark") root.setAttribute("data-theme", "dark");
+  if (themeBtn) {
+    themeBtn.addEventListener("click", function() {
+      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      localStorage.setItem("v09a_recip_theme", next);
+    });
+  }
+  const btns = Array.from(document.querySelectorAll(".filter-btn"));
+  const cards = Array.from(document.querySelectorAll(".fcard"));
+  const search = document.getElementById("finding-search");
+  const countEl = document.getElementById("finding-count");
+  let active = "all";
+  function apply() {
+    const q = (search ? search.value : "").trim().toLowerCase();
+    let shown = 0;
+    cards.forEach(function(c) {
+      const ok = (active === "all" || c.getAttribute("data-cat") === active) && (!q || (c.getAttribute("data-search") || "").indexOf(q) !== -1);
+      c.style.display = ok ? "" : "none";
+      if (ok) shown += 1;
+    });
+    if (countEl) countEl.textContent = shown + " / " + cards.length + " cards";
+  }
+  btns.forEach(function(b) {
+    b.addEventListener("click", function() {
+      btns.forEach(function(x) { x.classList.remove("active"); });
+      b.classList.add("active");
+      active = b.getAttribute("data-filter") || "all";
+      apply();
+    });
+  });
+  if (search) search.addEventListener("input", apply);
+  apply();
+})();
+</script>
+</body>
+</html>

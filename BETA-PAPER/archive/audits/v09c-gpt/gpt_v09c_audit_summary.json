@@ -1,0 +1,37 @@
+{
+  "audited_at_cet": "2026-12-26 21:44:00 CET (UTC+1)",
+  "gpt_v09c_zips": {
+    "primary_evidence": {
+      "bytes": 17452311,
+      "files": 585,
+      "sha256": "4929428c7c3f8a2fb7e38ffc3d122461e8f122c28abc0f819cee47c6b7d6f652"
+    },
+    "historical_vault": {
+      "bytes": 15808470,
+      "files": 32,
+      "sha256": "92a9bb86a0e4396e4486e0078f1e0c68b9191a3a2e57e683eeb54e19fb1073d4"
+    },
+    "core": {
+      "bytes": 24614868,
+      "files": 663,
+      "sha256": "8401de180681550ac229d46ffee5eecca6a0a560e684a7b8d089c742fccad891"
+    },
+    "merged_unique_files": 1280,
+    "overlap": 0,
+    "gpt_v09b_byte_exact": "676/676",
+    "grok_expanded_exact": "543/543"
+  },
+  "verifiers_passed": "7/7 PASS (verify_v09c, verify_evidence_package, verify_history, grok_v09b/verify_v09b, verify_probes, verify_workbench.py, verify_workbench.cjs); 6/6 HTML files 0 html5lib errors",
+  "seven_deletion_omissions_root_cause": {
+    "cause": "Grok's diff-index counter used l.startswith('-') and not l.startswith('---'), which skipped 7 deleted Markdown horizontal-rule '---' lines rendered as '----' in unified diffs; actual patch hunks & blobs were 100% intact.",
+    "affected_evolutions": {
+      "EV-006": 1,
+      "EV-015": 1,
+      "EV-020": 3,
+      "EV-040": 2
+    },
+    "total_omitted": 7,
+    "corrected_raw_deleted_lines": 1508
+  },
+  "audit_sunset_ready": true
+}
