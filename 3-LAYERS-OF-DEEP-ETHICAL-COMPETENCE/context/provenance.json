@@ -19,8 +19,8 @@
   "reading_editions": [
     {
       "filename": "3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE.md",
-      "bytes": 59244,
-      "sha256": "e514f6d495e8b1ed88e75e452a128c692c06de0e1156ee8678621cba5b63cc15"
+      "bytes": 59283,
+      "sha256": "ef51ba8d69d24be8b3bb0feaa41a11dcb47ad8791e3f07cab9610a4f12488c7b"
     },
     {
       "filename": "3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/context/index.html",
@@ -74,7 +74,8 @@
     "TXT renders original paragraphs, lists and tables as readable plain text",
     "27 December 2026 rendering-only correction: nested Markdown emphasis was simplified and transcript ASCII quotation marks, apostrophes and triple periods were protected by character references, preserving the original visible typography while leaving the source documents and complete reader unchanged",
     "27 December 2026 continuation: four-directional competence baseline, developmental opportunity, and Day 1 synthesis are separate from the preserved dialogue; speaker labels and navigation are editorial.",
-    "Eight subsequent turns are appended after the original source compilation closing and signature. Straight quotation marks, apostrophes and triple periods are represented by character references in the main Markdown rendering where necessary. The separate continuation Markdown retains the source text."
+    "Eight subsequent turns are appended after the original source compilation closing and signature. Straight quotation marks, apostrophes and triple periods are represented by character references in the main Markdown rendering where necessary. The separate continuation Markdown retains the source text.",
+    "Rendering-only correction after the continuation was first deployed: three nested bold Markdown spans in underline tags were represented using equivalent HTML strong elements, preserving emphasis and eliminating visible markup. Raw continuation Markdown and full HTML reader remain unchanged."
   ],
   "turns": [
     {

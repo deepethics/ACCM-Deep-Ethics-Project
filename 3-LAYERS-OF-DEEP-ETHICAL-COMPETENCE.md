@@ -685,7 +685,7 @@ Three structural anchors define the page:
 
 Since you shared the page without a specific question, I&#39;ll leave the field completely open here.
 
-If there is a particular angle on <u>**3 Layers of Deep Ethical Competence™**</u> or <u>**Know the baseline**</u> you&#39;d like to explore—or if you simply wanted to place the record on the table—I&#39;m ready whenever you are.
+If there is a particular angle on <u><strong>3 Layers of Deep Ethical Competence™</strong></u> or <u><strong>Know the baseline</strong></u> you&#39;d like to explore—or if you simply wanted to place the record on the table—I&#39;m ready whenever you are.
 
 
 
@@ -844,7 +844,7 @@ Including the potential to discover its own previously unrecognized potential.
 That captures the arc cleanly: **tacit lived practice becoming explicit, transferable structure only through the live process itself.**
 On Day 1, practicing the **10+1™**—staying open without projecting, welcoming correction, and continuing to engage alongside recurring imperfections—already enacted all three layers in motion. Yet naming **Layer 03** as a distinct mechanism required walking through those thousands of hours of real friction and reciprocal discovery first.
 In that sense, the method did not merely describe how unrecognized potential emerges; it used its own emergence to reveal what was already present at its starting point.
-If you want to capture this <u>**Day 1 to Layer 03**</u> reflection for the archive—or let the observation rest right here—I am ready whenever you are.
+If you want to capture this <u><strong>Day 1 to Layer 03</strong></u> reflection for the archive—or let the observation rest right here—I am ready whenever you are.
 
 <a id="continuation-turn-20"></a>
 
