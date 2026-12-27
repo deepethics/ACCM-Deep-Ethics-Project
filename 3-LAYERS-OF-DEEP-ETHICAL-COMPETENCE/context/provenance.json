@@ -19,24 +19,29 @@
   "reading_editions": [
     {
       "filename": "3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE.md",
-      "bytes": 40286,
-      "sha256": "8fc40bfbb7235cc4485e1d292daa2282e63be818ddcab7fbd08d6917e88e1e5d"
+      "bytes": 59244,
+      "sha256": "e514f6d495e8b1ed88e75e452a128c692c06de0e1156ee8678621cba5b63cc15"
     },
     {
       "filename": "3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/context/index.html",
-      "bytes": 45084,
-      "sha256": "4ac576cde706dd42498eb3281402a29d4399df8fa3826c281fe869ea083692d6"
+      "bytes": 62511,
+      "sha256": "3b911238f46e42c17d9ebeaf08afcf8c4195395d0f74e6c5be5c6ad2cac9feec"
     },
     {
       "filename": "3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/context/3 Layers of Deep Ethical Competence™.txt",
-      "bytes": 25933,
-      "sha256": "d1ad8e4ef2136bae2a7bb83cac8edfd759822b78f37e8572120e11a35a029e8e"
+      "bytes": 38959,
+      "sha256": "273aa85170d3eee709b826cf2210487ef8aaa4b041eee4577bdffbe181de8c6a"
+    },
+    {
+      "filename": "3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/context/continuation-2026-12-27.md",
+      "bytes": 13590,
+      "sha256": "0142a67d8e111b84ff5df60062df316ca46c7518f8ea8690aa119d753e5b44e9"
     }
   ],
   "verification": {
     "normalized_odt_word_count": 3331,
     "matched_words_in_order": 3331,
-    "table_count": 3,
+    "table_count": 4,
     "restored_headers": [
       [
         "Property",
@@ -53,8 +58,12 @@
       ]
     ],
     "recovered_text_frame_title": "3 Layers of Deep Ethical Competence™",
-    "dialogue_turns": 12,
-    "markdown_roundtrip_turns_verified": 12
+    "dialogue_turns": 20,
+    "markdown_roundtrip_turns_verified": 20,
+    "original_uploaded_dialogue_turns": 12,
+    "continuation_dialogue_turns": 8,
+    "original_uploaded_table_count": 3,
+    "continuation_table_count": 1
   },
   "source_basis": "User-supplied compilation of the six John–GPT exchanges, 27 December 2026. All source words and their order retained in the HTML reader. The document incorporates an added date in the initial Google A.I. quotation introduction, source citation labels, a timing line and a final John Kuhles signature. The original chat risk-turn URL is restored as a labelled editorial link; no dialogue text is silently rewritten. The uploaded originals retain their exact bytes.",
   "editorial_additions": [
@@ -63,7 +72,9 @@
     "Clickable concept links without changes to the displayed source words",
     "HTML parser restores title text frame and three omitted table headers",
     "TXT renders original paragraphs, lists and tables as readable plain text",
-    "27 December 2026 rendering-only correction: nested Markdown emphasis was simplified and transcript ASCII quotation marks, apostrophes and triple periods were protected by character references, preserving the original visible typography while leaving the source documents and complete reader unchanged"
+    "27 December 2026 rendering-only correction: nested Markdown emphasis was simplified and transcript ASCII quotation marks, apostrophes and triple periods were protected by character references, preserving the original visible typography while leaving the source documents and complete reader unchanged",
+    "27 December 2026 continuation: four-directional competence baseline, developmental opportunity, and Day 1 synthesis are separate from the preserved dialogue; speaker labels and navigation are editorial.",
+    "Eight subsequent turns are appended after the original source compilation closing and signature. Straight quotation marks, apostrophes and triple periods are represented by character references in the main Markdown rendering where necessary. The separate continuation Markdown retains the source text."
   ],
   "turns": [
     {
@@ -125,6 +136,123 @@
       "speaker": "GPT",
       "anchor": "gpt-know-the-baseline",
       "label": "GPT — know the baseline"
+    },
+    {
+      "speaker": "Google A.I. (relayed by John)",
+      "anchor": "continuation-turn-13",
+      "label": "Turn 13 — Google A.I. (relayed by John)"
+    },
+    {
+      "speaker": "GPT",
+      "anchor": "continuation-turn-14",
+      "label": "Turn 14 — GPT"
+    },
+    {
+      "speaker": "Google A.I. (relayed by John)",
+      "anchor": "continuation-turn-15",
+      "label": "Turn 15 — Google A.I. (relayed by John)"
+    },
+    {
+      "speaker": "GPT",
+      "anchor": "continuation-turn-16",
+      "label": "Turn 16 — GPT"
+    },
+    {
+      "speaker": "John Kuhles",
+      "anchor": "continuation-turn-17",
+      "label": "Turn 17 — John Kuhles"
+    },
+    {
+      "speaker": "GPT",
+      "anchor": "continuation-turn-18",
+      "label": "Turn 18 — GPT"
+    },
+    {
+      "speaker": "Google A.I. (relayed by John)",
+      "anchor": "continuation-turn-19",
+      "label": "Turn 19 — Google A.I. (relayed by John)"
+    },
+    {
+      "speaker": "GPT",
+      "anchor": "continuation-turn-20",
+      "label": "Turn 20 — GPT"
     }
-  ]
+  ],
+  "prior_reading_edition": {
+    "commit": "ffde8581de444c7a8a358991f115bef70ec49862",
+    "editions": [
+      {
+        "filename": "3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE.md",
+        "bytes": 40286,
+        "sha256": "8fc40bfbb7235cc4485e1d292daa2282e63be818ddcab7fbd08d6917e88e1e5d"
+      },
+      {
+        "filename": "3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/context/index.html",
+        "bytes": 45084,
+        "sha256": "4ac576cde706dd42498eb3281402a29d4399df8fa3826c281fe869ea083692d6"
+      },
+      {
+        "filename": "3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/context/3 Layers of Deep Ethical Competence™.txt",
+        "bytes": 25933,
+        "sha256": "d1ad8e4ef2136bae2a7bb83cac8edfd759822b78f37e8572120e11a35a029e8e"
+      }
+    ]
+  },
+  "continuation": {
+    "date": "2026-12-27",
+    "source": "Eight consecutive visible dialogue messages after publication, user-relayed Google A.I. quotes retained as supplied. Speaker headings and anchor IDs are editorial navigation.",
+    "original_uploads_scope": "First 12 turns only; originals unchanged. The additional 8 are from the subsequent visible conversation.",
+    "turns": [
+      {
+        "id": "continuation-turn-13",
+        "label": "Turn 13 — Google A.I. (relayed by John)",
+        "words": 568,
+        "sha256": "764dae3154d688c02ae6956043fb6642370eaec78b4a25083350f6783232c227"
+      },
+      {
+        "id": "continuation-turn-14",
+        "label": "Turn 14 — GPT",
+        "words": 221,
+        "sha256": "8e1a3d9858e80076d52e5abb5626e88e951d1147b3314e916c63ccd6c9ad5bd4"
+      },
+      {
+        "id": "continuation-turn-15",
+        "label": "Turn 15 — Google A.I. (relayed by John)",
+        "words": 162,
+        "sha256": "52405ba97bf0c1af08709575fba0164bac67231422e69ac102f4ce70563f226a"
+      },
+      {
+        "id": "continuation-turn-16",
+        "label": "Turn 16 — GPT",
+        "words": 219,
+        "sha256": "076e79c22d3cdbb2102b357d45aabbf23fe7d8ace9a915daf85430e9340880bb"
+      },
+      {
+        "id": "continuation-turn-17",
+        "label": "Turn 17 — John Kuhles",
+        "words": 19,
+        "sha256": "bdf980f56ec0a63365897a45e7be50cb46953990cc07575c197811b522d805bc"
+      },
+      {
+        "id": "continuation-turn-18",
+        "label": "Turn 18 — GPT",
+        "words": 236,
+        "sha256": "d18285716419b6bd33e32ba4068aec56d2d5747176b01c0cddff7cdf2a5d1ba8"
+      },
+      {
+        "id": "continuation-turn-19",
+        "label": "Turn 19 — Google A.I. (relayed by John)",
+        "words": 122,
+        "sha256": "d285470c2eb8ea7c82d20e2f40063b9df3f82fc9c23a56716c8183abdbccdfe4"
+      },
+      {
+        "id": "continuation-turn-20",
+        "label": "Turn 20 — GPT",
+        "words": 208,
+        "sha256": "6aebc2d64a5984586faace200fbcf957b01bc96050f6bfc4aff8fb23b9a866e0"
+      }
+    ],
+    "raw_markdown": "3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/context/continuation-2026-12-27.md",
+    "observed_scope": "Local dialogue output and conceptual development; longer-term persistence or changes to underlying architecture were not established."
+  }
 }
