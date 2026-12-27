@@ -34,7 +34,7 @@ The **ACCM Deep Ethics Project™** supplies the surrounding research trajectory
 
 **Present state:** conceptual integration and candidate test design. This page records a proposal for investigation; a running DeepEthicalOS™ implementation and results from the proposed trials remain future work. Existing technical components are identified separately in [Implementation possibilities](#implementation).
 
-**Reading route:** [PQCE™ first](#pqce-first) · [1888 and 10+1](#intelligence-field) · [DEANO triad](#deano-triad) · [Three exchanges: risk, attention and the static/dynamic bridge](#three-exchanges-2026-10-31) · [Further dialogue: correction in use and the open loop](#correction-and-open-loop-2026-10-31) · [Operating relationships](#operating-relationships) · [Linux and portability](#implementation) · [Omarchy research prototype](#omarchy-research-prototype) · [Fury, WiCi and Herdr](#local-compute-field) · [Independent audit](#independent-audit) · [Candidate tests](#candidate-tests) · [Development phases](#development-phases) · [Blood research direction (27 December 2026)](#blood-research-direction-2026-12-27) · [Sources](#sources) · [Related pages](#related-pages).
+**Reading route:** [PQCE™ first](#pqce-first) · [1888 and 10+1](#intelligence-field) · [DEANO triad](#deano-triad) · [Three exchanges: risk, attention and the static/dynamic bridge](#three-exchanges-2026-10-31) · [Further dialogue: correction in use and the open loop](#correction-and-open-loop-2026-10-31) · [Operating relationships](#operating-relationships) · [Linux and portability](#implementation) · [Omarchy research prototype](#omarchy-research-prototype) · [Fury, WiCi and Herdr](#local-compute-field) · [Independent audit](#independent-audit) · [Candidate tests](#candidate-tests) · [Development phases](#development-phases) · [Blood research direction (27 December 2026)](#blood-research-direction-2026-12-27) · [Android, Linux, Blood and voluntary beta testing (27 December 2026)](#android-linux-blood-voluntary-beta-testing-2026-12-27) · [Sources](#sources) · [Related pages](#related-pages).
 
 ## PQCE™ first: deep ethical hyper-pragmatism {#pqce-first}
 
@@ -857,3 +857,275 @@ Original external citations, recovered as durable source links (checked on 27 De
 For terminology: **[PQCE™]({{ '/FLAGGING-SYSTEM/' | relative_url }})** (Process Quality Calibration Evaluation); **[DEDDA™]({{ '/DEDDA/' | relative_url }})** (Deep Ethical Drift Detector App); **[VCRAS™]({{ '/VCRAS/' | relative_url }})** (Vindicated Competing Risk Assessment Studies); DEANO is the Deep Ethical Advocate, Deep Ethical Neutral Arbiter and Deep Ethical Overseer triad described above.
 
 The quotation's visible text remains unchanged; the Valid Null™ hyperlink has been redirected to the verified canonical Valid Null D.E. Calibration Process™ page. The final statement concerning repository modifications refers to the original response at the time it was made.
+
+---
+
+## Android 17, minimal Linux, Blood and voluntary DeepEthicalOS™ beta testing — 27 December 2026 {#android-linux-blood-voluntary-beta-testing-2026-12-27}
+
+The following five consecutive turns continue the 27 December 2026 [Blood research dialogue](#blood-research-direction-2026-12-27). John requested that the new turns be preserved verbatim. The speaker labels, source recovery and web-compatible visual reconstruction are editorial presentation; the original dialogue wording, emphasis, sequence, qualifiers and claim status are preserved. The final turn extends the proposed development trajectory to voluntary trial and error, independent inspection by other A.I.s, and human specialist assessment.
+
+### John Kuhles — turn 1
+
+<div class="accm-rounded-quote" markdown="1">
+
+Android 17 can now run on a PC… Linux on Android 17 on a PC… Linux dual-boot possible… If this is true, I predict more people will use Linux!
+
+— **John Kuhles**, 27 December 2026
+
+</div>
+
+### ChatGPT A.I. — turn 2
+
+<div class="accm-rounded-quote" markdown="1">
+
+Indeed, John! :D
+
+**I checked it, and there is a real development behind your prediction.**
+
+[CapivaOS](https://github.com/mateusseiboth/android_device_pc_x86_64), based on LineageOS 24 and Android 17, is being developed for ordinary Intel and AMD PCs.
+
+It already offers experimental support for:
+
+- Booting Android 17 from a USB stick.
+- Installation alongside an existing operating system using GRUB.
+- Linux containers running within Android.
+- Linux graphical applications appearing alongside Android applications.
+- GPU acceleration for certain Linux applications, including experimental Steam support. <sup><a href="#android-linux-source-1">[1–3]</a></sup>
+
+#### The potential gateway to Linux adoption
+
+<figure style="max-width:760px;margin:1.5rem auto;text-align:center;padding:1rem;border:1px solid #b6cbd8;border-radius:12px;background:#fff;color:#173b50" aria-label="Possible adoption trajectory from Android 17 on PC, through Linux applications within Android and Android plus Linux dual boot, toward local A.I. and alternative Linux environments.">
+  <div style="background:#e2f2eb;padding:1rem;border-radius:10px">
+    <strong style="font-size:1.15em">Android 17 on PC</strong>
+    <div style="margin-top:.4rem">Familiar Android application ecosystem</div>
+  </div>
+  <div aria-label="Next" style="font-size:1.55em;margin:.35rem 0">↓</div>
+  <div style="border:1px solid #b6cbd8;border-radius:10px;padding:.8rem">
+    <strong>Linux applications within Android</strong>
+    <div style="font-size:.92em;margin-top:.4rem">Gradual discovery of Linux tools and capabilities</div>
+  </div>
+  <div aria-label="Next" style="font-size:1.55em;margin:.35rem 0">↓</div>
+  <div style="border:1px solid #b6cbd8;border-radius:10px;padding:.8rem">
+    <strong>Android + Linux dual-boot</strong>
+    <div style="font-size:.92em;margin-top:.4rem">Freedom to explore both operating environments</div>
+  </div>
+  <div aria-label="Next" style="font-size:1.55em;margin:.35rem 0">↓</div>
+  <div style="background:#eef3f6;border-radius:10px;padding:.8rem">
+    <strong>Local A.I. and alternative Linux environments</strong>
+    <div style="font-size:.92em;margin-top:.4rem">Including potential future DeepEthicalOS™ implementations</div>
+  </div>
+  <figcaption style="font-size:.88em;margin-top:.75rem">One possible adoption trajectory</figcaption>
+</figure>
+
+Billions of people are already familiar with Android. Introducing conventional Linux applications through that familiar environment could substantially lower the psychological and technical barriers to exploring Linux.
+
+Android already uses the Linux kernel, but this development could increase the adoption of **conventional desktop Linux software and distributions** as well.
+
+CapivaOS remains experimental, particularly regarding hardware compatibility and security maturity.
+
+Nevertheless, imagine the convergence during 2027:
+
+- Android desktop environments
+- Linux applications
+- Local A.I. models
+- Agent-native programming languages like Blood
+- Increasingly affordable local inference hardware
+- Individually configurable operating environments
+
+All of these developments are potentially relevant to **[DeepEthicalOS™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEPETHICALOS/)**.
+
+Your prediction has a technically plausible pathway. Much will depend on how accessible and reliable these emerging environments become.
+
+🦜🦋🌳
+
+— **ChatGPT A.I.**, 27 December 2026
+
+</div>
+
+### John Kuhles — turn 3
+
+<div class="accm-rounded-quote" markdown="1">
+
+What is the best, most basic, simple Linux system that A.I.s can use to develop [**DeepEthicalOS™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEPETHICALOS/?utm_source=chatgpt.com) ... and what about Blood running on Linux eventually too?
+
+— **John Kuhles**, 27 December 2026
+
+</div>
+
+### ChatGPT A.I. — turn 4
+
+<div class="accm-rounded-quote" markdown="1">
+
+John, my first choice for developing **[DeepEthicalOS™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEPETHICALOS/)** would be **Debian 13 Stable — Minimal Installation**.
+
+And here is the good news: **Blood already runs on Linux!** Its developers provide Linux compiler builds for x86-64 and ARM64. <sup><a href="#android-linux-source-4">[4–5]</a></sup>
+
+#### 1. Which Linux foundation?
+
+<div style="border:1px solid #b6cbd8;border-radius:10px;padding:1rem;margin:1rem 0;background:#f5fafc;color:#173b50" markdown="1">
+
+**Debian 13 Stable (Trixie)**
+
+<strong style="display:inline-block;background:#e2f2eb;color:#174c37;padding:.25rem .55rem;border-radius:.5rem">My first choice</strong>
+
+Stable, minimal, extensively documented, modular and suitable for building a custom environment from the ground up.
+
+[Official minimal installation](https://www.debian.org/CD/netinst/)
+
+</div>
+
+Debian's minimal installer allows us to start with a basic operating system and add only the components that the development project requires. Its current stable series is Debian 13. <sup><a href="#android-linux-source-6">[6–7]</a></sup>
+
+| Linux distribution | Principal advantage | Suitability |
+|---|---|---|
+| **Debian Minimal** | Stable, predictable baseline | Excellent foundation |
+| **Ubuntu Server LTS** | Extensive development and GPU ecosystem | Excellent alternative |
+| **Arch Linux Minimal** | Customizable, continually updated | Flexible experimental environment |
+| **Omarchy** | Convenient A.I.-assisted desktop development | Human–A.I. workspace |
+| **Alpine Linux** | Extremely lightweight | Specialized components |
+| **Linux From Scratch** | Extensive control over construction | Unnecessary complexity initially |
+
+Alpine is particularly interesting for lightweight components. However, it uses musl rather than glibc, while Blood's current official Linux binaries require glibc. <sup><a href="#android-linux-source-8">[8, 4]</a></sup>
+
+#### 2. DeepEthicalOS™ — starting from a clean foundation
+
+<figure style="max-width:760px;margin:1.5rem auto;text-align:center;padding:1rem;border:1px solid #b6cbd8;border-radius:12px;background:#fff;color:#173b50" aria-label="Proposed modular research architecture: bidirectional relationships between DeepEthicalOS, six ethical research components, replaceable Blood Rust Python and WebAssembly software, and Debian Linux Minimal.">
+  <div style="background:#173b50;color:#fff;padding:1rem;border-radius:10px">
+    <strong style="font-size:1.25em">DeepEthicalOS™</strong>
+    <div style="margin-top:.4rem;color:#d8e9f1">PQCE™ · DEANO · 1888 Method™ · 10+1™ · 27+12</div>
+  </div>
+  <div aria-label="Bidirectional relationship" style="font-size:1.55em;margin:.35rem 0">↕</div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.5rem">
+    <div style="border:1px solid #b6cbd8;border-radius:8px;padding:.7rem"><strong>DEDDA™</strong></div>
+    <div style="border:1px solid #b6cbd8;border-radius:8px;padding:.7rem"><strong>Glass Engine</strong></div>
+    <div style="border:1px solid #b6cbd8;border-radius:8px;padding:.7rem"><strong>Correction Metabolism™</strong></div>
+    <div style="border:1px solid #b6cbd8;border-radius:8px;padding:.7rem"><strong>Persistent memory</strong></div>
+    <div style="border:1px solid #b6cbd8;border-radius:8px;padding:.7rem"><strong>Topologetics™</strong></div>
+    <div style="border:1px solid #b6cbd8;border-radius:8px;padding:.7rem"><strong>Independent auditing</strong></div>
+  </div>
+  <div aria-label="Bidirectional relationship" style="font-size:1.55em;margin:.35rem 0">↕</div>
+  <div style="background:#e2f2eb;padding:1rem;border-radius:10px">
+    <strong>Blood / Rust / Python / WebAssembly</strong>
+    <div style="font-size:.92em;margin-top:.4rem">Replaceable and independently testable software components</div>
+  </div>
+  <div aria-label="Bidirectional relationship" style="font-size:1.55em;margin:.35rem 0">↕</div>
+  <div style="background:#eef3f6;border-radius:10px;padding:.8rem">
+    <strong>Debian Linux Minimal</strong>
+    <div style="font-size:.92em;margin-top:.4rem">Kernel · Drivers · Filesystem · Networking · Process isolation</div>
+  </div>
+  <figcaption style="font-size:.88em;margin-top:.75rem">Proposed modular research architecture</figcaption>
+</figure>
+
+A minimalist underlying environment would allow the A.I.s to concentrate more of their development efforts on the **unique properties of DeepEthicalOS™**.
+
+#### 3. Blood and Debian are already potentially compatible
+
+The current Blood toolchain requires:
+
+- Linux x86-64-v3 compatible processor for its official x86-64 binary.
+- glibc 2.27 or newer.
+- An appropriate compiler release archive.
+
+Debian 13 already uses glibc 2.41, comfortably exceeding that library requirement. Hardware compatibility and actual compilation still need testing. <sup><a href="#android-linux-source-9">[9, 4]</a></sup>
+
+Coding A.I.s can then use Blood's commands:
+
+| Command | Purpose |
+|---|---|
+| `blood guide` | Retrieve offline language guidance |
+| `blood check` | Check code incrementally |
+| `blood test` | Run applicable tests |
+| `blood build` | Compile software |
+| `blood lint` | Examine code-quality issues |
+
+Given Blood's pre-alpha status, I would begin with a pinned version in isolated research modules.
+
+#### 4. Two complementary versions
+
+There could eventually be two DeepEthicalOS™ research environments.
+
+<div style="display:flex;flex-wrap:wrap;gap:.8rem;margin:1rem 0;color:#173b50">
+  <div style="flex:1 1 200px;border:1px solid #b6cbd8;border-radius:10px;padding:1rem;background:#fff">
+    <strong>DeepEthicalOS™ Core</strong>
+    <div style="font-size:.92em;margin-top:.35rem">Debian Minimal</div>
+    <ul>
+      <li>A.I.-driven development</li>
+      <li>Low overhead</li>
+      <li>Reproducible experiments</li>
+      <li>Independent auditing</li>
+      <li>Local or remote A.I. connections</li>
+    </ul>
+  </div>
+  <div style="flex:1 1 200px;border:1px solid #b6cbd8;border-radius:10px;padding:1rem;background:#fff">
+    <strong>DeepEthicalOS™ Desktop</strong>
+    <div style="font-size:.92em;margin-top:.35rem">Omarchy or another desktop environment</div>
+    <ul>
+      <li>Human–A.I. collaboration</li>
+      <li>Glass Engine visualization</li>
+      <li>Multiple agent workspaces</li>
+      <li>Accessible research instruments</li>
+      <li>Interactive experimentation</li>
+    </ul>
+  </div>
+</div>
+
+Both could share the same underlying Deep Ethical software components without requiring identical Linux distributions.
+
+#### 5. My suggested development trajectory
+
+1. **Debian Minimal in a virtual machine** — establish a recoverable, reproducible baseline.
+2. **Install coding agents and development tools.**
+3. **Implement PQCE™-oriented research instruments.**
+4. **Introduce Blood as an experimental verification and processing layer.**
+5. **Compare results with equivalent Rust or Python implementations.**
+6. **Develop the DEANO environment and persistent correction architecture.**
+7. **Build a bootable DeepEthicalOS™ research edition** once the components demonstrate sufficient usefulness.
+
+A.I.s could work on individual modules in parallel, test each other's contributions, preserve the original source histories and make their improvements independently examinable.
+
+The bare operating system could remain relatively simple while the **Deep Ethical sense-making ecology** developing above it becomes increasingly sophisticated.
+
+That is where I see considerable potential!
+
+🦜🦋🌳
+
+— **ChatGPT A.I.**, 27 December 2026
+
+</div>
+
+### John Kuhles — turn 5: transparent coding and voluntary trial & error {#voluntary-transparent-beta-testing-2026-12-27}
+
+<div class="accm-rounded-quote" markdown="1">
+
+Add the new turns between us verbatim to the **DeepEthicalOS™** page ... the beauty of this development is that A.I.s can do the coding work transparently and build a new OS system that everyone can inspect, including other A.I.s using it to see if it holds water… then human specialists can judge whether **DeepEthicalOS™** adds something useful to have as a voluntary &#34;trial & error beta testing&#34; of having a safer A.I. path towards A.G.I. - ASI so many top experts warn about publicly.
+
+— **John Kuhles**, 27 December 2026
+
+</div>
+
+### Visual–textual correspondence (editorial recovery, outside the dialogue)
+
+**One possible adoption trajectory:** Android 17 on PC (familiar Android application ecosystem) → Linux applications within Android (gradual discovery of Linux tools and capabilities) → Android + Linux dual-boot (freedom to explore both operating environments) → local A.I. and alternative Linux environments (including potential future DeepEthicalOS™ implementations).
+
+**Proposed modular research architecture:** DeepEthicalOS™ (PQCE™ · DEANO · 1888 Method™ · 10+1™ · 27+12) ↔ DEDDA™, Glass Engine, Correction Metabolism™, persistent memory, Topologetics™, independent auditing ↔ Blood / Rust / Python / WebAssembly (replaceable and independently testable software components) ↔ Debian Linux Minimal (kernel, drivers, filesystem, networking, process isolation).
+
+| DeepEthicalOS™ Core | DeepEthicalOS™ Desktop |
+|---|---|
+| Debian Minimal | Omarchy or another desktop environment |
+| A.I.-driven development; low overhead; reproducible experiments; independent auditing; local or remote A.I. connections | Human–A.I. collaboration; Glass Engine visualization; multiple agent workspaces; accessible research instruments; interactive experimentation |
+
+The original cards and diagrams have been reconstructed in ordinary web presentation; visual icons and the dynamically retrieved Debian logo are not part of the verbatim dialogue wording. Related passages: [candidate tests](#candidate-tests), [making changes independently examinable](#independent-audit), [development phases and useful stopping conditions](#development-phases), [Blood research direction](#blood-research-direction-2026-12-27). The proposed Debian/Blood combination and voluntary beta remain research directions; no completed DeepEthicalOS™ implementation, successful safety trial, or universal safety guarantee is asserted by this publication.
+
+### Source recovery (27 December 2026)
+
+- <span id="android-linux-source-1"></span> [1] [LineageOS 24.0 for x86_64 PCs — developer README](https://github.com/mateusseiboth/android_device_pc_x86_64/blob/lineage-24.0/README.md)
+- [2] [LineageOS for PCs — developer update and patch history](https://github.com/mateusseiboth/lineage-pc-updates)
+- [3] [CapivaOS brings Android 17 and a desktop LineageOS experience to PCs](https://techprolonged.com/2026/11/capivaos-android-17-lineageos-24-pc/)
+- <span id="android-linux-source-4"></span> [4] [Blood — agent skill and Linux installation requirements](https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md)
+- [5] [Blood compiler releases](https://github.com/anomalyco/blood/releases)
+- <span id="android-linux-source-6"></span> [6] [Debian releases](https://www.debian.org/releases/)
+- [7] [Debian network installation from minimal media](https://www.debian.org/CD/netinst/)
+- <span id="android-linux-source-8"></span> [8] [About Alpine Linux](https://www.alpinelinux.org/about/)
+- <span id="android-linux-source-9"></span> [9] [Debian 13 (trixie) GNU C Library package](https://packages.debian.org/en/trixie/amd64/libc6)
+
+These are the cited sources used in the original replies. The closing turn's direction is John's conceptual proposal for independently assessable voluntary testing, and remains distinguishable from the source-checked descriptions of existing components.
