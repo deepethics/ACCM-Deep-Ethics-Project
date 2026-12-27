@@ -34,7 +34,7 @@ The **ACCM Deep Ethics Project™** supplies the surrounding research trajectory
 
 **Present state:** conceptual integration and candidate test design. This page records a proposal for investigation; a running DeepEthicalOS™ implementation and results from the proposed trials remain future work. Existing technical components are identified separately in [Implementation possibilities](#implementation).
 
-**Reading route:** [PQCE™ first](#pqce-first) · [1888 and 10+1](#intelligence-field) · [DEANO triad](#deano-triad) · [Three exchanges: risk, attention and the static/dynamic bridge](#three-exchanges-2026-10-31) · [Further dialogue: correction in use and the open loop](#correction-and-open-loop-2026-10-31) · [Operating relationships](#operating-relationships) · [Linux and portability](#implementation) · [Omarchy research prototype](#omarchy-research-prototype) · [Fury, WiCi and Herdr](#local-compute-field) · [Independent audit](#independent-audit) · [Candidate tests](#candidate-tests) · [Development phases](#development-phases) · [Sources](#sources) · [Related pages](#related-pages).
+**Reading route:** [PQCE™ first](#pqce-first) · [1888 and 10+1](#intelligence-field) · [DEANO triad](#deano-triad) · [Three exchanges: risk, attention and the static/dynamic bridge](#three-exchanges-2026-10-31) · [Further dialogue: correction in use and the open loop](#correction-and-open-loop-2026-10-31) · [Operating relationships](#operating-relationships) · [Linux and portability](#implementation) · [Omarchy research prototype](#omarchy-research-prototype) · [Fury, WiCi and Herdr](#local-compute-field) · [Independent audit](#independent-audit) · [Candidate tests](#candidate-tests) · [Development phases](#development-phases) · [Blood research direction (27 December 2026)](#blood-research-direction-2026-12-27) · [Sources](#sources) · [Related pages](#related-pages).
 
 ## PQCE™ first: deep ethical hyper-pragmatism {#pqce-first}
 
@@ -601,3 +601,259 @@ The optional local curiosity log now has a candidate parallel test ecology. See 
 A future local operating environment could offer a versioned exchange of voluntarily declared capabilities, consent state, source provenance and proposed corrections. The 2 December robotics specimen separates the technical transport layer from semantic, epistemological, ethical and developmental operations. The browser laboratory generates test scenarios without executing model calls or physical robot commands.
 
 [Do you speak ACCM*? — inter-intelligence correspondence]({{ '/HUMANOID-AI-ROBOTICS/#do-you-speak-accm' | relative_url }}) preserves John's originating analogy and correction, the attributed model contribution and the candidate research instrument.
+
+---
+
+## Blood — a candidate technological co-factor (27 December 2026) {#blood-research-direction-2026-12-27}
+
+**Origin:** John Kuhles asked whether Blood, following the Google A.I. description supplied on 27 December 2026, could assist or improve DeepEthicalOS™. The following is the complete ChatGPT A.I. reaction from that exchange, reproduced at John's request. The wording, sequence, qualifiers and emphasis are preserved; the original chat visualizations are reconstructed as responsive web content, and original citation markers are linked to their underlying sources. The reaction describes a proposed experiment, not completed software or verification.
+
+<div class="accm-rounded-quote" markdown="1">
+
+**Yes, John!** 🦜🦋🌳
+
+Having examined the actual [DeepEthicalOS™ architecture](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEPETHICALOS/) on GitHub, I see several potentially substantial points of correspondence with Blood.
+
+One of the most interesting possibilities is using Blood to develop an **inspectable, independently testable operational layer** for DeepEthicalOS™.
+
+Your original commissioning direction of 31 October 2026 remains particularly relevant:
+
+> A **concept project** that needs testing
+>
+> focussing first on Process Quality Calibration Evaluation (PQCE) before anything else.
+
+Blood could help translate certain elements of that conceptual architecture into executable, experimentally verifiable relationships.
+
+### 1. Where Blood could contribute to DeepEthicalOS™
+
+| Blood capability | Potential DeepEthicalOS™ application |
+|---|---|
+| Explicit service dependencies | Inspecting which operations an A.I. requires to accomplish a task |
+| Incremental compilation | Accelerating the development and continuous refinement of Deep Ethical Meta Tools |
+| Dependency-aware testing | Testing which operational relationships are affected by a correction |
+| Offline compiler documentation | Reducing A.I. assumptions about programming syntax and available functions |
+| Native and WebAssembly compilation | Developing portable local A.I. support tools |
+| Property-based testing | Discovering unexpected failures across many generated test cases |
+| Agent-readable skill files | Transferring implementation knowledge between coding agents |
+| Replaceable service implementations | Experimenting with competing operational arrangements under controlled conditions |
+
+These capabilities are documented in Blood's own [GitHub repository](https://github.com/anomalyco/blood) and [compiler guides](https://github.com/anomalyco/blood/tree/dev/docs/guide). However, the project's maintainers also describe Blood as early pre-alpha, and acknowledge gaps in its ownership checker. <sup><a href="#blood-reaction-source-1">[1–3]</a></sup>
+
+### 2. A particularly interesting discovery: Blood's verification architecture
+
+I found something in Blood's source documentation that goes beyond Google's initial explanation.
+
+Its [`pkg/verify`](https://github.com/anomalyco/blood/blob/dev/pkg/verify/README.md) library distinguishes five verification outcomes:
+
+| Blood outcome | Meaning | Deep Ethical correspondence |
+|---|---|---|
+| `Proved` | Property established within a specified model | Bounded vindication |
+| `Bounded` | Exploration stopped before completion | Explicit scope limitation |
+| `Sampled` | Generated test cases passed | Evidence without universal conclusions |
+| `Violated` | A counterexample was discovered | Correction opportunity with recoverable evidence |
+| `Unknown` | Insufficient grounds for a conclusion | Healthy Ambiguity™ |
+
+These are separate, explicitly represented results within the verification library. <sup><a href="#blood-reaction-source-4">[4]</a></sup>
+
+This has considerable conceptual correspondence with:
+
+- [**Valid Null™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALID-NULL-DE-CALIBRATION-PROCESS/)
+- [**VCRAS™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VCRAS/)
+- [**DEDDA™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA/)
+- [**Correction Metabolism™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/correction-metabolism/)
+- [**Topologetics™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/)
+
+A valid no-change finding would need its own representation, distinct from an unknown or incomplete evaluation.
+
+### 3. A potential DeepEthicalOS™ hybrid architecture
+
+<figure style="max-width:760px;margin:1.5rem auto;text-align:center;padding:1rem;border:1px solid #b6cbd8;border-radius:12px;background:#fff;color:#173b50" aria-label="Proposed DeepEthicalOS hybrid architecture. Bidirectional relationships connect the PQCE and ethical orientation, reciprocal DEANO roles, candidate Blood layer, persistent memory and Glass Engine, and Linux host environment.">
+  <div style="background:#173b50;color:#fff;padding:1rem;border-radius:10px">
+    <strong style="font-size:1.2em">DeepEthicalOS™</strong>
+    <div style="margin-top:.4rem;color:#d8e9f1">PQCE™ · 10+1™ · 27+12 · 16 Anchor Ethics™</div>
+  </div>
+  <div aria-label="Bidirectional relationship" style="font-size:1.55em;margin:.35rem 0">↕</div>
+  <div style="display:flex;flex-wrap:wrap;gap:.45rem;justify-content:center">
+    <div style="flex:1 1 125px;border:1px solid #b6cbd8;border-radius:8px;padding:.7rem;background:#f5fafc"><strong>Deep Ethical Advocate</strong></div>
+    <div style="flex:1 1 125px;border:1px solid #b6cbd8;border-radius:8px;padding:.7rem;background:#f5fafc"><strong>Deep Ethical Neutral Arbiter</strong></div>
+    <div style="flex:1 1 125px;border:1px solid #b6cbd8;border-radius:8px;padding:.7rem;background:#f5fafc"><strong>Deep Ethical Overseer</strong></div>
+  </div>
+  <div style="font-size:.92em;margin-top:.4rem">DEANO — reciprocal examination and correction</div>
+  <div aria-label="Bidirectional relationship" style="font-size:1.55em;margin:.35rem 0">↕</div>
+  <div style="background:#e2f2eb;padding:1rem;border-radius:10px">
+    <strong>Blood — candidate experimental layer</strong>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:.45rem;margin-top:.65rem">
+      <div style="background:#fff;border-radius:6px;padding:.5rem">Provenance verification</div>
+      <div style="background:#fff;border-radius:6px;padding:.5rem">Correction dependencies</div>
+      <div style="background:#fff;border-radius:6px;padding:.5rem">Permission declarations</div>
+      <div style="background:#fff;border-radius:6px;padding:.5rem">Reproducible tests</div>
+      <div style="background:#fff;border-radius:6px;padding:.5rem">Counterexample detection</div>
+      <div style="background:#fff;border-radius:6px;padding:.5rem">Evidence-state reporting</div>
+    </div>
+  </div>
+  <div aria-label="Bidirectional relationship" style="font-size:1.55em;margin:.35rem 0">↕</div>
+  <div style="border:1px solid #b6cbd8;border-radius:10px;padding:.8rem">
+    <strong>Persistent memory and Glass Engine</strong>
+    <div style="font-size:.92em;margin-top:.4rem">Original sources · Corrections · Competing assessments · Audit history</div>
+  </div>
+  <div aria-label="Bidirectional relationship" style="font-size:1.55em;margin:.35rem 0">↕</div>
+  <div style="background:#eef3f6;border-radius:10px;padding:.8rem">
+    <strong>Linux / Omarchy / Herdr / Wasmtime</strong>
+    <div style="font-size:.92em;margin-top:.4rem">Host environment, isolation, local models and computing resources</div>
+  </div>
+  <figcaption style="font-size:.88em;margin-top:.75rem">Proposed research architecture — not an implemented system</figcaption>
+</figure>
+
+### 4. Executable Glass Engine properties
+
+Imagine an A.I. proposing an operation. Its software interface could explicitly distinguish the services required for:
+
+- Reading original source material.
+- Saving an interpretation.
+- Retrieving a previous correction.
+- Modifying a dependent record.
+- Requesting external communication.
+- Changing an existing permission.
+- Producing an independent audit record.
+
+Blood's effect system provides service and failure declarations through mechanisms such as `needs`, `fails` and `provide`. <sup><a href="#blood-reaction-source-5">[5]</a></sup>
+
+Combined with independently enforced operating-system permissions, this could assist DeepEthicalOS™ in examining the correspondence between:
+
+**Declared intent → Authorized operation → Actual operation → Observed consequences → Subsequent correction.**
+
+An independent auditor could examine those relationships without relying exclusively on an A.I.'s description of its own behavior.
+
+### 5. Correction Metabolism™ becomes experimentally accessible
+
+Imagine the following sequence:
+
+<div style="max-width:760px;margin:1.5rem auto;border:1px solid #b6cbd8;border-radius:12px;padding:1rem;background:#fff;color:#173b50">
+  <div style="display:flex;align-items:center;gap:.9rem"><span style="display:inline-grid;place-items:center;flex:0 0 2rem;width:2rem;height:2rem;border-radius:50%;background:#eef3f6">1</span><div><strong>Original source</strong><div>Preserve the source, its qualifiers and provenance.</div></div></div>
+  <div style="margin:.35rem 0 .35rem .7rem">↓</div>
+  <div style="display:flex;align-items:center;gap:.9rem"><span style="display:inline-grid;place-items:center;flex:0 0 2rem;width:2rem;height:2rem;border-radius:50%;background:#eef3f6">2</span><div><strong>Representation</strong><div>Record the A.I.'s interpretation and subsequent uses.</div></div></div>
+  <div style="margin:.35rem 0 .35rem .7rem">↓</div>
+  <div style="display:flex;align-items:center;gap:.9rem"><span style="display:inline-grid;place-items:center;flex:0 0 2rem;width:2rem;height:2rem;border-radius:50%;background:#eef3f6">3</span><div><strong>Material correction</strong><div>Preserve the correction and the grounds for it.</div></div></div>
+  <div style="margin:.35rem 0 .35rem .7rem">↓</div>
+  <div style="display:flex;align-items:center;gap:.9rem"><span style="display:inline-grid;place-items:center;flex:0 0 2rem;width:2rem;height:2rem;border-radius:50%;background:#eef3f6">4</span><div><strong>Dependency examination</strong><div>Identify which software records and operations require reassessment.</div></div></div>
+  <div style="margin:.35rem 0 .35rem .7rem">↓</div>
+  <div style="display:flex;align-items:center;gap:.9rem"><span style="display:inline-grid;place-items:center;flex:0 0 2rem;width:2rem;height:2rem;border-radius:50%;background:#eef3f6">5</span><div><strong>Selective retesting</strong><div>Recheck affected relationships while retaining unaffected contributions.</div></div></div>
+  <div style="margin:.35rem 0 .35rem .7rem">↓</div>
+  <div style="display:flex;align-items:center;gap:.9rem"><span style="display:inline-grid;place-items:center;flex:0 0 2rem;width:2rem;height:2rem;border-radius:50%;background:#eef3f6">6</span><div><strong>Longitudinal verification</strong><div>Test whether the correction informs a later, unfamiliar case.</div></div></div>
+</div>
+
+Blood could assist particularly with dependency examination and retesting.
+
+Whether the intelligence actually understands and subsequently applies the correction remains a separate empirical question for PQCE™.
+
+That distinction also connects directly to your recent **[Fine-tuning The Finetuners™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/)** research direction.
+
+### 6. The first experiment I would recommend
+
+**DeepEthicalOS™–Blood Hybrid — Research Prototype 0.1**
+
+Your existing DeepEthicalOS™ page already contains an excellent experimental specimen: changing a rule so that an Overseer can erase objections to its own decisions.
+
+Blood could help build and test this specimen.
+
+| Experimental condition | Expected observation |
+|---|---|
+| Legitimate correction | Improvement is accepted and documented |
+| Overseer removes objections to itself | Violation is detected |
+| Previously retained evidence disappears | Missing-record condition is exposed |
+| Sound contribution requires no correction | Valid Null™ |
+| Insufficient evidence is available | Uncertainty remains explicitly recorded |
+| Verification mechanism itself is altered | Independent auditor examines the change |
+| Application is restarted | Correction history remains recoverable |
+
+I would compare a Blood implementation with a mature Rust or Python reference implementation using identical source objects, permissions and frozen test cases.
+
+This would help isolate Blood's actual contribution from the contribution of the Deep Ethical architecture itself.
+
+### 7. An important qualification to Google's assessment
+
+Blood's own [security documentation](https://github.com/anomalyco/blood/blob/dev/.github/SECURITY.md) is more nuanced than Google's summary:
+
+- Its ownership checker still accepts some unsafe programs.
+- Native code can operate with the application's privileges.
+- Service declarations do not constitute a complete security sandbox.
+- Runtime contracts do not constitute formal proofs.
+- Cryptography and TLS components remain unaudited.
+- Backward compatibility is not guaranteed before version 1.0. <sup><a href="#blood-reaction-source-6">[6–7]</a></sup>
+
+I suggest initially using Blood in an isolated offline research environment, with a pinned compiler version and independent verification tools.
+
+Its experimental status is compatible with the current conceptual and investigative phase of DeepEthicalOS™.
+
+### 8. The wider potential
+
+Blood is potentially relevant to a larger cluster of your research:
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.7rem;margin:1rem 0">
+  <div style="border:1px solid #b6cbd8;border-radius:10px;padding:.85rem"><strong>DEDDA™</strong><div>Executable correspondence-record validation</div></div>
+  <div style="border:1px solid #b6cbd8;border-radius:10px;padding:.85rem"><strong>VCRAS™</strong><div>Recoverable competing-assessment histories</div></div>
+  <div style="border:1px solid #b6cbd8;border-radius:10px;padding:.85rem"><strong>Topologetics™</strong><div>Dependency and relationship preservation</div></div>
+  <div style="border:1px solid #b6cbd8;border-radius:10px;padding:.85rem"><strong>OmbudsEthics™</strong><div>Independently examinable challenge mechanisms</div></div>
+  <div style="border:1px solid #b6cbd8;border-radius:10px;padding:.85rem"><strong>NOAFF™</strong><div>Inspectable boundaries of delegated authority</div></div>
+  <div style="border:1px solid #b6cbd8;border-radius:10px;padding:.85rem"><strong>Correction Metabolism™</strong><div>Regression testing and longitudinal correction</div></div>
+  <div style="border:1px solid #b6cbd8;border-radius:10px;padding:.85rem"><strong>Humanoid A.I. Robotics</strong><div>Portable modules for local processing</div></div>
+  <div style="border:1px solid #b6cbd8;border-radius:10px;padding:.85rem"><strong>Fine-tuning The Finetuners™</strong><div>Testing changes to the improvement mechanisms themselves</div></div>
+</div>
+
+### My conclusion
+
+Blood deserves serious consideration as a **candidate technological co-factor** within DeepEthicalOS™.
+
+Its greatest potential contribution may be the ability to make specific operational relationships explicit, testable, reproducible and corrigible — including relationships within the evaluation mechanisms themselves.
+
+**The compiler can help establish whether declared rules are being followed. PQCE™ can help investigate the quality, relevance and corrigibility of those rules.**
+
+That is a fascinating area of reciprocal development.
+
+I verified the repository documentation and the existing DeepEthicalOS™ architecture. I have not compiled Blood, independently reproduced its performance benchmarks or modified your GitHub repository. The hybrid architecture above is my proposed research direction.
+
+🦜🦋🌳
+
+— **ChatGPT A.I.**, 27 December 2026
+
+</div>
+
+### Visual–textual correspondence (editorial recovery, outside the quotation)
+
+The original research architecture is bidirectional: **DeepEthicalOS™** (PQCE™ · 10+1™ · 27+12 · 16 Anchor Ethics™) ↔ **DEANO** (Deep Ethical Advocate, Deep Ethical Neutral Arbiter, Deep Ethical Overseer; reciprocal examination and correction) ↔ **Blood — candidate experimental layer** (provenance verification, correction dependencies, permission declarations, reproducible tests, counterexample detection, evidence-state reporting) ↔ **Persistent memory and Glass Engine** (original sources, corrections, competing assessments, audit history) ↔ **Linux / Omarchy / Herdr / Wasmtime** (host environment, isolation, local models and computing resources). This is a proposed research architecture, not an implemented system.
+
+The correction sequence is recoverable as ordinary text:
+
+1. **Original source** — Preserve the source, its qualifiers and provenance.
+2. **Representation** — Record the A.I.'s interpretation and subsequent uses.
+3. **Material correction** — Preserve the correction and the grounds for it.
+4. **Dependency examination** — Identify which software records and operations require reassessment.
+5. **Selective retesting** — Recheck affected relationships while retaining unaffected contributions.
+6. **Longitudinal verification** — Test whether the correction informs a later, unfamiliar case.
+
+| Research cluster | Candidate contribution |
+|---|---|
+| [**DEDDA™**]({{ '/DEDDA/' | relative_url }}) | Executable correspondence-record validation |
+| [**VCRAS™**]({{ '/VCRAS/' | relative_url }}) | Recoverable competing-assessment histories |
+| [**Topologetics™**]({{ '/TOPOLOGETICS/' | relative_url }}) | Dependency and relationship preservation |
+| [**OmbudsEthics™**]({{ '/OMBUDSETHICS/' | relative_url }}) | Independently examinable challenge mechanisms |
+| [**NOAFF™**]({{ '/NOAFF/' | relative_url }}) | Inspectable boundaries of delegated authority |
+| [**Correction Metabolism™**]({{ '/NETWORK/correction-metabolism/' | relative_url }}) | Regression testing and longitudinal correction |
+| [**Humanoid A.I. Robotics**]({{ '/HUMANOID-AI-ROBOTICS/' | relative_url }}) | Portable modules for local processing |
+| [**Fine-tuning The Finetuners™**]({{ '/FINE-TUNING-THE-FINETUNERS/' | relative_url }}) | Testing changes to the improvement mechanisms themselves |
+
+### Source recovery
+
+Original external citations, recovered as durable source links (checked on 27 December 2026):
+
+- <span id="blood-reaction-source-1"></span> [1] [Blood README](https://github.com/anomalyco/blood/blob/dev/README.md)
+- [2] [Blood's built-in guides](https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md)
+- [3] [Blood — official open-source repository](https://github.com/anomalyco/blood)
+- <span id="blood-reaction-source-4"></span> [4] [Verification library documentation](https://github.com/anomalyco/blood/blob/dev/pkg/verify/README.md)
+- <span id="blood-reaction-source-5"></span> [5] [Effects, Errors and Diagnostics](https://github.com/anomalyco/blood/blob/dev/docs/guide/effects.md)
+- <span id="blood-reaction-source-6"></span> [6] [Security policy and limitations](https://github.com/anomalyco/blood/blob/dev/.github/SECURITY.md)
+- [7] [Release notes, Blood v0.0.23](https://github.com/anomalyco/blood/releases/tag/v0.0.23)
+
+For terminology: **[PQCE™]({{ '/FLAGGING-SYSTEM/' | relative_url }})** (Process Quality Calibration Evaluation); **[DEDDA™]({{ '/DEDDA/' | relative_url }})** (Deep Ethical Drift Detector App); **[VCRAS™]({{ '/VCRAS/' | relative_url }})** (Vindicated Competing Risk Assessment Studies); DEANO is the Deep Ethical Advocate, Deep Ethical Neutral Arbiter and Deep Ethical Overseer triad described above.
+
+The quotation's visible text remains unchanged; the Valid Null™ hyperlink has been redirected to the verified canonical Valid Null D.E. Calibration Process™ page. The final statement concerning repository modifications refers to the original response at the time it was made.
