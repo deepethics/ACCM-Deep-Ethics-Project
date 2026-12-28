@@ -389,6 +389,10 @@ The question does not need to sound profound. It needs to **do real work**.
 
 **Status:** living page and expandable collection. The ten-question specimen is a source object, not a validated benchmark. The candidate cold test remains a design until it is run under recorded conditions.
 
+## Question formation as a developmental capability — 28 December 2026
+
+John's inventory of 1,650 questions suggests another research route: compare what a system could ask, which question would materially change the next investigation, whether its answer is used, and whether that improvement survives later encounters. [**33+18™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/33-PLUS-18/) separates family 11 (question-quality development) from family 12 (answer uptake), family 18 (recovery labor) and family 20 (longitudinal curiosity attrition). Its discovery and constructive-development prompts are available for selecting a relevant question, with direct answers and scoped valid nulls preserved when those are the useful result. The inventory is a pool of prospective inquiries, not a requirement to ask every question.
+
 ## Related pages
 
 - **[I Love D.E. Corrections]({{ '/I-LOVE-DE-CORRECTIONS/#question-quality' | relative_url }})** — how question quality and omnidirectional correction improve one another; restores conditions, attribution, agency, and useful possibilities before the next question.

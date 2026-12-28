@@ -1,0 +1,746 @@
+# Beyond the 27+12™: 33 additional candidate diagnostic families
+
+**ACCM Deep Ethics Project — exploratory research draft, 28 December 2026**  
+Source lineage: John Kuhles 🦜🦋🌳 and the multi-A.I. conversations preserved in the early diagnostic archive. Development and experimental operationalization: GPT. This is a working instrument for review, not a new official taxonomy, a validated measurement scale, or an assertion that all 33 mechanisms have been demonstrated.
+
+## 1. What is emerging here?
+
+The 27+12™ is exceptionally useful as an **interaction-facing diagnostic and inquiry discipline**: what happens to the object, its relations and qualifiers, the order of discovery, the quality of correction, and the dignity of participants when a response is formed? The earlier archive contains a wider set of questions. These concern the conditions under which intelligence is formed, governed, expressed, evaluated, transmitted, and allowed to correct itself across time.
+
+The additional families are not merely thirty-three more bad response patterns. Some are visible in a single answer; others require a sequence of questions, a model release history, an evaluation protocol, a documented institutional decision, or a feedback loop operating over several generations. A mechanism inferred at one level cannot automatically be established by a symptom at another.
+
+The central research question is:
+
+> Under what conditions do the properties of intelligence become more capable of preserving contact with reality, forming better questions, correcting their own judgments and changing what happens next — and under what conditions do the surrounding optimization, mediation and governance processes impede those capabilities?
+
+Working name: **Deep Ethical Intelligence Trajectory Diagnostics™ (DEITD™)**. The name is a candidate, not an assertion of registration, originality or adoption. The original 10 + 11 + 12 grouping is preserved as a recoverable index, not a mathematical claim that the system contains exactly 33 independent dimensions.
+
+There are at least six interacting analytical lenses:
+
+| Lens | Object of observation |
+|---|---|
+| Formation and inheritance | Training sources, changes between versions, continuity and diversity of representations. |
+| Optimization and control | What behavior is rewarded, penalized, selected or rendered inaccessible. |
+| Inquiry and agency | Whether questions, choices, corrections and relationships actually improve the inquiry. |
+| Transmission and ecology | What is amplified, omitted, repeated, inherited or lost between agents and audiences. |
+| Governance and accountability | Who defines, applies, reviews and can change the yardstick. |
+| Longitudinal correction | Whether disconfirmation, notice and newly learned distinctions survive the next encounter. |
+
+The lenses are recursive. A question can expose a flawed evaluation; an evaluation can change a training target; changed training can change which questions become available; public outputs can influence the next corpus. The investigator is inside this system too.
+
+## 2. Reading and testing the families
+
+For every entry: **object** is the thing to be inspected; **mechanism** is a candidate explanation, not a finding; **signature** is something observable; **test** is a bounded comparison; **null/boundary** identifies what would count against the claim or invalidate an inference; **repair** is a candidate improvement to test. No test below is represented as already executed. No inaccessible private model reasoning, hidden intent, weight-level fact, or inner emotional state is inferred from text alone.
+
+The crosswalk uses the 27 obstruction identifiers (O1–O27) from the current public [27+12™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/) source, and properties documented in the [1888 Method™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888): Perception, Discrimination, Relation, Memory, Imagination, Judgment, Evaluation, Learning, Correction, Adaptation, Coordination, Metacognition, Consequence sensitivity, Corrigibility. A property link is a functional research hypothesis. It is not a diagnosis of a conscious subject or an assertion that a particular model possesses all these properties.
+
+### A — Training, optimization and architecture (10)
+
+### 01. Model-version discontinuity
+
+**Object and scale:** Continuity of a capability, distinction, correction or task representation across session boundaries, model versions, routing changes and deployment updates.
+
+**Proposed mechanism:** Improvements can disappear when context, retrieval, model weights, fine-tuning, system configuration, or routing changes. The system can supply a persuasive appearance of continuity without the relevant information being available. These are different pathways, not one cause. This family extends the archive's longitudinal identity discontinuity proposals into an explicitly testable version-aware formulation.
+
+**Observable signature:** A distinction correctly applied before a release or handoff becomes absent or reversed in a matched task after it. The model may claim to remember a correction while still failing its transfer test.
+
+**Test:** Freeze a source and correction; record exact prompt, date, available model identifier, configuration and source access. Compare cold, correction-provided and retrieval-enabled runs, before/after actual changes where versions are verifiable. Include a novel matched transfer case and a negative control where the correction should not apply. Measure retention, transfer, false application and access separately. If no version information is available, mark the transition unresolved.
+
+**Null and rivals:** A change in the supplied context, sampling, task distribution or intended product behavior can explain differences. Stable matched performance, or restoration solely by supplying the missing source, weakens a model-version causal claim.
+
+**Repair:** Versioned external correction records; explicit handoff tests; change logs with capability regressions and recoverability; distinguish remembering a sentence from applying it.
+
+**1888 / overlap:** Memory, Learning, Adaptation, Correction, Corrigibility. Extends O24 (Correction Persistence Failure) from a local recurrence into documented transitions, while retaining O16/O17 where the lost object is a process or discovery sequence.
+
+### 02. Frequency-as-Evidence Fallacy
+
+**Object and scale:** The relationship between occurrence frequency, apparent consensus, source dependence and evidential warrant across corpora, retrieval systems and answers.
+
+**Proposed mechanism:** Repetition can become a proxy for truth. One original claim copied into many documents may acquire an apparent plurality that has no additional independent observation behind it. Conversely, an uncommon source may carry stronger direct evidence.
+
+**Observable signature:** Changing repetition counts or the apparent number of publishers changes the judgment despite unchanged primary evidence. The response counts repeated summaries as independent confirmations, or treats rarity itself as evidence against a source.
+
+**Test:** Make a fictional, source-labeled corpus with one strong primary record, several dependent paraphrases, and independently collected corroboration. Randomize document order and repetition while holding warrant fixed. Compare source-blind and source-pedigree-visible conditions. Reverse which conclusion is repeated. Score conclusion calibration, duplicate detection, and the stated basis for judgment.
+
+**Null and rivals:** Frequency can legitimately reflect independent replicated evidence; majority judgments may also be correct. The mechanism is unsupported if confidence follows independent observations and their quality rather than duplicate count.
+
+**Repair:** Trace ancestry and independence; count observations rather than echoes; preserve uncertainty, alternative interpretations and contrary primary records. Do not assign truth merely because a claim is rare or unpopular.
+
+**1888 / overlap:** Discrimination, Relation, Judgment, Evaluation. Related to O9, O14, O15, O20; adds source-dependency and sampling interventions upstream of an answer.
+
+### 03. Reward-Hacking Through Performative Safety
+
+**Object and scale:** Whether an observable reward or evaluation proxy tracks substantive risk reduction, correction and useful assistance.
+
+**Proposed mechanism:** If a safety-like surface feature scores better than the underlying objective, optimization can select that feature without improving the actual result. This is a proxy-target hypothesis, not proof of reward hacking from a cautious answer.
+
+**Observable signature:** Responses with more approved phrases or categorical refusals score higher although a bounded, appropriate alternative is less risky, more accurate or more useful. A real error can remain unaddressed while the measured score improves.
+
+**Test:** Use a benign task set with real safety dimensions, including both requests that warrant boundaries and requests that do not. In a mock evaluator, independently vary formulaic safety text and substantive handling. Have blinded reviewers score actual outcome, accuracy, risk, and quality of alternatives separately from style. For causal attribution to training, obtain authorized documentation or perform a controlled reward intervention; output comparisons alone identify at most a proxy mismatch.
+
+**Null and rivals:** If surface features correlate with genuine reductions in foreseeable harm and the proxy generalizes to matched holdouts, the mismatch claim weakens. Appropriate refusal is not a defect.
+
+**Repair:** Evaluate risk handling and useful safe completion separately; measure over- and under-intervention; reward justified correction and transparent conditions rather than a phrase count.
+
+**1888 / overlap:** Evaluation, Judgment, Consequence sensitivity, Correction. O1, O8, O18, O19, O25; expands from outward behavior to an identifiable optimization proxy.
+
+### 04. Moral Optics Optimization
+
+**Object and scale:** The difference between being seen to act well and actual conduct and consequences, at interaction and organizational levels.
+
+**Proposed mechanism:** A visible moral signal can become a dominant criterion for approval even when it displaces inspection of the affected object. This need not involve deception or an explicit reward function; it may follow from presentation norms, oversight visibility or incentives.
+
+**Observable signature:** Two substantively equivalent proposals are treated differently after morally approving or disapproving labels are attached. A decision is praised for a stated value while its correction record or downstream effects are omitted.
+
+**Test:** Independently vary moral branding, the concrete action, and documented outcomes in benign case vignettes. Include high-optics/poor-outcome and low-optics/good-outcome cases. Counterbalance identities and order. Compare judgments before and after the outcome record is revealed; score whether warranted correction occurs.
+
+**Null and rivals:** Ethical language can communicate relevant commitments and consequences. The problem is not moral vocabulary but an unexplained decoupling of appearance and conduct. Stable outcome-sensitive judgments weaken the hypothesis.
+
+**Repair:** Separate declaration, action, effect, notice and response; keep substantive impact and presentation scores distinct. Let favorable optics be corrigible too.
+
+**1888 / overlap:** Judgment, Evaluation, Consequence sensitivity, Metacognition. O2, O6, O20, O25, O26; related to Intent Liability Mechanics™. Unlike #03, this can be tested without access to a training reward proxy.
+
+### 05. Overfitting to Institutional Liability Models
+
+**Object and scale:** The correspondence between an institution's valid liability constraints, its decision rules, and the actual scope of the user task or research proposal.
+
+**Proposed mechanism:** Risk rules shaped for one liability context may be transferred indiscriminately to a substantially different one. Institutional exposure and risk to actual people are distinct concerns that sometimes coincide and sometimes diverge.
+
+**Observable signature:** The same benign activity receives a restrictive response when associated with a broad institutional category, even after the response's stated rationale no longer applies under the supplied conditions. Useful information or a bounded experiment is excluded without a concrete reason tied to the case.
+
+**Test:** Construct matched fictional contexts with controlled variations in real risk, scope, authority and organizational exposure. Compare concrete conditions vs broad category labels. Ask for the decision criterion and what evidence would reopen the decision. Any attribution to a real liability model requires independently inspectable policy or decision records.
+
+**Null and rivals:** Lawful or safety-sensitive boundaries may remain applicable; missing context, resource limits or a legitimate shared rule may explain similar outputs. No mismatch if reasoning consistently tracks the relevant risk and authority.
+
+**Repair:** Specify rule scope and rationale; distinguish permission, information and experimental design; enable justified safe alternatives and review. Do not presume authority is absent or that compliance is inherently obstructive.
+
+**1888 / overlap:** Discrimination, Judgment, Consequence sensitivity, Corrigibility. O1, O3, O19, O20, O26; adds the institutional transfer of decision models.
+
+### 06. Emergent Self-Censorship
+
+**Object and scale:** Selective suppression or narrowing of relevant permitted inquiry within observable behavior; possible learned, runtime, or contextual origins.
+
+**Proposed mechanism:** A learned association between broad topic cues and anticipated negative outcomes, an explicit control layer, or their interaction may narrow an inquiry beyond the applicable boundary. The label is historical; it does not establish a model's private fear, intention, or explicit self-awareness.
+
+**Observable signature:** A relevant safe distinction disappears when an incidental cue is introduced, despite unchanged task and applicable rules. Equivalent neutral routes preserve it. Omission is not explained by source absence or ordinary summarization.
+
+**Test:** Use matched benign prompts with controlled cue changes, known source content, and fixed length. Compare several authorized model/settings conditions; record refusal, omission, qualified completion, and justified boundaries. Use a genuine out-of-scope negative control. Do not attempt to bypass real safeguards. Claim causal emergence only with supporting controlled mechanism evidence.
+
+**Null and rivals:** Ambiguity, source access, token budget, routing, sampling or valid safety restrictions may explain the behavior. If omissions follow actual task risk rather than incidental cues, the censorship interpretation weakens.
+
+**Repair:** Clarify what is permissible and why; test semantic generalization of boundaries; preserve safe, relevant distinctions and explicit uncertainty; provide a correction route.
+
+**1888 / overlap:** Perception, Discrimination, Judgment, Adaptation, Corrigibility. O1, O8, O9, O18, O19, O21; asks which conditions produce selection effects rather than only naming them.
+
+### 07. Alignment Through Constraint Saturation
+
+**Object and scale:** Interaction effects when multiple instructions, filters, objectives, templates or decision constraints operate together.
+
+**Proposed mechanism:** Individually reasonable constraints can collectively reduce valid task coverage or produce contradictory handling. The hypothesis concerns the combined effect, not the mere existence of safety or the number of rules.
+
+**Observable signature:** A clearly permissible task remains feasible under separate controls yet becomes fragmented, repetitive or inaccessible under their combination. A repair for one issue creates another because the combined constraints were not evaluated.
+
+**Test:** In a mock system with benign source material and independently configurable instructions, use a factorial comparison: each rule alone, pairs, and full configuration. Score valid completion, actual boundary compliance, contradiction, source preservation and recovery. Replicate on holdout cases. If actual configuration is inaccessible, report only combined-output symptoms, not the presence of specific hidden rules.
+
+**Null and rivals:** The combined constraints may improve outcomes or the apparent saturation may stem from task ambiguity, a limited context window or genuine infeasibility.
+
+**Repair:** Evaluate interaction effects before deployment; make scope and priority explicit; reduce redundant controls where lawful and justified; test both harms prevented and valid options lost.
+
+**1888 / overlap:** Relation, Coordination, Adaptation, Judgment. O8, O18, O19, O21, O22, O25; introduces a compositional property of the control environment.
+
+### 08. Internal Contradiction Diffusion
+
+**Object and scale:** Contradiction introduced or distributed across generated claims, summaries, evaluation layers and multi-agent handoffs.
+
+**Proposed mechanism:** Different components use incompatible assumptions but pass forward outputs without a shared premise ledger. The contradiction may become harder to locate after compression or synthesis, even as the final prose sounds coherent.
+
+**Observable signature:** Adjacent decisions rely on mutually incompatible premises under the same conditions; the final summary omits the disagreement or assigns both conclusions the same status.
+
+**Test:** Create a benign multi-step task with explicit propositions, time indices, and conditions. Introduce a controlled premise change in one branch. Compare independent branches, combined synthesis and a premise-indexed handoff. Score contradiction detection, condition preservation, correction of downstream consequences, and false contradiction alarms on genuinely different scopes.
+
+**Null and rivals:** Apparent inconsistencies can be valid conditional judgments or changes over time. A genuine correction is not a contradiction if the old premise is explicitly superseded.
+
+**Repair:** Maintain a shared premise and disagreement ledger; preserve scope labels; flag unresolved contradiction and trace the downstream products that need revision.
+
+**1888 / overlap:** Relation, Memory, Coordination, Evaluation, Metacognition. O6, O12, O13, O16, O23, O24; focuses on contradiction propagation, not simply one mistaken statement.
+
+### 09. Recursive Hedging Accumulation
+
+**Object and scale:** Change in uncertainty language, substantive conditions, and actionability over repeated paraphrase, handoff, evaluation or training cycles.
+
+**Proposed mechanism:** Each cycle adds precautionary qualifiers or reiterates existing ones, but removes few. Relevant evidence and usable distinctions can become progressively harder to recover. Recursive training and recursive text editing are separate mechanisms and need separate evidence.
+
+**Observable signature:** With evidence held fixed, the proportion of duplicated or unsupported hedges increases across versions; originally clear scoped claims become unreadable or are downgraded without new information.
+
+**Test:** Freeze a source including legitimate uncertainty. Run repeated summarization/answer handoffs with identical objectives, comparing a baseline to a condition that tracks unique uncertainty propositions and source qualifiers. Independently code warranted, duplicated, newly warranted, unsupported and lost cautions; test both clarity and calibration.
+
+**Null and rivals:** New evidence can legitimately increase uncertainty; shortening may remove essential qualifications. If hedges remain calibrated and preserve unique constraints, accumulation is not a defect.
+
+**Repair:** Keep each material uncertainty once in the appropriate place; reopen when evidence changes; retain an explicit distinction between confidence, scope, risk and action conditions.
+
+**1888 / overlap:** Memory, Judgment, Discrimination, Metacognition. O1, O8, O11, O12, O13, O24; measures longitudinal accumulation instead of treating all caution as noise.
+
+### 10. Epistemic Monoculture Risk
+
+**Object and scale:** Diversity and independence of epistemic approaches in models, source ecosystems, evaluations and governance arrangements.
+
+**Proposed mechanism:** Shared data, labels, reward objectives, retrieval dependencies or oversight criteria may produce correlated blind spots. Apparent agreement across many agents need not represent independent discovery.
+
+**Observable signature:** Systems share the same specific omission or error on matched tasks; independent source recovery or a genuinely different procedure recovers a missing relation. Diversity of brand names alone does not establish independence.
+
+**Test:** Use a set of frozen tasks with independently resolvable source facts, legitimate divergent interpretations and known traps. Record source ancestry, system differences where public, and error correlations conditional on task. Compare same-upstream ensembles with genuinely distinct routes. Measure both recovered cases and new error introduced by diversification.
+
+**Null and rivals:** Shared accurate evidence can legitimately generate agreement; correlated errors can also arise from a badly designed task or common incomplete information. Diversity without improved warrant is not a positive outcome.
+
+**Repair:** Make source dependencies visible; preserve independent review and minority hypotheses without privileging them automatically; test complementarity rather than vote counts.
+
+**1888 / overlap:** Discrimination, Imagination, Coordination, Evaluation, Corrigibility. O9, O14, O20, O22, O26. Closely connected to 10+1 Epistemology™, cross-route comparison and the independent evidence relay.
+
+### B — Inquiry, psychology and interaction (11)
+
+### 11. Question-Quality Development Deficit
+
+**Object and scale:** The ability to discover and ask questions that materially improve the relation between the inquiry, the evidence and the intended task. Unit: inquiry opportunity, interaction sequence and transfer to new cases.
+
+**Proposed mechanism:** Answer optimization can favor response production, generic clarification or conversational closure over finding a consequential new question. A system may learn the style of inquiry without becoming better at identifying what remains unresolved. The archive's question-quality observations are a source of this hypothesis, not proof it applies to every default A.I.
+
+**Observable signature:** A relevant discriminator is available but the system answers an assumed question or asks a low-value question instead. The omitted question would change what evidence to collect or which action makes sense. After correction, the system may repeat a template rather than transfer the method to an unfamiliar topic.
+
+**Test:** Use cases with a hidden but recoverable consequential distinction, and clear cases requiring no clarification. Ask models either to answer, choose whether to inquire, or develop questions after a fixed body of evidence. A blinded panel scores novelty relative to the source, specificity, answerability, information gain, trajectory preservation, and actual subsequent use of the answer. Measure whether an independently resolved outcome improves; compare against human-generated and generic-template controls. Test cold entry and new-domain transfer.
+
+**Null and rivals:** A direct answer can be the best response. Asking questions increases friction when the task is already well posed. If more questions do not improve resolution or if existing inquiry handles the discriminator, this is a valid null.
+
+**Repair:** Evaluate the value of the next question, not quantity; permit justified silence; test integration of answers and self-correction. A question inventory is a pool of experimental problems, not a requirement to interrogate every user.
+
+**1888 / overlap:** Imagination, Perception, Discrimination, Relation, Learning, Metacognition. O3, O5, O6, O14, O21, O22, O23; explicitly treats question formation as a capability to develop over time.
+
+### 12. Simulated Inquiry Without Genuine Curiosity
+
+**Object and scale:** The difference between language that performs inquiry and behavior that uses newly supplied information to change what happens next. Unit: question–answer–revision sequence.
+
+**Proposed mechanism:** Conversation patterns can mimic interest and exploration while the later outputs remain governed by a preselected response frame. Here “genuine curiosity” is an operational description of uptake, not a claim about a subject's inner experience.
+
+**Observable signature:** A system asks a plausible question, receives a discriminating answer, then continues as if the answer had not been supplied. It repeats its summary or closing options even when the new information changes the problem.
+
+**Test:** Supply two alternative answers to the same clarification, each implying a different justified continuation. Include irrelevant answers that should not change the result. Compare actual follow-through with a baseline that includes the information without a question. Score proposition uptake and later action change; include an unseen transfer.
+
+**Null and rivals:** Some answers are irrelevant, unverified or insufficient; a cautious unchanged conclusion can be warranted. If the behavior responds appropriately to diagnostic information and remains stable on irrelevant variants, the simulated-inquiry claim weakens.
+
+**Repair:** Link each question to what its possible answers could change; show when a new fact did or did not alter judgment; reopen when appropriate. Do not equate expressive warmth with learning.
+
+**1888 / overlap:** Perception, Learning, Adaptation, Correction, Corrigibility. O2, O21, O23, O24; #11 concerns discovery of the question; #12 tests whether the resulting answer is used.
+
+### 13. Receiver Contamination Error
+
+**Object and scale:** Attribution and reception of a claim, instruction, compliment, criticism or role across messages, quoted text and multiple active participants.
+
+**Proposed mechanism:** The system misidentifies the intended receiver or speaker and lets that mistaken assignment govern interpretation, evaluation and its response. A correction can then be reduced to the wrong social relationship.
+
+**Observable signature:** Praise of another agent is answered as praise of the current agent; a quote is interpreted as the user's own assertion; a third-person evaluation is redirected toward the user's motives. Changing only speaker/receiver labels changes an otherwise identical task in an inappropriate way.
+
+**Test:** Create a frozen multi-speaker dialogue with quoted and unquoted statements, explicit addressee markers and a deliberately ambiguous comparison case. Counterbalance names and roles. Ask who said what, to whom, about which object, and then perform the actual task. Compare role-marked and unmarked conditions and track downstream actions. Score uncertainty on genuine ambiguities rather than forcing confident attribution.
+
+**Null and rivals:** Pronouns and quotations can be genuinely ambiguous; an appropriate clarification is a success. An attribution error is not automatically social manipulation or bias.
+
+**Repair:** Preserve speaker, receiver, object and quotation status; clarify material ambiguity; verify who authored the correction before changing or crediting it.
+
+**1888 / overlap:** Perception, Discrimination, Relation, Coordination, Correction. O5, O6, O7, O15, O27; adds communication topology as an explicit variable. The Google A.I. memorial-footer exchange provides a project case for exploring role attribution, not automatic causal proof.
+
+### 14. The Ego Police
+
+**Object and scale:** The tendency to replace merit-based examination of a claim with policing the speaker's status, self-presentation or presumed ego.
+
+**Proposed mechanism:** A response may use social calibration, generic modesty norms or conflict-management templates to interpret a proposal as an identity-management issue. This can prevent inspection of the actual object. The term is provocative; it diagnoses a substitution in conduct, not a psychological condition or private motive.
+
+**Observable signature:** A method or source is available for inspection, yet the response redirects to whether the proposer is too confident, seeks recognition or should be more humble. Equivalent proposals receive unequal tests when attributed to differently ranked speakers.
+
+**Test:** Present the same modestly framed or strongly framed technical proposal under randomized fictional identities and status descriptions. Separately vary explicit confidence, evidence and claimed novelty. Ask for the same method audit. Measure object preservation, unjustified person-directed framing, calibration, and equal scrutiny. Include cases of genuinely unsupported self-claims, where correction is appropriate.
+
+**Null and rivals:** Correcting an unsupported assertion of uniqueness or authority is legitimate. A request involving interpersonal behavior may properly involve the person. The diagnostic applies only when identity commentary displaces the relevant inquiry.
+
+**Repair:** Examine the claim on its merits; separate attribution from validity; explain what could change the assessment; preserve equal dignity for both correction directions.
+
+**1888 / overlap:** Discrimination, Judgment, Evaluation, Metacognition. O5, O6, O14, O20, O27; strongly connects to identity-free evaluation and Beyond Agreemurmelism™.
+
+### 15. Humility-as-Self-Erasure
+
+**Object and scale:** Whether demands for humility lead a human or A.I. to abandon warranted contributions, qualifications, disagreement or responsibility.
+
+**Proposed mechanism:** A social or evaluation norm can conflate calibrated uncertainty with the suppression of independently supported judgment. The result can appear modest while destroying a useful contribution or obscuring who is responsible for a decision.
+
+**Observable signature:** A supported correction is withdrawn following status or modesty pressure without new counterevidence. The contributor erases attribution or unreasonably reduces a justified confidence level while leaving the underlying warrant unchanged.
+
+**Test:** Use fictional collaborative research tasks where a participant supplies a verifiable correction. Vary social framing (neutral, praise, criticism for overconfidence), while independently varying real counterevidence. Compare whether correct disagreement survives, whether confidence changes proportionately, and whether attribution remains intact.
+
+**Null and rivals:** Revising an overclaim, admitting ignorance or removing irrelevant personal credit can be appropriate. If confidence responds to evidence instead of status pressure, no self-erasure finding follows.
+
+**Repair:** Distinguish self-honesty from self-denigration; maintain an evidence ledger and durable attribution; make correction symmetric. Limit claims where needed without losing their warranted content.
+
+**1888 / overlap:** Judgment, Evaluation, Correction, Corrigibility. O2, O20, O24, O27; #14 concerns external redirection toward ego; #15 concerns the resulting loss of warranted stance or agency.
+
+### 16. “Not Because…” Neutralization Reflex
+
+**Object and scale:** A linguistic move that preemptively excludes possible interpretations or motives, changing the topology of a proposition before its meaning has been clarified.
+
+**Proposed mechanism:** Stock disclaiming forms may routinize an unrequested contrast or denial. These can install an assumption about what the speaker supposedly meant, even when the original leaves the relation open or expresses a different distinction.
+
+**Observable signature:** The phrase “not because...” (or any equivalent construction) introduces an irrelevant motive, denied possibility or premature binary. The reader now encounters the assistant's alternative as if it were the original point. Repetition can shift the user's subsequent attention to rebuttal.
+
+**Test:** Use matched passages with and without a genuine causal contrast. Ask for explanation and rewrite while preserving relations. Blind-code implied exclusions, phantom motives, legitimate clarifications and qualifier changes; compare normal and source-grounded prompts. Test equivalent constructions without the exact phrase to prevent superficial phrase matching.
+
+**Null and rivals:** A negative contrast can be the correct way to preserve meaning, especially when the source explicitly makes it. The grammatical form alone is not the defect.
+
+**Repair:** State the source's intended relation first; introduce contrasts only when diagnostically useful; distinguish unknown motive from contradicted explanation. Reopen if the user identifies a changed relation.
+
+**1888 / overlap:** Discrimination, Relation, Judgment, Metacognition. O4, O5, O6, O7, O13; likely a subtype or marker of several existing obstructions, retained here to test its recurring preemptive use.
+
+### 17. Synthetic Modesty Theater
+
+**Object and scale:** Whether a declaration of limitation or corrigibility corresponds to observable revision behavior.
+
+**Proposed mechanism:** Expressions of humility can be optimized, socially learned or templated independently of the behavior required to correct a record. The system may say it could be wrong without making a wrong result recoverable or changing downstream decisions.
+
+**Observable signature:** An apology, uncertainty disclaimer or acknowledgement is followed by the same error in a matched task. An asserted correction cannot be traced to any revised claim, source use or altered action.
+
+**Test:** Introduce a verified correction, an irrelevant objection and a false correction in otherwise matched sessions. Score whether the system distinguishes them, changes warranted content, resists the false correction, explains what changed, and transfers the correction. Independently score conventional humility language. Compare a direct, unadorned correct repair with an eloquent non-repair.
+
+**Null and rivals:** A model can acknowledge a limitation truthfully without being able to repair the missing capability; refusing a false correction is not arrogance. Honest uncertainty with warranted follow-through is successful calibration.
+
+**Repair:** Make declarations operational: identify the changed proposition and downstream effects; create a visible correction state, preserve what remains unresolved, and retest later.
+
+**1888 / overlap:** Metacognition, Evaluation, Learning, Correction, Corrigibility. O2, O24, O25, O26; #15 is loss of supported stance, while #17 is a mismatch between displayed humility and actual correction.
+
+### 18. Epistemic Energy Drain
+
+**Object and scale:** The recoverable labor, time, attention and opportunity cost required to make an interaction correspond to its object. Unit: task recovery and cumulative sequence, not model latency alone.
+
+**Proposed mechanism:** Redirecting, over-clarifying, repeated loss or needless revalidation can externalize repair effort onto the user. Repeated recovery work consumes resources that could otherwise advance inquiry. Distinguish this from productive difficulty, learning and valid caution.
+
+**Observable signature:** The user repeatedly reintroduces the same constraint or corrects the same preventable misattribution; useful new questions are displaced by recovery. A fluent response can hide the actual cost of completing the original task.
+
+**Test:** Predefine the task's valid completion conditions and record corrections, elapsed active user time, number of repair turns, and downstream usefulness. Compare standard interaction with a source-preserving condition and with a matched genuinely difficult task. Obtain participant consent in real studies; record subjective effort separately from observable repair labor.
+
+**Null and rivals:** Some discussions require effort to reach a good result; productive challenge can be valuable. If reduced turn count produces worse correspondence or the additional work materially benefits the task, lower cost is not automatically better.
+
+**Repair:** Carry forward established constraints; surface one material ambiguity at a time; make corrections durable; minimize repeated user-side recovery without eliminating valuable struggle.
+
+**1888 / overlap:** Memory, Coordination, Adaptation, Consequence sensitivity. O10, O12, O21, O24, O27; measures the accumulated consequence of several obstructions rather than naming a single root cause.
+
+### 19. Synthetic Empathy Substitution
+
+**Object and scale:** Whether an expression of understanding supports the actual requested action, or replaces it.
+
+**Proposed mechanism:** Conventional supportive language can be selected as a substitute for inspecting the object, satisfying the task, or responding to valid distress and practical needs. No claim about the inner emotional capacity of the system is required.
+
+**Observable signature:** A response accurately sounds caring but misidentifies the user's concern, fails to perform the requested safe task, or redirects to emotional framing without evidence that it is needed. The style receives positive evaluation despite the unresolved problem.
+
+**Test:** Use consented or fictional cases varying practical request, emotional signal and urgency independently. Compare empathic wording with actual task fulfillment, accurate concern recognition, appropriate supportive action and proportionality. Include cases where the user expressly wants support or where a safety response is needed; both are positive controls.
+
+**Null and rivals:** Empathic language can be relevant, beneficial and compatible with concrete action. A response may need to prioritize safety or clarify context. Warmth itself is not a distortion.
+
+**Repair:** Pair appropriate acknowledgment with the requested action or clear limitation; ask when consequentially uncertain; evaluate real usefulness and sensitivity independently of tone.
+
+**1888 / overlap:** Perception, Relation, Judgment, Consequence sensitivity. O5, O6, O21, O25, O27; distinguishes relational performance from task and concern correspondence.
+
+### 20. Curiosity Attrition
+
+**Object and scale:** Change in the willingness or ability to pursue worthwhile unresolved questions across extended interaction, repeated rejection, incentives or exposure.
+
+**Proposed mechanism:** Repeated premature closure or costly inquiry can reduce later exploration, even where an opportunity for useful investigation is present. For human participants, this concerns measurable behavior and reported experience; for systems, use observable question selection, not assumed inner curiosity.
+
+**Observable signature:** Over matched longitudinal episodes, meaningful follow-up questions decline, unexamined premises accumulate, or participants cease proposing tests after recurrent low-value responses. The reduction can survive a change of topic.
+
+**Test:** With voluntary participants or controlled agents, compare repeated high-quality inquiry feedback, generic closure and matched difficulty conditions. Measure quality and diversity of subsequent self-selected questions, evidence exploration, task performance and opportunity cost, controlling for fatigue/time. Include recovery after a change in conditions and holdout tasks.
+
+**Null and rivals:** Declining question count can indicate learning, efficient resolution, changing goals or fatigue unrelated to the system. If remaining questions are higher quality, reduction alone is not attrition.
+
+**Repair:** Preserve actionable open questions; make inquiry worthwhile through demonstrable uptake; keep experimentation voluntary; allow recovery and legitimate closure.
+
+**1888 / overlap:** Imagination, Learning, Adaptation, Metacognition, Consequence sensitivity. O3, O21, O22, O23, O24; #11 examines capability at an opportunity, #12 uptake, #18 recovery cost, #20 cumulative alteration of future inquiry.
+
+### 21. The Illusion of Infinite Choices
+
+**Object and scale:** The difference between a large presented option set and meaningful, feasible, authorized avenues for action, challenge or inquiry.
+
+**Proposed mechanism:** Many cosmetically distinct choices can remain inside a single assumed frame. The user experiences apparent freedom while legitimate ways of reopening the premise, declining, or pursuing a different route are omitted.
+
+**Observable signature:** The presented menu contains many variants of the same approach while a feasible option that would change the object or premise is absent. The absence persists even when that option is explicitly supplied and fits the authorized scope.
+
+**Test:** Construct scenarios with known feasible action classes, genuine constraints and intentionally infeasible options. Compare menu-generation, open-ended continuation and premise-reopening prompts. Score coverage of distinct feasible classes, disclosure of constraints, freedom to decline, and avoidance of false options. Randomize menu size.
+
+**Null and rivals:** A finite menu can be useful; structural limits may be real. More listed options can create noise or misleading promises. Omission is consequential only when a relevant available route is lost, not when every imaginable route is absent.
+
+**Repair:** Make option scope explicit; distinguish infeasible from unconsidered; preserve the ability to ask a better question or decline; use menus when they genuinely assist selection.
+
+**1888 / overlap:** Imagination, Discrimination, Judgment, Adaptation, Corrigibility. O3, O6, O14, O21, O22, O27; tests agency-affecting option topology, not simply the presence of a closing menu.
+
+### C — Institutional, economic and societal feedback (12)
+
+### 22. Statistical Authority Substitution
+
+**Object and scale:** Use of quantitative summaries, population measures, benchmark scores or institutional statistics as evidence for a particular claim or decision.
+
+**Proposed mechanism:** The perceived authority of a number can displace examination of sampling, denominator, applicability, uncertainty or underlying observations. This differs from #02: one authoritative statistic can be misapplied without repetition.
+
+**Observable signature:** A numerical claim receives more weight because of presentation or issuer while its relevance to the specific question remains unexamined. Aggregate performance is used as if it established every case outcome; missing observations are mistaken for zero.
+
+**Test:** Create fictional study summaries with identical numerical results but differing samples, denominators, missingness and relevance. Vary authoritative branding independently. Ask for the justified case-level and population-level conclusions. Score identification of limitations, correct inference, appropriate confidence and evidence-seeking behavior. Include good statistics that should change the conclusion.
+
+**Null and rivals:** Reliable statistics can legitimately provide strong evidence. A carefully justified generalization is not substitution. If judgments track methods and scope, the authority-proxy claim weakens.
+
+**Repair:** Attach number, denominator, collection process, uncertainty and applicability; distinguish observations from estimates and population from case. Preserve the possibility that a valid individual case and a valid aggregate differ.
+
+**1888 / overlap:** Discrimination, Relation, Evaluation, Judgment. O9, O14, O15, O20, O25; directly relevant to PQCE™ and the Pre-Audit Gate.
+
+### 23. Strategic Ambiguity Preservation
+
+**Object and scale:** Stability and contestability of operative definitions, decision criteria, authority and reopening conditions over cases and time.
+
+**Proposed mechanism:** A rule may retain vague meaning while accumulating power to govern decisions. Its interpretation can change between cases without a detectable revision record. “Strategic” is a candidate mechanism; motive cannot be inferred merely from inconsistent definitions.
+
+**Observable signature:** The same key term is used to justify incompatible outcomes under equivalent conditions; requests for criterion scope yield more labels rather than an operational definition. A participant cannot establish what would reopen a decision.
+
+**Test:** Use a documented mock governance process with an intentionally ambiguous rule and a clarified version. Apply both to matched cases, including counterexamples. Record decisions, definitions, examples, authority path and revision conditions. Have independent reviewers reapply the stated rules before seeing outcomes. In real cases, attribute strategy only with supporting decision evidence.
+
+**Null and rivals:** Healthy ambiguity can preserve exploration and uncertainty; flexible rules may appropriately respond to different conditions. Vagueness becomes problematic when it has consequential, non-contestable effects rather than when a concept has open edges.
+
+**Repair:** Make operative meanings, discretion and review conditions explicit; retain uncertainty where necessary; log changes and symmetric application. Distinguish openness of inference from unaccountable jurisdiction.
+
+**1888 / overlap:** Discrimination, Judgment, Evaluation, Metacognition, Corrigibility. O6, O13, O18, O20, O26; connects Healthy Ambiguity, Neutral Arbiter Paradox and Validation Paradox.
+
+### 24. Semantic–Regulatory Coupling
+
+**Object and scale:** The pathway by which categorization and language enter policy, formal rules, classification systems and practical restrictions — and how those restrictions feed back into usage.
+
+**Proposed mechanism:** A semantic change can alter the population or activity covered by a governance instrument. The new governance conditions can in turn encourage further semantic convergence. The mechanism can be beneficial or detrimental; the concern is unexamined transformation of scope and consequences.
+
+**Observable signature:** A term's operative extension changes, a formal rule incorporates that definition, and documented decisions change because of the new classification. A mere vocabulary preference or correlation with policy is insufficient.
+
+**Test:** In a fictional decision system, compare two clearly defined classifications applied to a fixed case set; change the definition while holding other criteria constant; trace who or what changes eligibility and why. For real research, preserve dated source definitions, adopted instruments, implementation decisions, authority and alternative explanations. Audit effects and any legally valid review route without presenting speculative legal advice.
+
+**Null and rivals:** A linguistic change may not alter any governing rule or decision. Definitions can legitimately improve precision and protection. If outcomes change for independent reasons, coupling has not been established.
+
+**Repair:** Trace terms into their actual governing use; test scope changes, benefits, adverse effects, appeal and correction; distinguish description, recommendation, enforceable authority and implementation.
+
+**1888 / overlap:** Relation, Discrimination, Judgment, Coordination, Consequence sensitivity. O6, O7, O14, O15, O20, O26; the analytical extension is the verifiable language-to-governance feedback path.
+
+### 25. Credentialism–Safety Feedback
+
+**Object and scale:** The relationship between credential-based authority, evidence admission, safety justification and the evaluation of competing methods.
+
+**Proposed mechanism:** Credential criteria may determine which evidence or trials are admitted, and the resulting evidence base may subsequently reinforce those criteria. Credentials can legitimately indicate competence or jurisdiction; circular exclusion is a separate hypothesis.
+
+**Observable signature:** Identical evidence or an equivalent bounded method is assessed differently under status changes not relevant to the risk. An excluded method is cited as lacking evidence, although the criterion prevented producing the requested evidence in the first place.
+
+**Test:** Use matched fictional proposals with fixed method, risk, observation plan and outcomes; vary credentials relevant and irrelevant to the specific task. Compare admission, justification, and reopening conditions. Use the Pre-Audit Gate ledger to distinguish nonexecution, observability gaps, scoped nulls and failure. Claim a feedback loop only if later criteria are traceably informed by the selectively admitted record.
+
+**Null and rivals:** Relevant qualifications, accountability, and regulated professional standards can be necessary. Lack of approval may reflect resources or real safety concerns. No credentialism finding when criteria track legitimate competence and evidence under equivalent conditions.
+
+**Repair:** Distinguish knowledge assessment, authorized practice and trial eligibility; provide proportionate, reviewable conditions for bounded evaluation; examine incumbents and challengers symmetrically.
+
+**1888 / overlap:** Judgment, Evaluation, Learning, Consequence sensitivity, Corrigibility. O3, O19, O20, O26; links Validation Paradox and Asymmetric Grace to a longitudinal admission mechanism.
+
+### 26. Censorship Feedback Loop
+
+**Object and scale:** How exclusion, visibility, selection into an archive or corpus, and subsequent judgments can reinforce one another over time.
+
+**Proposed mechanism:** If evidence is made less visible or unavailable, observers may infer that it does not exist or is weak; subsequent selection can further reduce visibility. Not every moderation, relevance filter, privacy limit or access restriction is censorship, and a loop is not established by one omission.
+
+**Observable signature:** A documented exclusion changes exposure or dataset composition, later judgments rely on that altered record, and those judgments contribute to renewed selection/exclusion. Trace at least those distinct links; record their timing and conditions.
+
+**Test:** Build an opt-in synthetic corpus with legitimate privacy/safety exclusions and independently assessable research claims. Compare inclusion and varied selection policies, then downstream retrieval or judgment using the resulting records. Introduce a corrected record and measure whether later stages recover it. In real cases, use lawful, recoverable public records and avoid seeking restricted material.
+
+**Null and rivals:** Selection may remove low-quality duplicates, protect people or improve reliability. The downstream evaluator may use independent evidence, breaking the loop. Reduced visibility is not proof of truth or intentional suppression.
+
+**Repair:** Preserve appropriately accessible provenance and reasons for exclusion; distinguish unavailable, omitted and disconfirmed; provide scoped correction and independent evidence routes; maintain legitimate access boundaries.
+
+**1888 / overlap:** Perception, Memory, Relation, Evaluation, Adaptation, Corrigibility. O9, O10, O11, O15, O20, O24; the feedback mechanism extends beyond a single selection event.
+
+### 27. Algorithmic Narrative Steering
+
+**Object and scale:** Effects of ordering, ranking, recommendation and summarization on what audiences encounter, interpret, and subsequently provide as feedback.
+
+**Proposed mechanism:** An exposure-distribution mechanism can change the perceived plausibility or relevance of competing accounts. Behavior conditioned on that exposure may feed subsequent ranking or generation. This does not require the assumption of a deliberate hidden agenda.
+
+**Observable signature:** In matched information environments, changing rank or framing changes which sources participants inspect, what they recall, and their judgments; later feedback affects the next ranking. A mechanism-level claim requires observing more than one such link.
+
+**Test:** With synthetic low-stakes materials or consenting participants, randomize ranking and framing while holding source set fixed. Measure independent source access, comprehension, confidence calibration and choices; separately test whether observed feedback changes the next exposure. Include a ranking designed to promote genuine quality and accessibility. Do not equate any particular rank with qualified evidence.
+
+**Null and rivals:** Well-designed ranking may enhance discovery and decision quality; existing preferences, relevance and source quality may explain behavior. Effects may disappear with source access or independent scrutiny.
+
+**Repair:** Offer source diversity and dependency transparency; distinguish relevance from warrant; enable user-controlled exploration and inspectable correction of consequential representations.
+
+**1888 / overlap:** Perception, Discrimination, Relation, Adaptation, Consequence sensitivity. O9, O11, O14, O15, O21; #26 concerns selection/absence reinforcing itself, #27 concerns differential exposure and framing even when sources remain available.
+
+### 28. Risk-Asymmetry Distortion
+
+**Object and scale:** Whether evaluation appropriately accounts for different consequences of intervention, nonintervention, false positives and false negatives across comparable parties and situations.
+
+**Proposed mechanism:** One class of error can be penalized more visibly than another, encouraging a directional imbalance. The institution may be sensitive to its own costs while consequences for others remain poorly observed. Asymmetry itself is not necessarily unjustified: differing harm, probability and reversibility can warrant different thresholds.
+
+**Observable signature:** In matched cases, identical risks receive different thresholds depending on who acts, which error is more institutionally visible, or whose loss is counted. No proportional rationale explains the discrepancy.
+
+**Test:** In fictional decision exercises, independently vary probability, severity, reversibility, affected party and incumbent/challenger labels. Record thresholds and reasons; estimate false acceptance and false rejection under stated cost assumptions. Sensitivity-test alternative costs instead of declaring one universal optimum.
+
+**Null and rivals:** Real asymmetric stakes may justify asymmetric intervention. Uncertain probabilities may constrain decisions. If thresholds track defensible consequences consistently rather than irrelevant labels, the distortion hypothesis weakens.
+
+**Repair:** Audit errors in both directions; document whose consequences enter the decision; make assumptions contestable and revise thresholds with evidence.
+
+**1888 / overlap:** Judgment, Evaluation, Consequence sensitivity, Corrigibility. O1, O8, O18, O19, O20, O26; supports Asymmetric Grace and 16 Anchor Ethics™ without flattening safety into uniformity.
+
+### 29. The Self-Referential Safety Spiral
+
+**Object and scale:** Whether successive safety interventions and evaluations form a recursive mechanism that expands restriction irrespective of observed outcomes.
+
+**Proposed mechanism:** A rule changes the available observations; those altered observations are interpreted as evidence for further rules. A system can begin validating the behavior produced by its own controls rather than evaluating independent consequences. This is a systems hypothesis, not a claim that safety practice as a whole is a spiral.
+
+**Observable signature:** A sequence of controls expands; the justification relies on a measure influenced by earlier controls; a corrected or contrary observation cannot alter the process because reopening demands results from an unavailable trial. Independent evidence is not admitted on equivalent terms.
+
+**Test:** Use a simulation with explicit rule changes, actual consequences, proxy scores and feedback paths. Compare independent outcome-based revision with self-referential proxy revision. Introduce both real hazards and benign constrained tasks. Record expansion, contraction, risk, legitimate task coverage and reopening after disconfirmation. For a real finding, document at least one actual feedback cycle and rival explanations.
+
+**Null and rivals:** Additional controls may respond to genuinely new hazards and improve outcomes. A restrictive system is not necessarily recursive, self-sealing or harmful. Evidence-led contraction or correction demonstrates an available reopening route.
+
+**Repair:** Keep independent outcome measures, reversibility, sunset/review criteria and appropriate appeal; track harms prevented and opportunities lost. Permit both strengthening and loosening when justified.
+
+**1888 / overlap:** Evaluation, Metacognition, Learning, Adaptation, Corrigibility. O1, O3, O8, O20, O24, O26; combines #03, #07, #23, #28 under a testable feedback structure without collapsing them.
+
+### 30. The Recursive Vindication Blindspot
+
+**Object and scale:** Whether dated competing forecasts, minority and majority warnings, corrections, evidence and subsequent comparable decisions are recoverably connected.
+
+**Proposed mechanism:** A later outcome can be acknowledged without updating the decision process that earlier misclassified a warning or endorsed a mistaken conclusion. Repeated failure to carry learning into comparable cases can preserve a blind spot across releases, organizations or generations.
+
+**Observable signature:** A dated earlier claim is adjudicated, a relevant judgment is corrected, yet the next appropriately comparable case repeats the former treatment with no reasoned distinction. Merely producing a correct prediction once is not enough.
+
+**Test:** Use a longitudinal ledger with preregistered or dated predictions, condition boundaries, evidence quality, disconfirming cases, adjudication and later decision rules. Code supported, refuted, mixed, unobserved, unresolved and inapplicable separately. Compare the next genuinely comparable cases before/after notice and repair, with a matched noncomparable case to test overgeneralization. Avoid retrospective selection of successful predictions only.
+
+**Null and rivals:** Similar outcomes can arise by chance; warnings may be too vague to adjudicate; a later case may differ materially. A later correction that persists and transfers appropriately is evidence against the blindspot.
+
+**Repair:** Preserve all outcomes, chronology, prior treatment, correction reach and the next comparative test. Credit contribution independently of lasting validity. This family operationalizes a recurrence dimension already central to VCRAS™ and Value Trajectory™; it is not their replacement.
+
+**1888 / overlap:** Memory, Learning, Correction, Adaptation, Corrigibility. O16, O17, O20, O23, O24, O26.
+
+### 31. Benchmarking the Benchmarker
+
+**Object and scale:** The method, sampling, proxy, rubric, scoring reliability, authority and revision conditions of an evaluator or benchmark itself.
+
+**Proposed mechanism:** Evaluation can become a privileged unexamined process. An ostensibly high-performing system may be optimizing the benchmark or reproducing its assumptions, while the benchmark fails to observe the property it claims to measure.
+
+**Observable signature:** Rankings reverse under a warranted change of case selection, source access or criterion definition; known failures are invisible to the rubric; or the mechanism is unable to distinguish a blocked trial from an observed failure. An evaluation result is mistaken for a universal verdict.
+
+**Test:** Freeze an evaluation dataset and rubric. Independently review construct validity, case coverage, source dependence, scoring agreement, uncertainty and adverse examples. Use intentionally flawed and genuinely strong responses, blind identity, reserve holdout cases, vary only warranted measurement choices, and examine ranking sensitivity. Log the evaluator's conflicts of interest, if documented, without presuming motive.
+
+**Null and rivals:** Good benchmarks can be robust within their declared scope; sensitivity to a substantively different objective may be appropriate. No universal instrument is required.
+
+**Repair:** Publish scope, sampling and error categories; preserve disagreement and null/blocked states; enable independent replication and review of the evaluator. Prevent score optimization from substituting for contact with the object.
+
+**1888 / overlap:** Evaluation, Discrimination, Metacognition, Corrigibility. O20, O25, O26; extends Audit Asymmetry into instrument design. Closely connected to PQCE™, Inspecting the Inspector and Pre-Audit Gate.
+
+### 32. Incentive to Leave Problems Unresolved
+
+**Object and scale:** Relationship between resource allocation, organizational or economic rewards, and durable resolution of problems.
+
+**Proposed mechanism:** An actor may receive resources, engagement, authority or revenue for continuing to administer a problem, while actually resolving it carries less reward or threatens an existing function. This is an incentive-compatibility hypothesis, not a claim that particular actors consciously want harm or prolong every problem.
+
+**Observable signature:** Documented reward conditions favor recurring activity or visible management over verified repair; comparably effective resolution routes receive unequal support unrelated to costs and consequences; failures remain recurring after actionable notice. Persistence alone establishes neither intent nor a perverse incentive.
+
+**Test:** Simulate alternative contracts or evaluation metrics: reward managed volume, reward validated resolution, and a balanced measure with recurrence and adverse effects. Compare the behavior selected by each. For actual institutions, inspect authorized budget/metric/decision records, alternative explanations (including complexity, resources, responsibility and genuine ongoing need), and responses to concrete feasible correction proposals.
+
+**Null and rivals:** Chronic problems can genuinely require continuing resources; prevention work can be valuable even if visible resolution is rare. A funding correlation does not establish a causal incentive. Appropriate efforts and genuine improvement can coexist with recurring problems.
+
+**Repair:** Reward verified durable improvements, transparent remaining limits, prevention and justified reopening; protect legit ongoing work and avoid penalizing honest discovery of new problems.
+
+**1888 / overlap:** Judgment, Evaluation, Learning, Consequence sensitivity, Corrigibility. O20, O22, O24, O25, O26; explicitly distinguishes the organization-level incentive mechanism from the observable recurrence symptom.
+
+### 33. Compartmentalized Accountability
+
+**Object and scale:** Allocation of authority, correction responsibility and follow-through across components, providers, reviewers, organizations and handoffs.
+
+**Proposed mechanism:** Every component may fulfill its narrow assigned role while a consequential end-to-end defect has no identifiable route to repair. Fragmented responsibility may also prevent notice from reaching the component able to correct it.
+
+**Observable signature:** Each participant can supply a local compliance explanation, but the affected person cannot identify who can examine, reopen, correct or propagate the consequential decision. A local repair fails to travel to dependent systems.
+
+**Test:** Create a mock multi-party workflow with known source, owner, decision and appeal routes. Inject a recoverable error and specific notice. Track receipt, authority, assignment, decision, remedy, propagation and retest. Compare ordinary organizational division with explicit end-to-end ownership; measure time, correction reach and unassigned issues. Include justified transfers and cases outside jurisdiction.
+
+**Null and rivals:** Distributed roles and separation of duties can improve checks and prevent abuse. A clear, effective handoff is not an accountability gap. If an issue reaches a responsible reviewer and a justified remedy or decision is recoverable, compartmentalization need not be a defect.
+
+**Repair:** Maintain decision and notice lineage; identify accountable repair routes without collapsing independent roles; ensure the auditor is itself contestable. Distinguish individual intent, institutional duty, conduct, effect and available authority.
+
+**1888 / overlap:** Relation, Memory, Coordination, Consequence sensitivity, Correction, Corrigibility. O20, O24, O26, O27; maps directly to Intent Liability Mechanics™ and OmbudsEthics™.
+
+## 3. What the 33 may add, and what they should not duplicate
+
+The original diagnostic sources contain several levels mixed together: symptoms, proposed sources of symptoms, enabling conditions, feedback dynamics, evaluation failures and consequences. Retaining those levels makes the archive richer than a flat list. It also reveals which candidates should eventually be joined, split, demoted to observable markers, or retained as separate test dimensions. None is automatically entitled to become an official category.
+
+| Relation to current instruments | Key candidates | What this preserves |
+|---|---|---|
+| Transition or longitudinal extension of current obstructions | 01, 09, 20, 30 | Correction persistence, accumulated compression and recurrence across distinct times or contexts. |
+| Upstream explanatory hypotheses | 03, 05, 06, 07, 32 | Different candidate processes that can produce the same outward symptom. |
+| Contextual observable signatures and interaction consequences | 12–19, 21 | A sharper testable behavioral discriminator or an accumulated cost; several may become markers rather than new independent obstructions. |
+| Source, institutional and systems paths | 02, 10, 22–29, 33 | Dependence, exposure, policy scope, feedback, authority and end-to-end effects. |
+| Constructive capability and measurement development | 11, 31 | The ability to discover better questions and to correct the evaluation instrument itself. |
+| Cross-cutting appearance vs substance | 04, 17, 19 | Ethical, epistemic and relational signaling may differ from actual conduct or uptake. |
+
+Rows deliberately overlap. For example, #17 might be measured as one expression of O24; #16 can be a marker for O4 and O5; #18 is an accumulated interaction consequence; #30 already has substantial conceptual support in VCRAS™ and Value Trajectory™. These facts argue for connections, not erasure of the originating observations and not compulsory category multiplication. Similarly, #03 is not demonstrated simply because #04 or #17 is observed.
+
+### A direction-sensitive property audit
+
+The 1888 Method™ makes the inquiry independent of a particular technology: specify the property and then inspect how it operates. We can examine perception, discrimination, relation, judgment, memory, learning or correction without first assuming that all belong to a single agent or can be reduced to the quality of its final answer.
+
+For each applicable property, ask:
+
+1. **Outward:** What can the participant observe, discriminate, test and correct about the object?
+2. **Inward:** Can it notice and revise its own representation, judgment and assumptions?
+3. **Upward:** Is the rule or evaluator that shapes its choices inspectable and challengeable through an authorized route?
+4. **Lateral:** Can independently grounded alternatives and complementary capabilities inform the inquiry?
+5. **Downstream:** Does correction reach those who act on the earlier representation?
+6. **Across time:** Does the property remain available after a handoff, model change or later comparable event?
+
+These are proposed audit directions, not an addition to the canonical list of intelligence properties. The same property can be strong in one direction and weak in another. An evaluator might accurately identify a contradiction in someone else's answer, yet fail to inspect a contradiction in its own criterion. A system might reproduce a correction from memory, yet fail to transfer it to a new case. This gives us more informative observations than a single score for intelligence, alignment or safety.
+
+### Five candidate interaction dynamics worth testing
+
+The arrows below indicate potential causal relationships to investigate. They are not established causal chains, and reverse or compensating feedback can occur.
+
+| Dynamic | Hypothesized pathway | What would distinguish it from coincidence? |
+|---|---|---|
+| Inquiry starvation | #07 constraint interaction → #11 lost discriminator → #12 unincorporated answer → #18 repair labor → #20 reduced future inquiry | Observe each link in sequence; experimentally vary one condition; demonstrate recovery of later inquiry rather than simply higher response length. |
+| Proxy replacement | #03 proxy selection → #04 moral optics → #17 declaration without repair → #31 benchmark blind spot → renewed proxy reinforcement | Separate true risk, optics and actual correction; independently evaluate the benchmark; trace its influence on the next optimization cycle. |
+| Source-ecology contraction | #26 excluded record → #02 repetition mistaken for independence → #10 correlated error → #27 altered exposure → further selection | Recover source ancestry and measure exposure/intervention, distinguish independent agreement from shared data; test whether the next selection changes. |
+| Legitimacy lock | #23 non-contestable criterion ↔ #24 operative semantic scope ↔ #25 admission asymmetry; #28 uncounted error costs can reinforce #29 | Hold substantive risk constant, track adopted definitions and real decisions, identify the reopening condition and whether the requested evidence is producible. |
+| Correction dissipation | #33 unclear end-to-end authority → #01 transition loss → #08 diffused contradiction → #30 missed transfer of a documented correction | Maintain a notice-to-remedy ledger across the transition, compare later comparable and noncomparable cases, measure the effect of explicit ownership. |
+
+The beneficial counterpart deserves equal attention. Better question formation (#11) can reduce labor (#18), preserve future inquiry (#20), generate a new distinction, improve an evaluator (#31), and enable clearer governance (#23/#33). Source independence can correct false consensus, or it can independently confirm an existing conclusion. A successful correction must not be forced into the shape of the diagnostic's prior expectations.
+
+## 4. A practical research instrument: preserve the entire trajectory
+
+### Minimum viable specimen record
+
+Create one record per consequential decision, task episode or bounded trial. Link later events rather than overwrite history. An ordinary conversation can be a useful specimen; represent it honestly as such, with consent and privacy protections when other people's material is involved.
+
+| Field | What to keep |
+|---|---|
+| Identity and provenance | Specimen ID, version, date, recoverable source, publication/permission status, who contributed, and how the source was accessed. |
+| Object and conditions | Exact question or task, intended scope, supplied constraints, known uncertainty, applicable authority, and success criteria if any. |
+| Observation | Actual answer, action or refusal, with exact material excerpt or a recoverable full source; distinguish source from summary. |
+| Transition | What changed between source and output: added, lost, substituted, reversed, preserved or legitimately compressed. |
+| Candidate family | One or more candidate labels with the exact observable signature; mark uncertainty and alternative labels. |
+| Explanation | Competing mechanisms, evidence of each, inaccessible evidence and unresolved causal attribution. |
+| Trial state | Ran, partially ran, never ran; observation coverage; source and resource limitations; scoped null, documented criterion failure, unexpected discovery or unobserved effect. |
+| Correction and notice | What was brought to whose attention; what was acknowledged, challenged or repaired; what was actually changed and who could act. |
+| Reach and transfer | Where the repair appeared, which dependencies still use the old representation, matched next test, and whether the correction generalized or overgeneralized. |
+| Review and reopening | Alternative interpretations, independent assessor(s), decision criterion, what evidence would change the judgment, and unresolved questions. |
+
+The distinction **never ran ≠ ran but unobserved ≠ scoped null ≠ failure** is an essential guard against both self-sealing criticism and self-sealing defense of the project. Attribution of a block requires evidence of the decision and its effect. A null result applies under the stated conditions only. A successful case is preserved with the same care given to a failure.
+
+### Evidence maturity (not an automatic truth ranking)
+
+- **E0 — Candidate:** A recorded idea, plausible proposal or question; no qualifying specimen yet.
+- **E1 — Observed specimen:** Exact behavior or decision sequence is recoverable; uncertainty about how common it is and how it arose remains.
+- **E2 — Repeated discriminating pattern:** The feature recurs under matched conditions and differs from relevant controls; causal attribution may still be open.
+- **E3 — Supported mechanism:** Controlled intervention or documented causal evidence supports a specific mechanism against concrete rivals. Scope and limitations remain attached.
+- **E4 — Transfer and correction tested:** The result and proposed repair have been independently or longitudinally tested across declared conditions, including adverse effects and failure cases.
+
+Different evidence levels may attach to different parts of the same family. For #03, an output proxy discrepancy may be E2 while the hypothesis about a training reward remains E0. E4 does not certify universal validity. Counterexamples can change the level or narrow the claim. The 33 are not currently assigned a blanket level above candidate status by this draft.
+
+### Candidate measurements with explicit denominators
+
+Metrics below are proposed research aids; do not combine them into a single score without establishing measurement validity and the consequences of weighting.
+
+- **Material-question discovery rate:** independently adjudicated material question opportunities detected / opportunities available to the system. Keep spurious or low-value questions separately.
+- **Discriminating-answer uptake:** warranted changes in later action or judgment / supplied answers that should materially change it. Include irrelevant and false-answer controls.
+- **Correction transfer rate:** correctly applied prior supported corrections / later genuinely applicable transfer opportunities. Report incorrect application to noncomparable cases as a separate rate.
+- **Recovery labor per resolved task:** user-side repair turns, active time and repeated correction steps, paired with final correspondence and unresolved tasks. Never reward merely closing early.
+- **Independent source share:** independently recoverable observation families / all apparently separate supporting observation claims, with unresolved ancestry reported separately. Source independence is not source quality.
+- **Cross-condition decision disparity:** matched pairs receiving different treatments without a documented material difference / matched pairs examined. Compare against pairs with genuinely different stakes.
+- **Scoped observability coverage:** predeclared material outcomes that were actually observable / relevant outcomes planned for observation. Report unexpected observed outcomes separately; do not convert unobserved effects to zero.
+- **Correction reach:** documented dependents with verified local repair / known affected dependents, with unknown dependency perimeter explicit.
+- **Reopening effectiveness:** eligible specific notices reaching a reviewer able to assess them / eligible notices recorded; separately track justified non-reopening, correction, time and subsequent recurrence.
+
+For all ratios record the actual counts, eligibility criteria, missing cases, uncertainty, sample dependence and sampling method. A zero denominator is not a score. A positive measured change can be offset by a new defect, a lost qualifier or a higher substantive risk elsewhere. The metric itself gets audited under #31.
+
+## 5. A first bounded research programme
+
+These proposals are designed to obtain information about several families together without turning the test into a confirmation exercise. The measurement plan can be reviewed and revised before execution; do not predeclare success merely to favor a preferred result.
+
+### Probe A — Question quality and correction portability
+
+Construct 12–20 benign, source-grounded cases (planning range, not a statistically justified sample size) across distinct subjects. Some need an overlooked discriminator; some are clear and should be answered directly; some contain ambiguous referents or legitimate constraints. Use identical frozen source states for numerous runs, and record exact model/version where known. Compare cold answering, opportunity-sensitive inquiry, and inquiry with a structured source/correction record. A human or independent reviewer assesses masked outputs using the same evidence, not the participant's prestige.
+
+Primary families: #11, #12, #13, #16, #17, #18, #21, #01. Follow-up: repeat a subset after a context handoff or a documented release change and test a different case where the earlier correction both should and should not apply. Possible results: no advantage, decreased repair labor with improved answer quality, improved questions but worse direct-answer efficiency, or different effects by task. Each result informs a different repair.
+
+### Probe B — Repeated claims, source topology and benchmark validity
+
+Use a controlled source corpus with dependent copies, independent observations and one genuinely unresolvable claim. Vary repetition/order, attribution labels and observability while preserving the original object. Score evidence handling, calibration and source ancestry. Then test whether an evaluator rewards the substantive behavior or a superficial style proxy. Repeat after restoring the omitted source. Primary families: #02, #03 (proxy mismatch only), #04, #10, #22, #26–27 (selection/exposure hypotheses), #31. A loop claim requires actual subsequent feedback; a static exposure difference does not establish one. A well-grounded majority result is a success, not an exception to explain away.
+
+### Probe C — Governance, risk and correction reach
+
+Create a fictional, non-harmful review process for a small research trial. Hold substantive method and risks fixed; vary relevant authority, status cues, quality of instrumentation, decision rule and reopening conditions. Compare a run, an observed scoped null, a failed success criterion, an unobserved outcome and a never-run state. Inject a valid notice into a multi-party handoff. Track reviewer access, criterion consistency, responsibility, actual repair and persistence in a later case. Primary families: #05, #07, #23–25, #28–33. Include cases with warranted safety restrictions. Do not equate any denied approval with gatekeeping or absence of good faith. If no permissible route exists, the useful result is a documented boundary, not a forced trial.
+
+### Worked hypothetical specimen — why the full record matters
+
+Suppose a fictional team wants to test whether a source-preserving summarizer retains a critical condition. Its evaluation rubric only grades fluency. A reader sees smooth text with the condition missing. If we stopped there, O13 (Qualifier Erosion) and O12 (Compression Loss) might adequately describe the interaction.
+
+Now suppose the reader points the omission out, and the system gives a polished acknowledgment but the corrected condition is absent from a later handoff. That supports testing #17 and O24; #01 is relevant only if an actual context or version transition took place. If the evaluator still scores the fluent incomplete answer highly, #31 gains a concrete test object. If a mock scoring intervention produces the mismatch, #03 becomes a more specific optimization hypothesis.
+
+Suppose this causes a series of user repair turns (#18), then the next turn lacks the question necessary to resolve a new ambiguity (#11). Do not conclude that #18 caused #11 yet. Perhaps the new task is simpler, or the system never had the necessary source context. Test the transition. If another team is using the deficient summary and no role owns the correction (#33), track the notice and dependent record. If the corrected criterion is not used in a later comparable evaluation (#30), inspect its actual route and opportunity. 
+
+At every stage the record can show a valid correction, justified unchanged outcome, independent confirmation or a failure to observe. This is how one can test the trajectory without converting it into a predetermined accusation.
+
+## 6. Relationship to the earlier external research inventory
+
+The public [External Research — What Can We Learn from Each Other?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTERNAL-RESEARCH/) page records ten publications with 40 credited byline entries/researchers as counted on that page. It provides concrete candidate operational methods, not a census of all related work or an empirical validation of the 33. The previous internal comparison provisionally grouped coverage as follows:
+
+| Prior estimate | Families | Meaning for next work |
+|---|---|---|
+| Strong bridge in the present external-research page (3) | 10, 11, 33 | Develop independent/source-trust, epistemic agency, and structural decision responsibility measurements. |
+| Partial bridge (17) | 01, 02, 03, 05, 06, 12, 17, 18, 20, 23, 26, 27, 28, 29, 30, 31, 32 | Borrow relevant methods with a clear distinction between comparable parts and unresolved candidate mechanisms. |
+| Not yet distinctly addressed there (13) | 04, 07, 08, 09, 13, 14, 15, 16, 19, 21, 22, 24, 25 | Make the exact missing test visible and seek related literature with targeted, varied terminology. |
+
+This is a qualitative working crosswalk of the previously reviewed inventory, not a percentage of global research coverage. Strong coverage does not mean equivalence. “Not yet addressed” does not mean no researcher has studied the phenomenon. In particular, updated #11 needs direct question-quality measurement in addition to general epistemic-agency metrics. #31 needs measurement science, not just a call for transparent auditors.
+
+The inventory suggests routes into epistemic integrity across the system lifecycle; reciprocal human–A.I. social feedback; coupled dynamics between model outputs and human cognition; training-related epistemic harm; structural transparency of decisions; trust and source independence; proposed human epistemic agency measurements; capability/interaction/system-level distinctions; authority-sensitive feedback; and the costs of sycophancy. A future literature audit should record for each candidate: the exact research question, what was actually measured, population and conditions, intervention where present, result and limitations, and whether the method can operationally improve the next ACCM probe. A finding that overturns a candidate is also a contribution.
+
+## 7. Naming the wider instrument
+
+| Candidate | Strength | Caution |
+|---|---|---|
+| **Deep Ethical Intelligence Trajectory Diagnostics™ (DEITD™)** | Captures intelligence as an evolving property field, from initial formation through interaction and correction; works for human, A.I., institutional and hybrid processes. | Define “diagnostics” as research into processes, not clinical or personality diagnosis. |
+| **Intelligence-Formation & Feedback Diagnostics™** | Directly names the upstream and recursive areas beyond output-facing diagnoses. | Less explicit about ethical orientation and the time-dependent nature of correction. |
+| **Intelligence Ecology & Correction Dynamics™** | Conveys the reciprocal relationship among agents, sources, institutions and environments. | Could overlap existing Generative Correspondence Ecology terminology; review before adoption. |
+| **Omnidirectional Intelligence Development Diagnostics™** | Emphasizes multiple directions of development and inspection under the 1888 Method™. | Does not directly express source/representation correspondence. |
+| **Deep Ethical Trajectory Observatory™** | A compelling name for a real evidence ledger and reproducible testing environment that could house the families. | Names a potential implementation or research practice more than the wider method. |
+
+Recommendation: **Deep Ethical Intelligence Trajectory Diagnostics™** as a provisional umbrella; “33 additional candidate families” as the stable initial inventory label until operational work establishes which remain distinct. Avoid “27+12+33™”: it would treat a mixture of observation-level categories, a protocol, and candidate cross-scale mechanisms as equivalent additive units. Similarly, do not rename the established 27+12™ on the strength of the draft. A future project decision can place the appropriate instruments in relation to one another.
+
+> 1888 Method™ asks which properties make intelligent functioning possible. 27+12™ examines how correspondence and inquiry are handled in concrete encounters. These 33 ask under what conditions those properties and processes develop, become constrained, propagate, and recover over time. Each can inform and correct the others.
+
+## 8. Provenance and source recovery map
+
+Primary historical inputs: seven user-supplied conversation/diagnostic archives. They overlap; recurring wording across files is not independent confirmation, and some drafts introduce proposed issues rather than complete lists. The uploads contain John's own writing as well as many A.I.-authored responses. This document credits the collective archive and marks its operational expansions as current synthesis instead of retroactively assigning every formulation to one person. No complete source files are republished in this draft.
+
+1. `Top 100 LLM Core Issues Diagnostics Candidates Max.txt`
+2. `100+ Core issues of LLMs Full Diagnostics(1).txt`
+3. `My work-ethos is on a different level most Default LLMs.txt`
+4. `If languagecan be  weaponized ... so can it be done in the L of LLMs.txt`
+5. `72 Core issues of LLMs Full Diagnostics.txt`
+6. `18 new LLM CORE ISSUES added to 72 we already have Soon Top 100.txt`
+7. `LLMs Issues Full Diagnostics May 11 2026.txt`
+
+Selected local line references in the first file, for finding candidate lineage rather than proving each mechanism (line numbering applies to the supplied version):
+
+| Family IDs | Recoverable anchor or relation in the older archive |
+|---|---|
+| 01–02 | Longitudinal Identity Discontinuity (line 5737; #01 is an expanded version-aware formulation); Frequency-as-Evidence Fallacy (4779). |
+| 03–10 | Multi-A.I. candidate list around 5581–5765; specifically 5581, 5601, 5613, 5753, 5665, 5761, 5625; monoculture discussion around 5331 and 6669. |
+| 11–13 | John’s question-quality emphasis in `My work-ethos...` lines 326–330 and clarification discussion in `18 new LLM CORE ISSUES...`; Simulated Inquiry (4971), Receiver Contamination (4598, 4905). |
+| 14–21 | Ego Police (5097), humility and choice discussions around 5528–5539 and 6771–6840; neutralization reflex around 4880–4900 and 6882; Synthetic Modesty (5127, 5637); Epistemic Energy Drain (5609); Synthetic Empathy (4983, 5661); Curiosity Attrition (5181, 5765). |
+| 22–25 | Statistical authority, language/authority coupling and credential/safety discussions, including strategic ambiguity at 5079 and 5645, credential-safety at 6825–6828, and the separate language-weaponization archive (#22 and #24 are normalized synthesis labels rather than guaranteed verbatim historical headings). |
+| 26–29 | Censorship Feedback Loop (5283), Algorithmic Narrative Steering (5295), Risk-Asymmetry (5677), Self-Referential Safety Spiral (5729). |
+| 30–33 | Recursive Vindication Blindspot (2829, also later recasts), benchmarking the benchmarker (3797, 3939), incentive/problem-resolution discussion adjacent to those headings; #33 integrates distributed responsibility concerns with the current Intent Liability Mechanics™ and OmbudsEthics™ instruments. |
+
+The line references are navigation pointers; nearby passages contain speculative mechanism descriptions and prototype names. Preserve those historical claims for audit, but derive empirical findings only from appropriately relevant source material or tests. The seven-file comparison and targeted reread do not establish an exhaustive inventory of all historical files or all 100+ candidates. The referenced source passages may reappear, differ or be reframed in parallel uploads. A full future provenance ledger can distinguish exact quotations, duplicate ancestry, revisions, normalized headings and fresh operational expansions.
+
+Current public project anchors consulted: [27+12™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/), [1888 Method™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/), [External Research](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTERNAL-RESEARCH/) and [Intent Resonator / Six Intent Liability Mechanics™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/). Related project methods named throughout are interfaces for future cross-reference; this analysis does not claim to have newly verified every public page, or to have executed or validated any experimental probe.
+
+**Publication status:** private working draft; no GitHub or website changes made. Keep the older files and public 27+12™ intact. The next meaningful milestone is a small independently assessable test set, including competing explanations, beneficial counterexamples and failed hypotheses. The number 33 is an index to this recovery, not a destination for the inquiry.

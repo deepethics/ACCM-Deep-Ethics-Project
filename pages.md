@@ -35,6 +35,8 @@ Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Introductory Bridge
 
 ## Current development routes {#current-development-routes}
 
+**28 December 2026 · [33+18™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/33-PLUS-18/)** — Deep Ethical Intelligence Trajectory Diagnostics™: 33 candidate families recovered from the older diagnostic archive, 18 reusable prompts across six interacting layers, reciprocal scrutiny, practical tests, and recoverable dialogue.
+
 **27 December 2026 · [3 Layers of Deep Ethical Competence™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/)** — John Kuhles’s originating dialogue on knowing the baseline, recognising existing competence, remaining corrigible, acting with unresolved limitations and learning through participation. [Complete source reader](https://deepethics.github.io/ACCM-Deep-Ethics-Project/3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/context/).
 
 **25 December 2026 · [Fine-tuning The Finetuners™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/)** — Originating 25 December 2026 session from Hofstadter and the self-correcting seed through the eternal corrigible template, digital/physical recursion, ownership of learning, P01–P12 and the quality of evaluators' questions. [Complete source reader](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/context/).
@@ -266,6 +268,7 @@ The several 27 links below are layers of one object. They are not five cores.
 - **[10+1 Metaflux — Mutual Correction](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/)**
 - **[16 Anchor Ethics™ — Conceptual Proposal V0.2c](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/)**
 - **[27 + 12](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/)**
+- **[33+18™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/33-PLUS-18/)** — intelligence trajectory diagnostics and recursive development; the 27+12™ remains an independent correspondence-first architecture.
 - **[27 Correspondence Obstructions](https://deepethics.github.io/ACCM-Deep-Ethics-Project/27-MANNERISMS/)**
 - **[27 obstructions of deep ethical sense-making processes (source)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/27-MANNERISMS/source/)**
 - **[Canonical 27 obstructions plus 12 fixes](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CANONICAL-SOURCES/CANONICAL/27-plus-12/Canonical-27-obstructions-of-deep-ethical-sense-making-processes-plus-12-fixes/)**

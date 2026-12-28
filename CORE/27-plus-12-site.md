@@ -21,5 +21,7 @@ permalink: /CORE/27-PLUS-12/
 
 ## Related pages
 
+- [**33+18™**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/33-PLUS-18/) — the 33 additional candidate families examine conditions shaping intelligence across training, interaction, institutions and time; the 18 reusable prompts explore constructive repair, practical tests and unresolved possibilities. Apply the 27+12™ to those inquiries (including their evaluator) while retaining the distinction between the 27, the 12, the 33 candidate families and the 18 prompts.
+
 - [**Validation Paradox**]({{ '/VALIDATION-PARADOX/' | relative_url }}) — applies the obstruction vocabulary and correspondence-first return route to recursive self-audit, development-stage evidence demands, specialty-matched Betas, and no-valid-state evaluation frames.
 - [A paragraph can stop while the work continues]({{ '/UNOWNABLE/' | relative_url }}#paragraph-stop-and-misfiring-triggers) — a working specimen for anticipatory anxiety, activation thresholds, and bounded repair.
