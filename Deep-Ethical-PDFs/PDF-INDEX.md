@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 239
+**Public pages exported:** 240
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -96,6 +96,7 @@
 | [52 cold-testable prompts](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/fifty-two-prompts/) | [EXPERIMENTS-fifty-two-prompts.pdf](EXPERIMENTS-fifty-two-prompts.pdf) | `EXPERIMENTS/fifty-two-prompts.md` |
 | [Inspecting the Inspector — Directional Scrutiny, the DUHHHH! Factor, and a Reverse-Asch Thought Experiment](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/inspect-the-inspector/) | [EXPERIMENTS-inspect-the-inspector.pdf](EXPERIMENTS-inspect-the-inspector.pdf) | `EXPERIMENTS/inspect-the-inspector.md` |
 | [External Omnidirectional Auditing Mannerisms](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTERNAL-AUDIT/) | [EXTERNAL-AUDIT.pdf](EXTERNAL-AUDIT.pdf) | `EXTERNAL-AUDIT/index.md` |
+| [External Research — What Can We Learn from Each Other?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTERNAL-RESEARCH/) | [EXTERNAL-RESEARCH.pdf](EXTERNAL-RESEARCH.pdf) | `EXTERNAL-RESEARCH.md` |
 | [Extraction Starter Kit](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT/) | [EXTRACTION-STARTER-KIT.pdf](EXTRACTION-STARTER-KIT.pdf) | `EXTRACTION-STARTER-KIT.md` |
 | [Field Condition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FIELD-CONDITION/) | [FIELD-CONDITION.pdf](FIELD-CONDITION.pdf) | `FIELD-CONDITION.md` |
 | [Fine-tuning The Finetuners™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/) | [FINE-TUNING-THE-FINETUNERS.pdf](FINE-TUNING-THE-FINETUNERS.pdf) | `FINE-TUNING-THE-FINETUNERS.md` |
