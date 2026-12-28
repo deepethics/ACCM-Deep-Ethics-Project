@@ -55,6 +55,8 @@ def build(root):
         rel=p.relative_to(root).as_posix()
         if rel.startswith(("SEARCH/","assets/search-index/")):
             excluded.append([rel,"search interface/index"]); continue
+        if rel.startswith("GPT-QUESTION-INVENTORY/"):
+            excluded.append([rel,"legacy questions inventory route"]); continue
         if any(part.startswith(".") or part=="_upstream" for part in p.relative_to(root).parts):
             excluded.append([rel,"hidden/infrastructure"]); continue
         try:
