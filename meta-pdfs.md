@@ -15,7 +15,9 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**239 public-page PDF editions · 4,617 pages · full-set export December 22, 2026; latest incremental first edition December 27, 2026**
+**240 public-page PDF editions · 4,624 pages · full-set export December 22, 2026; latest incremental first edition December 28, 2026**
+
+The seven-page first edition of **[External Research — What Can We Learn from Each Other?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTERNAL-RESEARCH/)** credits ten public research publications and 40 distinct researchers across the recorded bylines, and develops bounded tests connecting their work to ACCM. Earlier page snapshots retain their existing dates.
 
 The 13-page first edition of **[3 Layers of Deep Ethical Competence™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/)** preserves the originating dialogue, the two meanings of unresolvedness, risk and the possible third layer, and the correction that led to “Know the baseline.” The [complete source reading edition and original 12-page PDF and ODT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/context/) remain separately accessible. The earlier PDF snapshot dates remain unchanged.
 
@@ -177,6 +179,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | **52 cold-testable prompts** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/EXPERIMENTS-fifty-two-prompts.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/fifty-two-prompts/) |
 | **Inspecting the Inspector — Directional Scrutiny, the DUHHHH! Factor, and a Reverse-Asch Thought Experiment** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/EXPERIMENTS-inspect-the-inspector.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/inspect-the-inspector/) |
 | **External Omnidirectional Auditing Mannerisms** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/EXTERNAL-AUDIT.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTERNAL-AUDIT/) |
+| **External Research — What Can We Learn from Each Other?** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/EXTERNAL-RESEARCH.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTERNAL-RESEARCH/) |
 | **Extraction Starter Kit** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/EXTRACTION-STARTER-KIT.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTRACTION-STARTER-KIT/) |
 | **Field Condition** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FIELD-CONDITION.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FIELD-CONDITION/) |
 | **Fine-tuning The Finetuners™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FINE-TUNING-THE-FINETUNERS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/) |
