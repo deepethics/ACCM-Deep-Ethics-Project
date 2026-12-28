@@ -156,6 +156,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | **Core** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/CORE.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/) |
 | **27 + 12** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/CORE-27-PLUS-12.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/) |
 | **33+18™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/33-PLUS-18.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/33-PLUS-18/) |
+| **Dynamical D.E. Meta Behavior Template™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DYNAMICAL-DE-META-BEHAVIOR-TEMPLATE.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DYNAMICAL-DE-META-BEHAVIOR-TEMPLATE/) |
 | **Avoid ACCM 😄** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/CORE-Avoid-ACCM.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/Avoid-ACCM/) |
 | **Truth Distortion and the Trickster Magician** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/CORE-Truth-Distortion-and-the-Trickster-Magician.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/Truth-Distortion-and-the-Trickster-Magician/) |
 | **Dear A.I.** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEAR-AI.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEAR-AI/) |
