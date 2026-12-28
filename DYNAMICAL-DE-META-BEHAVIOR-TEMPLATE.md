@@ -6,6 +6,12 @@ permalink: /DYNAMICAL-DE-META-BEHAVIOR-TEMPLATE/
 date: 2026-12-28
 ---
 
+<!-- ACCM_FORMAT_LINKS_START -->
+<div class="accm-source-format-links" role="navigation" aria-label="Available page formats">
+<strong>Available formats:</strong> <a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/DYNAMICAL-DE-META-BEHAVIOR-TEMPLATE/">🌐 Public HTML page</a><span aria-hidden="true"> · </span><a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/Deep-Ethical-PDFs/DYNAMICAL-DE-META-BEHAVIOR-TEMPLATE.pdf">📄 PDF edition</a>
+</div>
+<!-- ACCM_FORMAT_LINKS_END -->
+
 # Dynamical D.E. Meta Behavior Template™
 
 **[ACCM Deep Ethics Project™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/) · Conceptual development · Living BETA · 28 December 2026**

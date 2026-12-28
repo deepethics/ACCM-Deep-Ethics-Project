@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 241
+**Public pages exported:** 242
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -81,6 +81,7 @@
 | [Dignifying 'That I Do Not Know Yet'](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DIGNIFYING-THAT-I-DO-NOT-KNOW-YET/) | [DIGNIFYING-THAT-I-DO-NOT-KNOW-YET.pdf](DIGNIFYING-THAT-I-DO-NOT-KNOW-YET.pdf) | `DIGNIFYING-THAT-I-DO-NOT-KNOW-YET.md` |
 | [Distinctionism™ & Discernmenism™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DISTINCTIONISM-DISCERNMENISM/) | [DISTINCTIONISM-DISCERNMENISM.pdf](DISTINCTIONISM-DISCERNMENISM.pdf) | `DISTINCTIONISM-DISCERNMENISM.md` |
 | [Due Process for Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DUE-PROCESS-FOR-ETHICS/) | [DUE-PROCESS-FOR-ETHICS.pdf](DUE-PROCESS-FOR-ETHICS.pdf) | `DUE-PROCESS-FOR-ETHICS.md` |
+| [Dynamical D.E. Meta Behavior Template™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DYNAMICAL-DE-META-BEHAVIOR-TEMPLATE/) | [DYNAMICAL-DE-META-BEHAVIOR-TEMPLATE.pdf](DYNAMICAL-DE-META-BEHAVIOR-TEMPLATE.pdf) | `DYNAMICAL-DE-META-BEHAVIOR-TEMPLATE.md` |
 | [Ego Police](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EGO-POLICE/) | [EGO-POLICE.pdf](EGO-POLICE.pdf) | `EGO-POLICE.md` |
 | [Emergent — Which Properties Are We Harnessing?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EMERGENT/) | [EMERGENT.pdf](EMERGENT.pdf) | `emergent.md` |
 | [Epistemology 2.0™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/) | [EPISTEMOLOGY-2-0.pdf](EPISTEMOLOGY-2-0.pdf) | `EPISTEMOLOGY-2-0.md` |
