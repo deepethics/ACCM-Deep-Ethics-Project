@@ -15,7 +15,9 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**240 public-page PDF editions · 4,624 pages · full-set export December 22, 2026; latest incremental first edition December 28, 2026**
+**241 public-page PDF editions · 4,666 pages · full-set export December 22, 2026; latest incremental first edition December 28, 2026**
+
+The 42-page first edition of **[33+18™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/33-PLUS-18/)** preserves 33 candidate families, 18 reusable prompts and the recoverable correspondence. Earlier page snapshots retain their existing dates.
 
 The seven-page first edition of **[External Research — What Can We Learn from Each Other?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTERNAL-RESEARCH/)** credits ten public research publications and 40 distinct researchers across the recorded bylines, and develops bounded tests connecting their work to ACCM. Earlier page snapshots retain their existing dates.
 
