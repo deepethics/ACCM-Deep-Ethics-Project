@@ -39,6 +39,8 @@ This page keeps those relations inspectable. It is a growing bridge for examinin
 
 </div>
 
+**[External Research — What Can We Learn from Each Other?](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTERNAL-RESEARCH/)** is the companion inventory of ten publications and 40 credited researchers, with candidate improvements, matched tests and recoverable attribution across the project.
+
 ## What an Academia entry should preserve
 
 A worked comparison on this page should identify:

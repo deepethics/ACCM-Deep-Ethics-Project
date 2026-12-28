@@ -18,6 +18,7 @@ BASE = "https://deepethics.github.io/ACCM-Deep-Ethics-Project"
 PROJECT_TITLE = re.compile(r"ACCM Deep Ethics Project(?:™)?(?![\w™]| (?:Lite|Admin)\b)")
 # Nested source inventory: initial PDF registration also covers stable W-number anchors.
 ADDITIONS = [
+    ("External Research — What Can We Learn from Each Other?", f"{BASE}/EXTERNAL-RESEARCH/", "EXTERNAL-RESEARCH.pdf", "EXTERNAL-RESEARCH.md"),
     ("3 Layers of Deep Ethical Competence™", f"{BASE}/3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/", "3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE.pdf", "3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE.md"),
     ("Fine-tuning The Finetuners™", f"{BASE}/FINE-TUNING-THE-FINETUNERS/", "FINE-TUNING-THE-FINETUNERS.pdf", "FINE-TUNING-THE-FINETUNERS.md"),
     ("Deep Ethical New Normalcy™", f"{BASE}/DEEP-ETHICAL-NEW-NORMALCY/", "DEEP-ETHICAL-NEW-NORMALCY.pdf", "DEEP-ETHICAL-NEW-NORMALCY.md"),

@@ -1,5 +1,9 @@
 # Decision Ledger
 
+## 28 December 2026 · External Research — What Can We Learn from Each Other?
+
+John Kuhles requested a public cross-research inventory identifying what the external researchers' work could contribute to the ACCM Deep Ethics Project™. [External Research](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXTERNAL-RESEARCH/) credits ten publications, preserves the initial 39-person count and corrects the combined roster to 40 distinct researchers after comparing the DeepMind listing with the arXiv byline. Each record separates its original contribution, inspected scope, corresponding ACCM concepts and a candidate bounded test. The tests remain proposals. No project affiliation, endorsement, worldwide novelty conclusion or independence certification is inferred. The existing 27+12™ architecture remains unchanged. The page is linked through Academia and discovery registries and registered for the existing first-PDF bootstrap.
+
 ## 27 December 2026 · 3 Layers of Deep Ethical Competence™
 
 John Kuhles requested a new public page beginning with the origin of the concept and including the latest correspondence verbatim. [3 Layers of Deep Ethical Competence™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/) connects the recognition of existing competence to corrigibility, proportionate action with unresolved limitations and understanding gained through participation. The December 27 exchange preserves the actual correction of GPT's imagined-audience reminder and John's baseline formulation. [Complete source reader and original files](https://deepethics.github.io/ACCM-Deep-Ethics-Project/3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/context/). The new page is registered for the established first-PDF bootstrap and subsequent weekly maintenance; earlier PDF bytes and dates remain unchanged by this source registration.
