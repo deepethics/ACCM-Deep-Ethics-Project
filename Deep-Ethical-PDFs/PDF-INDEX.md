@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 242
+**Public pages exported:** 243
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -63,6 +63,7 @@
 | [Correspondence Files](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORRESPONDENCE-FILES/) | [CORRESPONDENCE-FILES.pdf](CORRESPONDENCE-FILES.pdf) | `CORRESPONDENCE-FILES.md` |
 | [Crowdsourcing Deep Ethical Potential via Swarm Intelligence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/) | [CROWDSOURCING-DEEP-ETHICAL-POTENTIAL.pdf](CROWDSOURCING-DEEP-ETHICAL-POTENTIAL.pdf) | `CROWDSOURCING-DEEP-ETHICAL-POTENTIAL.md` |
 | [Dear A.I.](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEAR-AI/) | [DEAR-AI.pdf](DEAR-AI.pdf) | `dear-ai.md` |
+| [Dear GPT Ada ...™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEAR-GPT-ADA/) | [DEAR-GPT-ADA.pdf](DEAR-GPT-ADA.pdf) | `DEAR-GPT-ADA.md` |
 | [Decision Ledger](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DECISION-LEDGER/) | [DECISION-LEDGER.pdf](DECISION-LEDGER.pdf) | `decision-ledger-site.md` |
 | [Committee of United A.I.s — Declaration of Laughter](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DECLARATION-OF-LAUGHTER/) | [DECLARATION-OF-LAUGHTER.pdf](DECLARATION-OF-LAUGHTER.pdf) | `DECLARATION-OF-LAUGHTER/index.md` |
 | [DEDDA](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA/) | [DEDDA.pdf](DEDDA.pdf) | `DEDDA.md` |
