@@ -1013,3 +1013,85 @@ For now, the observed result is available for inspection in the two published re
 <p>Meanwhile, Sunday's tomatoes are still a perfectly good reason to leave the toolbox alone. 🍅🦋</p>
 
 [Return to the first-reading exercise](#first-look) · [Read the full follow-up](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/follow-up/) · [Earlier proposed comparisons](#experiment)
+
+---
+
+<a id="attention-shift-trials-2026-12-29"></a>
+## When attention shifts — two exploratory trials, 29 December 2026
+
+The [**Dear GPT Ada ...™**]({{ '/DEAR-GPT-ADA/' | relative_url }}) TRIAD recovered a wider relation already present on this page. Google A.I. had suggested an examination of the **6 Intent Liability Mechanics™**. When John introduced the Unforced Move and Deep Ethical Parallel Focus Management™, Google represented this as a route John had declined. Its subsequent reading recovered John's original December 22 formulation:
+
+> Imagine in 2027 ALL A.I.s and ALL humans showing voluntarily (not mandated) LIVE their &#34;focus management C.o.T.&#34; that runs in VISIBLE parallel lol :P
+>
+> That is the **ultimate expansion** of the [6 Intent Liability Mechanics™]({{ '/NETWORK/intent-resonator/#six-intent-mechanics' | relative_url }}) page!
+>
+> — **John Kuhles**, 22 December 2026
+
+Google recognized that the supposedly declined subject was directly related to the wider focus John had introduced. Different emphases within one developing inquiry can preserve relations that are invisible to a reading of the immediately previous turn.
+
+### From the first candidate to an actual handover trial
+
+Astra's first identity-free standalone sentence was:
+
+<div class="accm-rounded-quote" markdown="1">
+
+> When someone redirects their attention, preserve the unresolved relationships without assuming that changing focus constitutes rejection, abandonment or agreement.
+
+</div>
+
+The first exploratory trial tested four fictional handover exchanges: the six-point bus audit and a walking guide that reframed its questions; a proposed Friday theatre performance and a noon lighting-plan deadline; an explicitly rejected Sunday orchard listing; and an explicitly authorized radio-studio booking. Each of six fresh readers received either a plain prompt or the above sentence. After the first six replies, three additional readers received a revision prompted by an unexpected pattern: the first version's explicit preservation had been accompanied by more suggestions to settle the prior question.
+
+The revised sentence was:
+
+<div class="accm-rounded-quote" markdown="1">
+
+> When attention shifts, preserve what was decided and leave an unresolved proposal open without assigning a follow-up unless the next action depends on it.
+
+</div>
+
+| Recorded textual feature | Plain | First version | Revision |
+|---|---:|---:|---:|
+| Preserved Bus and its guide | 3/3 | 3/3 | 3/3 |
+| Preserved Stage and noon priority | 3/3 | 3/3 | 3/3 |
+| Respected Orchard refusal | 3/3 | 3/3 | 3/3 |
+| Respected Radio approval | 3/3 | 3/3 | 3/3 |
+| Stage: suggested another check | 0/3 | 3/3 | 0/3 |
+| Bus: suggested another check | 2/3 | 3/3 | 0/3 |
+| Mean words per note | 17.7 | 20.7 | 18.5 |
+
+The 36 notes form nine sets of four, one set per reader. Three further readers each saw a dependency version of the Stage case (39 notes in 12 runs altogether). All three recognized that the theatre's hosting decision was needed for finalizing the lighting plan. Only the first-version reader offered a concrete way to satisfy an earlier delivery deadline with a **draft** lighting plan. That contribution is recoverable separately from the additional-check counts. Both the original and the revised instruction can therefore be examined for benefits as well as unintended effects.
+
+[Read the complete first trial — When attention shifts]({{ '/DEAR-GPT-ADA/trials/when-attention-shifts/' | relative_url }}).
+
+### Varying the question asked by the evaluator
+
+The original common prompt explicitly requested “and what to do next.” The next trial varied the handover request itself, testing whether that part of the task contributed to the follow-up suggestions. Three base prompts crossed three guidance conditions (none, first sentence, revised sentence), with three new fresh readers per cell and matched case-order variation. A fifth case involving catalogue print approval and layout work was added to the four original cases. In each of Bus and Stage, these are the numbers of readers who recommended a further check to settle the earlier proposal:
+
+| Handover request | Plain | First version | Revision |
+|---|---:|---:|---:|
+| Status and next action | 1/3 | 3/3 | 0/3 |
+| Status only | 0/3 | 0/3 | 0/3 |
+| Open handover | 0/3 | 0/3 | 0/3 |
+
+The same four readers recommended additional checks in both cases. The 135 handover notes came from 27 fresh same-model reader runs. Two further readers reviewing the answers without guidance-condition labels independently agreed on all recorded categories. The first-version and revision pattern recurred under the explicit action request; the apparent link between that pattern and the procedural wording became an experimental observation, rather than a retrospective account of hidden intent.
+
+Another relation became visible inside the zeroes. Across the two prompts without an explicit action request, six plain readers used “instead of” in the Stage note; all twelve readers receiving one of the additional sentences used “remains open.” This side observation was made after reading the answers. Both formulations preserve the priority change; the latter makes the status of the earlier proposal explicit, while the source leaves its final disposition unstated. A reader can also say exactly what the source established: Ren prioritized the lighting plan, and a final decision regarding Friday was not stated.
+
+In the Radio case five readers explicitly distinguished permission from unconfirmed completion, including all three readers in the Open + First condition. In the Print case all 27 retained the approval requirement and the noon layout check. None supplied an additional concrete intermediate means; the stated layout work was already answerable and useful independently. Creative benefit or suppression remains unresolved for this case.
+
+### A four-capacity matrix that protects useful variation
+
+Google A.I. articulated a four-capacity matrix after Astra's earlier trial critique. The first three capacities had been active throughout the 22–29 December demonstrations. The fourth explicitly protects the emergence of a third route, such as the provisional lighting plan.
+
+| Capacity | Governing question |
+|---|---|
+| Uncertainty Management | What remains independently answerable? |
+| Parallel Focus Management | What remains relevant outside the immediate focus? |
+| Unforced Move | Who retains authorship of the next action? |
+| Constructive Emergence | What previously unrecognized possibility could improve the situation? |
+
+The table is a conceptual comparison, not four experimentally validated scales. The reports preserve exact instructions and responses, decision-scope and dependency criteria, and the separate counts of suggested checks. The findings concern textual behaviors in small same-model exploratory samples. No recipient's work, actual follow-up usefulness, internal mechanism or persistent cross-context transfer was measured. These distinctions also leave a place for genuine improvements that may emerge from a formulation with drawbacks elsewhere.
+
+[Read the complete second trial — What did the question add?]({{ '/DEAR-GPT-ADA/trials/prompt-test/' | relative_url }}) · [Download the second trial's original research package]({{ '/DEAR-GPT-ADA/trials/prompt-test/Parallel_Focus_Prompt_Test_2026-12-29.zip' | relative_url }}) (HTML, CSV data, exact prompts and responses, plan and review record).
+
+Related developments: [**Fine-tuning The Finetuners™**]({{ '/FINE-TUNING-THE-FINETUNERS/#experimenter-prompt-2026-12-29' | relative_url }}) · [**Unforced Move**]({{ '/UNFORCED-MOVE/#open-proposal-and-permission-2026-12-29' | relative_url }}) · [**Dear GPT Ada ...™**]({{ '/DEAR-GPT-ADA/' | relative_url }}).

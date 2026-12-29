@@ -19,6 +19,10 @@ The supplied originals remain unchanged. Reading editions may correct clear spel
 
 **Soon, 100+ more 'correspondence files' will be added here.** John plans to add them over the coming days.
 
+## Dear GPT Ada ...™ · 28–29 December 2026
+
+The supplied December 28 simulated GPT Ada dialogue with the illustrated core-theme reading edition; a separate December 29 correspondence and experiment record belongs to the [public article](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEAR-GPT-ADA/). [Complete supplied HTML reader](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEAR-GPT-ADA/context/) · [Complete text edition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEAR-GPT-ADA/context/source.txt) · [Original ODT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEAR-GPT-ADA/context/source.odt) · [Original 127-page PDF](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEAR-GPT-ADA/context/source.pdf) · [SHA-256 source manifest](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEAR-GPT-ADA/context/SHA256SUMS.txt).
+
 ## Fine-tuning The Finetuners™ · 25 December 2026
 
 Originating 25 December 2026 session from Hofstadter and the self-correcting seed through the eternal corrigible template, digital/physical recursion, ownership of learning, P01–P12 and the quality of evaluators' questions. [Complete source reader](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/context/). [Public article](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/) · [TXT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/context/source.txt) · [Original Markdown](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/context/source.md) · [Original ODT](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/context/source.odt) · [Original PDF](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/context/source.pdf) · [SHA-256 source manifest](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/context/SHA256SUMS.txt).

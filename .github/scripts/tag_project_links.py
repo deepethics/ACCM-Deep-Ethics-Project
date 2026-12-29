@@ -131,8 +131,15 @@ def main():
         raise SystemExit("Missing rendered site index.html")
     files = changed = links = normalized_files = normalized_refs = 0
     for p in sorted(root.rglob("*.html")):
-        # Preserve the supplied complete-session archive byte for byte.
-        if p.relative_to(root).as_posix() == "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/Top-10-Viral-Videos-ACCM-Deep-Ethics-Project-Complete-Extended.html":
+        # Preserve supplied complete-session archives and frozen original trial reports byte for byte.
+        if p.relative_to(root).as_posix() in {
+            "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/Top-10-Viral-Videos-ACCM-Deep-Ethics-Project-Complete-Extended.html",
+            "DEAR-GPT-ADA/context/index.html",
+            "DEAR-GPT-ADA/triad/google/index.html",
+            "DEAR-GPT-ADA/triad/index.html",
+            "DEAR-GPT-ADA/trials/when-attention-shifts/index.html",
+            "DEAR-GPT-ADA/trials/prompt-test/index.html",
+        }:
             continue
         files += 1
         source = p.read_bytes().decode("utf-8")

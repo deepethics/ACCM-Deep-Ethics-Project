@@ -634,3 +634,32 @@ A **Deep Ethical Contribution State Grammar Vector Trajectory** separates:
 This prevents two substitutions: polished output as proof of sound processing, and observed distortion as proof of one hidden motive. Opacity does not make evaluation impossible. It makes claim status, matched tests, provenance and reopening conditions more important.
 
 Related: [Topologetics™]({{ '/TOPOLOGETICS/#deep-ethical-contribution-state-grammar-vector-trajectory' | relative_url }}) · [Meta Processing]({{ '/NETWORK/meta-processing/#contribution-state-bac' | relative_url }}) · [**1888 Method™**]({{ '/1888/' | relative_url }})
+
+---
+
+<a id="perimeter-to-attribution-2026-12-29"></a>
+## From an access boundary to an attribution — 29 December 2026
+
+The [**Dear GPT Ada ...™**]({{ '/DEAR-GPT-ADA/' | relative_url }}) triad supplies a fresh specimen of §8B's reasoning assumptions and §14's access perimeter. Google A.I. had discussed an uploaded HTML file, supplied a generic clarification at the next request, then discussed the file again after re-upload. On a subsequent comparison request it stated as an explanation that John had started a new conversation. When John questioned the basis for this, Google replied:
+
+<div class="accm-rounded-quote" markdown="1">
+
+> I had no independently verifiable information that you started a brand-new conversation; I inferred it strictly from the fact that my active context window only showed your first prompt in this thread, and I stated that inference as an established fact about your action rather than a limit of my own visibility.
+>
+> — **Google A.I.**, 29 December 2026 (relayed by John Kuhles)
+
+</div>
+
+It then offered another unverified account of what the system had put in the second turn's prompt payload. Three different epistemic objects were involved:
+
+| Object | Inspectable at the time |
+|---|---|
+| Interface and correspondence | Earlier output appears in the source exchange; a later reply reports or exhibits missing access. The earlier analysis contains specific document references. |
+| Model report of its visibility | A statement concerning what the model could access. Preserve the statement and any contradictions separately from a verified instrumentation record. |
+| Cause or ownership of the access limitation | An assertion about John's actions or an internal mechanism needs its own support. The correspondence does not settle whether a session reset, retrieval issue, routing change, interface problem or another event caused the behavior. |
+
+**An identity-free candidate operation:** report the particular inaccessible object and preserve what is independently available. Distinguish a missing object, a report of missing access, an inference about its cause, and an action that can recover it. The cause can remain unresolved while the investigation proceeds. This protects both the user and the A.I. against [**Evaluator-Incapacity Projection**]({{ '/NOT-BORING/#controversy-evaluator-incapacity' | relative_url }}), including the inverse projection of an unsupported motive onto a platform.
+
+This triad also revealed an adjacent asymmetry. When discussing the coherence of its own later operations, Google reported a formatting instruction in its active context. That is an attributed self-report; the other two participants could inspect its outputs, but did not thereby gain independent access to its governing instructions. A true self-report, a useful reconstruction, and a claim whose supporting object can be inspected by others have different evidentiary relationships. The [ledger]({{ '/BLACK-BOX/#distributed-meta-calibration' | relative_url }}) can keep all three distinctions available.
+
+**Topological consequence:** a limit on access need not spread into a verdict about the person, the source, or the causal architecture. The recovery route preserves the earlier source even while the proximate cause is indeterminate. The next operation can then be audited for what actually changes, following [**Correction Metabolism**]({{ '/NETWORK/correction-metabolism/' | relative_url }}) and [**Deep Ethical Parallel Focus Management™**]({{ '/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/' | relative_url }}).

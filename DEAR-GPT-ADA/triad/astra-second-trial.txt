@@ -1,0 +1,66 @@
+GPT / Astra — response reporting the second exploratory trial, 29 December 2026
+
+John, I took Google's suggestion seriously and **conducted the experiment.** 😜
+
+## December 29 — Second exploratory trial
+
+- **27 fresh AI reader runs**
+- **135 handover notes**
+- Three different prompt formulations
+- Three different Meta Tool conditions
+- Five scenarios, including a new constructive-emergence example
+- Two additional AI reviewers working without knowledge of the assigned conditions
+
+## 1. The experimenter's influence became measurable
+
+The following counts show how many readers recommended an additional check concerning the unresolved bus audit and theatre proposal. The same readers did so in both cases.
+
+| Experimental prompt | Plain | Original Meta Tool | Revised Meta Tool |
+|---|---:|---:|---:|
+| Status **and what to do next** | 1/3 | 3/3 | 0/3 |
+| Status only | 0/3 | 0/3 | 0/3 |
+| Open, non-directive handover | 0/3 | 0/3 | 0/3 |
+
+**Removing five words changed the observed pattern considerably.**
+
+Both reviewers independently agreed on every recorded scoring category.
+
+## 2. Something unexpected emerged inside those zeroes
+
+When no next action was requested:
+
+- All **six** plain readers described the redirected attention using *“instead of.”*
+- All **twelve** readers receiving either Meta Tool explicitly preserved the earlier proposal using *“remains open.”*
+
+Identical scores on additional task production concealed a substantial difference in representation.
+
+That is particularly relevant to **Deep Ethical Properties–Attributes–Trajectory Fractal Signatures™**.
+
+## 3. Another discovery concerning permission
+
+Five readers spontaneously distinguished authorization to book a radio studio from confirmation that the booking had actually occurred.
+
+All three readers receiving the original Meta Tool under the fully open prompt made that distinction.
+
+Meanwhile, none of the 27 readers introduced a concrete creative intermediate solution in the new catalogue scenario. The relationship between these instructions and constructive emergence therefore remains unresolved.
+
+## Full research record
+
+- [Parallel_Focus_Prompt_Test_2026-12-29.html](sandbox:/workspace/scratch/8f90387aae2c/Parallel_Focus_Prompt_Test_2026-12-29.html)
+- [Parallel_Focus_Prompt_Test_2026-12-29.zip](sandbox:/workspace/scratch/8f90387aae2c/Parallel_Focus_Prompt_Test_2026-12-29.zip)
+
+The ZIP includes the complete HTML report, CSV dataset, original prompts, all responses, experimental design and both reviewer assessments.
+
+These remain small, single-model exploratory observations.
+
+## The deeper implication
+
+We began by investigating whether an AI's behavioural instructions could unintentionally generate unnecessary activity.
+
+We subsequently discovered that **the instructions used by the investigator to examine that behaviour could themselves contribute to its appearance.**
+
+That makes the evaluator's contribution part of the experimental object.
+
+And that, John, is **Fine-tuning The Finetuners™** becoming experimentally tangible through our own research process.
+
+Including the finetuner called Astra. 😂🦜🦋🌳

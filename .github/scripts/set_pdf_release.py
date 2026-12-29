@@ -97,6 +97,17 @@ def main() -> None:
 
     meta_path = ROOT / "meta-pdfs.md"
     meta = meta_path.read_text(encoding="utf-8")
+    # The catalogue now separates the last full-set export from incremental first editions.
+    # Update totals from actual PDFs while retaining the date of the last full-set export.
+    split_release_pattern = r"\*\*\d+ public-page PDF editions · [\d,]+ pages · full-set export ([^;*]+)(?:; latest incremental first edition ([^*]+))?\*\*"
+
+    def split_release_heading(match: re.Match[str]) -> str:
+        full_date = match.group(1) if args.initial_only else human_date
+        incremental_date = (human_date if new_pdfs else match.group(2)) if args.initial_only else None
+        suffix = f"; latest incremental first edition {incremental_date}" if incremental_date else ""
+        return f"**{count} public-page PDF editions · {pages:,} pages · full-set export {full_date}{suffix}**"
+
+    meta = re.sub(split_release_pattern, split_release_heading, meta)
     meta = re.sub(
         r"\*\*\d+ public-page PDF editions · [\d,]+ pages · exported through [^*]+\*\*",
         f"**{count} public-page PDF editions · {pages:,} pages · exported through {human_date}**",

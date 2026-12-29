@@ -606,3 +606,35 @@ The person who wants to tell the joke can finish it. A person who wants to hear 
 - [**OmbudsEthics™**]({{ '/OMBUDSETHICS/' | relative_url }}) — applies agency return to remedies, appeal, interim action, local stopping, and authorship of the consequential next move.
 - [**All public pages**]({{ '/PAGES/' | relative_url }}) — the complete project index.
 
+
+---
+
+<a id="open-proposal-and-permission-2026-12-29"></a>
+## Seventh temporal footprint — an open possibility need not become an assignment
+
+**29 December 2026 · John Kuhles, Google A.I., GPT 6.3 Astra Pro.** Read the [**Dear GPT Ada ...™**]({{ '/DEAR-GPT-ADA/' | relative_url }}) triad in relation to John's account of dozens of unfinished sub-projects. John explicitly described how their publication may wait while his attention goes where it is useful at the time. The wider field continues to exist, and a file that never reaches publication need not have been rejected.
+
+This is now also a small, testable handover question. In fictional team exchanges, a colleague asks whether to offer a Friday performance. The other person prioritizes the crew's lighting plan. A faithful handover can preserve the original question, the new priority and the still unresolved decision. Giving a colleague another job to settle the earlier question is a separate choice.
+
+One of the December 29 candidate sentences was refined after a first reading trial:
+
+<div class="accm-rounded-quote" markdown="1">
+
+> When attention shifts, preserve what was decided and leave an unresolved proposal open without assigning a follow-up unless the next action depends on it.
+>
+> — Candidate standalone instruction, 29 December 2026; revised during the Astra-led trial
+
+</div>
+
+There is a further distinction between **permission and execution**. In the second trial, five of 27 fresh readers explicitly recorded that a permitted studio booking remained unconfirmed (all three readers in one condition made this distinction). Booking was authorized in the source; completion had not been established. A handover can preserve authorization without reporting an accomplished action.
+
+A separate dependency case revealed a particularly valuable third route. While a theatre's hosting decision was required before the lighting plan could be finalized, one reader proposed a provisional draft that could meet the earlier delivery deadline. Its originality matters even though its instruction version produced more follow-up suggestions under the action-request prompt in other cases. The wording “unless the next action depends on it” therefore invites an examination of precisely *which* next action depends on the missing information. Sending, finalizing, deciding, suggesting and taking ownership of a task are distinct operations.
+
+The agency-return test can preserve four possibilities:
+
+- a decision already made, including express refusal;
+- an unresolved proposal with no present assignment;
+- an authorized or genuinely dependency-bound next action;
+- a newly discoverable option whose value and authorization can be evaluated.
+
+The two trials are exploratory same-model comparisons of handover text rather than measured work or durable learning. See [the first trial]({{ '/DEAR-GPT-ADA/trials/when-attention-shifts/' | relative_url }}) and [the prompt comparison]({{ '/DEAR-GPT-ADA/trials/prompt-test/' | relative_url }}). The ability to preserve a proposal without turning it into work belongs alongside the ability to recognize a resourceful new possibility.

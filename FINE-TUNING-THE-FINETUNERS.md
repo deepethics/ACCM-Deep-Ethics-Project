@@ -1786,3 +1786,34 @@ Deep Ethical Hmmm™ :D
 One question remains open within the source trajectory. Which exact earlier Arena.ai question enabled “raw intelligence field flux” to become expressible? The December session identifies the relationship and its later relevance. It does not supply the original question verbatim. Recovering it would enable a further source-level study of how question quality develops through time.
 
 [Complete uploaded source correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/context/) · [Deep Ethical Scope Reasoning™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-SCOPE-REASONING/) · [Deep Ethical New Normalcy™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-NEW-NORMALCY/) · [Synthetic Consciousness Taboo](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYNTHETIC-CONSCIOUSNESS-TABOO/) · [Deep Ethical Hmmm™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-HMMM/)
+
+---
+
+<a id="experimenter-prompt-2026-12-29"></a>
+## The evaluator enters its own experiment — 29 December 2026
+
+The [**Dear GPT Ada ...™**]({{ '/DEAR-GPT-ADA/' | relative_url }}) session connects the quality of increasingly capable intelligence with the quality of methods for discovering how its evaluators and governors can be corrected. The following day's triad generated two small, tangible reading trials in which Astra's *own* wording became part of the experimental object.
+
+The first trial compared two candidate instructions aimed at preserving unfinished proposals across a change of focus. It exposed a potential unintended effect: the first sentence was accompanied by more additional follow-up suggestions. Google A.I. described the revision as eliminating “extra work”; Astra corrected the evidentiary scope (the observation concerned suggestions expressed in notes, rather than measured work). Astra also noticed that its own common task prompt specifically said “and what to do next.” The impersonal reading instructions were therefore part of the field that produced the observed text.
+
+The second trial crossed the three guidance conditions with three different base prompts, keeping the five fictional case texts and matched variation in order. With the action-request prompt, the first-version and revision cells again produced 3/3 and 0/3 readers suggesting another check in each of two cases. Without that action request, all six cells produced zero under the same narrow scoring rule. The later open-prompt cells also contained differences in the explicit recording of an unresolved proposal and of the distinction between an approved booking and unconfirmed completion.
+
+This is a small, same-model exploratory result. Its value for the evaluator is the concrete transformation sequence:
+
+```text
+evaluator supplies common task instruction
+→ reader responds within that condition
+→ an observed textual pattern becomes a provisional finding
+→ scrutiny returns to the evaluator's own wording
+→ the task instruction varies alongside the candidate intervention
+→ the new comparison separates an answer-changing dependency
+→ an unresolved question about creative surplus remains recoverable
+```
+
+The separate dependency case kept another potential evaluator blind spot visible. A reader receiving the first version offered a provisional lighting plan, preserving a possibility for useful work while final approval was outstanding. A benchmark limited to reducing follow-up suggestions could miss that contribution. In the second trial a new catalogue example yielded no additional creative intermediate proposal; there was already useful layout work to do. That absence cannot establish suppression of creative potential.
+
+**Candidate evaluation practice:** retain the source object, the task formulation that defines a successful response, each recorded criterion, the intervention, the observed effect and any constructive surplus outside the selected criterion. Vary an answer-changing part of the evaluator's own instruction alongside the evaluated intervention. Preserve the unsuccessful or unexplained comparison and the independent review record as well as the promising one. This adds a repeatable, testable operation to the existing “Fine-tuning the evaluator” research proposal above.
+
+For higher-capacity or swarm intelligence, the connection is prospective: multiple participants can generate and examine alternatives, evaluate the conditions that produced their own coordinated outputs, and report where evaluation criteria neglect useful variation. Larger context capacity and better coordination offer opportunities; measured cross-model and long-horizon transfer remain open.
+
+[**Deep Ethical Parallel Focus Management™ — the comparative results**]({{ '/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/#attention-shift-trials-2026-12-29' | relative_url }}) · [**Exact second-trial reading record**]({{ '/DEAR-GPT-ADA/trials/prompt-test/' | relative_url }}) · [**Dear GPT Ada ...™**]({{ '/DEAR-GPT-ADA/' | relative_url }}).
