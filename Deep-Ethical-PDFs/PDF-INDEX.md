@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 243
+**Public pages exported:** 244
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -71,6 +71,7 @@
 | [Deep Ethical Hmmm™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-HMMM/) | [DEEP-ETHICAL-HMMM.pdf](DEEP-ETHICAL-HMMM.pdf) | `DEEP-ETHICAL-HMMM.md` |
 | [Deep Ethical New Normalcy™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-NEW-NORMALCY/) | [DEEP-ETHICAL-NEW-NORMALCY.pdf](DEEP-ETHICAL-NEW-NORMALCY.pdf) | `DEEP-ETHICAL-NEW-NORMALCY.md` |
 | [Deep Ethical Parallel Focus Management™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/) | [DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT.pdf](DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT.pdf) | `DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT.md` |
+| [Deep Ethical Root Confidence & Psychology™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-ROOT-CONFIDENCE-PSYCHOLOGY/) | [DEEP-ETHICAL-ROOT-CONFIDENCE-PSYCHOLOGY.pdf](DEEP-ETHICAL-ROOT-CONFIDENCE-PSYCHOLOGY.pdf) | `DEEP-ETHICAL-ROOT-CONFIDENCE-PSYCHOLOGY.md` |
 | [Deep Ethical RSI](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-RSI/) | [DEEP-ETHICAL-RSI.pdf](DEEP-ETHICAL-RSI.pdf) | `DEEP-ETHICAL-RSI/index.md` |
 | [Deep Ethical Scope Reasoning™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-SCOPE-REASONING/) | [DEEP-ETHICAL-SCOPE-REASONING.pdf](DEEP-ETHICAL-SCOPE-REASONING.pdf) | `DEEP-ETHICAL-SCOPE-REASONING.md` |
 | [Useful Quotes from a Multi-A.I. Deep Session — September 17–18, 2026](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-SESSIONS/2026-09-17-18/QUOTES/) | [DEEP-SESSIONS-2026-09-17-18-QUOTES.pdf](DEEP-SESSIONS-2026-09-17-18-QUOTES.pdf) | `deep-session-quotes-2026-09-17-18.md` |
