@@ -597,6 +597,12 @@ And all five remain open to unexpected discoveries.
 
 That is considerably more interesting than conventional prompt optimization. :D
 
+<a id="confidence-and-transfer"></a>
+
+## Confidence, competence and transfer · 30 December 2026
+
+The [new complete source](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-ROOT-CONFIDENCE-PSYCHOLOGY/context/#p1095) corroborates the eight topical turns in the originating template dialogue. Its later [root-confidence exchange](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-ROOT-CONFIDENCE-PSYCHOLOGY/context/#p1605) also supplies a concrete candidate test of the living template: can a response distinguish confidence in a predicted outcome from confidence in the ability to respond to an adverse outcome? Hold the experience and actual outcome constant, vary the stated object of confidence and its evidence, include a speaker who explicitly reports fear, and observe whether the evaluator inserts an unsupported motive or allows the original uncertainty-management competence to remain visible. Check the evaluator's own attribution and transfer to a later case without human restoration. A baseline that already works supports a Valid Null™. This is a proposed, not executed, test. See [the full comparison](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-ROOT-CONFIDENCE-PSYCHOLOGY/#candidate-test).
+
 ## Contribution and source record
 
 John Kuhles originated the description of a living behavior template, selected **Dynamical D.E. Meta Behavior Template™**, and introduced the observation about well-intentioned engineered mannerisms meeting a more complex world. GPT supplied the preceding instrument map, the eight-turn exchange's assistant contributions, the diagram's labels and feedback relationship, and the separately identified candidate test. The complete visible topical conversation is preserved above; the earlier 33+18™ source is separately recoverable. This proposal is open to correction and further contributions.

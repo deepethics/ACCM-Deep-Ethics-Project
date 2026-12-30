@@ -109,6 +109,12 @@ The original uploaded compilation includes twelve dialogue turns. The original s
 
 **Continuation — 27 December 2026:** the live main page, complete HTML reader and TXT now preserve **20 turns**: the original twelve, followed by eight subsequent turns (three Google A.I. responses relayed by John, one John turn and four GPT responses). [Jump to the continuation](#competence-continuation) · [Continuation Markdown source](https://github.com/deepethics/ACCM-Deep-Ethics-Project/blob/main/3-LAYERS-OF-DEEP-ETHICAL-COMPETENCE/context/continuation-2026-12-27.md). The original 12-page PDF and ODT cover the first exchange. The separate public-page PDF is a dated snapshot and follows the project's change-aware refresh schedule.
 
+<a id="competence-and-timing"></a>
+
+### Competence, timing and correction across time · 30 December 2026
+
+John's [description of root confidence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-ROOT-CONFIDENCE-PSYCHOLOGY/context/#p1605) separates a particular expectation from the competence to learn, adjust, change conditions or seek help when that expectation fails. His [account of prior media, marketing and conference experience](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-ROOT-CONFIDENCE-PSYCHOLOGY/context/#p1362) also distinguishes knowing how to act from deciding when to act. A failed prediction may contradict one assessment and create information for another; the subsequent conduct belongs in the record. The capacities to recognize a limit and to find a collaborator are themselves worth examining, without treating self-report as guaranteed future success. [Deep Ethical Root Confidence & Psychology™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-ROOT-CONFIDENCE-PSYCHOLOGY/#candidate-test) proposes a matched comparison and a transfer check.
+
 ## Read the full originating correspondence
 
 [Two layers](#john-two-layers) · [Neutrality and moving on](#john-neutrality) · [Risk and the third layer](#john-risk-riddle) · [Imaginary audience?](#john-imaginary-audience) · [The baseline correction](#john-default-baseline) · [Know the baseline](#john-names-competence) · [Continuation, turns 13–20](#competence-continuation) · [Day 1](#john-day-one)

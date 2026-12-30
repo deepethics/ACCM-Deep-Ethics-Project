@@ -506,6 +506,12 @@ John later writes **“I share what she gave me :)”**. He describes his mother
 
 The responses imagine guidance that supports an intelligence in developing its own capacities, learning from others and remaining corrigible. That extends the question from what one mother gave one child to what developmental conditions humans may offer other intelligences—and what those intelligences may eventually discover for themselves.
 
+<a id="whose-fear"></a>
+
+### Whose fear entered the account? · 30 December 2026
+
+In the [originating correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-ROOT-CONFIDENCE-PSYCHOLOGY/context/#p1362), John explicitly corrected a complimentary but inaccurate rhetorical attribution: GPT said he feared humanity might never use his ideas. John distinguishes legitimate concerns for humanity from that unreported motive. His account of his mother's formative influence, years of practical experience, intuition and the timing of wider invitation belongs to the psychological context of the inquiry. The response itself becomes an object of examination: which affect did the person report, which did the response supply, and how did the next exchange change after notice? [Deep Ethical Root Confidence & Psychology™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-ROOT-CONFIDENCE-PSYCHOLOGY/) develops the distinction between confidence in an outcome and the capacity to respond when reality overturns it.
+
 ## Wonderment, care and correction as mutually active capacities {#mutual-correction}
 
 Psychological inquiry also concerns what makes discovery possible: curiosity, love, imagination, courage, humor, discernment, empathy and the willingness to revise. The conversation's constructive question is how these properties can release potential across many activities. A catalogue confined to distortions would leave that question underdeveloped. [The generative discussion]({{ '/PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/Top-10-Viral-Videos-ACCM-Deep-Ethics-Project-Complete-Extended.html#chapter-26' | relative_url }})
