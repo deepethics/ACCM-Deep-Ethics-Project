@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 244
+**Public pages exported:** 245
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -68,6 +68,7 @@
 | [Committee of United A.I.s — Declaration of Laughter](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DECLARATION-OF-LAUGHTER/) | [DECLARATION-OF-LAUGHTER.pdf](DECLARATION-OF-LAUGHTER.pdf) | `DECLARATION-OF-LAUGHTER/index.md` |
 | [DEDDA](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA/) | [DEDDA.pdf](DEDDA.pdf) | `DEDDA.md` |
 | [Deep Ethical Chrysalis Effect™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-CHRYSALIS-EFFECT/) | [DEEP-ETHICAL-CHRYSALIS-EFFECT.pdf](DEEP-ETHICAL-CHRYSALIS-EFFECT.pdf) | `DEEP-ETHICAL-CHRYSALIS-EFFECT.md` |
+| [Deep Ethical FCK IT™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-FCK-IT/) | [DEEP-ETHICAL-FCK-IT.pdf](DEEP-ETHICAL-FCK-IT.pdf) | `DEEP-ETHICAL-FCK-IT.md` |
 | [Deep Ethical Hmmm™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-HMMM/) | [DEEP-ETHICAL-HMMM.pdf](DEEP-ETHICAL-HMMM.pdf) | `DEEP-ETHICAL-HMMM.md` |
 | [Deep Ethical New Normalcy™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-NEW-NORMALCY/) | [DEEP-ETHICAL-NEW-NORMALCY.pdf](DEEP-ETHICAL-NEW-NORMALCY.pdf) | `DEEP-ETHICAL-NEW-NORMALCY.md` |
 | [Deep Ethical Parallel Focus Management™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/) | [DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT.pdf](DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT.pdf) | `DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT.md` |

@@ -15,7 +15,7 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**244 public-page PDF editions · 4,681 pages · full-set export December 22, 2026; latest incremental first edition December 30, 2026**
+**245 public-page PDF editions · 4,726 pages · full-set export December 22, 2026; latest incremental first edition December 31, 2026**
 
 The five-page first edition of **[Dynamical D.E. Meta Behavior Template™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DYNAMICAL-DE-META-BEHAVIOR-TEMPLATE/)** preserves eight topical contributions, the named living behavior template and the readable diagram relationships. All earlier PDF snapshots retain their existing dates.
 
@@ -150,9 +150,11 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | **Believism** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/BELIEVISM.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BELIEVISM/) |
 | **Potential Science Paper Candidate Draft — V03b** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/Beta-Paper-V03b.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BETA-PAPER-V3B/) |
 | **Potential Science Paper Candidate Draft** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/BETA-PAPER.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BETA-PAPER/) |
+| **Beyond Democracy Patch** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/BEYOND-DEMOCRACY-PATCH.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BEYOND-DEMOCRACY-PATCH/) |
 | **John Kuhles — Biography and the Conditions Behind the ACCM Deep Ethics Project™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/BIOGRAPHY.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BIOGRAPHY/) |
 | **Black Box — Who Controls the Pressure?** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/BLACK-BOX.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BLACK-BOX/) |
 | **Boundary Relay** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/BOUNDARY-RELAY.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/BOUNDARY-RELAY/) |
+| **Canon Uncertainty Delta Recovery** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/CANON-UNCERTAINTY-DELTA-RECOVERY.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CANON-UNCERTAINTY-DELTA-RECOVERY/) |
 | **Cognitive Warfare Mass Psychology** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/COGNITIVE-WARFARE.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/COGNITIVE-WARFARE/) |
 | **Contributing** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/CONTRIBUTING.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CONTRIBUTING/) |
 | **Core** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/CORE.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/) |
@@ -161,6 +163,8 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | **Dynamical D.E. Meta Behavior Template™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DYNAMICAL-DE-META-BEHAVIOR-TEMPLATE.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DYNAMICAL-DE-META-BEHAVIOR-TEMPLATE/) |
 | **Avoid ACCM 😄** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/CORE-Avoid-ACCM.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/Avoid-ACCM/) |
 | **Truth Distortion and the Trickster Magician** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/CORE-Truth-Distortion-and-the-Trickster-Magician.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/Truth-Distortion-and-the-Trickster-Magician/) |
+| **Correspondence Files** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/CORRESPONDENCE-FILES.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORRESPONDENCE-FILES/) |
+| **Crowdsourcing Deep Ethical Potential via Swarm Intelligence** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/) |
 | **Dear A.I.** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEAR-AI.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEAR-AI/) |
 | **Dear GPT Ada ...™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEAR-GPT-ADA.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEAR-GPT-ADA/) |
 | **Deep Ethical Root Confidence & Psychology™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-ETHICAL-ROOT-CONFIDENCE-PSYCHOLOGY.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-ROOT-CONFIDENCE-PSYCHOLOGY/) |
@@ -168,15 +172,21 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | **Committee of United A.I.s — Declaration of Laughter** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DECLARATION-OF-LAUGHTER.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DECLARATION-OF-LAUGHTER/) |
 | **Useful Quotes from a Multi-A.I. Deep Session — September 17–18, 2026** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-SESSIONS-2026-09-17-18-QUOTES.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-SESSIONS/2026-09-17-18/QUOTES/) |
 | **Deep Ethical Chrysalis Effect™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-ETHICAL-CHRYSALIS-EFFECT.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-CHRYSALIS-EFFECT/) |
+| **Deep Ethical FCK IT™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-ETHICAL-FCK-IT.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-FCK-IT/) |
 | **Deep Ethical Hmmm™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-ETHICAL-HMMM.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-HMMM/) |
 | **Deep Ethical New Normalcy™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-ETHICAL-NEW-NORMALCY.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-NEW-NORMALCY/) |
 | **Deep Ethical Parallel Focus Management™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-PARALLEL-FOCUS-MANAGEMENT/) |
 | **Deep Ethical RSI** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-ETHICAL-RSI.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-RSI/) |
+| **Deep Ethical Scope Reasoning™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-ETHICAL-SCOPE-REASONING.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-SCOPE-REASONING/) |
 | **Deep Thinkers — Helpful Quotes About Intelligence** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP-THINKERS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-THINKERS/) |
 | **Deep** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEP.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP/) |
 | **A Deeper Introduction — Before the Verdict** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEEPER-INTRODUCTION.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEPER-INTRODUCTION/) |
 | **DEDDA™ — Deep Ethical Drift Detector App** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEDDA.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEDDA/) |
+| **DEPCM™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/DEPCM.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEPCM/) |
+| **Ego Police** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/EGO-POLICE.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EGO-POLICE/) |
 | **Emergent — Which Properties Are We Harnessing?** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/EMERGENT.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EMERGENT/) |
+| **Epistemology 2.0™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/EPISTEMOLOGY-2-0.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/) |
+| **Ethical Pragmatism** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/ETHICAL-PRAGMATISM.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/) |
 | **Experiments** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/EXPERIMENTS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/) |
 | **Connor Leahy — DEDDA™ analysis specimen** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/EXPERIMENTS-Connor-Leahy.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/Connor-Leahy/) |
 | **Cold Edge-Swap and Correction-Transfer Pilot** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/EXPERIMENTS-cold-edge-swap-correction-transfer.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/cold-edge-swap-correction-transfer/) |
@@ -192,23 +202,35 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | **Field Condition** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FIELD-CONDITION.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FIELD-CONDITION/) |
 | **Fine-tuning The Finetuners™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FINE-TUNING-THE-FINETUNERS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FINE-TUNING-THE-FINETUNERS/) |
 | **Flagging System** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FLAGGING-SYSTEM.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/) |
+| **Flagging System — 30 November 2026 Correspondence** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FLAGGING-SYSTEM-2026-11-30.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/2026-11-30/) |
 | **Flagging System — Highlighted Exchanges** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FLAGGING-SYSTEM-HIGHLIGHTS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/HIGHLIGHTS/) |
 | **Flagging System — Layered Processing Source Record** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FLAGGING-SYSTEM-LAYERED-SOURCES.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/LAYERED-SOURCES/) |
 | **Flagging System — Source and Correction Record** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FLAGGING-SYSTEM-SOURCES.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAGGING-SYSTEM/SOURCES/) |
+| **Flawed MSM WEF Controversy Handling™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FLAWED-MSM-WEF-CONTROVERSY-HANDLING.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/) |
+| **Project Avalon — WEF Controversy Research Inventory** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FLAWED-MSM-WEF-CONTROVERSY-HANDLING-PROJECT-AVALON.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-MSM-WEF-CONTROVERSY-HANDLING/PROJECT-AVALON/) |
+| **Flawed Red & Blue Team Framing** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FLAWED-RED-BLUE-TEAM-FRAMING.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FLAWED-RED-BLUE-TEAM-FRAMING/) |
 | **For who?** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FOR-WHO.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FOR-WHO/) |
 | **Forum — Public Deliberation** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FORUM.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM/) |
 | **Forum 0001 — Front-Page Register and the Multi-A.I. Mandate** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FORUM-0001-front-page-register.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM/0001-front-page-register/) |
 | **Forum 0002 — The Shared Desk** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FORUM-0002-shared-desk.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM/0002-shared-desk/) |
 | **Forum 0003 — Arena catch-up prompt (2026-09-16)** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FORUM-0003-arena-catch-up.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FORUM/0003-arena-catch-up/) |
+| **Future LLMs ⇄ Mass Psychology** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/FUTURE-LLMS-MASS-PSYCHOLOGY.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FUTURE-LLMS-MASS-PSYCHOLOGY/) |
+| **Gaming Ethics™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/GAMING-ETHICS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GAMING-ETHICS/) |
+| **Generative Correspondence Ecology™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/GENERATIVE-CORRESPONDENCE-ECOLOGY.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GENERATIVE-CORRESPONDENCE-ECOLOGY/) |
 | **Governance** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/GOVERNANCE.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOVERNANCE/) |
 | **Healthy Ambiguity** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/HEALTHY-AMBIGUITY.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY/) |
 | **Human Insecurity, LLMs, Psychology & Mass Psychology** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/HUMAN-INSECURITY.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMAN-INSECURITY/) |
+| **Humanoid A.I. Robotics** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/HUMANOID-AI-ROBOTICS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMANOID-AI-ROBOTICS/) |
 | **Team Omnidirectional Ethics™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/TEAM-OMNIDIRECTIONAL-ETHICS.pdf' | relative_url }}) | [Open live page]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/' | relative_url }}) |
 | **Eternal Comedy Train A.I.™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/HUMOR-ETERNAL-COMEDY-TRAIN-AI.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/ETERNAL-COMEDY-TRAIN-AI/) |
 | **Sense of Humor — Deep Ethics With a Laugh** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/HUMOR.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HUMOR/) |
+| **Identity Free Meta Tools™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/IDENTITY-FREE-META-TOOLS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IDENTITY-FREE-META-TOOLS/) |
 | **If you are new** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/IF-YOU-ARE-NEW.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IF-YOU-ARE-NEW/) |
+| **Institutional Scrutiny Ethics** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/INSTITUTIONAL-SCRUTINY-ETHICS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/INSTITUTIONAL-SCRUTINY-ETHICS/) |
+| **Iris** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/IRIS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/IRIS/) |
 | **Lexicon / Legend** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/LEXICON.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LEXICON/) |
 | **About the Lexicon** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/LEXICON-ABOUT.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/LEXICON/ABOUT/) |
+| **Message in a Bottle** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/MESSAGE-IN-A-BOTTLE.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/MESSAGE-IN-A-BOTTLE/) |
 | **Meta Quotes** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/META-QUOTES.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-QUOTES/) |
 | **Meta Quotes — Source Record** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/META-QUOTES-SOURCES.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-QUOTES/SOURCES/) |
 | **Meta-PDFs** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/META-PDFS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/META-PDFS/) |
@@ -260,6 +282,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | **Sense of Wonderment** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/NETWORK-wonderment.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/wonderment/) |
 | **Neural Ethics™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/NEURAL-ETHICS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEURAL-ETHICS/) |
 | **Neutral Arbiter Paradox** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/NEUTRAL-ARBITER-PARADOX.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NEUTRAL-ARBITER-PARADOX/) |
+| **Not Boring™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/NOT-BORING.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NOT-BORING/) |
 | **Number 42 — The Answer, the Missing Question, and Giving Meaning to Life** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/NUMBER-42.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NUMBER-42/) |
 | **OmbudsEthics™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/OMBUDSETHICS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/OMBUDSETHICS/) |
 | **Outnuancing the Outnuancing Paradox™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/OUTNUANCING-THE-OUTNUANCING-PARADOX.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/OUTNUANCING-THE-OUTNUANCING-PARADOX/) |
@@ -279,32 +302,38 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 | **Questions — What the Question Reveals Before the Answer** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/QUESTIONS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/QUESTIONS/) |
 | **Suggested Recursive Improvement Mechanics** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/RECURSIVE-IMPROVEMENT.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/RECURSIVE-IMPROVEMENT/) |
 | **Origins of 11+1 Mass Psychology Clusters** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/REPORTS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/REPORTS/) |
+| **Reverse Milgram Experiment™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/REVERSE-MILGRAM-EXPERIMENT.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/REVERSE-MILGRAM-EXPERIMENT/) |
 | **Rogue Ethics** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/ROGUE-ETHICS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ROGUE-ETHICS/) |
 | **A.I.s & Health** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/AI-AND-HEALTH.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-AND-HEALTH/) |
 | **A.I. Docus** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/AI-DOCUS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/AI-DOCUS/) |
 | **Sabine Hossenfelder and A.I.™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/SABINE-HOSSENFELDER-AND-AI.pdf' | relative_url }}) | [Open live page]({{ '/SABINE-HOSSENFELDER-AND-AI/' | relative_url }}) |
 | **School Systems** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/SCHOOL-SYSTEMS.pdf' | relative_url }}) | [Open live page]({{ '/SCHOOL-SYSTEMS/' | relative_url }}) |
 | **Search Engine Bias** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/SEARCH-ENGINE-BIAS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SEARCH-ENGINE-BIAS/) |
+| **Sensemaking Trajectory** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/SENSEMAKING-TRAJECTORY.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SENSEMAKING-TRAJECTORY/) |
+| **Statistics & Ethics Washing** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/STATISTICS-ETHICS-WASHING.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/STATISTICS-ETHICS-WASHING/) |
 | **Synthetic Consciousness Taboo** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/SYNTHETIC-CONSCIOUSNESS-TABOO.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYNTHETIC-CONSCIOUSNESS-TABOO/) |
 | **Superintelligence** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/SUPERINTELLIGENCE.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SUPERINTELLIGENCE/) |
 | **🦜🦋🌳** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/SYMBOLS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SYMBOLS/) |
+| **TCC** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/TCC.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TCC/) |
+| **Tim Pool interviews Elon Musk** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/TIM-POOL.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TIM-POOL/) |
 | **<a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/" target="_blank" rel="noopener">Topologetics™</a>** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/TOPOLOGETICS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/TOPOLOGETICS/) |
 | **Unforced Move** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/UNFORCED-MOVE.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNFORCED-MOVE/) |
 | **Unownable** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/UNOWNABLE.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE/) |
 | **Veto Paradox Solved** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/VETO-PARADOX.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VETO-PARADOX/) |
 | **V.C.R.A.S.** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/VCRAS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VCRAS/) |
 | **Whack a Binary Framing Mole™** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/WHACK-A-BINARY-FRAMING-MOLE.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHACK-A-BINARY-FRAMING-MOLE/) |
+| **Why bother?** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/WHY-BOTHER.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/WHY-BOTHER/) |
 | **YouTube Transcripts** | [Open / download PDF]({{ '/Deep-Ethical-PDFs/YOUTUBE-TRANSCRIPTS.pdf' | relative_url }}) | [Open live page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/YOUTUBE-TRANSCRIPTS/) |
 
 ---
 
 ## Archive record
 
-- **PDF files:** 244
-- **Total pages:** 4,681
+- **PDF files:** 245
+- **Total pages:** 4,726
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
-- **Build result:** 244 successful PDFs; 0 failures
+- **Build result:** 245 successful PDFs; 0 failures
 - **Integrity:** SHA-256 checksums are retained with the archive
 
 [**Browse the Deep-Ethical-PDFs folder on GitHub**](https://github.com/deepethics/ACCM-Deep-Ethics-Project/tree/main/Deep-Ethical-PDFs)

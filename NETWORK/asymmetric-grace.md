@@ -300,6 +300,16 @@ Keep the component finding, its relevance, dependent claims, surviving useful ma
 
 The feature that triggered attention and the justification for intervention need separate records. Ask what made the trigger relevant, why the response followed, and how comparable evaluator defects are handled. Symmetric Grace preserves faithful representation and repair access while scrutiny scales with imposition and consequence.
 
+<a id="because-and-despite"></a>
+
+### “Because of it” and “despite it”
+
+On 31 December 2026 John Kuhles put two judgments into one sentence in [Deep Ethical FCK IT™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-FCK-IT/#whole). In the pattern he describes, a local error can count against a human’s entire contribution, while an artificial intelligence (A.I.) can retain credibility across more extensive failures. Watch the change in scale between the words **because** and **despite**.
+
+Try the comparison with the names covered. An author misattributes a quotation. Who actually said it? Repair the credit, then check whether the argument depends on the speaker’s identity. Now give the author and reviewer each other’s names. If a reader suddenly discards the whole argument, ask which dependency changed. If the attribution was the only support for a claim of independent corroboration, that claim really does fall. Other observations may survive intact.
+
+This extends the October example above. The scope of the judgment can travel **in both directions**, including from a successful part to a favorable assessment of the whole. One excellent repair can earn its author credit for that repair. The next encounter reveals whether it lasted.
+
 ## Directional Reciprocity Test
 
 When a system applies a risk, credibility, safety, or scrutiny mechanism downstream to an individual, ask whether—and why—the same governing principle may or may not be applied upstream or sideways to the institution, classifier, policy, or evaluator.

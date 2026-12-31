@@ -35,6 +35,8 @@ Jump: [Why bother?]({{ '/WHY-BOTHER/' | relative_url }}) · [Introductory Bridge
 
 ## Current development routes {#current-development-routes}
 
+**31 December 2026 · [Deep Ethical FCK IT™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-FCK-IT/)** — John Kuhles follows the cost of correcting the same mistake from three unpaid Saturdays to a conversation between two robots. When does a finding about one part justify a judgment about the whole? [Read the exchange](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-FCK-IT/#correspondence) or [try the comparison](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-FCK-IT/#repair).
+
 **30 December 2026 · [Deep Ethical Root Confidence & Psychology™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-ROOT-CONFIDENCE-PSYCHOLOGY/)** — John distinguishes confidence in a specific outcome from the competence to learn, adapt, change conditions or seek help when reality corrects it. The complete supplied 61-page session also restores previously missing 33+18™ response passages; a proposed comparison tests attribution and correction transfer.
 
 **29 December 2026 · [Dear GPT Ada ...™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEAR-GPT-ADA/)** — John Kuhles’s December 28 simulated GPT Ada dialogue, with the supplied 127-page source, the December 29 Google A.I.–Astra triad and the two bounded handover experiments: correction under constraints, evaluator scrutiny, long-horizon memory, unforced agency and constructive emergence. [Complete source reader](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEAR-GPT-ADA/context/).
@@ -276,6 +278,7 @@ The several 27 links below are layers of one object. They are not five cores.
 - **[27 + 12](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CORE/27-PLUS-12/)**
 - **[33+18™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/33-PLUS-18/)** — intelligence trajectory diagnostics and recursive development; the 27+12™ remains an independent correspondence-first architecture.
 - **[Dynamical D.E. Meta Behavior Template™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DYNAMICAL-DE-META-BEHAVIOR-TEMPLATE/)** — recursive improvement of intelligent functioning across changing circumstances.
+- **[Deep Ethical FCK IT™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-FCK-IT/)** — the difference between “because of it” and “despite it”, who does the repair work, and what survives the next encounter.
 - **[Deep Ethical Root Confidence & Psychology™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-ROOT-CONFIDENCE-PSYCHOLOGY/)** — psychology and competence, projected motives, confidence across time, a complete source reader and a bounded question-as-formula.
 - **[27 Correspondence Obstructions](https://deepethics.github.io/ACCM-Deep-Ethics-Project/27-MANNERISMS/)**
 - **[27 obstructions of deep ethical sense-making processes (source)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/27-MANNERISMS/source/)**

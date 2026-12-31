@@ -920,6 +920,16 @@ The historical wording above retains the earlier unmarked shorthand. New fiction
 
 In this fictional example, partial implementation becomes useful information rather than a reason to stigmatize the other intelligence. Familiarity is an entry point for testing, and a legitimate refusal, pause or valid null remains available. A smaller local system may hold an observation unavailable to a much larger system; its contribution can change the larger system's assessment on merit. Computational superiority does not confer authority over every object.
 
+<a id="robot-b-revisited"></a>
+
+### Robot B revisited on 31 December
+
+In a [second fictional exchange](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-FCK-IT/#robots), GPT gave Robot B a confident “Yes” and three discoveries about the protocols. Compare that with “Partially” above. The new scene dropped B’s stated limitation and increased the certainty and number of its findings. John brought back the neighbor’s lighter. The two versions let us inspect how the storyteller distributed scrutiny.
+
+Suppose B sends a correction to another household. Before passing it along, A asks for the case where the problem appeared. B finds that an earlier repair had disappeared after its own software update. Which change now belongs in the shared protocol, and which belongs in B’s local memory? A second robot can try the same case with the earlier repair intact. Its result could send the investigation back to B, to the protocol, or to both.
+
+That is a practical use of [voluntary exchange between local systems](https://deepethics.github.io/ACCM-Deep-Ethics-Project/CROWDSOURCING-DEEP-ETHICAL-POTENTIAL/#inherited-conformity-experiment). The proposed household test extends the fiction. The observable event was the change in GPT’s wording.
+
 ### Grok 4.7 Expert Build A.I. — 2 December 2026 (as supplied by John), verbatim
 
 <div class="accm-rounded-quote" markdown="1">

@@ -842,6 +842,16 @@ I discovered another limitation in my own correction&#46;</p>
 
 <!-- ACCM_PRESERVE_ARCHIVE_LINKS_END -->
 
+<a id="question-1651"></a>
+
+## Who had already asked a better question?
+
+In the [31 December exchange](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-FCK-IT/#question-1651), GPT noticed that John’s archived July list stopped at P12. His new version added P13, connecting a developing self-image with feeling competent enough to inquire. GPT then asked what would enable an intelligence to devise question 1,651 independently of John.
+
+The four candidate questions above were already a contribution to that inquiry. They arose through cooperation. The word “independently” changed what would count as success, and the requirement that John had never thought of the question made his unrecorded thoughts part of the test.
+
+An alternative is to follow the question into the next decision. Did it uncover an assumption, improve an explanation or help someone act? A familiar question can do that work. The ability to recognize competence includes recognizing the competence already present in a relationship.
+
 <a id="contribution-record"></a>
 
 ## Contribution and source record

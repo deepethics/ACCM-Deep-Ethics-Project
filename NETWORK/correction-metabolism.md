@@ -132,6 +132,16 @@ A supplied speaker label locates a passage without authenticating its producer. 
 
 The same relay withdrew a proposed property-table deletion after distinguishing corrigibility, correction, and adaptation. That is a bounded no-deletion finding. The stopping question applies to this method too: does retaining the repair free attention for further inquiry, or does repeated maintenance consume it? The next operation may be a case, a useful contribution, or a valid null.
 
+<a id="who-kept-the-correction-alive"></a>
+
+### Who kept the correction alive?
+
+In [Deep Ethical FCK IT™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-FCK-IT/#repair), GPT imagines acknowledging the same correction a hundred times. John may have kept the corrected interpretation available on every occasion. The pair could produce good work throughout the sequence while the cost of restoring context keeps falling on one participant.
+
+Keep the first answer to the **next comparable case** beside the repaired answer. Was the relevant history available? Did the respondent use it spontaneously, use it after a reminder, or find a good reason to revise it? Record who noticed the issue, located the source and carried the change into the next decision. Repeat the comparison with the roles reversed.
+
+One useful sign of progress is time recovered. In the example of the unpaid Saturdays, an earlier return to the pay question leaves more time to establish what is owed and when it will be paid.
+
 ## Visual research specimen — persistence across encounters {#visual-research-correction-metabolism}
 
 Follow distinct correction states. Recognition and persistence require separate evidence. This authored visual experiment extends the surrounding source discussion and remains open to revision.
