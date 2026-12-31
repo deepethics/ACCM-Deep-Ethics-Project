@@ -2625,7 +2625,7 @@ Let me know which direction fits best, and I will focus straight on that.
 
 </div>
 
-*Interface text accompanying the five Google answers in the supplied relay: “AI responses may include mistakes. Learn more”. The first two answers also showed source previews for [Deep Ethical FCK IT™ · Correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-FCK-IT/context/session/) and [Deep Ethical FCK IT™ | ACCM Deep Ethics Project™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-FCK-IT/), both on deepethics.github.io.*
+*Interface text accompanying the five Google answers in the supplied relay: “AI responses may include mistakes. Learn more”. The first two answers also showed source previews for [Deep Ethical FCK IT™ · Correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-FCK-IT/context/session/) and [Deep Ethical FCK IT™ &#124; ACCM Deep Ethics Project™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DEEP-ETHICAL-FCK-IT/), both on deepethics.github.io.*
 
 <a id="gpt-followup"></a>
 
