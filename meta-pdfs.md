@@ -15,7 +15,7 @@ permalink: /META-PDFS/
 
 ## Deep-Ethical-PDFs
 
-**245 public-page PDF editions · 4,726 pages · full-set export December 22, 2026; latest incremental first edition December 31, 2026**
+**245 public-page PDF editions · 4,733 pages · full-set export December 22, 2026; latest incremental first edition December 31, 2026**
 
 The five-page first edition of **[Dynamical D.E. Meta Behavior Template™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DYNAMICAL-DE-META-BEHAVIOR-TEMPLATE/)** preserves eight topical contributions, the named living behavior template and the readable diagram relationships. All earlier PDF snapshots retain their existing dates.
 
@@ -330,7 +330,7 @@ The PDFs preserve a dated research state. The connected **Live page** remains th
 ## Archive record
 
 - **PDF files:** 245
-- **Total pages:** 4,726
+- **Total pages:** 4,733
 - **Extractable text:** retained; the new edition was checked before publication
 - **Live links:** preserved in the exported editions
 - **Build result:** 245 successful PDFs; 0 failures
