@@ -1019,3 +1019,7 @@ This continuation preserves the supplied extended ODT separately from the origin
   <iframe title="Dark Journalist and Catherine Austin Fitts — CBDC Biometric Control Grid" src="https://www.youtube-nocookie.com/embed/H_c3rudOE_c" style="width:100%;aspect-ratio:16/9;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 <!-- ACCM_PDF_OMIT_END -->
+
+## Related continuation · 1 January 2027
+
+**[EU Frame Range™ Democratic Deficit](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EU-FRAME-RANGE-DEMOCRATIC-DEFICIT/)** — The [new correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EU-FRAME-RANGE-DEMOCRATIC-DEFICIT/) develops the pre-adoption legislation question, the 1980s–1990s watchdog-journalism recollection, and the same reciprocal source-selection inquiry for A.I. The context shelf reuses the already published lawfare reading edition.

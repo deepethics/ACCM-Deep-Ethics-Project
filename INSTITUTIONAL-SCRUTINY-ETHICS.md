@@ -174,3 +174,7 @@ The same scrutiny applies to the **ACCM Deep Ethics Project™**, this page, its
 The TRIAD proposes examining how statistical uncertainty is handled before imposition, during competing assessments, and after later correction. Compare evidence quality and scrutiny proportionality independently of source status, then follow whether restoration and architectural repair occurred. Specific institutional histories require their own records.
 
 [Statistics & Ethics Washing — post-publication TRIAD reading](https://deepethics.github.io/ACCM-Deep-Ethics-Project/STATISTICS-ETHICS-WASHING/#post-publication-triad-2026-12-02) preserves both dated contributions and the detailed base analysis.
+
+## Related continuation · 1 January 2027
+
+**[EU Frame Range™ Democratic Deficit](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EU-FRAME-RANGE-DEMOCRATIC-DEFICIT/)** — The [new correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EU-FRAME-RANGE-DEMOCRATIC-DEFICIT/) connects the documented historical cases with the reciprocal audit of editorial and A.I. evaluation. A proposed attribution-blind test keeps content identical while varying its claimed origin.

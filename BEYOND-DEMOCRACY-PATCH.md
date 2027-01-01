@@ -1316,3 +1316,7 @@ Read alongside [Healthy Ambiguity](https://deepethics.github.io/ACCM-Deep-Ethics
 ## Related pages
 
 [Intent Liability Mechanics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/intent-resonator/#six-intent-mechanics) · [Governance](https://deepethics.github.io/ACCM-Deep-Ethics-Project/GOVERNANCE/) · [Field Condition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FIELD-CONDITION/) · [Positive Potential](https://deepethics.github.io/ACCM-Deep-Ethics-Project/POSITIVE-POTENTIAL/) · [1888 Method™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/1888/) · [Value Trajectory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/VALUE-TRAJECTORY/) · Topologetics™ · [10+1](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/ten-plus-one/) · [**16 Anchor Ethics**](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/16-anchor-ethics/)
+
+## Related continuation · 1 January 2027
+
+**[EU Frame Range™ Democratic Deficit](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EU-FRAME-RANGE-DEMOCRATIC-DEFICIT/)** — The [new correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EU-FRAME-RANGE-DEMOCRATIC-DEFICIT/) examines the scope of democratic choice before and after a vote, the distribution of review and remedy, and a proposed reciprocal field-range audit. It retains the distinction between documented events and the broader hypothesis.
