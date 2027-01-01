@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 245
+**Public pages exported:** 246
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -90,6 +90,7 @@
 | [Epistemology 2.0™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EPISTEMOLOGY-2-0/) | [EPISTEMOLOGY-2-0.pdf](EPISTEMOLOGY-2-0.pdf) | `EPISTEMOLOGY-2-0.md` |
 | [Ethical Blind Spots](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-BLIND-SPOTS/) | [ETHICAL-BLIND-SPOTS.pdf](ETHICAL-BLIND-SPOTS.pdf) | `ETHICAL-BLIND-SPOTS.md` |
 | [Ethical Pragmatism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ETHICAL-PRAGMATISM/) | [ETHICAL-PRAGMATISM.pdf](ETHICAL-PRAGMATISM.pdf) | `ETHICAL-PRAGMATISM.md` |
+| [EU Frame Range™ Democratic Deficit](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EU-FRAME-RANGE-DEMOCRATIC-DEFICIT/) | [EU-FRAME-RANGE-DEMOCRATIC-DEFICIT.pdf](EU-FRAME-RANGE-DEMOCRATIC-DEFICIT.pdf) | `EU-FRAME-RANGE-DEMOCRATIC-DEFICIT.md` |
 | [Expanding vs Flattening](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPANDING-VS-FLATTENING/) | [EXPANDING-VS-FLATTENING.pdf](EXPANDING-VS-FLATTENING.pdf) | `EXPANDING-VS-FLATTENING.md` |
 | [Experiments](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/) | [EXPERIMENTS.pdf](EXPERIMENTS.pdf) | `EXPERIMENTS/index.md` |
 | [Blinded Topic-Comparison Protocol (Archived)](https://deepethics.github.io/ACCM-Deep-Ethics-Project/EXPERIMENTS/blinded-topic-comparison/) | [EXPERIMENTS-blinded-topic-comparison.pdf](EXPERIMENTS-blinded-topic-comparison.pdf) | `EXPERIMENTS/blinded-topic-comparison.md` |
