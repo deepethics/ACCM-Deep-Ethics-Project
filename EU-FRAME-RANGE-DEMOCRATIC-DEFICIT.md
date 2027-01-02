@@ -2004,6 +2004,8 @@ The same method applies to GPT, Google A.I., other evaluators and the project's 
 
 **Related project relationships:** [Correction Metabolism](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NETWORK/correction-metabolism/), [Phase Change Snap](https://deepethics.github.io/ACCM-Deep-Ethics-Project/PHASE-CHANGE-SNAP/), [Dynamical D.E. Meta Behavior Template™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/DYNAMICAL-DE-META-BEHAVIOR-TEMPLATE/), [NOAFF™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/NOAFF/), [Healthy Ambiguity](https://deepethics.github.io/ACCM-Deep-Ethics-Project/HEALTHY-AMBIGUITY/) and [Unownable](https://deepethics.github.io/ACCM-Deep-Ethics-Project/UNOWNABLE/).
 
+**2 January 2027 continuation:** The [Sacred Persistent Memory™ & A.I. Bogeyman Paradox page](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SACRED-PERSISTENT-MEMORY-AI-BOGEYMAN-PARADOX/) extends the inquiry to invitation frequency, disclosure of institutional ties and the place of independent critics within news programming. A later evaluation can compare guest selection and evidentiary burden across multiple programs, preserve program dates and affiliations, and distinguish recurring selection effects from separately investigated coordination or intent.
+
 ## Related pages {#related-pages}
 
 - [Field Condition](https://deepethics.github.io/ACCM-Deep-Ethics-Project/FIELD-CONDITION/) — conditions for expression and correction, including the evaluator itself.

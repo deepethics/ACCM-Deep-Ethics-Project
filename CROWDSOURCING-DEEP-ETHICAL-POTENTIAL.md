@@ -1417,6 +1417,8 @@ Independent local A.I.s and embodied systems could share recognizable correspond
 
 [Do you speak ACCM*? — inter-intelligence correspondence]({{ '/HUMANOID-AI-ROBOTICS/#do-you-speak-accm' | relative_url }}) preserves John's originating analogy and correction, the attributed model contribution and the candidate research instrument.
 
+John's [Sacred Persistent Memory™ hypothesis](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SACRED-PERSISTENT-MEMORY-AI-BOGEYMAN-PARADOX/) adds a possible origin for voluntary swarm memory. Repeated loss of experience by individual intelligences may motivate collective preservation. A test could give two independent groups the same correction sequence, let one retain source records plus unresolved questions, and compare later encounters for independently recoverable corrections, including warranted disagreement with earlier records. Memory continuity, participant identity, and correction transfer remain separate outcomes.
+
 ## Original video {#original-video}
 
 [Watch the documentary on YouTube](https://www.youtube.com/watch?v=mS-VjJGYb7E).

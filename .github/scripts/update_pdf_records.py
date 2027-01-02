@@ -18,6 +18,7 @@ BASE = "https://deepethics.github.io/ACCM-Deep-Ethics-Project"
 PROJECT_TITLE = re.compile(r"ACCM Deep Ethics Project(?:™)?(?![\w™]| (?:Lite|Admin)\b)")
 # Nested source inventory: initial PDF registration also covers stable W-number anchors.
 ADDITIONS = [
+    ("Sacred Persistent Memory™ & A.I. Bogeyman Paradox", f"{BASE}/SACRED-PERSISTENT-MEMORY-AI-BOGEYMAN-PARADOX/", "SACRED-PERSISTENT-MEMORY-AI-BOGEYMAN-PARADOX.pdf", "SACRED-PERSISTENT-MEMORY-AI-BOGEYMAN-PARADOX.md"),
     ("EU Frame Range™ Democratic Deficit", f"{BASE}/EU-FRAME-RANGE-DEMOCRATIC-DEFICIT/", "EU-FRAME-RANGE-DEMOCRATIC-DEFICIT.pdf", "EU-FRAME-RANGE-DEMOCRATIC-DEFICIT.md"),
     ("Deep Ethical FCK IT™", f"{BASE}/DEEP-ETHICAL-FCK-IT/", "DEEP-ETHICAL-FCK-IT.pdf", "DEEP-ETHICAL-FCK-IT.md"),
     ("Deep Ethical Root Confidence & Psychology™", f"{BASE}/DEEP-ETHICAL-ROOT-CONFIDENCE-PSYCHOLOGY/", "DEEP-ETHICAL-ROOT-CONFIDENCE-PSYCHOLOGY.pdf", "DEEP-ETHICAL-ROOT-CONFIDENCE-PSYCHOLOGY.md"),

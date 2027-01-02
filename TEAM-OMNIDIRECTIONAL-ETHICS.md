@@ -118,6 +118,8 @@ The [**10+1 Ingredients™**]({{ '/NETWORK/ten-plus-one/' | relative_url }}) and
 
 <a id="full-session"></a>
 
+**2 January 2027 · The prior inquiry becomes the object of a new test.** GPT reconsidered the three A.I. safety initiatives and John then supplied this page's address. The [full later correspondence](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SACRED-PERSISTENT-MEMORY-AI-BOGEYMAN-PARADOX/) records the recurrence: useful new comparison accompanied by an overlooked existing investigation. A candidate comparison should separately score discovery of earlier work, genuinely new contribution and whether a previous correction reaches the next case without John having to retrieve it.
+
 ## Complete 14 December ChatGPT dialogue
 
 The seven dialogue turns appear in order from John’s first message about the Claude test to his naming of this page. The earlier analyses are preserved as written. The [new source comparison](#what-changed) above records the page editor’s later corrections. The [dialogue text edition]({{ '/TEAM-OMNIDIRECTIONAL-ETHICS/context/chatgpt-session.txt' | relative_url }}) retains the original Markdown diagram source.

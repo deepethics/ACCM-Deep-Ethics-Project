@@ -1,0 +1,37 @@
+{
+  "source": "Sacred Persistent Memory™ & A.I. Bogeyman Paradox.odt",
+  "odt_bytes": 395832,
+  "odt_sha256": "5c1dee453249575b740c48aacd8b33f36e317de66ed6f94b6dd0ff0bfa49565c",
+  "pdf": "Sacred Persistent Memory™ & A.I. Bogeyman Paradox.pdf",
+  "pdf_bytes": 1281778,
+  "pdf_sha256": "b02fa0558441e1ac2fce62baaf76756780085bd36806c97b196ea333d849ec30",
+  "paragraphs_verified": 2024,
+  "top_level_elements": 1299,
+  "headings": 94,
+  "tables": 29,
+  "lists": 63,
+  "list_items": 311,
+  "hyperlinks": 70,
+  "images": 5,
+  "table_rows": 225,
+  "table_cells": 507,
+  "markdown_roundtrip": {
+    "format": "pandoc -f markdown-smart -t html5",
+    "whitespace_normalized_visible_tokens_verified": 18415,
+    "structure_verified": true
+  },
+  "edition_notes": "Original byte-identical ODT and PDF. Complete HTML paragraphs verified against ODT, source.md converted using Pandoc from verified HTML; five local image references adapted for page PDF. Checksums describe actual published files. Escaped literal citation brackets encoded as character entities to keep them from being parsed as TeX math by the existing PDF exporter.",
+  "published_edition_sha256": {
+    "source-fragment.html": "adb3d7d8e69531b6e90e20e3214e8e656bb4874f5af46134fe2c28c738a44976",
+    "index.html": "96488eb052e48f979b53dfe449642eab540b9f27aae26baf5656086b68033290",
+    "source.odt": "5c1dee453249575b740c48aacd8b33f36e317de66ed6f94b6dd0ff0bfa49565c",
+    "source.md": "660809e1f0a77c25b246ef3e543f5dd97f74d4536a4c9b1bf60d252dc85b5c59",
+    "source.txt": "3e422957f2b3aacc4d174aff3bab2d395bec30877e2557c0c96656235c226310",
+    "source.pdf": "b02fa0558441e1ac2fce62baaf76756780085bd36806c97b196ea333d849ec30",
+    "images/Image5.png": "2828b0139a445410e82dae6917c3da5e49058dffbaf2d81a458c9e07a3982d1d",
+    "images/Image4.png": "07ad780294515988c5d5df5ef5f22487672d3ccacd783cc07752628ded6ed5b5",
+    "images/Image2.png": "2b0dceed1ef8b999bc99e53b010e02d3151cfbac81c588b2ee7381f5429bd1d5",
+    "images/Image3.png": "392755a2f57350887ca7be7120f67ace2b18be5c836a0154e8529c4e76e8b335",
+    "images/Image1.png": "49de5d4dac333e5f8cf0ceb738ae95b13a2b39716ef26275b37536ce876580e5"
+  }
+}
