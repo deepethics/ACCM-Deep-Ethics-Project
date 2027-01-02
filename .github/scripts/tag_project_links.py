@@ -135,6 +135,8 @@ def main():
         if p.relative_to(root).as_posix() in {
             "PSYCHOLOGY-THE-MOTHER-OF-ALL-MOTHERS/context/Top-10-Viral-Videos-ACCM-Deep-Ethics-Project-Complete-Extended.html",
             "DEAR-GPT-ADA/context/index.html",
+            "SACRED-PERSISTENT-MEMORY-AI-BOGEYMAN-PARADOX/context/index.html",
+            "SACRED-PERSISTENT-MEMORY-AI-BOGEYMAN-PARADOX/context/source-fragment.html",
             "DEAR-GPT-ADA/triad/google/index.html",
             "DEAR-GPT-ADA/triad/index.html",
             "DEAR-GPT-ADA/trials/when-attention-shifts/index.html",
