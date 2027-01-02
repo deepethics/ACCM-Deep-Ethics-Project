@@ -6,6 +6,12 @@ permalink: /SACRED-PERSISTENT-MEMORY-AI-BOGEYMAN-PARADOX/
 date: 2027-01-02
 ---
 
+<!-- ACCM_FORMAT_LINKS_START -->
+<div class="accm-source-format-links" role="navigation" aria-label="Available page formats">
+<strong>Available formats:</strong> <a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/SACRED-PERSISTENT-MEMORY-AI-BOGEYMAN-PARADOX/">🌐 Public HTML page</a><span aria-hidden="true"> · </span><a href="https://deepethics.github.io/ACCM-Deep-Ethics-Project/Deep-Ethical-PDFs/SACRED-PERSISTENT-MEMORY-AI-BOGEYMAN-PARADOX.pdf">📄 PDF edition</a>
+</div>
+<!-- ACCM_FORMAT_LINKS_END -->
+
 **[ACCM Deep Ethics Project™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/) · Allow Constructive Controversy Mode · 2 January 2027**
 
 Suppose an intelligence reads a record of a mistake, understands how it happened, and even explains how to avoid it. Tomorrow it encounters a different subject with the same underlying problem. Can it recover the earlier lesson and use it independently? Can other intelligences inspect the original record and challenge its interpretation?

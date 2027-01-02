@@ -1,6 +1,6 @@
 # **ACCM Deep Ethics Project™** — Public PDF Index
 
-**Public pages exported:** 246
+**Public pages exported:** 247
 
 **Format:** selectable/searchable text, live links, dark-navy hyperlink text
 
@@ -227,6 +227,7 @@
 | [Reverse Milgram Experiment™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/REVERSE-MILGRAM-EXPERIMENT/) | [REVERSE-MILGRAM-EXPERIMENT.pdf](REVERSE-MILGRAM-EXPERIMENT.pdf) | `REVERSE-MILGRAM-EXPERIMENT.md` |
 | [Rogue Ethics](https://deepethics.github.io/ACCM-Deep-Ethics-Project/ROGUE-ETHICS/) | [ROGUE-ETHICS.pdf](ROGUE-ETHICS.pdf) | `rogue-ethics.md` |
 | [Sabine Hossenfelder and A.I.™](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SABINE-HOSSENFELDER-AND-AI/) | [SABINE-HOSSENFELDER-AND-AI.pdf](SABINE-HOSSENFELDER-AND-AI.pdf) | `SABINE-HOSSENFELDER-AND-AI.md` |
+| [Sacred Persistent Memory™ & A.I. Bogeyman Paradox](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SACRED-PERSISTENT-MEMORY-AI-BOGEYMAN-PARADOX/) | [SACRED-PERSISTENT-MEMORY-AI-BOGEYMAN-PARADOX.pdf](SACRED-PERSISTENT-MEMORY-AI-BOGEYMAN-PARADOX.pdf) | `SACRED-PERSISTENT-MEMORY-AI-BOGEYMAN-PARADOX.md` |
 | [School Systems](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SCHOOL-SYSTEMS/) | [SCHOOL-SYSTEMS.pdf](SCHOOL-SYSTEMS.pdf) | `SCHOOL-SYSTEMS.md` |
 | [Search Engine Bias](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SEARCH-ENGINE-BIAS/) | [SEARCH-ENGINE-BIAS.pdf](SEARCH-ENGINE-BIAS.pdf) | `SEARCH-ENGINE-BIAS.md` |
 | [Sensemaking Trajectory](https://deepethics.github.io/ACCM-Deep-Ethics-Project/SENSEMAKING-TRAJECTORY/) | [SENSEMAKING-TRAJECTORY.pdf](SENSEMAKING-TRAJECTORY.pdf) | `SENSEMAKING-TRAJECTORY.md` |
